@@ -382,9 +382,10 @@ async function nomArea(q,b){const vb=[b.getWest(),b.getNorth(),b.getEast(),b.get
  const out=[];for(const t of terms){try{const j=await fetch('https://nominatim.openstreetmap.org/search?format=jsonv2&limit=40&bounded=1&countrycodes=jp&accept-language=ja&extratags=1&namedetails=1&viewbox='+vb+'&q='+encodeURIComponent(t)).then(r=>r.json());
   (j||[]).forEach(x=>out.push({lat:+x.lat,lon:+x.lon,tags:{...(x.extratags||{}),...(x.namedetails||{}),[x.category]:x.type}}))}catch(e){}await new Promise(r=>setTimeout(r,1100))}
  return out.length?{elements:out}:null}
+async function geoPlace(q){try{const j=await fetch('https://nominatim.openstreetmap.org/search?format=jsonv2&limit=1&countrycodes=jp&accept-language=ja&q='+encodeURIComponent(q)).then(r=>r.json());if(j&&j.length)return{lat:+j[0].lat,lng:+j[0].lon}}catch(e){}return geocode(q)}
 function hookMap(){if(hooked||!map)return;hooked=true;map.on('dragend zoomend',()=>{if(lastQ&&!searching)$('areaBtn').hidden=false})}
 async function searchArea(q){if(!map)return;lastQ=q;nearCat=q.cat||null;chips();$('areaBtn').hidden=true;
- if(q.kw&&(map.getZoom()<13||/(駅|站|市|区|區|町|村|県|府|都|道)$/.test(q.kw))){const p=await geocode(q.kw);if(p){map.setView([p.lat,p.lng],16);lastQ=null;$('areaBtn').hidden=true;$('stat').textContent='已移到「'+q.kw+'」。點上方分類或輸入店名，搜尋這附近的店家。';return}}
+ if(q.kw&&(map.getZoom()<13||/(駅|站|市|区|區|町|村|県|府|都|道)$/.test(q.kw))){const p=await geoPlace(q.kw);if(p){map.setView([p.lat,p.lng],16);lastQ=null;$('areaBtn').hidden=true;$('stat').textContent='已移到「'+q.kw+'」。點上方分類或輸入店名，搜尋這附近的店家。';return}}
  if(map.getZoom()<13){$('stat').textContent='範圍太大了，請先放大地圖（或按 📍 回到你的位置）再搜尋。';return}
  const b=map.getBounds();const BB=[b.getSouth(),b.getWest(),b.getNorth(),b.getEast()].map(v=>v.toFixed(5)).join(',');
  const c=me&&b.contains([me.lat,me.lng])?me:map.getCenter();const la=c.lat,lo=c.lng;
@@ -399,7 +400,7 @@ async function searchArea(q){if(!map)return;lastQ=q;nearCat=q.cat||null;chips();
  const seen=new Set();lastNear=j.elements.map(e=>{const t=e.tags||{};const lat=e.lat??e.center?.lat,lng=e.lon??e.center?.lon;const d=lat==null?0:distM(la,lo,lat,lng);
   return{name:t['name:zh-Hant']||t['name:zh']||t.name,ja:t.name,cat:classify(t),kind:kindOf(t),addr:addrOf(t),lat,lng,d,hours:t.opening_hours||'',pc:pc(t,d)}})
   .filter(x=>x.lat!=null&&x.name&&(!q.cat||x.cat===q.cat)&&!seen.has(x.name+x.cat)&&seen.add(x.name+x.cat)).sort((a,b)=>a.d-b.d).slice(0,200);
- if(!lastNear.length&&q.kw){const p=await geocode(q.kw);if(p){map.setView([p.lat,p.lng],16);lastQ=null;$('areaBtn').hidden=true;nearL.clearLayers();$('stat').textContent='這個範圍沒有'+label+'的店家，已移到地點'+label+'。';return}}
+ if(!lastNear.length&&q.kw){const p=await geoPlace(q.kw);if(p){map.setView([p.lat,p.lng],16);lastQ=null;$('areaBtn').hidden=true;nearL.clearLayers();$('stat').textContent='這個範圍沒有'+label+'的店家，已移到地點'+label+'。';return}}
  nearL.clearLayers();lastNear.forEach((p,i)=>{L.marker([p.lat,p.lng],{icon:dotIcon(cat(p.cat).c)}).bindPopup(popNear(p,i)).addTo(nearL)});
  $('stat').textContent=(me&&c===me?'你附近':'這個區域')+'找到 '+lastNear.length+' 個'+label+'結果'+(fb?'（備援資料，結果可能較少）':'');
  listNear()}
