@@ -220,7 +220,7 @@ function sample(){return{sample:true,trip:{name:'2027 春 東京・京都・大�
  {id:uid(),day:0,cat:'食',time:'08:00',name:'築地場外市場 早餐',pref:'東京都',addr:'東京都中央区築地4丁目',cost:2500,note:'海鮮丼、玉子燒'},
  {id:uid(),day:0,cat:'樂',time:'10:00',name:'淺草寺',pref:'東京都',addr:'東京都台東区浅草2-3-1',cost:0,note:'仲見世通買人形燒'},
  {id:uid(),day:0,cat:'衣',time:'14:00',name:'UNIQLO 銀座店',pref:'東京都',addr:'東京都中央区銀座6-9-5',cost:8000,note:''},
- {id:uid(),day:1,cat:'行',time:'09:00',name:'東京 → 稻荷',pref:'東京都',addr:'',cost:14170,note:'新幹線指定席',legs:[{line:'東海道新幹線 のぞみ',from:'東京',to:'京都',ride:135,wait:0},{line:'JR奈良線',from:'京都',to:'稲荷',ride:5,wait:12}]},
+ {id:uid(),day:1,cat:'行',time:'09:00',name:'東京 → 稻荷',pref:'東京都',addr:'京都府京都市伏見区深草稲荷御前町',cost:14170,note:'新幹線指定席',legs:[{line:'東海道新幹線 のぞみ',from:'東京',to:'京都',ride:135,wait:0},{line:'JR奈良線',from:'京都',to:'稲荷',ride:5,wait:12}]},
  {id:uid(),day:1,cat:'樂',time:'12:00',name:'伏見稻荷大社',pref:'京都府',addr:'京都府京都市伏見区深草藪之内町68',cost:0,note:'千本鳥居'},
  {id:uid(),day:1,cat:'住',time:'18:00',name:'京都站附近飯店',pref:'京都府',addr:'京都府京都市下京区東塩小路町',cost:12000,note:'Check-in 15:00 後'},
  {id:uid(),day:2,cat:'食',time:'18:30',name:'道頓堀 章魚燒',pref:'大阪府',addr:'大阪府大阪市中央区道頓堀1丁目',cost:1200,note:''}]}}
@@ -241,7 +241,7 @@ async function geocode(q){
  try{const r=await fetch('https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=jp&q='+encodeURIComponent(q));const j=await r.json();
   if(j&&j.length)return{lat:+j[0].lat,lng:+j[0].lon}}catch(e){}
  return null}
-const geoQuery=it=>it.cat==='行'&&it.legs&&it.legs.length?(it.legs[it.legs.length-1].to+'駅'):it.addr;
+const geoQuery=it=>it.addr||(it.cat==='行'&&it.legs&&it.legs.length?(it.legs[it.legs.length-1].to+'駅'):'');
 async function locateItem(it){const q=geoQuery(it);if(!q)return;const p=await geocode(q);if(p){it.lat=p.lat;it.lng=p.lng;it.gq=q;save();drawSaved()}}
 async function locateAll(){for(const it of S.items){const q=geoQuery(it);if(q&&(it.lat==null||it.gq!==q)){await locateItem(it);await new Promise(r=>setTimeout(r,400))}}}
 
@@ -296,8 +296,8 @@ async function addMask(){try{if(!window.topojson)return;
  const polys=jp.geometry.type==='Polygon'?[jp.geometry.coordinates]:jp.geometry.coordinates;
  const holes=polys.map(p=>p[0].map(([x,y])=>[y,x]));
  map.createPane('mask');map.getPane('mask').style.zIndex=350;map.getPane('mask').style.pointerEvents='none';
- const bg=getComputedStyle(document.body).backgroundColor;
- maskL=L.polygon([[[-85,-180],[-85,180],[85,180],[85,-180]],...holes],{pane:'mask',stroke:false,fillColor:bg,fillOpacity:1,interactive:false});
+ const bg=matchMedia('(prefers-color-scheme: dark)').matches?'#0b1730':'#d6e4f3';
+ maskL=L.polygon([[[-85,-180],[-85,180],[85,180],[85,-180]],...holes],{pane:'mask',stroke:true,color:'#1b3a8a',weight:1.2,opacity:.7,fillColor:bg,fillOpacity:1,interactive:false});
  const upd=()=>{map.getZoom()<=9?maskL.addTo(map):maskL.remove()};map.on('zoomend',upd);upd()}catch(e){}}
 const pinIcon=(c,t)=>L.divIcon({className:'',html:`<div class="pin" style="background:${c}"><span>${esc(t)}</span></div>`,iconSize:[30,30],iconAnchor:[15,30],popupAnchor:[0,-28]});
 const dotIcon=c=>L.divIcon({className:'',html:`<div class="dot" style="background:${c}"></div>`,iconSize:[22,22],iconAnchor:[11,11]});
