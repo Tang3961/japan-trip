@@ -106,6 +106,18 @@ aside h2{font-size:19px;margin-bottom:10px}
 .leaflet-popup-content{font:14px/1.5 "Noto Sans TC",sans-serif}
 .leaflet-popup-content button{min-height:34px;font-size:14px;margin-top:6px}
 
+/* 精選 */
+#pickV{flex:1;overflow:auto}
+.pk{max-width:1240px;margin:auto;padding:14px max(4vw,12px) 60px}
+.pkbar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}.pkbar select{width:auto;flex:1 1 180px}
+.pkchips{display:flex;gap:6px;overflow-x:auto;padding-bottom:10px}.pkchips button{flex:none;min-height:38px;font-weight:700}.pkchips button[aria-pressed=true]{background:var(--ai);color:#fff;border-color:var(--ai)}
+.pkg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:6px}
+.pc h3{font-size:17px;display:flex;gap:8px;align-items:center}
+.pc .pp{font-size:13px;color:var(--mute)}
+.pro,.con{font-size:14px}.pro b{color:#1f8a5b}.con b{color:var(--shu)}
+.pc .acts{margin-top:auto}
+
 /* 對話框 */
 dialog{border:0;border-radius:16px;padding:0;width:min(640px,94vw);background:var(--card);color:var(--ink);max-height:92vh}
 dialog::backdrop{background:rgba(10,15,35,.55)}
@@ -135,6 +147,7 @@ form.f{padding:16px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1f
   </details>
   <div class="tabs" role="tablist">
     <button role="tab" id="tabPlan" aria-selected="true">📋 行程</button>
+    <button role="tab" id="tabPick" aria-selected="false">⭐ 精選</button>
     <button role="tab" id="tabMap" aria-selected="false">🗾 地圖・附近</button>
   </div>
 </div></header>
@@ -156,6 +169,15 @@ form.f{padding:16px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1f
     <textarea id="io" placeholder="在此貼上備份文字後按「匯入」"></textarea><div class="msg" id="msg"></div>
   </div>
 </aside>
+</div>
+</section>
+
+<section id="pickV" hidden>
+<div class="pk">
+  <div class="pkbar"><select id="pkPref" aria-label="選擇都道府縣"></select><input id="pkQ" type="search" placeholder="搜尋名稱…" style="flex:1 1 180px;width:auto"></div>
+  <div class="pkchips" id="pkChips"></div>
+  <p style="font-size:13px;color:var(--mute);margin:0 0 12px">全國各縣代表性的景點、自然景觀、美食、溫泉住宿與購物區。優缺點依一般旅遊資訊整理，門票與開放時間可能變動，出發前請再確認。想找更多店家，到「地圖・附近」搜尋任何地方。</p>
+  <div class="pkg" id="pkList"></div>
 </div>
 </section>
 
@@ -317,15 +339,26 @@ let nearCats=new Set(['食','衣','住','行','樂']);
 function chips(){$('mchips').innerHTML=CATS.map(c=>`<button data-nc="${c.k}" aria-pressed="${nearCats.has(c.k)}" style="${nearCats.has(c.k)?'background:'+c.c+';border-color:'+c.c:''}">${c.k} ${c.n}</button>`).join('')}
 const OQ={
  '食':'nwr(around:R,LA,LO)[amenity~"^(restaurant|cafe|fast_food|bar|pub|food_court|ice_cream|izakaya)$"][name];nwr(around:R,LA,LO)[shop~"^(bakery|confectionery|deli|pastry)$"][name];',
- '衣':'nwr(around:R,LA,LO)[shop~"^(clothes|shoes|department_store|mall|bag|boutique|fashion_accessories|second_hand|variety_store|cosmetics|chemist)$"][name];',
+ '衣':'nwr(around:R,LA,LO)[shop~"^(clothes|shoes|department_store|mall|bag|boutique|fashion_accessories|second_hand|variety_store|cosmetics|chemist|gift|electronics|books|toys|anime|outdoor)$"][name];',
  '住':'nwr(around:R,LA,LO)[tourism~"^(hotel|hostel|guest_house|motel|apartment)$"][name];',
  '行':'nwr(around:R,LA,LO)[railway~"^(station|halt)$"][name];nwr(around:R,LA,LO)[public_transport=station][name];',
- '樂':'nwr(around:R,LA,LO)[tourism~"^(attraction|museum|viewpoint|theme_park|zoo|aquarium|gallery)$"][name];nwr(around:R,LA,LO)[leisure~"^(park|garden)$"][name];nwr(around:R,LA,LO)[historic][name];nwr(around:R,LA,LO)[amenity=place_of_worship][name];'};
+ '樂':'nwr(around:R,LA,LO)[tourism~"^(attraction|museum|viewpoint|theme_park|zoo|aquarium|gallery)$"][name];nwr(around:R,LA,LO)[leisure~"^(park|garden)$"][name];nwr(around:R,LA,LO)[historic][name];nwr(around:R,LA,LO)[amenity=place_of_worship][name];nwr(around:R,LA,LO)[natural~"^(peak|volcano|waterfall|beach|cape|cave_entrance|hot_spring|bay)$"][name];nwr(around:R,LA,LO)[waterway=waterfall][name];nwr(around:R,LA,LO)[amenity=public_bath][name];nwr(around:R,LA,LO)[leisure=nature_reserve][name];'};
 function classify(t){if(t.railway||t.public_transport)return'行';if(/^(hotel|hostel|guest_house|motel|apartment)$/.test(t.tourism||''))return'住';
  if(t.amenity&&/restaurant|cafe|fast_food|bar|pub|food_court|ice_cream|izakaya/.test(t.amenity))return'食';if(/^(bakery|confectionery|deli|pastry)$/.test(t.shop||''))return'食';if(t.shop)return'衣';return'樂'}
-const KIND={restaurant:'餐廳',cafe:'咖啡廳',fast_food:'速食',bar:'酒吧',pub:'居酒屋/酒吧',food_court:'美食街',ice_cream:'冰淇淋',bakery:'麵包店',confectionery:'甜點',clothes:'服飾',shoes:'鞋店',department_store:'百貨',mall:'購物中心',bag:'包包',cosmetics:'藥妝/美妝',chemist:'藥妝',variety_store:'雜貨',second_hand:'二手',hotel:'飯店',hostel:'青旅',guest_house:'民宿',station:'車站',halt:'車站',attraction:'景點',museum:'博物館',viewpoint:'展望點',theme_park:'主題樂園',zoo:'動物園',aquarium:'水族館',gallery:'美術館',park:'公園',garden:'庭園',place_of_worship:'寺社'};
-const kindOf=t=>KIND[t.amenity]||KIND[t.shop]||KIND[t.tourism]||KIND[t.railway]||KIND[t.leisure]||(t.historic?'史蹟':'')||'';
+const KIND={restaurant:'餐廳',cafe:'咖啡廳',fast_food:'速食',bar:'酒吧',pub:'居酒屋/酒吧',food_court:'美食街',ice_cream:'冰淇淋',bakery:'麵包店',confectionery:'甜點',clothes:'服飾',shoes:'鞋店',department_store:'百貨',mall:'購物中心',bag:'包包',cosmetics:'藥妝/美妝',chemist:'藥妝',variety_store:'雜貨',second_hand:'二手',hotel:'飯店',hostel:'青旅',guest_house:'民宿',station:'車站',halt:'車站',attraction:'景點',museum:'博物館',viewpoint:'展望點',theme_park:'主題樂園',zoo:'動物園',aquarium:'水族館',gallery:'美術館',park:'公園',garden:'庭園',place_of_worship:'寺社',peak:'山',volcano:'火山',waterfall:'瀑布',beach:'海灘',cape:'海角',cave_entrance:'洞窟',hot_spring:'溫泉',bay:'海灣',public_bath:'溫泉/錢湯',nature_reserve:'自然保護區',gift:'伴手禮',electronics:'電器',books:'書店',toys:'玩具',anime:'動漫',outdoor:'戶外用品'};
+const kindOf=t=>KIND[t.amenity]||KIND[t.shop]||KIND[t.tourism]||KIND[t.railway]||KIND[t.natural]||KIND[t.waterway]||KIND[t.leisure]||(t.historic?'史蹟':'')||'';
 const addrOf=t=>t['addr:full']||[t['addr:province'],t['addr:city'],t['addr:suburb'],t['addr:quarter'],t['addr:neighbourhood'],t['addr:block_number']&&t['addr:block_number']+(t['addr:housenumber']?'-'+t['addr:housenumber']:''),!t['addr:block_number']&&t['addr:housenumber']].filter(Boolean).join('');
+function pc(t,d){const P=[],C=[];const oh=t.opening_hours||'';
+ if(oh==='24/7')P.push('24小時營業');if(t.fee==='no')P.push('免費');if(t.fee==='yes')C.push('需付費');
+ if(t.wheelchair==='yes')P.push('輪椅可進入');if(t.wheelchair==='no')C.push('無障礙設施不足');
+ if(t['payment:credit_cards']==='yes')P.push('可刷卡');if(t['payment:credit_cards']==='no'||t['payment:cash']==='only')C.push('只收現金');
+ if(/wlan|yes/.test(t.internet_access||''))P.push('有Wi-Fi');if(t['diet:vegetarian']==='yes'||t['diet:vegan']==='yes')P.push('有素食');
+ if(t.smoking==='no')P.push('禁菸');if(t.smoking==='yes'||t.smoking==='separated')C.push('可吸菸或分煙');
+ if(t.reservation==='required')C.push('需預約');if(t.stars)P.push(t.stars+'星');
+ if(t['name:en']||t['name:zh'])P.push('有外語店名');if(t.website||t['contact:website'])P.push('有官網可查');
+ if(!oh&&!t.railway&&!t.natural&&!t.waterway)C.push('沒有營業時間資料，出發前確認');if(/\b(off|closed)\b/.test(oh))C.push('有公休日');
+ if(d<300)P.push('距離很近（'+walk(d)+'）');else if(d>1500)C.push('距離較遠（'+dtxt(d)+'）');
+ return'優點：'+(P.join('、')||'—')+'／缺點：'+(C.join('、')||'—')+'（依地圖資料自動整理）'}
 
 async function searchNear(){if(!map)return;const c=me&&map.getBounds().contains([me.lat,me.lng])?me:map.getCenter();const la=c.lat,lo=c.lng;
  if(map.getZoom()<12){$('stat').textContent='請先放大地圖到街道範圍（或按「我的位置」）再搜尋。';return}
@@ -335,18 +368,139 @@ async function searchNear(){if(!map)return;const c=me&&map.getBounds().contains(
  let j=null;for(const ep of['https://overpass.private.coffee/api/interpreter','https://overpass-api.de/api/interpreter','https://maps.mail.ru/osm/tools/overpass/api/interpreter','https://overpass.kumi.systems/api/interpreter']){
   try{const ac=new AbortController();const tm=setTimeout(()=>ac.abort(),20000);const r=await fetch(ep,{method:'POST',signal:ac.signal,body:'data='+encodeURIComponent(body),headers:{'Content-Type':'application/x-www-form-urlencoded'}});clearTimeout(tm);if(r.ok){const x=await r.json();if(x&&Array.isArray(x.elements)){j=x;break}}}catch(e){}}
  if(!j){$('stat').textContent='店家資料伺服器忙碌或沒有網路，請稍後再按一次「搜尋附近」。';return}
- const seen=new Set();lastNear=j.elements.map(e=>{const t=e.tags||{};const lat=e.lat??e.center?.lat,lng=e.lon??e.center?.lon;
-  return{name:t['name:zh-Hant']||t['name:zh']||t.name,ja:t.name,cat:classify(t),kind:kindOf(t),addr:addrOf(t),lat,lng,d:distM(la,lo,lat,lng),hours:t.opening_hours||''}})
+ const seen=new Set();lastNear=j.elements.map(e=>{const t=e.tags||{};const lat=e.lat??e.center?.lat,lng=e.lon??e.center?.lon;const d=lat==null?0:distM(la,lo,lat,lng);
+  return{name:t['name:zh-Hant']||t['name:zh']||t.name,ja:t.name,cat:classify(t),kind:kindOf(t),addr:addrOf(t),lat,lng,d,hours:t.opening_hours||'',pc:pc(t,d)}})
   .filter(x=>x.lat!=null&&x.name&&nearCats.has(x.cat)&&!seen.has(x.name+x.cat)&&seen.add(x.name+x.cat)).sort((a,b)=>a.d-b.d).slice(0,200);
  nearL.clearLayers();
  lastNear.forEach((p,i)=>{L.marker([p.lat,p.lng],{icon:dotIcon(cat(p.cat).c)}).bindPopup(popNear(p,i)).addTo(nearL)});
  L.circle([la,lo],{radius:R,weight:1,color:'#e2402b',fill:false,dashArray:'4 6'}).addTo(nearL);
  $('stat').textContent=`${me&&c===me?'你的位置':'地圖中心'}周圍 ${dtxt(R)} 內找到 ${lastNear.length} 間`;
- $('near').innerHTML=lastNear.length?lastNear.map((p,i)=>`<div class="nr" data-i="${i}" tabindex="0"><span class="badge" style="background:${cat(p.cat).c};margin:0">${p.cat}</span><div><div class="n">${esc(p.name)}</div><div class="s">${esc(p.kind)}${p.ja&&p.ja!==p.name?'・'+esc(p.ja):''}${p.hours?'・🕒'+esc(p.hours):''}</div></div><div class="d">${dtxt(p.d)}</div></div>`).join(''):'<div class="empty">這個範圍沒有找到，試著放大半徑。</div>';
+ $('near').innerHTML=lastNear.length?lastNear.map((p,i)=>`<div class="nr" data-i="${i}" tabindex="0"><span class="badge" style="background:${cat(p.cat).c};margin:0">${p.cat}</span><div><div class="n">${esc(p.name)}</div><div class="s">${esc(p.kind)}${p.ja&&p.ja!==p.name?'・'+esc(p.ja):''}${p.hours?'・🕒'+esc(p.hours):''}</div><div class="s">${esc(p.pc)}</div></div><div class="d">${dtxt(p.d)}</div></div>`).join(''):'<div class="empty">這個範圍沒有找到，試著放大半徑。</div>';
 }
-function popNear(p,i){return`<b>${esc(p.name)}</b>${p.ja&&p.ja!==p.name?'<br>'+esc(p.ja):''}<br>${esc(p.kind)}・${dtxt(p.d)}（${walk(p.d)}）${p.addr?'<br>📍'+esc(p.addr):''}${p.hours?'<br>🕒 '+esc(p.hours):''}<br><button data-add="${i}">＋ 加入行程</button>`}
+function popNear(p,i){return`<b>${esc(p.name)}</b>${p.ja&&p.ja!==p.name?'<br>'+esc(p.ja):''}<br>${esc(p.kind)}・${dtxt(p.d)}（${walk(p.d)}）${p.addr?'<br>📍'+esc(p.addr):''}${p.hours?'<br>🕒 '+esc(p.hours):''}<br><span style="font-size:12px">${esc(p.pc)}</span><br><button data-add="${i}">＋ 加入行程</button>`}
 function addFromNear(i){const p=lastNear[i];if(!p)return;map.closePopup();
- openForm(null,{day:0,cat:p.cat,time:'',name:p.name,pref:'',addr:p.addr||'',cost:'',note:(p.ja&&p.ja!==p.name?p.ja+'　':'')+(p.hours?'營業：'+p.hours:''),legs:[],lat:p.lat,lng:p.lng,gq:p.addr||''})}
+ openForm(null,{day:0,cat:p.cat,time:'',name:p.name,pref:'',addr:p.addr||'',cost:'',note:(p.ja&&p.ja!==p.name?p.ja+'　':'')+(p.hours?'營業：'+p.hours+'\n':'')+p.pc,legs:[],lat:p.lat,lng:p.lng,gq:p.addr||''})}
+
+/* ===== 精選 ===== */
+const PICK=`北海道|景|小樽運河|小樽運河|傍晚點燈氣氛好，周邊有玻璃工藝店與甜點店|觀光客多，冬天路面結冰濕滑
+北海道|自|美瑛青池|白金青い池|湖水呈夢幻藍色，冬季有夜間點燈|大眾運輸不便，湖水顏色受天氣影響
+北海道|景|富田農場|ファーム富田|7月薰衣草花田壯觀，免費入園|花季以外看點較少，旺季人潮多
+北海道|食|札幌二條市場|二条市場|海鮮丼選擇多，離市中心近|價格偏觀光客取向，部分店家很早收
+北海道|住|登別溫泉地獄谷|登別温泉|溫泉旅館多，地獄谷步道免費參觀|離市區遠，硫磺味重
+北海道|商|狸小路商店街|狸小路商店街|有屋頂不怕雨雪，藥妝與伴手禮集中|店家同質性高，假日擁擠
+青森県|自|奧入瀨溪流|奥入瀬渓流|溪流步道景色優美，秋天紅葉著名|大眾運輸班次少，紅葉季塞車
+青森県|景|弘前公園|弘前公園|春季櫻花名所，可看到天守與護城河|櫻花季人潮多，附近住宿難訂
+岩手県|景|中尊寺|中尊寺|世界遺產，金色堂工藝精美|金色堂需購票，參道坡度大
+宮城県|自|松島|松島海岸|日本三景之一，可搭遊覽船看島嶼|景點集中，停留時間通常不長
+秋田県|景|角館武家屋敷|角館武家屋敷通り|保留武家町街景，櫻花季很美|規模小，冬季積雪多
+秋田県|住|乳頭溫泉鄉|乳頭温泉郷|祕湯氣氛濃厚，泉質多樣|交通不便，熱門旅館很難訂
+山形県|景|山寺（立石寺）|立石寺|山上眺望極佳，有歷史氛圍|約千段石階，需要體力
+山形県|住|銀山溫泉|銀山温泉|大正浪漫街景，冬季雪景有名|住宿難訂，冬季有交通管制
+福島県|景|大內宿|大内宿|茅草屋頂老街，名物大蔥蕎麥麵|交通不便，店家傍晚就關
+福島県|景|鶴之城|鶴ヶ城|紅瓦天守外觀少見，可登天守|離車站要轉巴士
+茨城県|自|國營常陸海濱公園|国営ひたち海浜公園|春天粉蝶花、秋天掃帚草滿山|需門票，園區很大，花季以外較普通
+栃木県|景|日光東照宮|日光東照宮|世界遺產，雕刻華麗|門票較貴，假日人多
+栃木県|自|華嚴瀑布|華厳滝|日本三名瀑之一，氣勢壯觀|觀瀑台電梯要付費，紅葉季塞車
+群馬県|住|草津溫泉|草津温泉 湯畑|湯畑夜景漂亮，泉質知名|離車站要搭巴士，硫磺味重
+埼玉県|景|川越小江戶|川越 蔵造りの町並み|藏造老街有江戶風情，離東京近|假日非常擁擠
+千葉県|景|東京迪士尼度假區|東京ディズニーランド|園區規劃完善，親子情侶都適合|門票貴，熱門設施排隊久
+千葉県|景|成田山新勝寺|成田山新勝寺|離成田機場近，參道有鰻魚飯老店|離東京市區較遠
+東京都|景|淺草寺|浅草寺|免費參觀，雷門與仲見世通很有特色|人潮非常多
+東京都|景|東京晴空塔|東京スカイツリー|日本最高展望台，夜景佳|展望台票價高，假日排隊
+東京都|景|明治神宮|明治神宮|森林環繞清幽，免費參拜|範圍大，走路距離長
+東京都|食|築地場外市場|築地場外市場|海鮮丼與玉子燒，早餐首選|多數店家中午後收店，人多
+東京都|商|銀座|銀座|百貨與精品集中，週末步行者天國|價位偏高
+東京都|商|澀谷|渋谷駅|潮流店家多，有展望台與十字路口|人潮擁擠，車站結構複雜
+東京都|商|秋葉原|秋葉原駅|電器、動漫、遊戲商品齊全|人多，部分店家價格要比較
+神奈川県|景|鎌倉大佛|鎌倉大仏|露天大佛震撼，可順遊江之電|景點分散，假日人多
+神奈川県|住|箱根|箱根湯本|溫泉旅館多，可搭配周遊券|週末人多，天候不佳看不到富士山
+神奈川県|食|橫濱中華街|横浜中華街|小吃與餐廳選擇多|店家品質落差大，假日擁擠
+新潟県|住|越後湯澤|越後湯沢|新幹線直達，滑雪與溫泉兼具|雪季以外較冷清
+富山県|自|立山黑部阿爾卑斯路線|室堂|春季雪之大谷壯觀，高山景色優美|只在4月中旬到11月開放，交通費高
+石川県|景|兼六園|兼六園|日本三名園之一，冬季雪吊有名|需門票，旺季人多
+石川県|食|近江町市場|近江町市場|海鮮丼與現烤海產|價格偏高，熱門店要排隊
+福井県|自|東尋坊|東尋坊|海蝕斷崖景觀震撼|風大，大眾運輸較不方便
+山梨県|自|河口湖|河口湖|天氣好時可看富士山倒影|能否看到富士山看天氣
+山梨県|景|新倉山淺間公園|新倉山浅間公園|五重塔配富士山的經典構圖|約400階樓梯，櫻花季擁擠
+長野県|景|松本城|松本城|國寶黑色天守，外觀氣派|天守內樓梯很陡，旺季排隊
+長野県|自|上高地|上高地|北阿爾卑斯山景，步道好走|冬季封閉，禁止自用車進入
+長野県|自|地獄谷野猿公苑|地獄谷野猿公苑|可看猴子泡溫泉|要走約30分鐘山路，冬季濕滑
+岐阜県|景|白川鄉合掌村|白川郷|世界遺產合掌造聚落|觀光客多，村內住宿難訂
+岐阜県|景|飛驒高山老街|高山 古い町並|老街好逛，有飛驒牛小吃|店家傍晚就關
+静岡県|自|富士山五合目|富士スバルライン五合目|近看富士山，夏季可登山|登山季約7到9月，高山天氣多變
+静岡県|住|熱海溫泉|熱海|離東京近，海景溫泉|部分區域坡道多
+愛知県|景|名古屋城|名古屋城|本丸御殿華麗|木造復原工程中，天守目前不能進入
+愛知県|商|大須商店街|大須商店街|小吃、二手與動漫店多|部分店家較早關門
+三重県|景|伊勢神宮|伊勢神宮 内宮|日本神社之首，免費參拜|內宮外宮距離遠，需搭巴士
+三重県|食|托福橫丁|おかげ横丁|伊勢烏龍麵與赤福等名物|假日很擠
+滋賀県|景|彥根城|彦根城|國寶天守，吉祥物彥根喵有名|天守樓梯陡
+京都府|景|伏見稻荷大社|伏見稲荷大社|千本鳥居，免費且24小時開放|白天人潮多，爬到山頂約需2小時
+京都府|景|清水寺|清水寺|清水舞台景觀，四季都美|需門票，參道非常擁擠
+京都府|景|金閣寺|鹿苑寺|金色舍利殿非常上相|需門票，只能沿固定路線參觀
+京都府|自|嵐山竹林小徑|嵐山 竹林の小径|竹林步道有氣氛，免費|早上以外人潮多，小徑較短
+京都府|食|錦市場|錦市場|京都小吃與醃漬物集中|價格偏高，部分店家禁止邊走邊吃
+大阪府|食|道頓堀|道頓堀|章魚燒、大阪燒小吃集中|人潮非常擁擠
+大阪府|食|黑門市場|黒門市場|海鮮與生鮮現吃|價格偏觀光客取向
+大阪府|景|大阪城|大阪城天守閣|天守外觀壯觀，公園適合散步|天守內部是現代化展覽館
+大阪府|景|日本環球影城|ユニバーサル・スタジオ・ジャパン|超級任天堂世界等熱門園區|門票與快速通關都貴，排隊久
+大阪府|商|心齋橋筋商店街|心斎橋筋商店街|藥妝與服飾集中，有屋頂|人多，店家同質性高
+兵庫県|景|姬路城|姫路城|世界遺產，現存天守中最壯觀|旺季排隊，天守內樓梯陡
+兵庫県|住|有馬溫泉|有馬温泉|金泉銀泉，離神戶近|房價偏高
+兵庫県|食|神戶南京町|南京町|中華小吃好逛|範圍不大
+奈良県|景|奈良公園|奈良公園|可近距離餵鹿，免費|鹿會搶食物，需注意
+奈良県|景|東大寺|東大寺|大佛殿規模驚人|需門票，人多
+和歌山県|景|高野山|高野山 奥の院|宿坊體驗與精進料理|交通時間長，山上較冷
+和歌山県|自|那智瀑布|那智の滝|日本落差最大的瀑布之一|交通不便
+鳥取県|自|鳥取砂丘|鳥取砂丘|日本少見的大砂丘，免費|夏天很熱，巴士班次少
+島根県|景|出雲大社|出雲大社|結緣神社，注連繩巨大|離大城市遠，交通花時間
+島根県|景|足立美術館|足立美術館|日本庭園評價極高|門票較貴，位置偏遠需搭接駁車
+岡山県|景|岡山後樂園|岡山後楽園|日本三名園之一|景點較集中，停留時間不長
+岡山県|景|倉敷美觀地區|倉敷美観地区|白壁老街與運河很上相|店家傍晚就關
+広島県|景|原爆圓頂館|原爆ドーム|和平紀念意義深遠，免費參觀|主題沉重
+広島県|景|嚴島神社|厳島神社|海上大鳥居經典景色|需搭渡輪，景色受潮汐影響
+山口県|景|錦帶橋|錦帯橋|五連木造拱橋造型獨特|過橋要付費
+山口県|自|秋芳洞|秋芳洞|日本最大級鐘乳石洞|交通不便
+徳島県|自|鳴門漩渦|鳴門 渦の道|可從步道或船上看漩渦|漩渦大小受潮汐時間影響
+香川県|景|栗林公園|栗林公園|大型回遊式庭園，可搭和船|離車站要走一段
+香川県|景|金刀比羅宮|金刀比羅宮|參道熱鬧，山上眺望佳|到本宮要爬785階石階
+愛媛県|住|道後溫泉|道後温泉本館|日本最古老溫泉之一，建築有特色|假日人多
+高知県|食|弘人市場|ひろめ市場|炙燒鰹魚等在地美食集中|座位擁擠，假日要搶位
+福岡県|食|中洲屋台|中洲 屋台|屋台拉麵氣氛獨特|價格偏高，座位少要排隊
+福岡県|景|太宰府天滿宮|太宰府天満宮|學問之神，參道梅枝餅有名|假日人潮多
+福岡県|商|天神地下街|天神地下街|商店集中，不怕下雨|假日擁擠
+佐賀県|住|嬉野溫泉|嬉野温泉|美肌之湯，溫泉湯豆腐有名|交通較不便
+長崎県|景|稻佐山夜景|稲佐山展望台|日本新三大夜景之一|需搭纜車，夜晚風大
+長崎県|景|豪斯登堡|ハウステンボス|歐風街景與燈光秀|門票貴，離市區遠
+熊本県|景|熊本城|熊本城|天守已修復，氣勢雄偉|部分區域仍在修復中
+熊本県|自|阿蘇火山口|阿蘇山 中岳火口|可近看活火山口|火山活動或氣體濃度高時封閉
+大分県|住|別府地獄巡禮|別府 海地獄|各式顏色溫泉池奇特|多為付費參觀
+大分県|住|由布院|由布院|溫泉街好逛，可眺望由布岳|人多，物價偏高
+宮崎県|自|高千穗峽|高千穂峡|可划船看真名井瀑布|交通不便，划船要排隊
+鹿児島県|自|櫻島|桜島|可近看活火山，有免費足湯|偶有火山灰
+鹿児島県|自|屋久島|屋久島|原始森林與繩文杉|需搭船或飛機，繩文杉來回約10小時
+沖縄県|景|美麗海水族館|沖縄美ら海水族館|巨大水槽可看鯨鯊|離那霸遠，車程約2小時
+沖縄県|商|國際通|国際通り|伴手禮與小吃集中|觀光化，價格偏高
+沖縄県|自|古宇利島|古宇利島|跨海大橋與透明海水|大眾運輸不便，建議自駕`.split('\n').map(l=>{const[pref,t,name,q,pro,con]=l.split('|');return{pref,t,name,q,pro,con}});
+const PT={景:{n:'景點',cat:'樂'},自:{n:'自然景觀',cat:'樂'},食:{n:'美食',cat:'食'},住:{n:'溫泉住宿',cat:'住'},商:{n:'購物',cat:'衣'}};
+let pkT='全部',GEO={};try{GEO=JSON.parse(localStorage.getItem('jp-pick-geo'))||{}}catch(e){}
+async function geoPOI(p){if(GEO[p.q])return GEO[p.q];let r=null;
+ try{const j=await fetch('https://nominatim.openstreetmap.org/search?format=json&limit=5&countrycodes=jp&accept-language=ja&q='+encodeURIComponent(p.q)).then(x=>x.json());const m=j.find(x=>x.display_name.includes(p.pref));if(m)r={lat:+m.lat,lng:+m.lon}}catch(e){}
+ if(!r)r=await geocode(p.pref+p.q);
+ if(r){GEO[p.q]=r;try{localStorage.setItem('jp-pick-geo',JSON.stringify(GEO))}catch(e){}}return r}
+function renderPick(){const pf=$('pkPref').value,q=$('pkQ').value.trim();
+ $('pkChips').innerHTML=['全部',...Object.keys(PT)].map(k=>`<button data-pt="${k}" aria-pressed="${pkT===k}">${k==='全部'?'全部':PT[k].n}</button>`).join('');
+ const L2=PICK.map((p,i)=>({...p,i})).filter(p=>(pf==='全部'||p.pref===pf)&&(pkT==='全部'||p.t===pkT)&&(!q||(p.name+p.q+p.pref).includes(q)));
+ $('pkList').innerHTML=L2.length?L2.map(p=>{const c=cat(PT[p.t].cat);return`<div class="pc"><h3><span class="badge" style="background:${c.c};margin:0">${c.k}</span>${esc(p.name)}</h3><div class="pp">${esc(p.pref)}・${PT[p.t].n}・${esc(p.q)}</div><div class="pro"><b>優點</b> ${esc(p.pro)}</div><div class="con"><b>缺點</b> ${esc(p.con)}</div><div class="acts"><button data-pm="${p.i}">🗾 地圖</button><button class="pri" data-pa="${p.i}">＋ 加入行程</button></div></div>`}).join(''):'<div class="empty">沒有符合的項目</div>'}
+$('pkPref').innerHTML='<option value="全部">全部都道府縣（'+PICK.length+' 個）</option>'+PREFS.filter(x=>PICK.some(p=>p.pref===x)).map(x=>`<option>${x}</option>`).join('');
+$('pkPref').onchange=renderPick;$('pkQ').oninput=renderPick;
+$('pkChips').onclick=e=>{const b=e.target.closest('[data-pt]');if(b){pkT=b.dataset.pt;renderPick()}};
+$('pkList').onclick=async e=>{const btn=e.target.closest('[data-pm],[data-pa]');if(!btn)return;const add=btn.hasAttribute('data-pa');const p=PICK[+(add?btn.dataset.pa:btn.dataset.pm)];
+ const old=btn.textContent;btn.textContent='定位中…';const g=await geoPOI(p);btn.textContent=old;
+ const note='優點：'+p.pro+'／缺點：'+p.con;
+ if(add){openForm(null,{day:0,cat:PT[p.t].cat,time:'',name:p.name,pref:p.pref,addr:p.q,cost:'',note,legs:[],lat:g?g.lat:undefined,lng:g?g.lng:undefined,gq:g?p.q:''});return}
+ tab('map');if(!map)return;if(!g){$('stat').textContent='找不到「'+p.name+'」的位置';return}
+ map.setView([g.lat,g.lng],15);nearL.clearLayers();L.marker([g.lat,g.lng],{icon:dotIcon(cat(PT[p.t].cat).c)}).bindPopup(`<b>${esc(p.name)}</b><br>${esc(p.pref)}・${PT[p.t].n}<br><span style="font-size:12px">${esc(note)}</span>`).addTo(nearL).openPopup();
+ $('stat').textContent='已移到「'+p.name+'」，可按「搜尋附近」看周圍店家。'};
 
 /* ===== 表單 ===== */
 const dlg=$('dlg');let pending=null;
@@ -379,9 +533,10 @@ let delArm=false;$('delBtn').onclick=()=>{if(!delArm){delArm=true;$('delBtn').te
  S.items=S.items.filter(x=>x.id!==editId);delArm=false;$('delBtn').textContent='刪除';save();render();dlg.close()};
 
 /* ===== 事件 ===== */
-function tab(m){$('tabPlan').setAttribute('aria-selected',!m);$('tabMap').setAttribute('aria-selected',m);$('planV').hidden=m;$('mapV').hidden=!m;
- if(m){if(!window.L){$('stat').textContent='地圖元件載入失敗，請確認網路連線後重新整理。';return}initMap();setTimeout(()=>map.invalidateSize(),50)}}
-$('tabPlan').onclick=()=>tab(false);$('tabMap').onclick=()=>tab(true);
+function tab(v){if(v===true)v='map';if(v===false)v='plan';[['plan','tabPlan','planV'],['pick','tabPick','pickV'],['map','tabMap','mapV']].forEach(([k,b,s])=>{$(b).setAttribute('aria-selected',k===v);$(s).hidden=k!==v});
+ if(v==='pick')renderPick();
+ if(v==='map'){if(!window.L){$('stat').textContent='地圖元件載入失敗，請確認網路連線後重新整理。';return}initMap();setTimeout(()=>map.invalidateSize(),50)}}
+$('tabPlan').onclick=()=>tab('plan');$('tabPick').onclick=()=>tab('pick');$('tabMap').onclick=()=>tab('map');
 $('days').onclick=async e=>{const b=e.target.closest('[data-e]');if(b)return openForm(S.items.find(x=>x.id===b.dataset.e));
  const m=e.target.closest('[data-m]');if(m){const it=S.items.find(x=>x.id===m.dataset.m);tab(true);if(!map)return;if(it.lat==null){$('stat').textContent='定位地址中…';await locateItem(it)}
   if(it.lat!=null){map.setView([it.lat,it.lng],17);savedL.eachLayer(l=>{const p=l.getLatLng();if(p.lat===it.lat&&p.lng===it.lng)l.openPopup()})}else $('stat').textContent='找不到這個地址的位置，請把地址寫得更完整（含都道府縣）。'}};
