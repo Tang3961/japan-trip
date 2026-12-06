@@ -196,6 +196,7 @@ form.f{padding:16px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1f
 </dialog>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
 <script>
 {
 const CATS=[{k:'食',n:'美食',c:'#e2402b'},{k:'衣',n:'購物',c:'#c2185b'},{k:'住',n:'住宿',c:'#6a4bc4'},{k:'行',n:'車站',c:'#1b3a8a'},{k:'樂',n:'景點',c:'#1f8a5b'}];
@@ -278,15 +279,26 @@ function render(){
 /* ===== 地圖 ===== */
 let map=null,savedL,nearL,meL,meAcc;
 function initMap(){if(map||!window.L)return;
- map=L.map('map',{zoomControl:true}).setView([36.2,138.2],5);
+ map=L.map('map',{zoomControl:true,minZoom:4,maxBounds:[[19,118],[48,158]],maxBoundsViscosity:1}).setView([36.2,138.2],5);
  const gsi=L.tileLayer('https://cyberjapandata.gsi.go.jp/xyz/std/{z}/{x}/{y}.png',{maxZoom:18,attribution:'<a href="https://maps.gsi.go.jp/development/ichiran.html">地理院タイル</a>'});
  const pale=L.tileLayer('https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png',{maxZoom:18,attribution:'<a href="https://maps.gsi.go.jp/development/ichiran.html">地理院タイル</a>'});
  const osm=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap contributors'});
  pale.addTo(map);L.control.layers({'淡色地圖（國土地理院）':pale,'標準地圖（國土地理院）':gsi,'OpenStreetMap':osm}).addTo(map);
  savedL=L.layerGroup().addTo(map);nearL=L.layerGroup().addTo(map);
  map.on('popupopen',e=>{const el=e.popup.getElement();el.querySelectorAll('[data-add]').forEach(b=>b.onclick=()=>addFromNear(+b.dataset.add));el.querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>openForm(S.items.find(x=>x.id===b.dataset.e)))});
- drawSaved();locateAll();
+ drawSaved();locateAll();addMask();
 }
+/* 只顯示日本：縮小時把日本以外的區域蓋掉 */
+let maskL=null;
+async function addMask(){try{if(!window.topojson)return;
+ const topo=await fetch('https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-50m.json').then(r=>r.json());
+ const jp=topojson.feature(topo,topo.objects.countries).features.find(f=>String(f.id)==='392');if(!jp)return;
+ const polys=jp.geometry.type==='Polygon'?[jp.geometry.coordinates]:jp.geometry.coordinates;
+ const holes=polys.map(p=>p[0].map(([x,y])=>[y,x]));
+ map.createPane('mask');map.getPane('mask').style.zIndex=350;map.getPane('mask').style.pointerEvents='none';
+ const bg=getComputedStyle(document.body).backgroundColor;
+ maskL=L.polygon([[[-85,-180],[-85,180],[85,180],[85,-180]],...holes],{pane:'mask',stroke:false,fillColor:bg,fillOpacity:1,interactive:false});
+ const upd=()=>{map.getZoom()<=9?maskL.addTo(map):maskL.remove()};map.on('zoomend',upd);upd()}catch(e){}}
 const pinIcon=(c,t)=>L.divIcon({className:'',html:`<div class="pin" style="background:${c}"><span>${esc(t)}</span></div>`,iconSize:[30,30],iconAnchor:[15,30],popupAnchor:[0,-28]});
 const dotIcon=c=>L.divIcon({className:'',html:`<div class="dot" style="background:${c}"></div>`,iconSize:[22,22],iconAnchor:[11,11]});
 function drawSaved(){if(!map)return;savedL.clearLayers();const df=$('dayF').value;
