@@ -1,9 +1,9 @@
 // 日本旅遊手帳：離線快取
-const V = 'v1';
+const V = 'v2';
 const SHELL = 'shell-' + V;
 const TILES = 'tiles-v1';
 const FILES = [
-  './', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './apple-touch-icon.png',
+  './', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './picks.json',
   'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css',
   'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js',
   'https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js',
@@ -32,6 +32,15 @@ self.addEventListener('fetch', e => {
       if (r.ok) { const cp = r.clone(); caches.open(SHELL).then(c => c.put('./index.html', cp)); }
       return r;
     }).catch(() => caches.match('./index.html')));
+    return;
+  }
+
+  // 精選資料：先用網路拿最新版，沒網路時用快取
+  if (url.origin === location.origin && url.pathname.endsWith('.json') && !url.pathname.endsWith('manifest.json')) {
+    e.respondWith(fetch(req).then(r => {
+      if (r.ok) { const cp = r.clone(); caches.open(SHELL).then(c => c.put(req.url.split('?')[0], cp)); }
+      return r;
+    }).catch(() => caches.match(req, { ignoreSearch: true })));
     return;
   }
 
