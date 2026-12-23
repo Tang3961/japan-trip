@@ -196,6 +196,17 @@ form.f{padding:16px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1f
 .exd{display:flex;justify-content:space-between;margin:14px 0 4px;font-size:14px;color:var(--mute)}.exi{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}.exi button{min-height:36px;font-size:13px}
 .cki{display:flex;align-items:center;border-top:1px solid var(--line)}.cki label{flex:1;display:flex;gap:10px;align-items:center;min-height:44px;padding:4px 0;cursor:pointer}.cki input{width:22px;min-height:22px;flex:none}.cki small{display:block;color:var(--mute)}.cki.done span{text-decoration:line-through;color:var(--mute)}.cki button{border:0;background:none;color:var(--mute)}
 .pkl{display:flex;gap:8px;flex:1 1 100%}.pkl button[aria-pressed=true]{background:var(--ai);color:#fff}.pkl button{min-height:40px;font-size:14px}
+.gapline{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center}.gapline button{min-height:32px;font-size:12px;padding:0 10px}
+#navP{padding:12px;border-bottom:1px solid var(--line)}.navh{display:flex;justify-content:space-between;gap:8px;align-items:center;font-size:17px}.navh button{min-width:44px}
+.navf{display:flex;gap:8px;align-items:center;margin:8px 0;font-size:14px}.navf select{flex:1;min-width:0}
+.navs{display:flex;gap:6px;margin:8px 0}.navs button{flex:1;min-height:44px;padding:0 6px;white-space:nowrap}.navs [data-nmode][aria-pressed=true]{background:var(--ai);color:#fff}
+.navt{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline}.navt b{font-size:26px}.navt span,.navm{font-size:14px;color:var(--mute)}.navm{margin:8px 0}.nava{font-size:12px;color:var(--mute);margin:8px 0 0}
+.navd summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:700}.navd ol{list-style:none;margin:0;padding:0}.navd li button{width:100%;display:grid;grid-template-columns:28px 1fr auto;gap:8px;align-items:center;text-align:left;border:0;border-top:1px solid var(--line);border-radius:0;background:none;min-height:44px;padding:6px 0}.navd i{font-style:normal;font-size:20px;text-align:center}.navd small{color:var(--mute)}
+#navB{position:absolute;z-index:1001;top:10px;left:10px;right:10px;background:#0b5d3b;color:#fff;border-radius:14px;padding:10px 12px;display:grid;grid-template-columns:40px 1fr auto auto;gap:8px;align-items:center;box-shadow:0 2px 10px rgba(0,0,0,.4)}#navB[hidden]{display:none}
+#navA{font-size:32px;line-height:1;text-align:center}#navI{font-size:17px;font-weight:700;line-height:1.35}#navR{font-size:13px;opacity:.95}#navB button{background:rgba(255,255,255,.18);border:0;color:#fff;min-width:44px;min-height:44px;padding:0}
+.navon .mhead,.navon .subchips,.navon .dlrow,.navon #near,.navon .areaBtn,.navon .mtop,.navon .leaflet-picks-pane,.navgo .leaflet-top.leaflet-left{display:none!important}
+.dayon .leaflet-picks-pane{opacity:.35}
+@media(max-width:799px){.navgo .mwrap{height:66vh!important;flex:none}}
 </style>
 </head>
 <body>
@@ -265,9 +276,10 @@ form.f{padding:16px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1f
       <div class="mchips" id="mchips"></div>
     </div>
     <button type="button" id="areaBtn" class="areaBtn" hidden>🔄 搜尋這個區域</button>
+    <div id="navB" hidden><div id="navA" aria-hidden="true"></div><div><div id="navI" role="status"></div><div id="navR"></div></div><button type="button" id="navC" aria-label="回到我的位置並跟著走">🎯</button><button type="button" id="navE" aria-label="結束導航">✕</button></div>
     <button type="button" id="locBtn" class="locBtn" aria-label="回到我的位置">📍</button>
   </div>
-  <div class="mside">
+  <div class="mside"><div id="navP" hidden></div>
     <div class="mhead"><div id="stat">點地圖上方的「食・衣・住・行・樂」，或輸入關鍵字，搜尋目前地圖範圍內的店家。</div>
       <select id="sortSel" aria-label="排序"><option value="d">依距離排序</option><option value="n">依名稱排序</option></select>
       <select id="dayF" aria-label="地圖顯示哪一天"></select>
@@ -389,7 +401,7 @@ function checkDay(all){const r={};for(let i=1;i<all.length;i++){const a=all[i-1]
  const ea=endMin(a),sa=toMin(a.time),sb=toMin(b.time);
  if(ea!=null&&sb!=null){const hasEnd=ea!==sa;
   if(hasEnd&&ea>sb)o.warn=`時間排不下：上一站「${a.name}」預計 ${hhmm(ea)} 才${a.cat==='行'?'到達':'結束'}，比這裡晚了 ${ea-sb} 分鐘`;
-  else if(hasEnd&&o.dist!=null&&o.dist<2500){const w=Math.max(1,Math.round(o.dist*1.3/80)),free=sb-ea;if(free<w)o.warn=`時間可能不夠：從「${a.name}」步行約 ${w} 分鐘，但中間只有 ${free} 分鐘`}}
+  else if(hasEnd&&o.dist!=null&&o.dist<2500){const rr=RT[rk(a,b,'foot')],w=rr?Math.max(1,Math.round(rr.t/60)):Math.max(1,Math.round(o.dist*1.3/80)),free=sb-ea;if(free<w)o.warn=`時間可能不夠：從「${a.name}」步行約 ${w} 分鐘，但中間只有 ${free} 分鐘`}}
  r[b.id]=o}return r}
 
 function render(){
@@ -409,21 +421,21 @@ function render(){
    let legs='';
    if(it.cat==='行'&&it.legs&&it.legs.length){const L=calcLegs(it.time,it.legs);
     if(L)legs='<div class="legs">'+L.map((l,i)=>(i>0?`<div class="xfer">轉乘 ${+l.wait||0} 分</div>`:'')+`<div class="leg"><b>${fmt(l.dep)}</b><div><div class="st">${esc(l.from)} → ${esc(l.to)}</div><div class="ln">${esc(l.line)}・${+l.ride||0} 分</div></div><b>${fmt(l.arr)}</b></div>`).join('')+`<div class="arr"><span>預計到達 ${esc(L[L.length-1].to)}</span><b>${fmt(L[L.length-1].arr)}</b></div></div>`}
-   if(li>0&&info.dist!=null)html+=`<div class="gapline">↓ ${dtxt(info.dist)}${info.dist<2500?'・'+walk(info.dist):'・建議搭車'}</div>`;
+   if(li>0&&info.dist!=null){const pv=all[all.indexOf(it)-1];html+=`<div class="gapline"><span>↓ ${legTxt(pv,it)}</span>${legMode(pv,it)&&legMode(pv,it)!=='ride'?`<button data-nv="${esc(it.id)}" data-nf="${esc(pv.id)}">🧭 導航</button>`:''}</div>`};
    const em=endMin(it),hasEnd=em!=null&&em!==toMin(it.time);
    html+=`<div class="it" data-id="${esc(it.id)}"><div><div class="tm">${esc(it.time||'--:--')}</div>${hasEnd?`<div class="endt">～${fmt(em)}</div>`:''}<span class="badge" style="background:${c.c}">${c.k}</span><br><span class="drag" data-drag="${esc(it.id)}" title="按住拖曳調整順序" aria-label="拖曳調整順序">⠿</span></div><div>
     <h3>${esc(it.name)}<span class="pref">${esc(it.pref||'')}</span></h3>
     ${it.addr?`<div class="addr">📍 ${esc(it.addr)}</div>`:''}${legs}
     ${it.note?`<div class="note">${esc(it.note)}</div>`:''}${info.warn?`<div class="warn">⚠ ${esc(info.warn)}</div>`:''}
     <div class="acts">${+it.cost?`<span class="cost">${yen(it.cost)}<span style="color:var(--mute);font-weight:400"> ≈ ${ntd(it.cost)}</span></span>`:''}${+it.dur?`<span style="color:var(--mute)">停留 ${+it.dur} 分</span>`:''}
-    ${geoQuery(it)?`<button data-m="${esc(it.id)}">🗾 地圖</button>`:''}<button data-e="${esc(it.id)}">編輯</button></div>${nbHtml(it)}</div></div>`});
+    ${geoQuery(it)?`<button data-m="${esc(it.id)}">🗾 地圖</button>`:''}${it.lat!=null&&it.cat!=='行'?`<button data-nv="${esc(it.id)}">🧭 導航</button>`:''}<button data-e="${esc(it.id)}">編輯</button></div>${nbHtml(it)}</div></div>`});
   html+='</article>'}
  $('days').innerHTML=html;
  const tot=S.items.filter(x=>x.day<S.trip.days).reduce((s,x)=>s+(+x.cost||0),0);
  $('tot').textContent=yen(tot);$('totT').textContent='≈ '+ntd(tot)+'（匯率 '+(+S.trip.rate||0)+(S.trip.rateDate?'，'+S.trip.rateDate+' 自動更新':'')+'）';
  $('bycat').innerHTML=CATS.map(c=>{const v=S.items.filter(x=>x.cat===c.k&&x.day<S.trip.days).reduce((s,x)=>s+(+x.cost||0),0);return`<div class="row"><span>${c.k}</span><div class="meter"><i style="width:${tot?v/tot*100:0}%;background:${c.c}"></i></div><span class="cost">${yen(v)}</span></div>`}).join('');
  const dv=$('dayF').value;$('dayF').innerHTML='<option value="all">地圖顯示：全部天數</option>'+Array.from({length:S.trip.days},(_,i)=>`<option value="${i}">Day ${i+1} ${dayLabel(i)} 路線</option>`).join('');if(dv&&dv!=='all'&&+dv<S.trip.days)$('dayF').value=dv;
- drawSaved();renderBak();renderChk();wxSoon();
+ drawSaved();renderBak();renderChk();wxSoon();rtSoon();
 }
 
 /* ===== 地圖 ===== */
@@ -435,7 +447,7 @@ function initMap(){if(map||!window.L)return;
  const osm=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap contributors',crossOrigin:true});
  pale.addTo(map);baseL=pale;map.on('baselayerchange',e=>{baseL=e.layer});L.Popup.mergeOptions({autoPanPaddingTopLeft:[12,112],autoPanPaddingBottomRight:[12,12],maxWidth:270});L.control.layers({'淡色地圖（國土地理院）':pale,'標準地圖（國土地理院）':gsi,'OpenStreetMap':osm},null,{position:'bottomleft'}).addTo(map);
  routeL=L.layerGroup().addTo(map);savedL=L.layerGroup().addTo(map);nearL=L.layerGroup().addTo(map);
- map.on('popupopen',e=>{const el=e.popup.getElement();el.querySelectorAll('[data-pkadd]').forEach(b=>b.onclick=()=>{map.closePopup();openForm(null,pickDraft(PICK[+b.dataset.pkadd]))});el.querySelectorAll('[data-add]').forEach(b=>b.onclick=()=>addFromNear(+b.dataset.add));el.querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>openForm(S.items.find(x=>x.id===b.dataset.e)))});
+ map.on('dragstart',()=>{if(nav)nav.follow=false});map.on('popupopen',e=>{const el=e.popup.getElement(),pc=el.querySelector('.leaflet-popup-content'),nb=pc&&pc.querySelector('b');if(nb&&!pc.querySelector('.pnav')){const b=document.createElement('button');b.type='button';b.className='pnav';b.textContent='🧭 導航';b.style.marginLeft='6px';const ll=e.popup.getLatLng(),nm=nb.textContent.replace(/^\d+\. /,'');b.onclick=()=>openNav({lat:ll.lat,lng:ll.lng,name:nm});pc.appendChild(b)}el.querySelectorAll('[data-pkadd]').forEach(b=>b.onclick=()=>{map.closePopup();openForm(null,pickDraft(PICK[+b.dataset.pkadd]))});el.querySelectorAll('[data-add]').forEach(b=>b.onclick=()=>addFromNear(+b.dataset.add));el.querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>openForm(S.items.find(x=>x.id===b.dataset.e)))});
  drawSaved();locateAll();addMask();drawPicks();map.on('moveend',listPicks);
 }
 /* 只顯示日本：縮小時把日本以外的區域蓋掉 */
@@ -451,11 +463,10 @@ async function addMask(){try{if(!window.topojson)return;
  const upd=()=>{map.getZoom()<=9?maskL.addTo(map):maskL.remove()};map.on('zoomend',upd);upd()}catch(e){}}
 const pinIcon=(c,t)=>L.divIcon({className:'',html:`<div class="pin" style="background:${c}"><span>${esc(t)}</span></div>`,iconSize:[30,30],iconAnchor:[15,30],popupAnchor:[0,-28]});
 const dotIcon=c=>L.divIcon({className:'',html:`<div class="dot" style="background:${c}"></div>`,iconSize:[22,22],iconAnchor:[11,11]});
-function drawSaved(){if(!map)return;savedL.clearLayers();if(routeL)routeL.clearLayers();const df=$('dayF').value;
+function drawSaved(){if(!map)return;savedL.clearLayers();if(routeL)routeL.clearLayers();const df=$('dayF').value;$('mapV').classList.toggle('dayon',df!=='all');
  if(df!=='all'){const its=dayItems(+df).filter(it=>it.lat!=null);
   its.forEach((it,i)=>{const c=cat(it.cat);L.marker([it.lat,it.lng],{icon:L.divIcon({className:'',html:`<div class="rtn" style="background:${c.c}">${i+1}</div>`,iconSize:[26,26],iconAnchor:[13,13],popupAnchor:[0,-12]}),zIndexOffset:600}).bindPopup(`<b>${i+1}. ${esc(it.name)}</b><br>${esc(it.time||'')}・${c.k}<br>${esc(it.addr||geoQuery(it)||'')}<br><button data-e="${esc(it.id)}">編輯</button>`).addTo(savedL)});
-  for(let i=1;i<its.length;i++){const a=its[i-1],b=its[i],m=distM(a.lat,a.lng,b.lat,b.lng),far=m>2500;
-   L.polyline([[a.lat,a.lng],[b.lat,b.lng]],{color:far?'#6a4bc4':'#e2402b',weight:4,opacity:.85,dashArray:far?'8 8':null}).bindTooltip(`${i} → ${i+1}：${dtxt(m)}${far?'（建議搭車）':'・'+walk(m)}`,{sticky:true}).addTo(routeL)}
+  for(let i=1;i<its.length;i++)drawLeg(its[i-1],its[i],i);
   return its}
  S.items.filter(it=>it.lat!=null).forEach(it=>{const c=cat(it.cat);
   L.marker([it.lat,it.lng],{icon:pinIcon(c.c,it.cat),zIndexOffset:500}).bindPopup(`<b>${esc(it.name)}</b><br>Day ${it.day+1} ${esc(it.time||'')}・${c.k}<br>${esc(it.addr||geoQuery(it)||'')}${me?'<br>距離你 '+dtxt(distM(me.lat,me.lng,it.lat,it.lng)):''}<br><button data-e="${esc(it.id)}">編輯</button>`).addTo(savedL)});
@@ -463,11 +474,12 @@ function drawSaved(){if(!map)return;savedL.clearLayers();if(routeL)routeL.clearL
 
 function locate(){if(!navigator.geolocation){$('stat').textContent='這個瀏覽器不支援定位。';return}
  $('stat').textContent='定位中…（請允許位置權限）';
- navigator.geolocation.watchPosition(p=>{const first=!me;me={lat:p.coords.latitude,lng:p.coords.longitude};
+ if(geoW!=null)navigator.geolocation.clearWatch(geoW);geoW=navigator.geolocation.watchPosition(p=>{const first=!me;me={lat:p.coords.latitude,lng:p.coords.longitude,acc:p.coords.accuracy};meAt=Date.now();
   if(!meL){meL=L.marker([me.lat,me.lng],{icon:L.divIcon({className:'',html:'<div class="me"></div>',iconSize:[18,18],iconAnchor:[9,9]}),zIndexOffset:1000}).addTo(map);meAcc=L.circle([me.lat,me.lng],{radius:p.coords.accuracy,weight:1,color:'#2a7cff',fillOpacity:.08}).addTo(map)}
   else{meL.setLatLng([me.lat,me.lng]);meAcc.setLatLng([me.lat,me.lng]).setRadius(p.coords.accuracy)}
+  if(nav){navPos();if(first)return}
   if(first){map.setView([me.lat,me.lng],16);$('stat').textContent='已定位（誤差約 '+Math.round(p.coords.accuracy)+'m）。點上方分類或輸入關鍵字，搜尋你附近的店家。';if(lastQ)searchArea(lastQ)}
- },e=>{$('stat').textContent=e.code===1?'沒有位置權限：請到瀏覽器設定允許定位，或直接拖曳地圖後點上方分類搜尋。':'暫時無法定位，請稍後再試。'},{enableHighAccuracy:true,maximumAge:10000})}
+ },e=>{if(e.code===1||!me){navigator.geolocation.clearWatch(geoW);geoW=null}$('stat').textContent=e.code===1?'沒有位置權限：請到瀏覽器設定允許定位，或直接拖曳地圖後點上方分類搜尋。':'暫時無法定位，請稍後再試。'},{enableHighAccuracy:true,maximumAge:10000})}
 
 let nearCat=null,lastQ=null,searching=false,hooked=false;
 function chips(){$('mchips').innerHTML=CATS.map(c=>`<button type="button" data-nc="${c.k}" aria-pressed="${nearCat===c.k}" style="${nearCat===c.k?'background:'+c.c:''}">${c.k} ${c.n.replace('車站','交通')}</button>`).join('')}
@@ -534,9 +546,8 @@ async function nomArea(q,b){const vb=[b.getWest(),b.getNorth(),b.getEast(),b.get
  return out.length?{elements:out}:null}
 async function geoPlace(q){try{const j=await fetch('https://nominatim.openstreetmap.org/search?format=jsonv2&limit=1&countrycodes=jp&accept-language=ja&q='+encodeURIComponent(q)).then(r=>r.json());if(j&&j.length)return{lat:+j[0].lat,lng:+j[0].lon}}catch(e){}return geocode(q)}
 /* ===== 路線與離線地圖 ===== */
-function showRoute(d){tab('map');if(!map)return;$('dayF').value=String(d);const its=drawSaved();
- if(its&&its.length){map.fitBounds(L.latLngBounds(its.map(x=>[x.lat,x.lng])).pad(.25),{maxZoom:16});const tot=its.slice(1).reduce((s,x,i)=>s+distM(its[i].lat,its[i].lng,x.lat,x.lng),0);
-  $('stat').textContent=`Day ${d+1} 路線：${its.length} 站，直線總距離約 ${dtxt(tot)}。紅線可步行，紫色虛線距離較遠、建議搭車。`}
+function showRoute(d){stopNav();tab('map');if(!map)return;$('dayF').value=String(d);const its=drawSaved();
+ if(its&&its.length){map.fitBounds(L.latLngBounds(its.map(x=>[x.lat,x.lng])).pad(.25),{maxZoom:16});rtSoon();routeStat(d)}
  else $('stat').textContent='這天的地點還沒有定位，請確認地址。'}
 const lon2x=(lon,z)=>Math.floor((lon+180)/360*2**z);
 const lat2y=(lat,z)=>{const r=lat*Math.PI/180;return Math.floor((1-Math.log(Math.tan(r)+1/Math.cos(r))/Math.PI)/2*2**z)};
@@ -756,7 +767,7 @@ const renderAll=()=>{render();renderExp();renderChk();renderBak()};
 /* ===== 自動排順路 ===== */
 /* 美食、交通、住宿留在原本的時段，只調整景點和購物的先後 */
 const isMov=x=>(x.cat==='樂'||x.cat==='衣')&&x.lat!=null;
-function pathLen(seq,start){let s=0,p=start||null;for(const x of seq){if(x.lat==null)continue;if(p&&x.cat!=='行')s+=distM(p.lat,p.lng,x.lat,x.lng);p=x}return s}
+function pathLen(seq,start){let s=0,p=start||null;for(const x of seq){if(x.lat==null)continue;if(p&&x.cat!=='行')s+=legD(p,x);p=x}return s}
 function bestOrder(all,start){const slots=[],mv=[];all.forEach((x,i)=>{if(isMov(x)){slots.push(i);mv.push(x)}});if(mv.length<2)return null;
  const put=o=>{const r=all.slice();slots.forEach((s,i)=>{r[s]=o[i]});return r};const base=pathLen(all,start);let best=mv.slice(),bl=base;
  if(mv.length<=7){const go=(rest,cur)=>{if(!rest.length){const l=pathLen(put(cur),start);if(l<bl-1){bl=l;best=cur.slice()}return}for(let i=0;i<rest.length;i++)go([...rest.slice(0,i),...rest.slice(i+1)],[...cur,rest[i]])};go(mv,[])}
@@ -764,11 +775,11 @@ function bestOrder(all,start){const slots=[],mv=[];all.forEach((x,i)=>{if(isMov(
  return{base,len:bl,order:put(best),same:best.every((x,i)=>x===mv[i])}}
 function dayStart(d){if(d<1)return null;const h=dayItems(d-1).filter(x=>x.cat==='住'&&x.lat!=null);return h.length?h[h.length-1]:null}
 async function optimize(d){const need=dayItems(d).filter(x=>x.lat==null&&geoQuery(x));if(need.length&&navigator.onLine){toast('定位地址中…');for(const it of need)await locateItem(it)}
- const all=dayItems(d);const r=bestOrder(all,dayStart(d));
+ const all=dayItems(d);if(all.filter(isMov).length>1&&navigator.onLine)toast('計算道路距離中…');const rd=await loadMx([dayStart(d),...all]);const r=bestOrder(all,dayStart(d)),dn=rd?'步行道路距離':'估算距離';
  if(!r)return toast('這天要有 2 個以上已定位的景點或購物地點才能排順路');
- if(r.same)return toast(`目前的順序已經最順（直線約 ${dtxt(r.base)}）`);
+ if(r.same)return toast(`目前的順序已經最順（${dn} ${dtxt(r.base)}）`);
  keepPrev();const times=all.map(x=>x.time);r.order.forEach((x,i)=>{x.time=times[i]});S.sample=false;save();render();
- toast(`已排好順路：直線距離 ${dtxt(r.base)} → ${dtxt(r.len)}。請確認各店營業時間`,true)}
+ toast(`已排好順路：${dn} ${dtxt(r.base)} → ${dtxt(r.len)}。請確認各店營業時間`,true)}
 
 /* ===== 天氣（Open-Meteo） ===== */
 const WXK='jp-wx';let WX={};try{WX=JSON.parse(localStorage.getItem(WXK))||{}}catch(e){}
@@ -867,13 +878,108 @@ function restore(t){const d=JSON.parse(t);if(!d.trip||!Array.isArray(d.items))th
 $('bakFile').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;try{restore(await f.text());markBak();toast('已從備份檔還原',true)}catch(_){toast('這個檔案不是有效的備份')}};
 $('undoBig').onclick=undoLast;try{$('undoBig').hidden=!localStorage.getItem(PREV)}catch(e){}
 
+/* ===== 實際道路路線與導航 ===== */
+/* 路線計算：OpenStreetMap 德國分會 FOSSGIS 的 OSRM 服務（每秒最多 1 次），結果存在手機裡 */
+const RTK='jp-rt',RTM={foot:{n:'步行',i:'🚶',u:'foot'},bike:{n:'單車',i:'🚲',u:'bike'},car:{n:'開車',i:'🚗',u:'car'}};
+let RT={},rtFail={},rtLast=0,rtQ=Promise.resolve(),rtT=null,rtBusy=false;
+try{RT=JSON.parse(localStorage.getItem(RTK))||{}}catch(e){}
+const rk=(a,b,m)=>[m,a.lat.toFixed(4),a.lng.toFixed(4),b.lat.toFixed(4),b.lng.toFixed(4)].join('|');
+const mins=s=>{const m=Math.max(1,Math.round(s/60));return m<60?m+' 分':Math.floor(m/60)+' 小時'+(m%60?' '+m%60+' 分':'')};
+function rtSave(){let ks=Object.keys(RT);if(ks.length>120){ks.sort((x,y)=>RT[x].at-RT[y].at).slice(0,ks.length-120).forEach(k=>delete RT[k])}
+ try{localStorage.setItem(RTK,JSON.stringify(RT))}catch(e){ks=Object.keys(RT).sort((x,y)=>RT[x].at-RT[y].at);ks.slice(0,Math.ceil(ks.length/2)).forEach(k=>delete RT[k]);try{localStorage.setItem(RTK,JSON.stringify(RT))}catch(e2){}}}
+function osrm(path){const run=async()=>{const w=rtLast+1100-Date.now();if(w>0)await new Promise(r=>setTimeout(r,w));rtLast=Date.now();
+  const c=new AbortController(),t=setTimeout(()=>c.abort(),15000);try{const r=await fetch('https://routing.openstreetmap.de/'+path,{signal:c.signal});const j=await r.json();if(j.code!=='Ok'){const e=new Error(j.code||'err');e.noRoute=j.code==='NoRoute'||j.code==='NoSegment';throw e}return j}finally{clearTimeout(t)}};
+ const p=rtQ.then(run,run);rtQ=p.catch(()=>{});return p}
+function packSteps(steps){const out=[];for(const s of steps){const m=s.maneuver,ty=m.type,mo=m.modifier||'';
+  if(out.length&&(ty==='new name'||ty==='continue'||ty==='notification')&&mo==='straight'){const l=out[out.length-1];l[0]+=s.distance;if(!l[3])l[3]=s.name||'';continue}
+  out.push([Math.round(s.distance*10)/10,ty,mo,s.name||'',+m.location[1].toFixed(5),+m.location[0].toFixed(5),s.mode==='ferry'?1:0,m.exit||0,Math.round(m.bearing_after||0)])}return out}
+async function rtGet(a,b,m){const k=rk(a,b,m);if(RT[k]){RT[k].at=Date.now();return RT[k]}
+ const j=await osrm(`routed-${RTM[m].u}/route/v1/driving/${a.lng.toFixed(5)},${a.lat.toFixed(5)};${b.lng.toFixed(5)},${b.lat.toFixed(5)}?overview=full&geometries=polyline&steps=true`);
+ const r=j.routes[0],o={d:Math.round(r.distance),t:Math.round(r.duration),g:r.geometry,s:packSteps(r.legs[0].steps),gap:Math.round(((j.waypoints||[])[1]||{}).distance||0),at:Date.now()};RT[k]=o;rtSave();return o}
+function decode(str){let i=0,la=0,ln=0;const o=[];const nx=()=>{let r=0,s=0,b;do{b=str.charCodeAt(i++)-63;r|=(b&31)<<s;s+=5}while(b>=32);return r&1?~(r>>1):r>>1};while(i<str.length){la+=nx();ln+=nx();o.push([la/1e5,ln/1e5])}return o}
+/* 兩站之間怎麼走：近的步行、遠的開車；搭車項目與跨縣市長途不畫道路 */
+function legMode(a,b){const m=distM(a.lat,a.lng,b.lat,b.lng);if(m<30)return null;if((b.cat==='行'&&m>1200)||m>60000)return'ride';return m<2000?'foot':'car'}
+function legsOf(d){const its=dayItems(d).filter(x=>x.lat!=null),o=[];for(let i=1;i<its.length;i++)o.push([its[i-1],its[i],legMode(its[i-1],its[i])]);return o}
+const legRt=(a,b,m)=>m&&m!=='ride'?RT[rk(a,b,m)]:null;
+function legTxt(a,b){const m=legMode(a,b),st=distM(a.lat,a.lng,b.lat,b.lng);if(!m)return'就在旁邊';if(m==='ride')return`直線 ${dtxt(st)}・搭車移動`;const r=legRt(a,b,m);
+ if(!r)return`約 ${dtxt(st*1.3)}（估算）・${m==='foot'?walk(st):'建議搭車'}`;return m==='foot'?`🚶 ${dtxt(r.d)}・步行 ${mins(r.t)}`:`🚗 ${dtxt(r.d)}・開車約 ${mins(r.t)}（不含塞車）`}
+const rtSoon=()=>{clearTimeout(rtT);rtT=setTimeout(loadRt,1500)};
+async function loadRt(){if(rtBusy||!navigator.onLine)return;rtBusy=true;let ch=0,bad=0;try{const df=$('dayF').value,ds=Array.from({length:S.trip.days},(_,i)=>i);if(df!=='all')ds.sort((x,y)=>(y===+df)-(x===+df));
+  for(const d of ds){for(const[a,b,m]of legsOf(d)){if(!m||m==='ride')continue;const k=rk(a,b,m);if(RT[k]||Date.now()-(rtFail[k]||0)<6e5)continue;try{await rtGet(a,b,m);ch++}catch(e){rtFail[k]=Date.now();if(!e.noRoute&&++bad>=2)return}}
+   if(ch){ch=0;render();if($('dayF').value===String(d)&&!nav)routeStat(d)}}}finally{rtBusy=false;if(ch)render()}}
+function routeStat(d){const l=legsOf(d);let f=0,c=0,ft=0,ct=0,rd=0,ms=0;l.forEach(([a,b,m])=>{if(!m)return;if(m==='ride'){rd++;return}const r=legRt(a,b,m);if(!r){ms++;return}if(m==='foot'){f+=r.d;ft+=r.t}else{c+=r.d;ct+=r.t}});
+ const p=[];if(f)p.push(`🚶 步行 ${dtxt(f)}（${mins(ft)}）`);if(c)p.push(`🚗 較遠的路段 ${dtxt(c)}（開車約 ${mins(ct)}）`);if(rd)p.push(`🚆 搭車 ${rd} 段`);if(ms)p.push(navigator.onLine?(rtBusy||rtT?`${ms} 段路線計算中…`:`${ms} 段暫時算不出來`):`${ms} 段需要網路才能計算`);
+ $('stat').textContent=`Day ${d+1} 路線：${l.length+1} 站。`+(p.join('、')||'')+'。紅線步行、紫線開車、虛線是搭車或還沒算好的路段。'}
+function drawLeg(a,b,i){const m=legMode(a,b);if(!m)return;const r=legRt(a,b,m),pts=r?decode(r.g):null;
+ if(pts){L.polyline(pts,{color:'#fff',weight:8,opacity:.9,interactive:false}).addTo(routeL);L.polyline(pts,{color:m==='foot'?'#e2402b':'#6a4bc4',weight:5,opacity:.95}).bindTooltip(`${i} → ${i+1}：${legTxt(a,b)}`,{sticky:true}).addTo(routeL)}
+ else L.polyline([[a.lat,a.lng],[b.lat,b.lng]],{color:'#7a7f8c',weight:3,opacity:.7,dashArray:'4 8'}).bindTooltip(`${i} → ${i+1}：${legTxt(a,b)}`,{sticky:true}).addTo(routeL)}
+/* 排順路用的道路距離表 */
+let MX=null;const pk5=p=>p.lat.toFixed(5)+','+p.lng.toFixed(5);
+const legD=(p,x)=>{const v=MX&&MX[pk5(p)+'|'+pk5(x)];return v!=null?v:distM(p.lat,p.lng,x.lat,x.lng)*1.3};
+async function loadMx(pts){MX=null;const u=[...new Map(pts.filter(p=>p&&p.lat!=null).map(p=>[pk5(p),p])).values()];if(u.length<2||u.length>40||!navigator.onLine)return false;
+ try{const j=await osrm('routed-foot/table/v1/driving/'+u.map(p=>p.lng.toFixed(5)+','+p.lat.toFixed(5)).join(';')+'?annotations=distance');MX={};u.forEach((a,i)=>u.forEach((b,k)=>{if(j.distances[i][k]!=null)MX[pk5(a)+'|'+pk5(b)]=j.distances[i][k]}));return true}catch(e){MX=null;return false}}
+
+/* ----- 導航 ----- */
+let nav=null,navL=null,geoW=null,meAt=0,wake=null,voice=true;try{voice=localStorage.getItem('jp-voice')!=='0'}catch(e){}
+const DIR=['北','東北','東','東南','南','西南','西','西北'];
+const TURN={left:['↰','左轉'],right:['↱','右轉'],'slight left':['↖','靠左前方走'],'slight right':['↗','靠右前方走'],'sharp left':['↰','向左急轉'],'sharp right':['↱','向右急轉'],straight:['↑','直走'],uturn:['↶','迴轉']};
+function say1(s,nm=true){const[,ty,mo,name,,,fe,ex,br]=s,t=TURN[mo]||TURN.straight;let ic=t[0],x=t[1];
+ if(fe){ic='⛴';x='搭船'}else if(ty==='depart'){ic='↑';x='出發，往'+DIR[Math.round(br/45)%8]+'走'}else if(ty==='arrive'){return['🏁','抵達目的地']}
+ else if(/round|rotary/.test(ty)){ic='↻';x=ex?`進圓環，走第 ${ex} 個出口`:'進圓環'}else if(ty==='end of road')x='到路底'+x;else if(ty==='merge')x='匯入車道';else if(ty==='on ramp')x='進入匝道'+(mo&&mo!=='straight'?'（'+x+'）':'');else if(ty==='off ramp')x='下匝道'+(mo&&mo!=='straight'?'（'+x+'）':'');else if(ty==='fork')x=/left/.test(mo)?'岔路靠左':/right/.test(mo)?'岔路靠右':'岔路直走';
+ return[ic,x+(nm&&name?`，走「${name}」`:'')]}
+const speak=t=>{if(!voice||!('speechSynthesis'in window))return;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='zh-TW';speechSynthesis.speak(u)}catch(e){}};
+const inJP=p=>p.lat>20&&p.lat<46.5&&p.lng>122&&p.lng<154.5;
+function waitMe(){return new Promise(res=>{if(me&&Date.now()-meAt<6e4)return res(true);if(!navigator.geolocation)return res(false);const q=nav;locate();const t0=Date.now(),t=setInterval(()=>{if(nav!==q){clearInterval(t);return res(false)}if(me&&meAt>=t0-1000){clearInterval(t);res(true)}else if(geoW==null||Date.now()-t0>15000){clearInterval(t);res(!!me)}},300)})}
+function stopsHtml(sel){let h=`<option value="me">📍 我的位置</option>`;for(let d=0;d<S.trip.days;d++)dayItems(d).filter(x=>x.lat!=null).forEach(x=>h+=`<option value="${esc(x.id)}" ${x.id===sel?'selected':''}>Day ${d+1} ${esc(x.name)}</option>`);return h}
+function openNav(to,from){stopNav();tab('map');if(!map)return toast('地圖還沒載入，請確認網路後再試');map.closePopup();
+ const mode=from?(distM(from.lat,from.lng,to.lat,to.lng)<2500?'foot':'car'):'foot';nav={to:{lat:to.lat,lng:to.lng,name:to.name},from:from?from.id:'me',mode,auto:!from};
+ $('mapV').classList.add('navon');$('navP').hidden=false;setTimeout(()=>{if(map&&!$('mapV').hidden)map.invalidateSize()},50);navRoute(true);$('navP').scrollIntoView({block:'nearest'})}
+function stopNav(){if(!nav)return;nav=null;if(navL)navL.clearLayers();$('navP').hidden=true;$('navB').hidden=true;$('mapV').classList.remove('navon','navgo');try{speechSynthesis.cancel()}catch(e){}if(wake){wake.release().catch(()=>{});wake=null}setTimeout(()=>{if(map&&!$('mapV').hidden)map.invalidateSize()},50)}
+function navMsg(t){const n=nav;$('navP').innerHTML=navHead()+`<p class="navm" role="status">${esc(t)}</p>`;navHook()}
+function navHead(){const n=nav;return`<div class="navh"><b>🧭 到「${esc(n.to.name)}」</b><button type="button" id="navX" aria-label="結束導航">✕</button></div><label class="navf">從<select id="navF">${stopsHtml(n.from)}</select></label><div class="navs">${Object.entries(RTM).map(([k,v])=>`<button type="button" data-nmode="${k}" aria-pressed="${n.mode===k}">${v.i} ${v.n}</button>`).join('')}</div>`}
+function navHook(){$('navX').onclick=stopNav;$('navF').value=nav.from;$('navF').onchange=()=>{nav.from=$('navF').value;nav.auto=false;navRoute(true)};$('navP').querySelectorAll('[data-nmode]').forEach(b=>b.onclick=()=>{nav.mode=b.dataset.nmode;nav.auto=false;navRoute(true)})}
+async function navRoute(fit){const n=nav;if(!n)return;const seq=n.seq=(n.seq||0)+1,live=()=>nav===n&&n.seq===seq;n.r=null;if(!n.go&&navL)navL.clearLayers();
+ let st;if(n.from==='me'){if(!n.go)navMsg('正在取得你的位置…（請允許位置權限）');const ok=await waitMe();if(!live())return;if(!ok)return navMsg('抓不到你的位置。請允許位置權限，或在上面的「從」改選一個行程地點。');st={lat:me.lat,lng:me.lng};
+  if(!inJP(st))return navMsg('你現在不在日本，沒辦法從目前位置導航。可以在上面的「從」改選行程地點，先看路線。')}
+ else{const x=S.items.find(x=>x.id===n.from);if(!x)return navMsg('找不到出發的地點，請重新選擇。');st=x}
+ const m=distM(st.lat,st.lng,n.to.lat,n.to.lng);if(n.auto&&m>4000){n.mode='car';n.auto=false}
+ if(m<15)return navMsg('你已經在目的地了。');const mx={foot:50,bike:150,car:900}[n.mode];if(m>mx*1000)return navMsg(`距離約 ${dtxt(m)}，不適合${RTM[n.mode].n}，請換一種方式或搭電車。`);
+ if(!n.go)navMsg('計算路線中…');let r;try{r=await rtGet(st,n.to,n.mode)}catch(e){if(!live())return;if(n.go){$('navI').textContent='無法重新規劃，請先回到原路線';return}return navMsg(!navigator.onLine?'現在沒有網路，而且這段路線還沒存過。':e.noRoute?'這兩個地點之間找不到可以走的道路，可能要搭船或電車。':'路線伺服器忙碌，請過一會兒再試。')}
+ if(!live())return;n.r=r;n.pts=decode(r.g);n.cum=[0];for(let i=1;i<n.pts.length;i++)n.cum[i]=n.cum[i-1]+distM(...n.pts[i-1],...n.pts[i]);
+ const tot=n.cum[n.cum.length-1]||1,sc=tot/(r.s.reduce((s,x)=>s+x[0],0)||1);let c=0;n.st=r.s.map(x=>{const v=c;c+=x[0]*sc;return v});n.pos=0;n.said={};n.off=0;
+ drawNav();if(fit)map.fitBounds(L.latLngBounds(n.pts).pad(.15),{maxZoom:17});navInfo();if(n.go&&me)navPos()}
+function drawNav(){if(!navL)navL=L.layerGroup().addTo(map);navL.clearLayers();const n=nav,e=n.pts[n.pts.length-1];L.polyline(n.pts,{color:'#fff',weight:10,interactive:false}).addTo(navL);L.polyline(n.pts,{color:'#1a6bff',weight:6,interactive:false}).addTo(navL);
+ L.polyline([e,[n.to.lat,n.to.lng]],{color:'#1a6bff',weight:3,dashArray:'2 7',interactive:false}).addTo(navL);L.marker([n.to.lat,n.to.lng],{icon:pinIcon('#e2402b','終'),zIndexOffset:900,interactive:false}).addTo(navL);if(n.from!=='me')L.marker(n.pts[0],{icon:dotIcon('#1a6bff'),interactive:false}).addTo(navL)}
+function navInfo(){const n=nav,r=n.r,eta=new Date(Date.now()+r.t*1000);
+ $('navP').innerHTML=navHead()+`<div class="navt"><b>${mins(r.t)}</b><span>${dtxt(r.d)}・現在出發約 ${pad(eta.getHours())}:${pad(eta.getMinutes())} 到${n.mode==='car'?'（不含塞車）':''}</span></div>
+ ${r.gap>150?`<p class="navm">路線終點離目的地還有約 ${r.gap}m，最後一段請看現場指標。</p>`:''}
+ <div class="navs"><button type="button" class="pri" id="navGo">${n.go?"■ 結束導航":"▶ 開始導航"}</button><button type="button" id="navV" aria-pressed="${voice}">${voice?'🔊 語音開':'🔇 語音關'}</button></div>
+ <details class="navd" ${n.open?'open':''}><summary>路線說明（${r.s.length} 步）</summary><ol>${r.s.map((s,i)=>{const[a,t]=say1(s);return`<li><button type="button" data-ns="${i}"><i>${a}</i><span>${esc(t)}</span><small>${s[1]==='arrive'?'':dtxt(s[0])}</small></button></li>`}).join('')}</ol></details><p class="nava">路線：© OpenStreetMap 貢獻者・FOSSGIS OSRM。電車與公車路線不包含在內。</p>`;
+ navHook();const d=$('navP').querySelector('details');d.ontoggle=()=>{n.open=d.open};$('navV').onclick=()=>{voice=!voice;try{localStorage.setItem('jp-voice',voice?'1':'0')}catch(e){}if(!voice)try{speechSynthesis.cancel()}catch(e){}$('navV').textContent=voice?'🔊 語音開':'🔇 語音關';$('navV').setAttribute('aria-pressed',voice)};
+ $('navGo').onclick=n.go?stopNav:startNav;$('navP').querySelectorAll('[data-ns]').forEach(b=>b.onclick=()=>{const s=r.s[+b.dataset.ns];n.follow=false;map.setView([s[4],s[5]],18);if(innerWidth<800)$('map').scrollIntoView({behavior:'smooth',block:'center'})})}
+async function startNav(){const n=nav;if(!n||!n.r)return;$('navGo').disabled=true;const ok=await waitMe();if(nav!==n)return;$('navGo').disabled=false;if(!ok)return toast('抓不到你的位置，請允許位置權限後再試');if(!inJP(me))return toast('你現在不在日本，到了當地再開始導航；現在可以先看路線說明');
+ n.go=true;n.follow=true;const away=nearest(n,me).off;$('mapV').classList.add('navgo');$('navB').hidden=false;$('navI').textContent='準備中…';map.invalidateSize();$('map').scrollIntoView({block:'nearest'});
+ try{if(navigator.wakeLock)wake=await navigator.wakeLock.request('screen')}catch(e){}
+ if(nav!==n)return;speak('開始導航');if(n.from!=='me'&&away>60){n.from='me';navRoute(false)}else{n.from='me';navInfo();navPos()}}
+/* 找出目前在路線上的哪裡；優先找目前進度附近，避免折返路段跳來跳去 */
+function nearest(n,p){const kx=Math.cos(p.lat*Math.PI/180)*111320,ky=110540;let g=null,l=null;for(let i=1;i<n.pts.length;i++){const a=n.pts[i-1],b=n.pts[i],ax=(a[1]-p.lng)*kx,ay=(a[0]-p.lat)*ky,dx=(b[1]-a[1])*kx,dy=(b[0]-a[0])*ky,q=dx*dx+dy*dy,t=q?Math.max(0,Math.min(1,-(ax*dx+ay*dy)/q)):0,off=Math.hypot(ax+t*dx,ay+t*dy),al=n.cum[i-1]+t*(n.cum[i]-n.cum[i-1]);
+  if(!g||off<g.off)g={off,al};if(al>n.pos-40&&al<n.pos+400&&(!l||off<l.off))l={off,al}}return l&&l.off<g.off+25?l:g}
+function navPos(){const n=nav;if(!n||!n.go||!me||!n.r)return;const w=nearest(n,me),acc=me.acc||20,tot=n.cum[n.cum.length-1],lim=Math.max(n.mode==='car'?60:40,acc*1.3);
+ if(n.follow)map.setView([me.lat,me.lng],Math.max(map.getZoom(),n.mode==='car'?16:17),{animate:true});
+ if(distM(me.lat,me.lng,n.to.lat,n.to.lng)<25||(w.off<lim&&tot-w.al<20)){$('navA').textContent='🏁';$('navI').textContent='到了！'+n.to.name;$('navR').textContent='';speak('已抵達目的地');n.go=false;setTimeout(()=>{if(nav===n)stopNav()},8000);return}
+ if(w.off>lim){n.off++;$('navA').textContent='⚠';$('navI').textContent=acc>100?'定位訊號弱，等待中…':`離開路線約 ${dtxt(w.off)}`;$('navR').textContent='';if(acc<=100&&n.off>=3&&Date.now()-(n.re||0)>15000){n.re=Date.now();$('navI').textContent='重新規劃路線…';speak('重新規劃路線');navRoute(false)}return}
+ n.off=0;n.pos=w.al;let i=n.st.findIndex(v=>v>w.al+4);if(i<0)i=n.r.s.length-1;const s=n.r.s[i],[ic,tx]=say1(s),ds=Math.max(0,n.st[i]-w.al),left=tot-w.al,sec=n.r.t*left/tot,eta=new Date(Date.now()+sec*1000);
+ $('navA').textContent=ic;$('navI').textContent=`${dtxt(ds)} 後${tx}`;$('navR').textContent=`剩 ${dtxt(left)}・${mins(sec)}・約 ${pad(eta.getHours())}:${pad(eta.getMinutes())} 到`+(acc>50?'・定位較不準':'');
+ const near=n.mode==='car'?180:n.mode==='bike'?60:35;if(ds<near&&!n.said[i]){n.said[i]=1;speak((ds>15?Math.round(ds/10)*10+'公尺後，':'')+say1(s,false)[1])}}
+document.addEventListener('visibilitychange',async()=>{if(document.visibilityState==='visible'&&nav&&nav.go&&navigator.wakeLock)try{wake=await navigator.wakeLock.request('screen')}catch(e){}});
+
 /* ===== 事件 ===== */
-function tab(v){if(v===true)v='map';if(v===false)v='plan';[['plan','tabPlan','planV'],['pick','tabPick','pickV'],['map','tabMap','mapV'],['exp','tabExp','expV'],['chk','tabChk','chkV']].forEach(([k,b,s])=>{$(b).setAttribute('aria-selected',k===v);$(s).hidden=k!==v});
+function tab(v){if(v===true)v='map';if(v===false)v='plan';[['plan','tabPlan','planV'],['pick','tabPick','pickV'],['map','tabMap','mapV'],['exp','tabExp','expV'],['chk','tabChk','chkV']].forEach(([k,b,s])=>{$(b).setAttribute('aria-selected',k===v);$(s).hidden=k!==v});if(v==='map'&&map)map.invalidateSize({pan:false});
  if(v==='pick')renderPick();if(v==='exp')renderExp();if(v==='chk')renderChk();
  if(v==='map'){if(!window.L){$('stat').textContent='地圖元件載入失敗，請確認網路連線後重新整理。';return}initMap();hookMap();setTimeout(()=>map.invalidateSize(),50)}}
 $('tabPlan').onclick=()=>tab('plan');$('tabPick').onclick=()=>tab('pick');$('tabMap').onclick=()=>tab('map');$('tabExp').onclick=()=>tab('exp');$('tabChk').onclick=()=>tab('chk');
 $('pkLayer').onclick=()=>{pkOn=!pkOn;try{localStorage.setItem('jp-pk-layer',pkOn?'1':'0')}catch(e){}if(!pkOn&&!lastNear.length)$('near').innerHTML='';drawPicks()};$('pkLayT').onchange=drawPicks;
-$('days').onclick=async e=>{const rb=e.target.closest('[data-route]');if(rb)return showRoute(+rb.dataset.route);const ob=e.target.closest('[data-opt]');if(ob)return optimize(+ob.dataset.opt);
+$('days').onclick=async e=>{const rb=e.target.closest('[data-route]');if(rb)return showRoute(+rb.dataset.route);const nb=e.target.closest('[data-nv]');if(nb){const x=S.items.find(i=>i.id===nb.dataset.nv),f=nb.dataset.nf&&S.items.find(i=>i.id===nb.dataset.nf);if(x)openNav(x,f||null);return}const ob=e.target.closest('[data-opt]');if(ob)return optimize(+ob.dataset.opt);
  const pk=e.target.closest('[data-pk]');if(pk)return showPick(+pk.dataset.pk);const pa=e.target.closest('[data-pkadd]');if(pa){const[i,d]=pa.dataset.pkadd.split('|');return openForm(null,pickDraft(PICK[+i],+d))}
  const nl=e.target.closest('[data-nbload]');if(nl){if(!navigator.onLine){$('nbStat').textContent='目前沒有網路，無法載入周邊資料。';return}return preloadNear([nl.dataset.nbload])}
  const na=e.target.closest('[data-nbadd],[data-nbmap]');if(na){const isAdd=na.hasAttribute('data-nbadd');const[id,ix]=(isAdd?na.dataset.nbadd:na.dataset.nbmap).split('|');const it=S.items.find(x=>x.id===id),n=S.near&&S.near[id],p=n&&n.list[+ix];if(!it||!p)return;
@@ -890,6 +996,7 @@ $('tStart').onchange=e=>{S.trip.start=e.target.value;save();render()};
 $('tDays').onchange=e=>{S.trip.days=Math.max(1,Math.min(60,+e.target.value||1));save();render()};
 $('tRate').onchange=e=>{S.trip.rate=+e.target.value||0;S.trip.rateAuto=false;S.trip.rateDate='';save();render()};
 $('tAuto').onchange=e=>{S.trip.rateAuto=e.target.checked;save();if(e.target.checked)autoRate(true);else render()};
+$('navE').onclick=stopNav;$('navC').onclick=()=>{if(nav){nav.follow=true;navPos()}};
 $('locBtn').onclick=()=>{if(me)map.setView([me.lat,me.lng],16);else locate()};
 $('mchips').onclick=e=>{const b=e.target.closest('[data-nc]');if(b)searchArea({cat:b.dataset.nc})};
 $('areaBtn').onclick=()=>{if(lastQ)searchArea(lastQ)};
