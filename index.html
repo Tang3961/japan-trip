@@ -207,6 +207,10 @@ form.f{padding:16px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1f
 .navon .mhead,.navon .subchips,.navon .dlrow,.navon #near,.navon .areaBtn,.navon .mtop,.navon .leaflet-picks-pane,.navgo .leaflet-top.leaflet-left{display:none!important}
 .dayon .leaflet-picks-pane{opacity:.35}
 @media(max-width:799px){.navgo .mwrap{height:66vh!important;flex:none}}
+.mst{list-style:none;margin:0;padding:0}.mst li{display:flex;gap:8px;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding:6px 0}.mst li:first-child{border-top:0}.mst b{display:block;font-size:14px}.mst span{font-size:13px;color:var(--mute)}.mst button{min-width:44px;min-height:44px;padding:0}.mn{font-size:12px;color:var(--mute);margin:6px 0 0}
+.evd{font-weight:700;display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:4px 0}.evd span{font-size:12px;border-radius:10px;padding:2px 8px;background:var(--soft)}.evd .ok{background:#1f8a5b;color:#fff}.evd .wr{background:light-dark(#fff4d6,#3a2f10)}
+.evm{width:28px;height:28px;border-radius:50%;background:#fff;border:2px solid #e2402b;display:grid;place-items:center;font-size:15px;box-shadow:0 1px 4px rgba(0,0,0,.4)}
+.leaflet-popup-content .nb{margin:8px 0}.leaflet-popup-content .nb[open] .nbg{max-height:130px;overflow:auto}.mwrap:has(.leaflet-popup) .areaBtn{display:none}
 </style>
 </head>
 <body>
@@ -414,7 +418,7 @@ function render(){
   const all=dayItems(d);
   const list=all.filter(x=>(filt==='全部'||x.cat===filt)&&(!q||JSON.stringify(x).toLowerCase().includes(q)));
   const hasGeo=all.some(x=>x.lat!=null);
-  html+=`<article class="day" data-day="${d}"><div class="dh"><h2>Day ${d+1}<small>${dayLabel(d)}</small></h2><span class="dhb"><span class="sum">${yen(all.reduce((s,x)=>s+(+x.cost||0),0))}</span>${all.filter(x=>x.cat==='樂'||x.cat==='衣').length>1?`<button data-opt="${d}">🔀 排順路</button>`:''}${hasGeo?`<button data-route="${d}">🗺 路線</button>`:''}</span></div>${dayExtra(d)}`;
+  html+=`<article class="day" data-day="${d}"><div class="dh"><h2>Day ${d+1}<small>${dayLabel(d)}</small></h2><span class="dhb"><span class="sum">${yen(all.reduce((s,x)=>s+(+x.cost||0),0))}</span>${all.filter(x=>x.cat==='樂'||x.cat==='衣').length>1?`<button data-opt="${d}">🔀 排順路</button>`:''}${hasGeo?`<button data-route="${d}">🗺 路線</button>`:''}</span></div>${dayExtra(d)}${evBox(d)}`;
   if(!list.length)html+=`<div class="empty">${all.length?'沒有符合篩選的項目':'這天還沒有安排，按「＋ 新增」或到地圖找附近店家加入。'}</div>`;
   const chk=checkDay(all);
   list.forEach((it,li)=>{const c=cat(it.cat);const info=chk[it.id]||{};
@@ -428,7 +432,7 @@ function render(){
     ${it.addr?`<div class="addr">📍 ${esc(it.addr)}</div>`:''}${legs}
     ${it.note?`<div class="note">${esc(it.note)}</div>`:''}${info.warn?`<div class="warn">⚠ ${esc(info.warn)}</div>`:''}
     <div class="acts">${+it.cost?`<span class="cost">${yen(it.cost)}<span style="color:var(--mute);font-weight:400"> ≈ ${ntd(it.cost)}</span></span>`:''}${+it.dur?`<span style="color:var(--mute)">停留 ${+it.dur} 分</span>`:''}
-    ${geoQuery(it)?`<button data-m="${esc(it.id)}">🗾 地圖</button>`:''}${it.lat!=null&&it.cat!=='行'?`<button data-nv="${esc(it.id)}">🧭 導航</button>`:''}<button data-e="${esc(it.id)}">編輯</button></div>${nbHtml(it)}</div></div>`});
+    ${geoQuery(it)?`<button data-m="${esc(it.id)}">🗾 地圖</button>`:''}${it.lat!=null&&it.cat!=='行'?`<button data-nv="${esc(it.id)}">🧭 導航</button>`:''}<button data-e="${esc(it.id)}">編輯</button></div>${it.cat==='行'||it.cat==='住'?'':mustBox(mustPick(it),'mb')}${nbHtml(it)}</div></div>`});
   html+='</article>'}
  $('days').innerHTML=html;
  const tot=S.items.filter(x=>x.day<S.trip.days).reduce((s,x)=>s+(+x.cost||0),0);
@@ -602,8 +606,8 @@ function addFromNear(i){const p=lastNear[i];if(!p)return;map.closePopup();
 
 /* ===== 精選 ===== */
 let PICK=[],PSRC=[],PVER='';
-async function loadPicks(){try{const j=await fetch('picks.json').then(r=>{if(!r.ok)throw 0;return r.json()});PVER=j.v;PSRC=j.src;PICK=j.p.map(([pref,t,name,q,intro,pro,con,s,lat,lng])=>({pref,t,name,q,intro,pro,con,src:j.src[s],lat:lat??undefined,lng:lng??undefined}))}catch(e){PICK=[]}
- $('pkPref').innerHTML='<option value="全部">全部都道府縣（'+PICK.length+' 個）</option>'+PREFS.filter(x=>PICK.some(p=>p.pref===x)).map(x=>`<option>${x}</option>`).join('');renderPick();render();drawPicks()}
+async function loadPicks(){try{const j=await fetch('picks.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()});PVER=j.v;PSRC=j.src;PICK=j.p.map(([pref,t,name,q,intro,pro,con,s,lat,lng])=>({pref,t,name,q,intro,pro,con,src:j.src[s],lat:lat??undefined,lng:lng??undefined}))}catch(e){PICK=[]}
+ $('pkPref').innerHTML='<option value="全部">全部都道府縣（'+PICK.length+' 個）</option>'+PREFS.filter(x=>PICK.some(p=>p.pref===x)).map(x=>`<option>${x}</option>`).join('');renderPick();render();drawPicks();loadExtra()}
 const host=u=>{try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){return''}};
 const PT={景:{n:'景點',cat:'樂'},自:{n:'自然景觀',cat:'樂'},食:{n:'美食',cat:'食'},住:{n:'溫泉住宿',cat:'住'},商:{n:'購物',cat:'衣'}};
 let pkN=60,pkT='全部',GEO={};try{GEO=JSON.parse(localStorage.getItem('jp-pick-geo'))||{}}catch(e){}
@@ -612,10 +616,10 @@ async function geoPOI(p){if(p.lat!=null)return{lat:p.lat,lng:p.lng};if(GEO[p.q])
  if(!r)r=await geocode(p.pref+p.q);
  if(r){GEO[p.q]=r;try{localStorage.setItem('jp-pick-geo',JSON.stringify(GEO))}catch(e){}}return r}
 function renderPick(){const pf=$('pkPref').value,q=$('pkQ').value.trim();
- $('pkChips').innerHTML=['全部',...Object.keys(PT)].map(k=>`<button data-pt="${k}" aria-pressed="${pkT===k}">${k==='全部'?'全部':PT[k].n}</button>`).join('');
- const L2=PICK.map((p,i)=>({...p,i})).filter(p=>(pf==='全部'||p.pref===pf)&&(pkT==='全部'||p.t===pkT)&&(!q||(p.name+p.q+p.pref).includes(q)));
+ $('pkChips').innerHTML=['全部',...Object.keys(PT)].map(k=>`<button data-pt="${k}" aria-pressed="${pkT===k}">${k==='全部'?'全部':PT[k].n}</button>`).join('')+`<button data-pt="活動" aria-pressed="${pkT==='活動'}">🎪 限時活動</button><button data-pt="必逛" aria-pressed="${pkT==='必逛'}">🛍 有必逛清單</button>`;if(pkT==='活動')return renderEv(pf,q);
+ const L2=PICK.map((p,i)=>({...p,i})).filter(p=>(pf==='全部'||p.pref===pf)&&(pkT==='全部'||(pkT==='必逛'?!!mustOf(p):p.t===pkT))&&(!q||(p.name+p.q+p.pref).includes(q)));
  const L3=L2.slice(0,pkN);
- $('pkList').innerHTML=(L2.length?L3.map(p=>{const c=cat(PT[p.t].cat);return`<div class="pc"><h3><span class="badge" style="background:${c.c};margin:0">${c.k}</span>${esc(p.name)}</h3><div class="pp">${esc(p.pref)}・${PT[p.t].n}・${esc(p.q)}</div>${p.intro?`<div class="intro">${esc(p.intro)}</div>`:''}<div class="pro"><b>優點</b> ${esc(p.pro)}</div><div class="con"><b>缺點</b> ${esc(p.con)}</div>${p.src?`<div class="src">來源：<a href="${esc(p.src)}" target="_blank" rel="noopener">${esc(host(p.src))}</a></div>`:''}<div class="acts"><button data-pm="${p.i}">${p.t==='食'&&p.lat==null?'🔍 找店家':'🗾 地圖'}</button><button class="pri" data-pa="${p.i}">＋ 加入行程</button></div></div>`}).join(''):`<div class="empty">${PICK.length?'沒有符合的項目':'精選資料載入中…（第一次需要連網）'}</div>`)+(L2.length>pkN?`<button class="more" data-more>顯示更多（還有 ${L2.length-pkN} 個）</button>`:'')+(PVER&&L2.length?`<div class="empty" style="grid-column:1/-1">共 ${L2.length} 個・資料整理於 ${PVER}，營業資訊請以官方為準</div>`:'')}
+ $('pkList').innerHTML=(L2.length?L3.map(p=>{const c=cat(PT[p.t].cat);return`<div class="pc"><h3><span class="badge" style="background:${c.c};margin:0">${c.k}</span>${esc(p.name)}</h3><div class="pp">${esc(p.pref)}・${PT[p.t].n}・${esc(p.q)}</div>${p.intro?`<div class="intro">${esc(p.intro)}</div>`:''}<div class="pro"><b>優點</b> ${esc(p.pro)}</div><div class="con"><b>缺點</b> ${esc(p.con)}</div>${mustBox(PICK[p.i])}${p.src?`<div class="src">來源：<a href="${esc(p.src)}" target="_blank" rel="noopener">${esc(host(p.src))}</a></div>`:''}<div class="acts"><button data-pm="${p.i}">${p.t==='食'&&p.lat==null?'🔍 找店家':'🗾 地圖'}</button><button class="pri" data-pa="${p.i}">＋ 加入行程</button></div></div>`}).join(''):`<div class="empty">${PICK.length?'沒有符合的項目':'精選資料載入中…（第一次需要連網）'}</div>`)+(L2.length>pkN?`<button class="more" data-more>顯示更多（還有 ${L2.length-pkN} 個）</button>`:'')+(PVER&&L2.length?`<div class="empty" style="grid-column:1/-1">共 ${L2.length} 個・資料整理於 ${PVER}，營業資訊請以官方為準</div>`:'')}
 $('pkPref').onchange=()=>{pkN=60;renderPick()};$('pkQ').oninput=()=>{pkN=60;renderPick()};
 $('pkChips').onclick=e=>{const b=e.target.closest('[data-pt]');if(b){pkT=b.dataset.pt;pkN=60;renderPick()}};
 $('pkList').onclick=async e=>{if(e.target.closest('[data-more]')){pkN+=60;renderPick();return}const btn=e.target.closest('[data-pm],[data-pa]');if(!btn)return;const add=btn.hasAttribute('data-pa');const p=PICK[+(add?btn.dataset.pa:btn.dataset.pm)];
@@ -695,7 +699,7 @@ function nbHtml(it){const n=nbFresh(it);
   return`<div class="nbi"><div><b>${esc(p.name)}</b> <span class="oh ${o.st}">${esc(o.txt)}</span><div class="s">${esc(p.kind)}${p.cui?'・'+esc(p.cui):''}・${dtxt(p.d)}・${walk(p.d)}</div></div><div class="nbb"><button data-nbmap="${esc(it.id)}|${i}" aria-label="在地圖上看">🗾</button><button data-nbadd="${esc(it.id)}|${i}" aria-label="加入行程">＋</button></div></div>`}).join('')}).join('');
  const dt=new Date(n.t);
  return`<details class="nb" data-id="${esc(it.id)}"${openNb.has(it.id)?' open':''}><summary>周邊　${sum}</summary><div class="nbg">${body||'<p class="nbmore">半徑 500 公尺內沒有找到資料。</p>'}<p class="nbmore">半徑 500 公尺內・${dt.getMonth()+1}/${dt.getDate()} 載入・已存在這台手機，沒網路也能看</p></div></details>`}
-$('days').addEventListener('toggle',e=>{const d=e.target;if(d.classList&&d.classList.contains('nb')){if(d.dataset.dp!=null){d.open?openDp.add(+d.dataset.dp):openDp.delete(+d.dataset.dp);return}if(d.open)openNb.add(d.dataset.id);else openNb.delete(d.dataset.id)}},true);
+$('days').addEventListener('toggle',e=>{const d=e.target;if(d.classList&&d.classList.contains('nb')){if(d.dataset.de!=null)return;if(d.dataset.dp!=null){d.open?openDp.add(+d.dataset.dp):openDp.delete(+d.dataset.dp);return}if(d.open)openNb.add(d.dataset.id);else openNb.delete(d.dataset.id)}},true);
 $('nbAll').onclick=()=>{if(!navigator.onLine){$('nbStat').textContent='目前沒有網路，請連上網路後再預載。';return}
  const ids=S.items.filter(it=>it.lat!=null||geoQuery(it)).map(x=>x.id);if(!ids.length){$('nbStat').textContent='行程裡還沒有地址或車站，先新增地點再預載。';return}preloadNear(ids)};
 
@@ -812,9 +816,9 @@ function dayExtra(d){const w=wxPlan(d);let h='';const pos=dayPos(d);const c=w&&W
 
 /* ===== 精選上地圖 ===== */
 let pickL=null,pkOn=true;try{pkOn=localStorage.getItem('jp-pk-layer')!=='0'}catch(e){}
-const pickPop=(p,i)=>`<b>${esc(p.name)}</b><br>${esc(p.pref)}・${PT[p.t].n}<br>${esc(p.intro)}<br><span style="font-size:12px"><b>優點</b> ${esc(p.pro)}<br><b>缺點</b> ${esc(p.con)}</span><br><button data-pkadd="${i}">＋ 加入行程</button>`;
+const pickPop=(p,i)=>`<b>${esc(p.name)}</b><br>${esc(p.pref)}・${PT[p.t].n}<br>${esc(p.intro)}<br><span style="font-size:12px"><b>優點</b> ${esc(p.pro)}<br><b>缺點</b> ${esc(p.con)}</span>${mustOf(p)?mustBox(p):'<br>'}<button data-pkadd="${i}">＋ 加入行程</button>`;
 function drawPicks(){if(!map)return;if(!pickL){map.createPane('picks');map.getPane('picks').style.zIndex=450;pickL=L.layerGroup().addTo(map)}pickL.clearLayers();$('pkLayer').setAttribute('aria-pressed',pkOn);$('pkLayT').hidden=!pkOn;if(!pkOn)return;
- const t=$('pkLayT').value;PICK.forEach((p,i)=>{if(p.lat==null||(t!=='all'&&p.t!==t))return;L.circleMarker([p.lat,p.lng],{pane:'picks',radius:7,color:'#fff',weight:2,fillColor:cat(PT[p.t].cat).c,fillOpacity:.95}).bindPopup(()=>pickPop(p,i)).bindTooltip(esc(p.name)).addTo(pickL)});listPicks()}
+ const t=$('pkLayT').value;PICK.forEach((p,i)=>{if(p.lat==null||(t!=='all'&&p.t!==t))return;L.circleMarker([p.lat,p.lng],{pane:'picks',radius:7,color:'#fff',weight:2,fillColor:cat(PT[p.t].cat).c,fillOpacity:.95}).bindPopup(()=>pickPop(p,i)).bindTooltip(esc(p.name)).addTo(pickL)});drawEv();listPicks()}
 function listPicks(){if(!map||!pkOn||lastNear.length||lastQ)return;const b=map.getBounds(),c=map.getCenter(),t=$('pkLayT').value;if(map.getZoom()<8){$('near').innerHTML='<div class="empty">彩色圓點是精選地點。放大地圖，這裡會列出畫面內的精選。</div>';return}
  const a=nearPicks({lat:c.lat,lng:c.lng},1e6,p=>(t==='all'||p.t===t)&&b.contains([p.lat,p.lng])).slice(0,40);
  $('near').innerHTML=a.length?a.map(({p,i,d})=>`<div class="nr" data-pk="${i}" tabindex="0"><span class="badge" style="background:${cat(PT[p.t].cat).c};margin:0">${cat(PT[p.t].cat).k}</span><div><div class="n">⭐ ${esc(p.name)}</div><div class="s">${esc(p.intro)}</div></div><div class="d">${dtxt(d)}</div></div>`).join(''):'<div class="empty">畫面內沒有精選地點，移動或縮小地圖看看。</div>'}
@@ -972,6 +976,35 @@ function navPos(){const n=nav;if(!n||!n.go||!me||!n.r)return;const w=nearest(n,m
  $('navA').textContent=ic;$('navI').textContent=`${dtxt(ds)} 後${tx}`;$('navR').textContent=`剩 ${dtxt(left)}・${mins(sec)}・約 ${pad(eta.getHours())}:${pad(eta.getMinutes())} 到`+(acc>50?'・定位較不準':'');
  const near=n.mode==='car'?180:n.mode==='bike'?60:35;if(ds<near&&!n.said[i]){n.said[i]=1;speak((ds>15?Math.round(ds/10)*10+'公尺後，':'')+say1(s,false)[1])}}
 document.addEventListener('visibilitychange',async()=>{if(document.visibilityState==='visible'&&nav&&nav.go&&navigator.wakeLock)try{wake=await navigator.wakeLock.request('screen')}catch(e){}});
+
+/* ===== 商店街必逛・限時活動 ===== */
+let MUST={},EV=[],EVER='';
+async function loadExtra(){try{const j=await fetch('extra.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()});EVER=j.v;MUST={};for(const k in j.must)MUST[k]={n:j.must[k].n,l:j.must[k].l,src:j.must[k].s.map(x=>j.src[x])};
+  EV=j.ev.map(([pref,name,a,b,place,lat,lng,desc,s,ok,days],i)=>({i,pref,name,a,b,place,lat,lng,desc,src:j.src[s],ok:!!ok,days}))}catch(e){}renderPick();render();drawPicks()}
+const mustOf=p=>p&&MUST[p.pref+'|'+p.q];
+const mustPick=it=>{const nm=it.name||'';return PICK.find(p=>mustOf(p)&&(it.gq===p.q||nm===p.name||nm.includes(p.name)||nm.includes(p.q)||(it.cat!=='行'&&it.cat!=='住'&&it.lat!=null&&p.lat!=null&&distM(it.lat,it.lng,p.lat,p.lng)<120)))};
+function mustHtml(p){const m=mustOf(p);if(!m)return'';const i=PICK.indexOf(p);return`<ul class="mst">${m.l.map(([n,d],k)=>`<li><div><b>${esc(n)}</b><span>${esc(d)}</span></div><button type="button" data-ms="${i}|${k}" aria-label="在地圖上找 ${esc(n)}">🔍</button></li>`).join('')}</ul>${m.n?`<p class="mn">💡 ${esc(m.n)}</p>`:''}<p class="mn">來源：${m.src.map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(host(u))}</a>`).join('、')}・店家可能異動</p>`}
+const mustBox=(p,cl='')=>mustOf(p)?`<details class="nb ${cl}" data-de="m${PICK.indexOf(p)}"${openEv.has("m"+PICK.indexOf(p))?" open":""}><summary>🛍 裡面必逛 ${mustOf(p).l.length} 家</summary><div class="nbg">${mustHtml(p)}</div></details>`:'';
+function goMust(v){const[i,k]=v.split('|').map(Number),p=PICK[i],m=mustOf(p);if(!m)return;const n=m.l[k][0];tab('map');if(!map)return;map.closePopup();if(p.lat!=null)map.setView([p.lat,p.lng],16);$('sq').value=n;setTimeout(()=>searchArea({kw:n,dish:true}),400)}
+/* 活動 */
+const md=s=>s?+s.slice(5,7)+'/'+ +s.slice(8):'';
+const evDate=e=>e.days?e.days.map(md).join('、'):e.a===e.b?md(e.a):(e.a?md(e.a):'進行中')+'～'+md(e.b);
+const evLong=e=>e.days||(e.a&&(new Date(e.b)-new Date(e.a))/864e5<=25)?0:1;
+const evOn=(e,s)=>e.days?e.days.includes(s):(!e.a||e.a<=s)&&s<=e.b;
+const evDays=()=>Array.from({length:S.trip.days},(_,d)=>{const x=dayDate(d);return x?ymd(x):null}).filter(Boolean);
+function evBox(d){const pos=dayPos(d),dt=dayDate(d);if(!pos||!dt||!EV.length)return'';const s=ymd(dt),sh=n=>{const x=new Date(dt);x.setDate(x.getDate()+n);return ymd(x)},lo=sh(-3),hi=sh(3);
+ const near=EV.map(e=>({e,m:distM(pos.lat,pos.lng,e.lat,e.lng)})).filter(x=>x.m<40000).sort((a,b)=>evLong(a.e)-evLong(b.e)||a.m-b.m);const on=near.filter(x=>evOn(x.e,s)),ar=near.filter(x=>!evOn(x.e,s)&&(x.e.days?x.e.days.some(v=>v>=lo&&v<=hi):x.e.a&&x.e.a<=hi&&x.e.b>=lo));if(!on.length&&!ar.length)return'';
+ const row=({e,m})=>`<div class="nbi"><div><b>${esc(e.name)}</b><div class="s">${esc(evDate(e))}${e.ok?'':'（日期未確定）'}・${esc(e.place)}・約 ${dtxt(m)}<br>${esc(e.desc)}</div></div><div class="nbb"><button data-ev="${e.i}" aria-label="在地圖上看">🗾</button><button data-evadd="${e.i}|${d}" aria-label="加入這天">＋</button></div></div>`;
+ return`<details class="nb dp" data-de="d${d}"${openEv.has("d"+d)?' open':''}><summary>🎪 限時活動 ${on.length?'當天 '+on.length:''}${on.length&&ar.length?'・':''}${ar.length?'前後三天 '+ar.length:''}</summary><div class="nbg">${on.length?'<h4>這天有</h4>'+on.map(row).join(''):''}${ar.length?'<h4>前後三天有（可考慮換日期）</h4>'+ar.map(row).join(''):''}</div></details>`}
+const openEv=new Set();
+function evDraft(e,day){const ds=evDays();if(day==null){day=ds.findIndex(s=>evOn(e,s));if(day<0)day=0}return{day,cat:'樂',time:'',name:e.name,pref:e.pref,addr:e.place,cost:'',note:`活動期間：${evDate(e)}${e.ok?'':'（日期未確定）'}。${e.desc}`,legs:[],lat:e.lat,lng:e.lng,gq:e.place}}
+const evPop=e=>`<b>${esc(e.name)}</b><br>🎪 ${esc(evDate(e))}${e.ok?'':'（日期未確定）'}<br>${esc(e.place)}<br>${esc(e.desc)}<br><a href="${esc(e.src)}" target="_blank" rel="noopener">${esc(host(e.src))}</a><br><button data-evpop="${e.i}">＋ 加入行程</button>`;
+function showEv(i){const e=EV[i];if(!e)return;tab('map');if(!map)return;map.setView([e.lat,e.lng],14);L.popup({offset:[0,-4]}).setLatLng([e.lat,e.lng]).setContent(evPop(e)).openOn(map);$('stat').textContent='「'+e.name+'」的位置是大概位置，確切會場請看官網。'}
+function drawEv(){const ds=evDays(),t=today();EV.forEach(e=>{if(e.b<t||!ds.some(s=>evOn(e,s)))return;L.marker([e.lat,e.lng],{icon:L.divIcon({className:'',html:'<div class="evm">🎪</div>',iconSize:[28,28],iconAnchor:[14,14]}),zIndexOffset:300,title:e.name}).bindPopup(()=>evPop(e)).addTo(pickL)})}
+function renderEv(pf,q){const t=today(),ds=evDays(),l=EV.filter(e=>e.b>=t&&(pf==='全部'||e.pref===pf)&&(!q||(e.name+e.place+e.pref+e.desc).includes(q)));const hit=e=>ds.some(s=>evOn(e,s));l.sort((x,y)=>hit(y)-hit(x)||(x.a<t?t:x.a).localeCompare(y.a<t?t:y.a)||x.b.localeCompare(y.b));
+ $('pkList').innerHTML=(l.length?l.map(e=>`<div class="pc"><h3>🎪 ${esc(e.name)}</h3><div class="pp">${esc(e.pref)}・${esc(e.place)}</div><div class="evd">${esc(evDate(e))}${hit(e)?'<span class="ok">你的行程遇得到</span>':!e.a||e.a<=t?'<span>進行中</span>':''}${e.ok?'':'<span class="wr">日期未確定</span>'}</div><div class="intro">${esc(e.desc)}</div><div class="src">來源：<a href="${esc(e.src)}" target="_blank" rel="noopener">${esc(host(e.src))}</a></div><div class="acts"><button data-ev="${e.i}">🗾 地圖</button><button class="pri" data-evadd="${e.i}">＋ 加入行程</button></div></div>`).join(''):`<div class="empty">${EV.length?'這個條件目前沒有收錄的活動':'活動資料載入中…（第一次需要連網）'}</div>`)+(EVER?`<div class="empty" style="grid-column:1/-1">活動整理於 ${EVER}，結束的會自動隱藏。沒列出不代表沒有活動，出發前請看官網</div>`:'')}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-ms],[data-ev],[data-evadd],[data-evpop]');if(!b)return;const a=b.dataset;if(a.ms)return goMust(a.ms);if(a.ev)return showEv(+a.ev);if(a.evpop){map.closePopup();return openForm(null,evDraft(EV[+a.evpop]))}const[i,d]=a.evadd.split('|');openForm(null,evDraft(EV[+i],d==null?null:+d))});
+document.addEventListener('toggle',e=>{const d=e.target;if(d.dataset&&d.dataset.de!=null)d.open?openEv.add(d.dataset.de):openEv.delete(d.dataset.de)},true);
 
 /* ===== 事件 ===== */
 function tab(v){if(v===true)v='map';if(v===false)v='plan';[['plan','tabPlan','planV'],['pick','tabPick','pickV'],['map','tabMap','mapV'],['exp','tabExp','expV'],['chk','tabChk','chkV']].forEach(([k,b,s])=>{$(b).setAttribute('aria-selected',k===v);$(s).hidden=k!==v});if(v==='map'&&map)map.invalidateSize({pan:false});
