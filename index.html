@@ -657,8 +657,8 @@ async function geoPOI(p){if(p.lat!=null)return{lat:p.lat,lng:p.lng};if(GEO[p.q])
  if(!r)r=await geocode(p.pref+p.q);
  if(r){GEO[p.q]=r;try{localStorage.setItem('jp-pick-geo',JSON.stringify(GEO))}catch(e){}}return r}
 function renderPick(){const pf=$('pkPref').value,q=$('pkQ').value.trim();
- $('pkChips').innerHTML=['全部',...SUBS.map(x=>x.n).filter(n=>PICK.some(p=>p.sub===n))].map(k=>`<button data-pt="${k}" aria-pressed="${pkT===k}">${k==='全部'?'全部':SB[k].i+' '+k}</button>`).join('')+`<button data-pt="活動" aria-pressed="${pkT==='活動'}">🎪 限時活動</button><button data-pt="必逛" aria-pressed="${pkT==='必逛'}">🛍 有必逛清單</button><button data-pt="名產" aria-pressed="${pkT==='名產'}">🎁 各地名產</button><button data-pt="御守" aria-pressed="${pkT==='御守'}">🧿 特色御守</button>`;if(pkT==='名產')return renderLoc(pf,q);if(pkT==='活動')return renderEv(pf,q);
- const L2=PICK.map((p,i)=>({...p,i})).filter(p=>(pf==='全部'||p.pref===pf)&&(pkT==='全部'||(pkT==='必逛'?!!mustOf(p):pkT==='御守'?!!omaOf(p):p.sub===pkT))&&(!q||(p.name+p.q+p.pref).includes(q)));
+ $('pkChips').innerHTML=['全部',...SUBS.map(x=>x.n).filter(n=>PICK.some(p=>p.sub===n))].map(k=>`<button data-pt="${k}" aria-pressed="${pkT===k}">${k==='全部'?'全部':SB[k].i+' '+k}</button>`).join('')+`<button data-pt="活動" aria-pressed="${pkT==='活動'}">🎪 限時活動</button><button data-pt="必逛" aria-pressed="${pkT==='必逛'}">🛍 有必逛清單</button><button data-pt="名產" aria-pressed="${pkT==='名產'}">🎁 各地名產</button><button data-pt="御守" aria-pressed="${pkT==='御守'}">🧿 特色御守</button><button data-pt="必吃" aria-pressed="${pkT==='必吃'}">🍜 必吃名店</button><button data-pt="必買" aria-pressed="${pkT==='必買'}">🍪 必買零食</button>`;spFirst();if(pkT==='必買')return renderSnk(q);if(pkT==='名產')return renderLoc(pf,q);if(pkT==='活動')return renderEv(pf,q);
+ const L2=PICK.map((p,i)=>({...p,i})).filter(p=>(pf==='全部'||p.pref===pf)&&(pkT==='全部'||(pkT==='必逛'?!!mustOf(p):pkT==='御守'?!!omaOf(p):pkT==='必吃'?isEat(p):p.sub===pkT))&&(!q||(p.name+p.q+p.pref).includes(q)));
  const L3=L2.slice(0,pkN);
  $('pkList').innerHTML=(L2.length?L3.map(p=>{return`<div class="pc"><h3>${bdg(SB[p.sub],1)}${esc(p.name)}</h3><div class="pp">${esc(p.pref)}・${esc(p.q)}</div>${p.intro?`<div class="intro">${esc(p.intro)}</div>`:''}<div class="pro"><b>優點</b> ${esc(p.pro)}</div><div class="con"><b>缺點</b> ${esc(p.con)}</div>${mustBox(PICK[p.i])}${omaBox(PICK[p.i])}${p.src?`<div class="src">來源：<a href="${esc(p.src)}" target="_blank" rel="noopener">${esc(host(p.src))}</a></div>`:''}<div class="acts"><button data-pm="${p.i}">${p.t==='食'&&p.lat==null?'🔍 找店家':'🗾 地圖'}</button><button class="pri" data-pa="${p.i}">＋ 加入行程</button></div></div>`}).join(''):`<div class="empty">${PICK.length?'沒有符合的項目':'精選資料載入中…（第一次需要連網）'}</div>`)+(L2.length>pkN?`<button class="more" data-more>顯示更多（還有 ${L2.length-pkN} 個）</button>`:'')+(PVER&&L2.length?`<div class="empty" style="grid-column:1/-1">共 ${L2.length} 個・資料整理於 ${PVER}，營業資訊請以官方為準</div>`:'')}
 $('pkPref').onchange=()=>{pkN=60;renderPick()};$('pkQ').oninput=()=>{pkN=60;renderPick()};
@@ -1020,7 +1020,7 @@ document.addEventListener('visibilitychange',async()=>{if(document.visibilitySta
 
 /* ===== 商店街必逛・限時活動 ===== */
 let MUST={},EV=[],EVER='';
-async function loadExtra(){try{const j=await fetch('extra.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()});EVER=j.v;loadLoc(j);MUST={};for(const k in j.must)MUST[k]={n:j.must[k].n,l:j.must[k].l,src:j.must[k].s.map(x=>j.src[x])};
+async function loadExtra(){try{const j=await fetch('extra.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()});EVER=j.v;loadLoc(j);loadEat(j);MUST={};for(const k in j.must)MUST[k]={n:j.must[k].n,l:j.must[k].l,src:j.must[k].s.map(x=>j.src[x])};
   EV=j.ev.map(([pref,name,a,b,place,lat,lng,desc,s,ok,days],i)=>({i,pref,name,a,b,place,lat,lng,desc,src:j.src[s],ok:!!ok,days}))}catch(e){}renderPick();render();drawPicks()}
 const mustOf=p=>p&&MUST[p.pref+'|'+p.q];
 const mustPick=it=>{const nm=it.name||'';return PICK.find(p=>mustOf(p)&&(it.gq===p.q||nm===p.name||nm.includes(p.name)||nm.includes(p.q)||(it.cat!=='行'&&it.cat!=='住'&&it.lat!=null&&p.lat!=null&&distM(it.lat,it.lng,p.lat,p.lng)<120)))};
@@ -1213,6 +1213,15 @@ function renderLoc(pf,q){const L0=PREFS.filter(p=>LOC[p]&&(pf==='全部'||p===pf
  $('pkList').innerHTML=(L0.length?L0.map(([p,l])=>`<div class="pc"><h3>🎁 ${esc(p)}</h3><ul class="mst">${l.map(x=>locRow(p,x)).join('')}</ul>${locBtn(p)}</div>`).join(''):`<div class="empty">沒有符合的名產</div>`)+(L0.length?`<div class="empty" style="grid-column:1/-1">${LNOTE}<br>來源：<a href="${esc(LOCSRC)}" target="_blank" rel="noopener">${esc(host(LOCSRC))}</a></div>`:'')}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-wish],[data-lsr]');if(!b)return;if(b.dataset.wish){const t=b.dataset.wish;if(!inChk(t)){chk().push({id:uid(),g:'想買的東西',t,d:false});save();renderChk()}b.textContent='✓';b.disabled=true;b.removeAttribute('data-wish');toast('已加入「清單」的想買的東西');return}
  const pf=b.dataset.lsr;tab('map');if(!map)return;map.closePopup();const it=S.items.find(x=>x.lat!=null&&x.pref===pf),c=it?[it.lat,it.lng]:LCAP[pf];if(nearCat)exitCat();map.setView(c,15,{animate:false});openCat('伴手禮')});
+
+/* ===== 必吃名店與必買零食 ===== */
+let EAT=new Set(),SNK=[],SNKSRC=[];
+function loadEat(j){EAT=new Set(j.eat||[]);SNK=j.snk||[];SNKSRC=(j.snkSrc||[]).map(i=>j.src[i])}
+const isEat=p=>EAT.has(p.pref+'|'+p.q);
+function renderSnk(q){const L0=SNK.map(([g,l])=>[g,l.filter(x=>!q||x.join('').toLowerCase().includes(q.toLowerCase()))]).filter(x=>x[1].length);
+ $('pkList').innerHTML=(L0.length?L0.map(([g,l])=>`<div class="pc"><h3>${esc(g)}</h3><ul class="mst">${l.map(([z,j,d])=>`<li><div><b>${esc(z)}</b><span>${esc(j)}</span><span style="display:block">${esc(d)}</span></div>${wish(`${z}（${j}）`)}</li>`).join('')}</ul></div>`).join(''):'<div class="empty">沒有符合的零食</div>')+(L0.length?`<div class="empty" style="grid-column:1/-1">💡 按＋加進「清單」，到店給店員看日文名稱就能找。口味與限定款會變動；含肉的泡麵、肉乾不能帶回台灣<br>來源：${SNKSRC.map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(host(u))}</a>`).join('、')}</div>`:'')}
+/* 常用的特別分類排在最前面 */
+function spFirst(){const c=$('pkChips'),f=c.firstElementChild;['必吃','必買','名產','御守','必逛','活動'].reverse().forEach(k=>{const b=c.querySelector(`[data-pt="${k}"]`);if(b)f.after(b)})}
 
 /* ===== 事件 ===== */
 function tab(v){if(v===true)v='map';if(v===false)v='plan';[['plan','tabPlan','planV'],['pick','tabPick','pickV'],['map','tabMap','mapV'],['exp','tabExp','expV'],['chk','tabChk','chkV']].forEach(([k,b,s])=>{$(b).setAttribute('aria-selected',k===v);$(s).hidden=k!==v});if(v==='map'&&map)map.invalidateSize({pan:false});
