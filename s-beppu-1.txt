@@ -1,0 +1,832 @@
+33.26471	131.45245	Shidaka Lakeside Restaurant			restaurant
+33.27687	131.45867	船原山									peak
+33.26732	131.48113	向平山									peak
+33.28068	131.47811	Kotohiragu			place_of_worship
+33.28127	131.47680	Ryouchiku-Bettei					hotel
+33.27469	131.48310	乙原							station
+33.27458	131.48166	ワンダーラクテンチ動物園					zoo
+33.27489	131.48561	雲泉寺							station
+33.28162	131.48043	眺望の宿 しおり					hotel
+33.27760	131.49051	ダイソー				variety_store
+33.27750	131.49029	大分からあげ				deli
+33.28882	131.46465	碧の時間			restaurant							italian	"Mo-Su,PH 11:00-15:30,17:30-20:45; We off"
+33.30248	131.45255	扇山さくらの園						park
+33.30468	131.46189	セブン-イレブン				convenience
+33.30832	131.46341	Hozanso					hotel
+33.28322	131.47576	杉乃井ホテル本館					hotel
+33.28373	131.47691	ファミリーマート				convenience
+33.28368	131.47728	ダイソー				gift
+33.28406	131.47309	セブン-イレブン				convenience
+33.28420	131.47693	五九〇			restaurant
+33.29035	131.46652	Shamrock				pastry
+33.29158	131.47637	Kuro Uma			restaurant
+33.28528	131.47899	モスバーガー			fast_food							burger
+33.28426	131.48753	別府市美術館					museum
+33.28303	131.48629	グローバルタワー					viewpoint
+33.29539	131.48263	セブン-イレブン				convenience
+33.29329	131.48495	焼肉モランボン			restaurant							barbecue
+33.29941	131.47561	Coop				supermarket
+33.30670	131.47637	バレーナ			restaurant							italian		別府市				1-3
+33.30731	131.47437	Mori				chemist
+33.29571	131.48307	あしながおじさん				pastry											7	3
+33.30191	131.49115	マルショク鶴高通り店				clothes
+33.29868	131.49128	吉弘神社			place_of_worship
+33.30132	131.49122	ワークマン＋				clothes
+33.30596	131.48900	さぬきうどん			restaurant							japanese;udon;unagi
+33.30263	131.49076	焼とりとおばんざいの店 凡と菜			restaurant
+33.31111	131.46389	本坊主地獄					attraction
+33.30985	131.46365	ローソン				convenience
+33.30992	131.46043	照湯温泉			public_bath
+33.31730	131.45337	明礬温泉					attraction
+33.31554	131.45834	別府温泉保養ランド					hotel
+33.31942	131.45412	湯の華採取見学 無料					attraction						Mo-Su 08:00-18:00
+33.32564	131.45446	湯山の里温泉			public_bath
+33.32288	131.45870	ふいが城跡								castle
+33.32978	131.46026	十文字原展望台					viewpoint
+33.31521	131.46869	鬼石の湯			public_bath
+33.31490	131.46989	大宇真霊教			place_of_worship
+33.31289	131.47826	Domino			cafe
+33.31415	131.47820	風月					hotel
+33.31451	131.47657	食堂			restaurant							japanese	Tu-Su 11:00-18:00
+33.31522	131.47744	"SHIN Hakata, Jap Set meal"			restaurant
+33.31524	131.47738	shin Hakata Jap set meal			restaurant
+33.31380	131.47475	山水館					hotel
+33.31428	131.47513	ホテル鉄輪温泉					hotel
+33.31455	131.47412	水と湯の宿　黒田					hotel
+33.31485	131.47315	おにやまホテル					hotel
+33.30906	131.47347	実相寺			place_of_worship
+33.31567	131.47082	山地獄動物園					zoo
+33.31686	131.46902	白龍稲荷神社			place_of_worship
+33.31546	131.47067	"Mitsuboshi , Steaks omu Rice"			restaurant
+33.31577	131.46920	海地獄足湯			public_bath
+33.31660	131.46874	Gallery Ao					gallery
+33.31689	131.46844	鶴駕台臨之處記念碑								monument
+33.31539	131.47379	国東塔					viewpoint
+33.31546	131.47384	向原石幢								memorial
+33.31546	131.47620	地獄蒸し工房 鉄輪			restaurant							japanese
+33.31571	131.47555	Restaurant Mitsuboshi			restaurant
+33.31578	131.47556	Restaurant Mistuboshi			restaurant
+33.31566	131.47406	別府鉄輪地獄温泉ミュージアム					museum						Mo-Su 09:00-18:00
+33.31572	131.47393	50 CAFÉ			cafe								Mo-Su 09:30-18:00
+33.31792	131.47689	東屋					hotel
+33.31881	131.47508	さくら亭					hotel
+33.31720	131.47613	彩葉					hotel
+33.31539	131.47566	とり若			fast_food
+33.31155	131.48211	湯の里葉山					hostel
+33.31347	131.47837	里の駅 かんなわ				gift
+33.31211	131.48191	"Beppu Dokebi, Korean BBQ"			restaurant
+33.31256	131.48209	ステーキ南蛮館			restaurant
+33.31285	131.47890	ローソン				convenience
+33.31236	131.47955	ドラッグセイムス			pharmacy
+33.31328	131.47986	菊家				confectionery
+33.31256	131.48225	菊乃家			restaurant							ramen
+33.31234	131.48140	寿司めいじん			restaurant							sushi
+33.31216	131.48242	桝本			restaurant							ramen
+33.31315	131.48062	McCafé			cafe							coffee_shop
+33.31216	131.49052	別府大学附属博物館					museum
+33.31195	131.48885	大分香りの博物館					museum						Mo-Su 10:00-18:00
+33.31596	131.47886	溫泉蒸肉包 鐵輪豬肉包本舖			restaurant								Mo-Su 09:00-16:00
+33.31833	131.48104	ひでさん			restaurant
+33.31799	131.47900	Furari Ramen			restaurant
+33.31792	131.47887	Furari Ramen			restaurant
+33.32179	131.47970	直売所				gift							Mo-Su 08:00-17:00	別府市	大字鉄輪		１２８４番地の２
+33.31901	131.48145	オモロソウ					guest_house											鉄輪東940
+33.31634	131.47874	Alte Neue			cafe
+33.31569	131.48530	湯けむり展望台					viewpoint
+33.32578	131.47300	柴石温泉					attraction
+33.32740	131.47813	南無薬師如来			place_of_worship
+33.32728	131.47801	血の池地獄爆発ヶ所								monument
+33.32353	131.48460	竈門氏墓地古塔群								memorial
+33.32355	131.48464	竈門氏墓地五輪塔								memorial
+33.32989	131.48440	ゆとりろ別府					hotel
+33.33240	131.48327	八幡竃門神社			place_of_worship
+33.33494	131.46412	artegio dining			restaurant							italian
+33.26611	131.49585	吉備山									peak
+33.26742	131.49952	迫の銭井戸					attraction			well
+33.26774	131.51057	東別府							station
+33.26747	131.50510	交通安全の祠			place_of_worship									別府市		浜脇
+33.26720	131.50506	河内渓谷					viewpoint							別府市		河内
+33.26673	131.50516	裳裾の滝					viewpoint							別府市		河内	1294	3
+33.26848	131.50942	浜脇秋葉神社 碑								memorial
+33.26794	131.51059	待車場建設記念碑								memorial
+33.26789	131.51108	山家区近道								memorial
+33.26440	131.50793	永井亀吉(灘亀)の墓								memorial
+33.26661	131.50848	金比羅神社			place_of_worship									別府市
+33.26815	131.51129	タプ屋ブティック				clothes								別府市				20
+33.27560	131.49565	セブン-イレブン				convenience
+33.27172	131.49542	寄進記念碑								memorial
+33.27457	131.50412	紅豆麵包老店 友永麵包屋				bakery							Mo-Su 08:30-18:00
+33.27574	131.50412	別府三和泉 碧					apartment							別府市		楠町	6	29
+33.27510	131.50408	とらや				confectionery						japanese	"Mo-Sa,Tu-We,Fr 10:00-17:30; Su off"	別府市		楠町	7	35
+33.27507	131.50300	歌人浅利良道生誕の地								memorial				別府市		楠町	1	1
+33.27510	131.50380	ふれあい調剤薬局			pharmacy									別府市		楠町	1	24
+33.27534	131.50383	BAR福島			bar									別府市		楠町	1	21
+33.27566	131.50379	一休み			restaurant							japanese	Mo-Su 12:00-16:00	別府市		楠町	1	18
+33.27510	131.50283	新築記念碑（秋葉稲荷神社・秋葉神社会館）								memorial
+33.27511	131.50287	秋葉神社 社号標								memorial
+33.27510	131.50280	義魂碑								memorial
+33.27507	131.50284	建築記念碑（大正四年）								memorial
+33.27543	131.50288	お好み焼き より道			restaurant							okonomiyaki	"Mo-We,Fr-Su 18:00-22:00"	別府市		秋葉町	6	31
+33.27563	131.50286	山ちゃん			restaurant							yakitori	Tu-Sa 17:00-23:00	別府市		秋葉町	6	29
+33.27557	131.50082	左京カンパニー				clothes							Mo-Su 10:00-20:00	別府市		秋葉町	8	10
+33.27138	131.50367	喫茶・雑貨ハチミツコボシ			cafe	gift							"Mo,Tu,We 11:00-16:00"	別府市				3-5
+33.27386	131.50014	Uemi Apartment					apartment							別府市				8-22
+33.27424	131.50059	エレ雅商店 末広町支店 脳味噌汁のTake Out Gallery			fast_food									別府市				6-18
+33.27467	131.50101	ミドリ薬局・くすりのミドリ				chemist								別府市				6-29
+33.27476	131.50189	永冨調剤薬局 別府秋葉通り店				chemist							"Mo-We,Fr 09:00-18:00; Th 09:00-17:00; Sa 09:00-12:30; Su off"	別府市				1-23
+33.27459	131.50409	Tomonaga Bakery				bakery							Mo-Sa 08:30-18:00	別府市				2-29
+33.27490	131.50421	オノブティック				clothes								別府市				2-2
+33.27490	131.50408	オノコレクション				clothes							Mo-Su 10:00-19:00	別府市				2-1
+33.27424	131.50454	ランブータンハウス					apartment							別府市				9-5
+33.27433	131.50347	ホルモン さわ政			restaurant							horumon	"Mo,We-Su 09:00-18:00; Tu off"	別府市				10-4
+33.27433	131.50355	パプリカ			restaurant							japanese_curry	"We,Th,Fr 11:00-14:00; Mo,Tu,Sa,Su off"	別府市				10-4
+33.27433	131.50360	あじわい工房 杏（別府蒲鉾有限会社）				deli							Mo-Sa 10:00-15:00; Su off	別府市				10-4
+33.27327	131.50334	Spice Cafe Cuhponosu			restaurant							vietnamese	"Mo-We,Fr-Su 11:00-15:00; Th off"	別府市				11-25
+33.27330	131.50380	駄菓子屋Colorful				confectionery							Mo-Su 15:00-19:00	別府市				11-20-1
+33.27349	131.50391	HEY!宿					guest_house							別府市				96-1
+33.27301	131.50355	國威堂湯								memorial
+33.27289	131.50315	Guesthouse BEPPU ICHIYA					guest_house							別府市				1-3
+33.27407	131.50308	丸山待子生誕の地								memorial				別府市				2-3
+33.27832	131.49777	セブン-イレブン				convenience
+33.28151	131.49383	スターバックス			cafe							coffee_shop
+33.27883	131.49973	ロッテリア			fast_food							burger
+33.27964	131.50074	油屋熊八の像								memorial
+33.28241	131.50358	Onsenyado Hamayu Nagi					hostel
+33.27978	131.50054	ファミリーマート				convenience							24/7
+33.28011	131.50225	燒肉 一力			restaurant							yakiniku
+33.28020	131.50385	元祖アリラン			restaurant
+33.27996	131.50127	日本料理 とよ常 別府駅前店			restaurant							seafood;chicken;japanese;friture;fish;fish_and_chips	"Mo-Su 11:00-14:00, 17:00-22:00"
+33.27941	131.50396	アジアン屋台			restaurant							izakaya
+33.27859	131.50333	大谷うな重 別府やよい店			restaurant							unagi
+33.27802	131.50274	大和田鮨			restaurant							sushi	"We-Fr,Sa-Su 11:30-13:30,17:00-20:00; Mo-Tu off"	別府市				1-3
+33.27912	131.50339	ローソン 別府駅前通り店				convenience							24/7
+33.27929	131.50029	ロッテリア			fast_food							burger
+33.27962	131.50031	別府							station
+33.27757	131.50277	鉄板焼さんのいち			restaurant							korean
+33.27797	131.49817	田の湯温泉			public_bath
+33.27924	131.50023	とり天 なつま屋			fast_food
+33.28033	131.50190	とよ常 別府駅前店			restaurant
+33.27906	131.50290	コットンウッド			cafe								Mo-Sa 19:00-24:00	別府市				2-12
+33.27910	131.50313	や台ずし 別府駅前町			restaurant							izakaya	Mo-Su 16:00-01:00
+33.27932	131.50310	天一書房				books
+33.27909	131.50305	さかなや道場			restaurant							seafood; izakaya	Su-Fr 16:00-23:00; Sa 16:00-24:00
+33.27935	131.50114	ひよ子本舗吉野堂 別府店				confectionery
+33.27934	131.50320	異風堂々			restaurant							izakaya
+33.27941	131.50388	焼肉あらた			restaurant							yakiniku
+33.27912	131.50325	Casual Bar BELL			bar
+33.27911	131.50320	イタリアンバール バルバ			bar							italian	Tu-Su 18:00-01:00
+33.27793	131.50339	やよい天狗					attraction							別府市				1-21
+33.27759	131.50395	Noodle Factory Life			restaurant							ramen	"Tu-Fr 11:30-14:00,19:00-01:00, Sa,Su 11:30-14:00,18:00-01:00; Mo off"
+33.28240	131.50353	Onsenyado Hamayu Nagi					hostel
+33.28192	131.50356	Yamada Bessou					hotel
+33.27802	131.49995	そば基			restaurant							japanese	Mo-We 11:00-16:00; Fr-Sa 11:00-16:00
+33.27909	131.50119	ドラゴン厨房			restaurant
+33.27906	131.50119	ランズ珈琲 別府店			cafe							coffee_shop
+33.27892	131.50028	目利きの銀次 別府東口駅前店			restaurant
+33.27954	131.50136	まめ秀 別府駅前本店				confectionery
+33.27902	131.50226	大衆焼肉もっちゃん			restaurant							yakiniku
+33.27904	131.50222	豊後屋 竹かんむり			restaurant							izakaya
+33.27905	131.50217	笑堂			restaurant							izakaya
+33.27934	131.50214	Lawson Beppu Ekimae				convenience							24/7	別府市				2-1
+33.27906	131.50131	BAR Blue Point			bar
+33.27889	131.50133	酒とアメオンナ			bar
+33.27894	131.50132	やきとり勝			restaurant							yakitori
+33.28003	131.50255	3's Cafe サンズカフェ			cafe							sandwich
+33.27894	131.50327	さだや商店				gift
+33.27859	131.50252	辿 〜てん〜			restaurant							teppanyaki; washoku
+33.27862	131.50252	新鮨し			restaurant							sushi
+33.27854	131.50255	別府酒蔵よる壱			restaurant							izakaya
+33.27852	131.50267	イタリア酒場 グラッパ			restaurant							italian
+33.27853	131.50276	トラットリア バル ブルローネ			restaurant							italian
+33.27894	131.50244	わかば			bar
+33.27965	131.50439	八新鮨			restaurant							sushi
+33.27952	131.50436	スナックＺＥＲＯ			bar							snack
+33.27952	131.50441	大衆酒場 わりかん			restaurant							izakaya
+33.27941	131.50391	別府餃子 おぼの			restaurant							izakaya
+33.27882	131.50341	空歩			restaurant							izakaya
+33.27914	131.50348	阿南時計店				jewelry
+33.27888	131.50445	辛麺屋			restaurant							ramen
+33.27905	131.50442	感謝			restaurant							izakaya
+33.27869	131.50406	ビア＆ビリヤードＭＩＮＡＭＩ			bar
+33.27867	131.50392	扇羽屋 別府本店			restaurant							chicken
+33.27868	131.50397	アパラ			bar
+33.27911	131.50451	冷乳果工房ジェノバ			ice_cream
+33.27906	131.50284	Connecter le bâton.				boutique							10:30-19:00	別府市				2-12
+33.27907	131.50295	なかむら珈琲店			cafe								"Mo-Tu,Th-Su 12:00-18:00"	別府市				2-12
+33.27920	131.50162	クラフトビール専門店 別府ブルワリー			bar								"Mo,We-Fr 17:00-22:00; Sa-Su 11:30-14:30,16:00-22:00"	別府市				13-8
+33.27827	131.50153	こいのぼり			restaurant							izakaya	"Mo-Th,Sa 18:00-23:50; Fr 18:30-23:50"	別府市				5-10
+33.27809	131.50254	れん			restaurant							izakaya	Mo-Th 17:30-22:00; Fr-Sa 17:30-23:00; Su off	別府市				7-16
+33.27799	131.50256	焼肉壽壽			restaurant							yakiniku	Tu-Su 17:30-23:00; Mo off	別府市				7-17
+33.27789	131.50256	平壌苑			restaurant							korean;barbecue	"Tu-Th,Su 17:30-22:30; Fr,Sa 17:30-01:30; Mo off"	別府市				1-25
+33.27776	131.50236	豊後の恵			restaurant							izakaya	"Mo-Fr 18:00-23:00; Sa 11:00-14:00,18:00-23:00; Su off"	別府市				1-3
+33.27816	131.50252	蕎麦にはち			restaurant							soba	"We-Fr,Sa-Su 11:30-13:30,16:00-19:00; Mo-Tu off"	別府市				7-15
+33.27829	131.50249	大江戸			restaurant							soba	"Mo-We,Fr,Sa 11:30-17:00; Th,Su off"	別府市				7-14
+33.27840	131.50243	炭火七輪焼肉たつ			restaurant							yakiniku	"Mo-We,Fr-Su 17:30-24:00; Th off"	別府市				7-13
+33.27844	131.50201	薮庄			restaurant							soba	Mo-Su 19:00-02:00	別府市				9-2
+33.27850	131.50173	コーラルリーフ			bar								Mo-Su 21:00-04:00	別府市				9-9
+33.27841	131.50164	やっこ凧			restaurant							izakaya	"Mo-Tu,We-Th,Fr,Sa 17:30-22:30; Su off"	別府市				9-9
+33.27839	131.50148	Pー3			bar								Mo-Su 22:00-04:00	別府市				9-8
+33.27840	131.50153	変天来林			restaurant							izakaya	"Mo,Tu,Th-Sa 18:00-23:00; We 18:30-22:00; Su off"	別府市				9-9
+33.27840	131.50159	串酒場 一心一笑			restaurant							yakitori	Mo 18:00-23:30; Tu-Su 18:00-24:00	別府市				9-9
+33.27838	131.50142	肴鶏魚 Miiima			restaurant							izakaya	"Mo-Th,Su 17:30-22:00; Fr,Sa 17:30-23:00"	別府市				9-8
+33.27855	131.50166	酒楽			bar								"Fr,Sa 17:00-24:00; Su 14:00-20:00; Mo-Th off"	別府市				9-9
+33.27853	131.50150	すし処 和ま			restaurant							sushi	"Mo-Tu,We-Th,Fr,Sa 17:30-23:30; Su off"	別府市				9-9
+33.27853	131.50139	Lady Marmalade			bar									別府市				9-9
+33.27860	131.50138	ルティア			bar									別府市				9-9
+33.27888	131.50235	じんで			restaurant							udon	Tu-Su 18:00-24:00; Mo off	別府市				8-9
+33.27887	131.50221	民宿こかげ					guest_house							別府市				8-9
+33.27874	131.50237	居酒屋 はねの子 樹～いつき～			restaurant							izakaya	"Tu-Th,Sa 18:00-22:40; Su 18:00-22:00; Mo off"	別府市				8-14
+33.27867	131.50240	焼肉・居酒屋 喜多郎			restaurant							yakiniku	Mo-Su 17:00-03:00	別府市				8-15
+33.27847	131.50228	鶏・さかな料理 すみ田			restaurant							izakaya;japanese	"Mo-Tu,Th-Su 17:00-22:00; We off"	別府市				8-1
+33.27836	131.50212	別府中華そば 熊猫			restaurant							ramen	"Mo,We-Mo,We-Mo,We-Th,Fr,Sa,Su 11:30-14:30,18:00-24:00; Tu off"	別府市				6-11
+33.27835	131.50206	味にわか			restaurant							yakitori	Mo-Su 18:30-24:00	別府市				6-11
+33.27849	131.50317	ろばた焼まるとく			restaurant							izakaya	Mo-Su 17:30-23:00	別府市			1	1-15
+33.27846	131.50313	スナック kirari			bar								Mo-Sa 21:00-02:00; Su off	別府市			1	1-15
+33.27838	131.50336	ル・プティ・トラン			bar								Su-We 20:00-02:00; Th 20:00-24:00; Fr-Sa 19:00-02:00	別府市			1	1-17
+33.27831	131.50337	居酒屋 GENKI			restaurant							izakaya	"Mo-Tu,Th-Su 17:00-23:00; We off"	別府市				1-18
+33.27826	131.50338	the HELL			bar								"Mo-We,Fr-Su 20:00-24:00; Th off"	別府市				1-19
+33.27807	131.50339	コンフォートキューブフェニックス別府					apartment							別府市				1-20
+33.27812	131.50339	BAR Viva Beppu			bar								Tu-Su 19:00-03:00; Mo off	別府市				1-20
+33.27800	131.50341	和雑貨 綺ら羅				gift							"Mo-Fr,Sa 10:00-18:00; Su off"	別府市				1-21
+33.27818	131.50263	3の浦			restaurant							izakaya	Mo-Su 17:00-23:00	別府市				1-5
+33.27782	131.50300	ポンコツ道場			bar								Tu-Su 21:00-03:00; Mo off	別府市				1-28
+33.27782	131.50303	イマジン			bar									別府市				1-28
+33.27780	131.50279	YOTTE					apartment							別府市				1-1
+33.27784	131.50273	Beppu Sake Stand 巡			bar								"Mo-Tu,Th-Su 12:00-20:00; We off"	別府市				1-1
+33.27792	131.50281	客家-HAKKA-					apartment							別府市				1-2
+33.27793	131.50270	モナリザ			bar									別府市				1-2
+33.27788	131.50270	ごっち			restaurant							takoyaki	Tu-Su 18:00-22:00; Mo off	別府市				1-2
+33.27847	131.50303	くいしん坊			restaurant							izakaya	"Mo,We-Th,Fr-Su 17:30-20:00; Tu off"	別府市				1-12
+33.27846	131.50288	焼とり凡 母家			restaurant							yakitori	Mo-Su 18:00-24:00	別府市				1-11
+33.27845	131.50282	とり天職人 わたる			restaurant							izakaya	"Mo-Tu,Th-Su 11:00-15:00,18:00-23:00; We off"	別府市				1-10
+33.27845	131.50276	一粋			restaurant							izakaya	"Mo,We-Th,Fr-Su 18:00-22:00; Tu off"	別府市				1-10
+33.27771	131.50136	中央薬局			pharmacy								"Mo,Tu,Th,Fr 09:00-18:00; We 09:00-17:30; Sa 09:00-15:00; Su off"	別府市				2-29
+33.27763	131.50074	たつのや			restaurant							japanese	"Mo-We,Fr-Sa 18:00-22:00; Su off"	別府市				2-4
+33.27784	131.50333	無庵			restaurant							izakaya	"Mo-Tu,Th-Su 18:00-22:00; We off"	別府市			1	1-25
+33.27794	131.50414	満月			bar								Mo-Sa 19:00-24:00; Su off	別府市			1	4-30
+33.27790	131.50385	石松寿司			restaurant							sushi	"Mo-We,Fr-Su 18:30-24:00; Th off"	別府市			1	4-33
+33.27834	131.50376	Liber			bar								"Tu-Sa 20:00-02:00; Su,Mo off"	別府市			1	4-9
+33.27844	131.50363	スナックめぐみ			bar								Mo-Su 19:00-02:00	別府市			1	4-9
+33.27839	131.50376	バー レフト・アローン			bar								"Mo-Tu,Th-Su 19:00-01:00; We off"	別府市			1	4-9
+33.27845	131.50376	ラウンジKT（ケイティ）			bar								Mo-Su 20:00-01:00	別府市			1	4-9
+33.27804	131.50350	昇陽			restaurant							chinese	"Tu-Su 10:30-15:30,17:00-24:00; Mo off"	別府市			1	4-2
+33.27815	131.50349	アキヨシ				cosmetics							Mo-Sa 10:00-19:00; Su off	別府市			1	4-4
+33.27829	131.50347	三味ざぼん店				confectionery							Mo-Sa 10:00-17:00; Su off	別府市			1	4-5
+33.27838	131.50346	MS-Factory			bar								"Su,Mo,We,Th 21:00-24:00; Fr,Sa 21:30-24:00; Tu off"	別府市			1	4
+33.27842	131.50346	コモンズカフェ Spontane やよい天狗通り			cafe								"Su,Mo,We,Fr,Sa 09:00-17:00; Tu,Th 12:00-17:00"	別府市			1	4-6
+33.27852	131.50344	長田のお店			bar									別府市
+33.27823	131.50416	Standing Bar ハイサイ Hai Sai			bar									別府市			1
+33.27824	131.50425	居酒屋丹			restaurant							izakaya	Mo-Sa 18:00-21:15; Su off	別府市			1	4-13
+33.27863	131.50430	海鮮 居酒屋 海山			restaurant							izakaya	"Mo-Tu,Th-Su 17:00-23:30; We off"	別府市			1	4-15
+33.27862	131.50422	チョロ松			restaurant							izakaya	"Mo-Tu,Th-Su 17:30-23:00; We off"	別府市			1	4
+33.27852	131.50418	屋台 いかちゃん			restaurant							oden	Mo-Sa 18:00-24:00; Su off	別府市			1	4-13
+33.27858	131.50417	Leah's Food and Bar			restaurant							filipino	"Mo,Su 21:00-03:00; Tu-Th 20:00-02:00; Fr,Sa 20:00-03:00"	別府市			1	4
+33.27840	131.50413	まるみ			restaurant							yakitori	Mo-Sa 18:00-02:00; Su off	別府市			1	4-13
+33.27846	131.50413	なづな			bar								Tu-Su 20:00-01:00; Mo off	別府市			1	4-15
+33.27857	131.50408	ミラー樹 The Pub			bar								"Tu-Th,Su 19:00-01:00; Fr,Sa 19:00-02:00; Mo off"	別府市			1	4
+33.27857	131.50411	Ｒｉｃｈｅ			bar									別府市			1	11-19
+33.27861	131.50409	別府北浜劇場			bar									別府市			1	4-14
+33.27845	131.50452	七輪鳥焼肉 ますらお			restaurant							grilled_chicken	"Mo-Tu,Th-Fr,Su 18:00-22:30; Sa 17:30-22:30; We off"	別府市			1	4-20
+33.27850	131.50451	焼き鳥居酒屋 夢鳥			restaurant							izakaya;yakitori	"Mo-Tu,Th-Su 18:00-02:00; We off"	別府市			1	4-20
+33.27855	131.50451	うどん・そば めん吉			restaurant							udon;soba	"Mo-Tu,Th-Su 12:00-03:00; We 11:00-03:00"	別府市			1	4-19
+33.27858	131.50450	しげ寿司			restaurant							sushi	Tu-Su 18:00-02:00; Mo off	別府市			1	4-18
+33.27864	131.50442	SmileDining 虎丸			restaurant							izakaya	"Mo-We,Fr-Su 18:00-23:00; Th off"	別府市			1	4-18
+33.27839	131.50453	夢倉庫			restaurant							izakaya	"Mo,We-Su 18:00-02:30; Tu off"	別府市			1	4-21
+33.27796	131.50445	居酒屋アルコホリデー			restaurant							izakaya	Tu-Su 18:00-24:00; Mo off	別府市			1	4-28
+33.27795	131.50438	豊後牛ステーキの店 そむり 別府本店			restaurant							steak	"Tu,Th-Su 11:30-14:00,17:30-21:30; We 11:30-14:00; Mo off"	別府市			1	4-28
+33.27794	131.50425	火鍋にしだ			restaurant							hotpot	"Tu-Sa 18:00-23:00; Su,Mo off"	別府市			1	4-29
+33.27805	131.50424	スナック有希			bar									別府市			4	13
+33.27812	131.50421	焼き鳥 灯り家			restaurant							yakitori	"Mo,We,Fr-Su 19:00-24:00; Th 19:00-21:00; Tu off"	別府市			1	4-28
+33.27796	131.50433	串かつ新世界 別府本店			restaurant							kushikatsu	Mo-Su 17:00-23:00	別府市			1	4-13
+33.27816	131.50429	居酒屋ふーちゃん			restaurant							izakaya	Mo-Su 19:00-05:00	別府市			1	4-13
+33.27663	131.50391	おくりもの おきな堂				gift							"Su-Tu,Th-Sa 09:00-18:00; We off"	別府市				6-32
+33.27644	131.49965	Beppu BOLD Kitchen			restaurant							buffet	"Mo-Su 06:40-10:00,11:30-14:00,17:30-21:30"	別府市		中央町	5	17
+33.27630	131.49965	担々麺 熊八亭			restaurant							ramen	"Mo-Su 11:30-14:00,18:30-22:00"	別府市		中央町	5	17
+33.27714	131.50263	喫茶 ムムム			cafe								Mo-Fr 09:30-16:00; Sa 09:30-17:00; Su off	別府市		中央町	1	27
+33.27711	131.50246	健康居酒屋いかんぞう			restaurant							izakaya	Mo-Su 19:00-23:00	別府市		中央町	1	27
+33.27656	131.50211	はすみ			restaurant							izakaya	"Mo-Tu,Th-Su 17:00-22:30; We off"	別府市		中央町	2	18
+33.27642	131.50200	弁当・惣菜 ひまわり				convenience						japanese		別府市		中央町	2	4
+33.27664	131.50325	別府屋上ビアガーデン グロリア			restaurant							buffet	Mo-Sa 17:30-22:00; Su 17:30-20:30	別府市		元町	1	25
+33.27646	131.50374	おんせん ドルチェ			ice_cream	ice_cream							"Mo,We-Su 12:00-19:00"	別府市		楠町	4	8
+33.27626	131.50395	おべんとうのヒライ マルショク流川通り店				convenience						japanese	Mo-Su 09:00-22:00	別府市		楠町	4	18
+33.27641	131.50323	とことわ			restaurant							izakaya	"Tu-Sa 18:00-23:30; Su,Mo off"	別府市		楠町	3	8
+33.27594	131.50373	陽のいろ			restaurant							udon	"Mo-Th,Sa-Su 11:00-15:00; Fr off"	別府市		楠町	2	15
+33.27721	131.50270	"A Radio Journey ""Naked"""					attraction
+33.27630	131.50233	MOG me			fast_food									別府市		秋葉町	7	24
+33.27609	131.50211	ミルクホール			bar								"Mo-Tu,Th-Su 20:00-02:00"	別府市		秋葉町	7	24
+33.27632	131.50263	アンバランス			bar								"Mo-We,Fr-Su 14:00-24:00"	別府市		秋葉町	7	24
+33.27623	131.50224	パイレーツ			bar								Mo-Su 20:00-04:00	別府市		秋葉町	7
+33.27626	131.50179	プルメリア			cafe							hawaiian	"We-Su 11:30-14:30,17:00-20:00"	別府市		秋葉町	7	24
+33.27610	131.50154	そうごう薬局			pharmacy								Mo-Fr 09:00-18:00; Sa 09:00-13:00	別府市		秋葉町	8	30
+33.27642	131.49906	べっぷ駅市場				mall							Mo-Su 09:00-18:00	別府市		中央町	5	26
+33.27986	131.50046	Italian Tomato cafe			restaurant							italian
+33.28032	131.50274	アマネクイン別府					hotel
+33.28246	131.49926	Mavy Coffee Store マビーコーヒーストア			cafe
+33.27585	131.50801	ユニクロ				clothes							10:00-21:00	別府市	楠町		382	7
+33.27570	131.50678	cafe SHU			cafe								"Mo,We-Th,Fr-Su 10:00-19:00; Tu off"	別府市		楠町	19	15
+33.27543	131.50626	秋葉の湯			public_bath								24/7
+33.27525	131.50580	BEPPU STUDIO 01					gallery							別府市		楠町	14	2
+33.27574	131.50573	後藤薬局 楠町店			pharmacy								"Mo-We,Fr-Sa 09:00-18:00"	別府市		楠町	14	8
+33.27535	131.50515	カレーやmomo			restaurant							japanese_curry	"Mo,Th-Su 11:00-17:00"	別府市		楠町	8	3
+33.27589	131.50495	楠書房				books							Mo-Fr 10:00-17:00	別府市		楠町	6	19
+33.27474	131.50759	モスバーガー別府海岸通り店			fast_food								"Mo-Fr 10:00-22:00; Sa,Su 09:00-22:00"	別府市		浜町	3	25
+33.27365	131.50831	ファミリーマート 別府浜町店				convenience							24/7	別府市		浜町
+33.27355	131.50832	お祭り一番館 大分別府店			restaurant							yakiniku	Mo-Su 11:30-22:30	別府市		浜町	5246	11
+33.27257	131.50813	うお芳			restaurant							sushi	Mo-Su 10:00-19:00	別府市		浜町	14	23
+33.27080	131.50748	向濱橋跡								ruins				別府市				14-14
+33.27076	131.50590	大分工業高等学校発祥之地					attraction			memorial				別府市				18-23
+33.27110	131.50739	トラリズム			bar								"Th,Fr,Sa 18:00-23:00"	別府市				13-6
+33.27071	131.50583	國旗掲揚塔 - 別府市立南小学校								monument
+33.27058	131.50549	別府市立南小学校百周年記念碑								memorial
+33.27163	131.50805	Panasonic shop でんきのCresc.モリヤマ				electronics								別府市				21-3
+33.27246	131.50626	Rokusei			restaurant							korean	"Mo-Tu,Th-Sa 11:30-13:45,18:00-19:45; Su 11:30-13:45,18:00-19:45; We off"	別府市
+33.27494	131.50460	Fukuda Pharmacy			pharmacy								Mo-Fr 09:00-18:00; Sa 09:00-13:00	別府市				2-6
+33.27464	131.50517	虹の夢			restaurant								Mo-Su 11:00-23:00	別府市
+33.27497	131.50593	山本履物店				shoes								別府市				4-4
+33.27477	131.50585	天理教本豊後分教会			place_of_worship									別府市				4-15
+33.27496	131.50622	喫茶ゆあみ			cafe								"Mo,Th-Sa 11:00-20:00; Su 11:00-17:30"	別府市				5-1
+33.27380	131.50684	地鶏屋			restaurant							chicken	Sa-Su 16:00-20:00	別府市				7-14
+33.27353	131.50662	一品亭将貴			restaurant							izakaya	Mo-Sa 17:30-24:00; Su off	別府市				4-1
+33.27447	131.50576	香織			bar									別府市				7-22
+33.27282	131.50569	荒巻商店				convenience							"Mo-Tu,Th-Su 07:00-17:30"	別府市				1-15
+33.27340	131.50537	ジュエルモリ				jewelry							Mo-Sa 10:00-13:00	別府市				3-11
+33.27381	131.50510	Space Beppu			cafe								"Mo-Tu,We-Fr,Su 10:00-17:00; Sa 10:00-20:00"	別府市				12-9
+33.27392	131.50529	渡邉富商店			cafe								"Mo-Tu,Sa-Su 11:30-18:00"	別府市				12-11
+33.26941	131.50700	よりみち			bar								"Mo,Tu,Fr-Sa 11:30-13:00,18:00-22:00; We 11:30-13:00,18:00-22:00; Su 18:00-22:00; Th off"	別府市				4-3
+33.26999	131.50661	ジャンプ浜脇				convenience							Mo-Su 06:00-20:00	別府市				6-6
+33.27004	131.50642	旧貸席ますや								building				別府市				6-5
+33.27001	131.50747	大分韓国子供服 omekasi				clothes							"Mo-We,Fr-Sa 11:00-17:00; Th,Su off; PH unknown"	別府市				2-3
+33.27015	131.50758	トムヤムクン			restaurant							thai		別府市				2-3
+33.26979	131.50767	Ohisamado Hamawaki-ten				pastry								別府市				2-2-6
+33.26986	131.50737	Nagomi			restaurant							izakaya		別府市				2-2
+33.26991	131.50736	Taidashi Taikoku			restaurant							ramen	"Mo-Tu,Th-Su 11:00-17:00"	別府市				2-2-3
+33.26996	131.50761	Marushoku Hamawaki				supermarket							Mo-Su 09:00-19:00	別府市				2-6
+33.26980	131.50828	湯都ピア浜脇			public_bath								"Mo,We-Su 10:00-22:00"	別府市				1-8-20
+33.26998	131.50822	浜脇温泉			public_bath								"Mo-Su 06:30-14:00,15:00-01:00"	別府市				1-8-20
+33.26998	131.50779	別府辛麺 大翔			restaurant							ramen	"Mo,We,Th,Fr,Sa,Su 11:00-14:30,17:00-20:00"	別府市				1-8-5
+33.27008	131.50773	グーニーズ セキカイトリテン				second_hand							"Mo-We,Fr-Su 09:00-18:00"	別府市				1-8-5
+33.27017	131.50772	手づくりの店 味天				convenience								別府市				1-8-5
+33.28188	131.50489	fugu matsu河豚料理			restaurant
+33.27905	131.50462	ぎょうざ 湖月			restaurant								Fr-Su 14:00-20:00
+33.27670	131.50493	よしむら薬局			pharmacy									別府市				7-1
+33.27929	131.50490	元祖 別府ラーメン			restaurant
+33.27643	131.50743	Ramen and BBQ Pork rice			restaurant
+33.27666	131.50750	Ramen &BBQ Pork Rice			restaurant
+33.27685	131.50754	Jap Set			restaurant
+33.27972	131.50590	ローソン				convenience							24/7
+33.27931	131.50512	韓国料理焼肉うさぎととら			restaurant							korean;yakiniku	"Mo-Tu,Th-Su 17:00-23:30"	別府市			10	12
+33.28003	131.50588	Starbucks			cafe								Mo-Su 10:00-19:00
+33.28017	131.50711	サンライン コーヒー			cafe								"Mo-Su 08:30-10:00,13:00-22:00"
+33.27595	131.50805	GU				clothes							10:00-21:00; Dec 31-Jan 2 10:00-20:00	別府市	楠町		382	7
+33.27924	131.50458	大陸ラーメン			restaurant							ramen;japanese	"Mo,We-Su 11:00-19:45"	別府市				10-21
+33.27905	131.50544	別府炭焼亭ちはら			restaurant							yakiniku;japanese	"Mo-Su 11:00-14:00,17:30-22:00"	別府市				11-2
+33.27880	131.50490	Dining Bar Glück			bar
+33.27877	131.50466	ノイシーズ			bar
+33.27925	131.50466	久留米ラーメン 別府駅前通り			restaurant							ramen;japanese	"Mo-We,Fr-Sa 11:30-14:00,18:00-23:00; Su 18:00-22:00"	別府市				10-9
+33.27913	131.50528	食泉 米と葡萄			restaurant							izakaya
+33.27936	131.50683	ラマンデール			restaurant
+33.27927	131.50590	サニープレイス			bar								Fr-Sa 21:00-03:00; Su 19:00-01:00	別府市				11-10
+33.27939	131.50582	ろばた仁			restaurant							izakaya;japanese	Mo-Su 17:00-23:00	別府市			15	7
+33.27928	131.50583	居酒屋きんたろう			restaurant							izakaya;japanese	Tu-Su 18:00-24:00	別府市				15-11
+33.27924	131.50593	別府ストーリースナック・デルソーレ			bar								Su-Th 20:00-23:45; Fr-Sa 20:00-24:00	別府市				15-11
+33.27922	131.50584	餃子酒場 ナナの手作り餃子			restaurant							japanese;gyoza;izakaya	"Su-We,Fr-Sa 18:00-01:00"	別府市				15-1
+33.27926	131.50603	BAR 556			bar							cocktail;dessert	Mo-Sa 19:00-24:00+	別府市				15-11
+33.27927	131.50609	Route10			bar								Tu-Su 18:00-02:00	別府市				15-11
+33.27931	131.50609	Jiny House			pub								Tu-Su 18:00-24:00	別府市				15-11
+33.27940	131.50598	串カツ田中 大分別府店			restaurant							izakaya		別府市				15
+33.27923	131.50525	ろばた仁竹瓦横丁店			restaurant							japanese;izakaya	Mo-Sa 17:00-23:00	別府市				10-14
+33.27895	131.50575	Tagay Philippine Snack Bar Beppu			bar							philippine;japanese	Mo-Sa 20:00-02:00	別府市				11-18
+33.27892	131.50567	馬肉料理 大阿蘇			restaurant							japanese;horse_meat	Mo-Su 17:00-22:00	別府市				11-18
+33.27887	131.50556	アールデコ			bar							japanese	Mo-Su 19:00-24:00
+33.27887	131.50550	ふぐ政			restaurant							fugu;japanese	Tu-Su 17:00-23:00	別府市				11-19
+33.27885	131.50541	みなみ丸 合歓			restaurant							japanese;seafood;izakaya	"Mo,We-Su 17:30-24:00"	別府市				11-20
+33.27886	131.50546	焼き鳥 鳥喰			restaurant							japanese;yakitori;izakaya		別府市				11-1
+33.27900	131.50593	ダーツバーブレイクファクトリー			bar							drinks	Mo-Th 19:00-01:00; Fr 19:00-02:00; Sa 19:00-02:30; Su 19:30-24:00	別府市				15-14
+33.27894	131.50600	食道楽とさか			restaurant							japanese;izakaya	Tu-Su 18:00-24:00	別府市				15-14
+33.27895	131.50609	酒食 Shin			restaurant							japanese;izakaya	"Mo-Su 00:00-06:00,18:00-24:00"	別府市				15-14
+33.27896	131.50617	たこ焼き好きやねん			restaurant							takoyaki;japanese	"Tu-We,Su 18:00-02:00; Th 18:00-24:00; Fr-Sa 18:00-03:00"	別府市			15	14
+33.27931	131.50508	サムギョプサル食べ放題 うさぎととら			restaurant							korean;grill	Tu-Su 17:00-23:30	別府市				10-12
+33.27832	131.50455	Bistro le jiu 慈雨			restaurant							french	"Mo,We-Fr 17:00-24:00; Sa,Su 11:30-14:00,17:00-24:00; Tu off"	別府市			1	4-22
+33.27819	131.50456	喫茶 なつめ			cafe								"Mo-Tu,Th-Su 11:00-16:00; We off"	別府市			1	4-23
+33.27825	131.50456	ニュー3'sマリン			bar									別府市			1	4-23
+33.27812	131.50457	Beppu Social Bar			bar								Mo-Su 21:00-05:00	別府市			1	4
+33.27804	131.50459	モードショップ はらだ				clothes							Mo-Su 10:00-19:00	別府市			1	4-24
+33.27815	131.50545	Beppu Hostel & Cafe Ourschestra					hostel							別府市				6-11
+33.27801	131.50516	Le comptoir française En K			restaurant							french	Mo-Su 18:00-22:00	別府市				6-16
+33.27800	131.50490	Chikuden			restaurant							japanese	Mo-Su 17:30-23:00	別府市				6-1
+33.27813	131.50485	BAR109 テンキュー			bar								"Mo-Su 00:00-06:00,21:00-24:00"	別府市				6-2
+33.27818	131.50482	温泉天国			bar								Mo-Su 20:00-05:00	別府市				6-3
+33.27827	131.50495	まあちゃんでーす。			restaurant							izakaya	Mo-Sa 16:00-20:00; Su off	別府市			1	6-2
+33.27825	131.50480	にゃいす おやつファクトリー				confectionery								別府市			1	7-1
+33.27869	131.50500	スナックみき			bar									別府市			1	8-8
+33.27864	131.50501	スナックN			bar									別府市			1	8-8
+33.27863	131.50494	アリュール			bar								Mo-Su 20:00-01:00	別府市			1	8-8
+33.27868	131.50493	ラウンジ楓 別府市北浜			bar								Mo-Fr 20:00-01:00; Sa 20:00-02:00; Su off	別府市			1	8-8
+33.27867	131.50459	BaBar			bar								"Su 00:00-06:00; Mo 20:30-24:00; Tu-Sa 00:00-06:00,20:30-24:00"	別府市			1	5-8
+33.27864	131.50458	鳥しょう			restaurant							izakaya	Tu-Su 16:30-22:00; Mo off	別府市			1	5-8
+33.27855	131.50460	一風舎			restaurant							izakaya	Tu-Su 16:00-24:00; Mo off	別府市			1	5-8
+33.27843	131.50463	Game Bar Bダッシュ			bar									別府市			1	5-6
+33.27848	131.50462	宇良神			restaurant							izakaya	"Mo-Tu,Th-Su 18:00-03:00; We off"	別府市			1	5-6
+33.27858	131.50547	エクレール			bar								Tu-Su 20:00-24:00	別府市				12-2
+33.27863	131.50546	Oogami			restaurant							japanese	Mo-Su 18:00-23:00	別府市				12-2
+33.27867	131.50546	TANNEL			bar								"Mo-We,Fr-Su 20:00-24:00"	別府市				12-2
+33.27811	131.50613	生一本 本店			restaurant								"Mo,We-Su 17:00-24:00"	別府市				14-1
+33.27817	131.50616	Calm House Beppu Kitahama					guest_house							別府市				14-1
+33.27745	131.50701	別府港跡と天然砂湯跡								memorial				別府市				14
+33.27752	131.50576	カジュアルBar たっこま			bar								"Mo,Tu,Th-Su 20:00-02:00"	別府市				16-2
+33.27757	131.50574	スナックアイリス			bar								Mo-Sa 19:00-01:00	別府市				16-2
+33.27736	131.50585	竹瓦界隈記念碑								memorial
+33.27739	131.50594	竹瓦地蔵堂			place_of_worship									別府市				16-23
+33.27784	131.50607	別府築港之碑								memorial
+33.27782	131.50598	鉄腕一代 稲尾和久 顕彰碑								memorial
+33.27775	131.50506	つま味			restaurant							seafood		別府市				10-16
+33.27774	131.50500	居酒屋 百一や HYAKUICHIYA			restaurant								"Mo,Tu,Th-Su 17:00-24:00"	別府市				10-1
+33.27781	131.50497	晩酌屋隆			restaurant								"Mo 18:00-24:00; Tu-Sa 00:00-06:00,18:00-24:00; Su 00:00-06:00"	別府市				10-2
+33.27787	131.50494	香凛			restaurant							chinese	Mo-Sa 18:00-22:00; Su 18:00-20:30	別府市				10-1
+33.27776	131.50510	サルディーナ			restaurant							italian		別府市				10-6
+33.27777	131.50516	ASOBI BAR KINGS			bar								Fr-Su 21:00-05:00	別府市
+33.27793	131.50512	サボテン			bar									別府市				10-5
+33.27787	131.50530	88			bar									別府市				10-15
+33.27790	131.50529	旬の味 聖			restaurant									別府市				7
+33.27794	131.50528	炭焼酒場 稲つき			restaurant							charcoal_grill	"Mo,Tu,Th-Su 18:00-23:00"	別府市				7
+33.27783	131.50531	春うらら			restaurant								"Mo,We-Su 18:30-24:00"	別府市				10-15
+33.27745	131.50469	山は富士 海は瀬戸内 湯は別府 記念碑					artwork			memorial
+33.27742	131.50566	ワーゲン			bar								"Mo-We,Fr-Sa 19:00-02:00; Su 20:00-24:00; Th 19:00-02:00"	別府市				11-12
+33.27775	131.50555	平野資料館					museum						Mo-Su 14:00-18:00	別府市				11-7
+33.27660	131.50530	みえの			bar									別府市				11-6
+33.27684	131.50634	食堂酒場 まるとく			restaurant							izakaya;japanese	"Mo-We,Fr-Su 11:00-14:00,17:00-22:00"	別府市				15-17
+33.27693	131.50633	喫茶 ぐみの木			cafe							coffee_shop	"Mo-We,Fr-Su 11:00-19:00"	別府市				15-15
+33.27716	131.50590	NORA			cafe							coffee_shop	"Tu,Su 18:30-01:00; We,Th,Fr,Sa 12:00-14:00,18:30-01:00"	別府市				15-6
+33.27695	131.50596	別府ホルモンひめの			restaurant							barbecue;japanese	"Mo-Tu,We,Th,Fr 16:00-19:30,22:00-01:30; Sa 16:00-01:00"	別府市				15-2
+33.27712	131.50591	Pure Wine Bar Enfer			bar								Mo-Su 19:00-24:00	別府市				15-5
+33.27729	131.50590	Norary-Crary			restaurant							indian	Mo-Su 12:00-16:00	別府市				15-7
+33.27679	131.50587	塩月堂老舗				confectionery							Mo-Su 09:00-19:00	別府市				14-16
+33.27710	131.50584	ゆき			bar								Mo-Su 18:00-24:00	別府市				14-11
+33.27694	131.50587	焼肉연기（ヨンギ）			restaurant							korean;barbecue	Mo-Su 18:00-24:00	別府市				14-13
+33.27728	131.50580	炭焼きDining ロジウラ			restaurant							charcoal_grill	Mo-Th 18:00-21:00; Fr-Sa 18:00-22:00; Su 11:30-22:00	別府市				14-9;14-14
+33.27838	131.50540	スナック テンズハーツ			bar								"Mo-We,Fr-Sa 21:00-02:00"	別府市			第2小野ビル	1-8-16
+33.27848	131.50539	ファンクオールライトジャズカフェバー			bar									別府市				1-8-16
+33.27813	131.50546	ダーク			bar									別府市				1-6-11
+33.27826	131.50539	光壽泉べっぷ野上本館			public_bath								Mo-Su 13:00-14:50	別府市
+33.27646	131.50486	海鮮 いづつ			restaurant							seafood	"Tu-Su 11:00-15:00,18:00-21:30"	別府市		楠町	5	5
+33.27596	131.50506	楠温泉跡記念碑								memorial
+33.27883	131.50501	七味らーめん			restaurant							ramen
+33.26497	131.51775	両郡橋の地蔵尊			place_of_worship									別府市
+33.28828	131.49463	天満神社			place_of_worship
+33.28851	131.50370	洋服の青山				clothes
+33.28579	131.50426	くら寿司			fast_food							sushi
+33.28492	131.50240	玉川ちゃんぽん			restaurant
+33.28847	131.50378	2nd Street				second_hand
+33.29198	131.49169	水害碑								memorial
+33.29506	131.49796	南石垣公園						park
+33.29452	131.50201	イエスキリスト万民教会			place_of_worship
+33.29315	131.50336	イタ飯屋 アルケット			restaurant							italian
+33.29317	131.50319	レアル・トマト別府店				games
+33.29226	131.50147	ダイソー				variety_store
+33.29451	131.50257	ステーキハウス ミスターグリル			restaurant							steak_house
+33.29463	131.50254	Myanmar Pride			restaurant							burmese
+33.29491	131.50250	そぷん153			restaurant							korean
+33.29239	131.50261	サークルフーズ 餅ケ浜店				convenience
+33.29295	131.50170	ゴールテイストレストラン 別府店			restaurant							Sri Lankan
+33.29163	131.50299	Central Kyushu Masjid			place_of_worship
+33.28314	131.50474	ファミリーマート				convenience
+33.28603	131.50507	北浜テルマス温泉（閉館）					attraction
+33.28296	131.50483	宝来軒			restaurant							ramen
+33.28646	131.50573	ＡＰハウス4					apartment						Mo-Su 08:00-22:00
+33.29870	131.49723	味蔵民芸茶屋			restaurant
+33.30074	131.50261	カガシヤ				shoes
+33.30096	131.49950	東洋軒			restaurant
+33.30096	131.49962	"Restaurant Toyoken, Famous Fried Chicken"			restaurant
+33.30097	131.49941	Toyoken Famous Fried Chicken			restaurant
+33.30095	131.50259	CoCo壱番屋			restaurant							curry;japanese
+33.30160	131.50247	とんかつ濵かつ			restaurant							japanese
+33.30173	131.50180	ブックオフ				books
+33.30209	131.50260	Baskin Robbin			ice_cream
+33.29627	131.50159	フランソア 別府店				bakery						bakery
+33.30581	131.49797	Kappa Zushi			restaurant
+33.30522	131.49388	ラーメンみそや			restaurant
+33.30574	131.49423	ほっともっと			fast_food							japanese
+33.30535	131.50250	ローソン				convenience
+33.30302	131.50191	ファミリーマート				convenience
+33.30240	131.49924	別府冷麺 胡月			restaurant
+33.30240	131.50178	杵築ぎょうざ小春 別府店			restaurant
+33.30248	131.50174	ポッポおじさんの大分からあげ船小路店			restaurant
+33.30298	131.50182	吉野家	吉野家	吉野家	fast_food							beef_bowl
+33.30298	131.50169	てったこ			fast_food							たこ焼き
+33.30661	131.50239	資さんうどん 別府店			restaurant
+33.30941	131.49457	八幡石垣神社			place_of_worship
+33.31299	131.49941	別府大学							station
+33.31048	131.50235	Shoningahama Sand Bath					attraction
+33.31189	131.50148	別府海浜砂湯					attraction
+33.31364	131.50036	スターバックス			cafe							coffee_shop	Mo-Su 08:00-22:00
+33.31253	131.49917	カードショップルミナス				games
+33.31253	131.49923	食事処陽だまり			restaurant
+33.31439	131.50123	Earth Sweets				pastry
+33.31419	131.50118	Shin park gift shop				gift
+33.31474	131.50128	Gelateria M			ice_cream
+33.31457	131.50129	Porchetta			restaurant							sandwich
+33.31479	131.50122	Gokumaru			restaurant							ramen
+33.31174	131.50168	足湯			public_bath
+33.31678	131.49654	和み月					hotel											11-18
+33.31962	131.49974	セブン-イレブン				convenience
+33.31562	131.49978	ファッションセンターしまむら 別府店				clothes
+33.33134	131.49295	亀川							station
+33.27480	131.48334	ラクテンチ					theme_park
+33.28203	131.49110	別府公園						park
+33.28237	131.47978	ＷＡＲＡＷＡ			restaurant									大分県別府市				一区
+33.28200	131.48783	シェ・ママン			restaurant							italian		大分県別府市				11−52
+33.28236	131.48672	水天・別府 山の手店		水天・別府 山之手店	restaurant							japanese;seafood	"Mo-Fr 11:00-14:30,17:00-21:30; Sa-Su 11:00-15:00,17:00-21:30"
+33.28345	131.45574	天地不動明王			place_of_worship									別府市				5
+33.28855	131.46110	堀田温泉			public_bath
+33.30345	131.46195	トライアル				supermarket
+33.28759	131.47214	鶴見地獄					attraction				hot_spring			別府市		南立石八幡町
+33.29083	131.47370	南立石公園						park
+33.28417	131.47384	杉乃井ホテル					hotel
+33.29258	131.46684	和・styleshoop 和蔵			cafe									大分県別府市			1	3
+33.29229	131.48949	ニュードラゴン東荘園店			cafe									大分県別府市				３丁目４
+33.29198	131.48618	鶴見ケ丘児童公園						park
+33.29042	131.49007	野口原児童公園						park
+33.30120	131.47699	ジョイフル 別府鶴見店			restaurant									大分県別府市				2878-10
+33.30084	131.47618	Lawson				convenience								大分県別府市				2871‐1
+33.30187	131.47681	明林堂書店鶴見店				books								大分県別府市
+33.30867	131.47427	ディスカウントドラッグ コスモス				supermarket							10:00-21:00	大分県別府市				491-5
+33.30581	131.46855	陽だまり温泉;花の湯			public_bath
+33.30412	131.47623	Lawson				convenience								大分県別府市				2784‐1
+33.30635	131.47513	ほっともっと別府鶴見店			fast_food									大分県別府市				1−2
+33.30636	131.47581	新鮮市場鶴見店惣菜部				supermarket								別府市				3
+33.30449	131.47637	プリン工房遊			cafe									大分県別府市				4−4
+33.30260	131.48484	妙法寺			place_of_worship									大分県別府市
+33.30732	131.49093	春木公園						park
+33.29596	131.48514	東荘園児童公園						park
+33.30543	131.48254	バードスタイル			restaurant							japanese		大分県別府市				３組
+33.31644	131.45866	Hoyo Land			public_bath
+33.31805	131.45263	岡本屋売店			restaurant									大分県別府市				4組
+33.31511	131.46923	鬼石坊主地獄					attraction				spring		Mo-Su 08:00-17:00
+33.31518	131.46903	鬼石坊主地獄					attraction				spring		Mo-Su 08:00-17:00
+33.31369	131.47793	湯屋;夢たまて筥			public_bath
+33.31464	131.47759	谷の湯			public_bath
+33.31599	131.46940	別府地獄めぐり					attraction						Mo-Su 08:00-17:00
+33.31792	131.47802	御宿 湯のしずく					hotel							別府	鉄輪		1000-1
+33.31572	131.46952	Cafeteria Umi			cafe							coffee_shop	"Mo-Su 08:00-16:30 ""food 11:00-15:00"""
+33.31535	131.46953	Foot Bath			public_bath
+33.31528	131.46923	鬼石坊主地獄					attraction				spring		Mo-Su 08:00-17:00
+33.31540	131.46968	Kobiri			ice_cream
+33.31572	131.47065	山地獄					attraction				spring
+33.31656	131.46868	Ren				gift
+33.31683	131.46873	海地獄					attraction				spring
+33.31546	131.47620	地獄蒸し工房鉄輪			restaurant							japanese		大分県別府市				5
+33.31649	131.47639	セブン-イレブン				convenience								大分県別府市				693−4
+33.31650	131.47503	かんなわゆの香					hotel							大分県別府市				4
+33.31533	131.47414	白池地獄					attraction				spring
+33.31614	131.47336	鬼山地獄					attraction				spring
+33.31645	131.47245	かまど地獄					attraction				spring
+33.31638	131.47807	鉄輪むし湯			public_bath
+33.31618	131.47795	足蒸し(無料)			public_bath								Mo-Su 07:30-19:00
+33.31578	131.47407	金龍地獄					attraction				hot_spring
+33.31182	131.48105	ベスト電器				electronics								大分県別府市				7-2
+33.31354	131.47976	マルショク				supermarket								大分県別府市				130−1
+33.31210	131.48417	亀正くるくる寿し			restaurant							sushi		大分県別府市				7組
+33.31183	131.48331	鳴門うどんやまなみ店			restaurant							japanese		大分県別府市				３８−１
+33.31166	131.48229	やまなみの湯			public_bath
+33.31116	131.47887	ダイレックス				variety_store
+33.31441	131.47936	ひょうたん温泉			public_bath									Beppu	Kannawa		159	2
+33.31451	131.48396	鉄輪東公園						park
+33.31311	131.48058	マクドナルド			fast_food							burger
+33.31080	131.48597	ジョイフル			restaurant							western		別府市				7
+33.31058	131.48664	甘味茶屋			restaurant							japanese		大分県別府市				１−４
+33.31052	131.48744	別府大学附属博物館					museum
+33.30942	131.48985	中須賀児童公園						park
+33.30934	131.48759	コスモス				chemist
+33.31535	131.47864	Tabist Nisseiya					hotel
+33.31962	131.48321	貴船城					museum						08:00-17:00	別府市		鉄輪		926
+33.31978	131.49032	四の湯小さな公園						park
+33.32718	131.47812	血の池地獄					attraction				spring
+33.32696	131.47873	極楽亭			restaurant
+33.32714	131.47939	龍巻地獄		龙卷地狱		ticket	attraction
+33.32699	131.47944	龍巻地獄		龙卷地狱			attraction				spring
+33.33684	131.46926	Cafeteria			restaurant
+33.33701	131.46964	Pacific Cafe			cafe
+33.26811	131.49664	拝殿			place_of_worship
+33.26746	131.50397	宝満寺			place_of_worship
+33.26901	131.49949	神道黒岩中教会			place_of_worship									別府市				1-10-6
+33.26824	131.49881	軽食 あさみ			restaurant							japanese	"Mo,Tu,We,Fr,Sa,Su 11:00-17:00; Th off"	別府市			1	3189
+33.26484	131.50433	ミモザの一本木						park						別府市				1360
+33.26941	131.50882	桝屋					gallery							別府市				11-15
+33.26833	131.50682	長覚寺			place_of_worship
+33.26904	131.50856	浜脇の長屋					gallery							別府市				3957-3
+33.26837	131.50744	崇福寺			place_of_worship
+33.26491	131.51586	両郡橋(桜)地域広場						park						別府市				224-1
+33.26836	131.51185	ホテル カーム					hotel							別府市				5-37
+33.27157	131.49503	朝見八幡社			place_of_worship
+33.27067	131.49497	胎蔵寺 別府別院			place_of_worship									別府市			2	21-15
+33.27468	131.50231	Sarejio Monastery			place_of_worship									別府市				1-14
+33.27334	131.50306	ファミリーマート 別府末広町店				convenience								別府市				3-7
+33.27504	131.50284	秋葉稲荷神社			place_of_worship									別府市		秋葉町	1	1
+33.27504	131.50245	別府秋葉神社			place_of_worship
+33.27520	131.50417	パッケージプラザ 都留別府店				variety_store							"Mo-Sa,Tu-We,Th-Fr 09:30-18:00; Su off"	別府市		楠町	7	32
+33.27506	131.50291	手水舎			place_of_worship
+33.27552	131.50274	エコル別府					guest_house							別府市		秋葉町	6	30
+33.27526	131.50120	Little Tea Room			cafe							tea	Sa-Su 11:30-17:00	別府市		秋葉町	5	5
+33.27224	131.50230	日本ホーリネス教団別府キリスト教会			place_of_worship									別府市				2-28
+33.27233	131.50057	PrimeRoom別府 SAKURA					guest_house							別府市				6-12
+33.27401	131.50042	すえひろ広場						park						別府市				8
+33.27454	131.50196	カトリック別府教会			place_of_worship									別府市				1-14
+33.27381	131.50430	とらや			restaurant							japanese	"Mo-Tu,We-Sa 11:00-16:00"	別府市				12-1
+33.27373	131.50364	セスナ薬局千代町店			pharmacy									別府市				82-1
+33.27340	131.50208	福禄パン屋				bakery							Mo-Sa 07:00-16:00; Su off	別府市				3-22
+33.27274	131.50105	セブン-イレブン 別府立田町店				convenience								別府市				5-27
+33.27313	131.50076	末広温泉			public_bath								"Mo,Tu,We,Th,Fr,Sa,Su 07:00-11:00,14:00-22:00"	別府市				4-20
+33.27959	131.50452	鶴橋とんちゃん			restaurant							korean barberque
+33.27591	131.50412	BEPPU RIKYU					hotel							別府市		楠町	6	6
+33.27354	131.50462	杏樹 ゴトー饅頭店				confectionery							Tu-Sa 10:00-18:30; Su 10:00-17:00	別府市				12-21
+33.27956	131.49688	天理教安東分教會			place_of_worship
+33.28050	131.49388	シャンテドール			cafe									別府市				2956-1
+33.27864	131.49608	お茶屋お福 (Ofuku)			cafe							japanese		大分県別府市				１５−１
+33.28007	131.49409	ホテル白菊					hotel											"Japón, 〒874-0908 Ōita-ken, Beppu-shi, Kamitanoyumachi, 16−３６"
+33.28008	131.49691	ローソン				convenience
+33.28048	131.50118	ヤマダデンキ				electronics							Mo-Su 10:00-20:00
+33.27927	131.49956	ビジネスホテル スター					hotel
+33.28044	131.49982	ホテル フジヨシ (HOTEL FUJIYOSHI)					hotel
+33.27968	131.50070	別府駅前広場モニュメント「手湯」			public_bath
+33.27898	131.50449	ソルパセオ銀座					attraction
+33.27905	131.50099	ホテルシーウェーブ 別府駅前					hotel							別府市				12-8
+33.27907	131.50159	スーパーホテル別府駅前					hotel
+33.28106	131.50406	大一薬品 くろーばー薬局			pharmacy
+33.27992	131.50405	元祖アリラン			restaurant							yakiniku
+33.27904	131.50384	アークイン松美					hotel
+33.27604	131.49993	ローソン				convenience							24/7	別府市		秋葉町	9	25
+33.27922	131.49906	アパホテル〈別府駅前〉		APA Hotel <別府駅前>			hotel
+33.28030	131.50278	アマネクイン別府					hotel
+33.27815	131.50396	博多屋台 梟			restaurant							yatai	"Mo,We-Mo,Th-Su 18:30-24:00; Tu off"	別府市			1	4-13
+33.27681	131.50355	やよいの湯			public_bath								24/7	別府市				1
+33.27864	131.50184	ベップロジウラ					hotel
+33.27755	131.50433	梅園温泉			public_bath								11:00-23:00	別府市	元町		5	5-23
+33.28093	131.50027	別府第一ホテル					hotel
+33.28050	131.50328	海門寺温泉			public_bath
+33.28007	131.50354	海門寺公園						park
+33.27975	131.50163	御宿 野乃別府					hotel							別府市		駅前本町		6
+33.27973	131.50123	ビジネスホテルはやし					hotel
+33.27913	131.50190	地蔵尊（駅前町）			place_of_worship
+33.27902	131.50198	駅前高等温泉			public_bath
+33.27881	131.50263	ホテルアーサー KITAHAMA BASE					hotel							別府市				2-5
+33.27913	131.50369	焼肉 円円			restaurant							japanese;yakiniku	"Mo-Tu,Th-Su,PH 17:00-23:30"	別府市				746-15
+33.28037	131.50405	海門寺			place_of_worship
+33.27977	131.50405	お札所地蔵			place_of_worship
+33.28042	131.50243	アマネク別府ゆらり					hotel
+33.28010	131.50214	延命地蔵尊			place_of_worship
+33.27925	131.50136	別府ステーションホテル					hotel
+33.27831	131.50267	焼肉 凡			restaurant							yakiniku	Mo-Su 17:00-23:00	別府市				1-6
+33.27765	131.50030	別府不老町教会			place_of_worship									別府市				2-11
+33.27798	131.50396	グリルみつば			restaurant								"Mo 11:30-14:00; We-Su 11:30-14:00,18:00-21:00; Tu off"	別府市			1	4-31
+33.27815	131.50409	焼鳥 串巻き 七福 本店			restaurant							izakaya	Mo-Su 18:00-24:00	別府市			1	4-13
+33.27816	131.50418	別府屋台たっちゃん			restaurant							oden	"Mo-Tu,Th-Su 19:30-05:00; We off"	別府市			1	4
+33.27671	131.50428	Panasonic shop（有）瀬戸電機商会				electronics							Mo-Sa 09:30-18:00; Su off	別府市				6-29
+33.27736	131.50228	西法寺			place_of_worship									別府市		中央町	9	32
+33.27733	131.49946	HOTEL AZ					hotel							別府市		中央町	6	2
+33.27652	131.49985	亀の井ホテル 別府					hotel
+33.27708	131.50021	地蔵尊（不老泉）			place_of_worship									別府市		中央町	7
+33.27705	131.50040	不老泉		不老泉	public_bath								"Tu-Su 06:30-14:00,15:00-22:30; Mo off"	別府市		中央町	7	16
+33.27614	131.50399	マルショク流川通り店				supermarket							Mo-Su 09:00-22:00	別府市		楠町	4	10
+33.27608	131.50275	べっぷかんこうかい					museum							別府市		秋葉町	7	33
+33.27597	131.50274	宿 うらしま					hotel							別府市		秋葉町	7	34
+33.27608	131.50118	日本調剤 秋葉町薬局			pharmacy								Mo-Fr 08:30-17:30; Sa 08:30-12:30	別府市		秋葉町	8	25
+33.27242	131.50589	松原公園						park						別府市				7-16
+33.27393	131.50767	ジョイフル別府店			restaurant							family	24/7	別府市		浜町	6	14
+33.27545	131.50640	リゾートホテルAKIBA					hotel							別府市		楠町	14	24
+33.27532	131.50648	リゾートホテルAKIBA					hotel							別府市		楠町	14	24
+33.27497	131.50751	久留米大砲ラーメン別府海岸通り店			restaurant							ramen	"Mo-We,Fr-Su 11:00-22:00; Th off"	別府市		浜町	3	27
+33.27233	131.50720	Prime Room Beppu Root					guest_house							別府市				19-1
+33.27303	131.50819	なかよし公園						park						別府市		浜町	10
+33.27363	131.50934	浜町きらめき海岸						park						別府市				12
+33.27565	131.50671	MURE Beppu					guest_house							別府市		楠町	19	15
+33.27425	131.50859	ホテル バタフライ					hotel							別府市		浜町	5	10
+33.27349	131.50796	グッドイン 別府					hotel							別府市		浜町	10	1
+33.27266	131.50944	スカイクラブ 4 タワースウィート					hotel							別府市		浜町	13	10
+33.27258	131.50911	スカイクラブ7 ヴィラスウィート					hotel							別府市		浜町	13	10
+33.27293	131.50918	スカイクラブ2 オリエンタル					hotel							別府市		浜町	13	4
+33.27280	131.50895	ホテル マーメイド 2000					hotel							別府市		浜町	13	35
+33.27303	131.50876	ホテル スウィング					hotel							別府市		浜町	11	13
+33.27334	131.50855	ホテル ZOOM					hotel							別府市		浜町	11	18
+33.27325	131.50902	スカイクラブ3 バリスタイル					hotel							別府市		浜町	12	13
+33.27075	131.50748	地蔵			place_of_worship					wayside_shrine				別府市				23-23
+33.27112	131.50684	Primeroom 別府 菊					guest_house							別府市				17-8
+33.27183	131.50530	高野寺			place_of_worship									別府市				8-6
+33.27165	131.50663	PrimeRoom別府 松					guest_house							別府市				10-14
+33.27279	131.50647	ギャラリー嶋屋					gallery							別府市				7-4
+33.27269	131.50660	Tenrikyohonseihobun Church			place_of_worship									別府市				7-8
+33.27493	131.50472	正一位正徳稲荷大明神			place_of_worship									別府市				2-7
+33.27463	131.50542	中浜地蔵尊			place_of_worship
+33.27481	131.50674	ローソン 別府浜町店				convenience								別府市				1-7
+33.27495	131.50628	はじまり別府					hotel							別府市				5-1
+33.27014	131.50683	新玉旅館					guest_house							別府市				1-13
+33.27004	131.50798	浜脇薬師堂			place_of_worship
+33.27004	131.51017	浜脇公園						park						別府市				6
+33.27637	131.50771	ゆめタウン別府				mall							09:30-21:00	別府市	楠町		382	7
+33.28106	131.50770	北浜緑地帯						park
+33.28253	131.50667	ホテルうみね					hotel
+33.28246	131.50628	悠彩の宿 望海					hotel
+33.27996	131.50638	ジョリーパスタ 別府北浜店			restaurant							pasta
+33.27747	131.50598	竹瓦温泉			public_bath								Mo-Su 06:30-22:30	別府市	元町		16	23
+33.28130	131.50623	セブン-イレブン 別府タワー店				convenience
+33.28052	131.50708	あい浜 別府					hotel
+33.27799	131.50597	波止場神社			place_of_worship									別府市				16-14
+33.27609	131.50631	Glow Villa Beppu					guest_house							別府市		楠町	15	14
+33.28014	131.50540	トキハ 別府店				department_store
+33.27977	131.50707	とよ常 別府本店			restaurant							japanese	Mo-Su 11:00-21:00
+33.27873	131.50684	北浜公園						park						別府市
+33.27945	131.50655	ロイヤルホスト別府北浜店			restaurant							japanese;italian;french	Mo-Su 08:00-22:00	別府市				818
+33.28032	131.50745	大江戸温泉物語 別府清風					hotel
+33.28008	131.50717	ゲストハウス サンライン別府					hostel							別府市		北浜２丁目
+33.28044	131.50634	西鉄リゾートイン別府					hotel
+33.28075	131.50629	韓国苑別府店			restaurant							yakiniku
+33.28111	131.50605	たかちゃん			restaurant							takoyaki
+33.28120	131.50695	別府のお宿 加賀屋					hotel
+33.28133	131.50728	海乃ホテルはじめ					hotel
+33.28097	131.50739	天空湯房 清海荘					hotel
+33.28081	131.50697	べっぷ好楽					hotel
+33.28171	131.50592	別府タワー					viewpoint						09:30-21:30
+33.28195	131.50679	ホテル臨海					hotel
+33.28191	131.50656	いけす活魚料理 源 別府			restaurant							japanese;fish
+33.28187	131.50637	ホテルなぎさ					hotel
+33.28182	131.50645	美術の館 ホテル芳泉鶴					hotel
+33.28176	131.50612	ゆわいの宿 中屋					hotel
+33.28222	131.50706	シーサイドホテル美松大江亭					hotel
+33.27873	131.50514	七福			bar									別府市			1	8
+33.27810	131.50473	7-Eleven Beppu Shinmiya-dori				convenience							24/7	別府市			1	691-2
+33.27820	131.50568	Nogamihonkan Ryokan					guest_house							別府市				12-1
+33.27863	131.50615	ホテルニューツルタ					hotel							別府市				14-15
+33.27651	131.50502	FamilyMart Beppu Nagarekawa				convenience							24/7	別府市				10-3
+33.27610	131.50536	ホテル ウーノドロップ					hotel							別府市		楠町	12	6
+33.27604	131.50566	楠町二区町内平和祈念社			place_of_worship									別府市		楠町
+33.27622	131.50548	祠			place_of_worship
+33.27596	131.50504	楠薬師堂			place_of_worship									別府市		楠町	9
+33.28440	131.49205	ドラッグストア モリ				supermarket
+33.28798	131.49543	野口児童公園						park
+33.29509	131.49797	南石垣公園						park
+33.28353	131.50445	ドン・キホーテ				variety_store							Mo-Su 09:00-02:00
+33.29303	131.49717	日本メノナイトキリスト教会			place_of_worship
+33.29231	131.50241	マルショク餅ケ浜店				supermarket								大分県別府市				7-10
+33.29375	131.50336	マクドナルド			fast_food							burger
+33.29227	131.50328	亜李蘭別邸 別府店			restaurant							korean
+33.29205	131.50333	どんどん亭別府店			restaurant							japanese
+33.29209	131.50347	台湾料理昇龍			restaurant							japanese
+33.29206	131.50379	古着屋西海岸別府店				clothes
+33.29545	131.50259	大阪王将 大分別府店			restaurant							chinese
+33.29401	131.50213	鳴門うどん餅ヶ浜店			restaurant							noodle
+33.29095	131.50309	別府白衣				clothes
+33.29313	131.50095	ローソン				convenience
+33.29143	131.50355	リンガーハット 大分別府店			restaurant							noodle
+33.29132	131.50201	餅ヶ浜じどう公園						park
+33.29462	131.50267	きりん亭			restaurant							ramen	Th-Mo 11:00-15:00; Tu 11:00-14:00;We closed
+33.29432	131.50295	焼肉きんぐ			restaurant							barbecue	"Mo-Fr 17:00-24:00; Sa,Su 11:30-24:00"
+33.29193	131.50286	カルビ丼と純豆腐			restaurant							korean
+33.29081	131.50312	ケンタッキーフライドチキン別府若草店			fast_food							chicken
+33.28423	131.50537	的ケ浜公園						park
+33.29957	131.49644	割烹平家			restaurant							japanese		大分県別府市				７丁目２−１４
+33.29583	131.50292	ダイソー				variety_store								大分県別府市				623-67
+33.30002	131.49961	おさかな工房 浜商			restaurant							japanese		大分県別府市				7丁目8-2
+33.29625	131.50180	マックスバリュ				supermarket							24/7
+33.30321	131.49758	北石垣公園						park
+33.30917	131.50288	上人ケ浜公園						park
+33.30501	131.49436	活魚回転寿司水天			restaurant							japanese		大分県別府市				１０丁目１−３２
+33.30517	131.49230	すき家			fast_food							beef_bowl
+33.30256	131.49265	桐ノ木公園						park
+33.30516	131.49859	ホテルサンバリー					hotel							大分県別府市				１０−２−３３
+33.31184	131.49423	上人南公園						park
+33.32181	131.49354	ダイアナネバーランド				clothes
+33.31328	131.50153	Shonin Park						park
+33.31983	131.49554	Cosmos				chemist
+33.31930	131.49588	不老軒				confectionery
+33.31877	131.49503	平田温泉			public_bath
+33.31813	131.49390	平田天満宮			place_of_worship
+33.32011	131.49324	笠置商店				supermarket
+33.32098	131.49359	さとう調剤薬局亀川店			pharmacy
+33.32164	131.49352	キムラ薬局亀川店			pharmacy
+33.31662	131.49816	McDonald's			fast_food							burger
+33.32348	131.49660	ジョイフル			restaurant							western
+33.32792	131.49429	Horibun				stationery
+33.32638	131.49401	白亀堂				pastry
+33.32665	131.49351	亀の子茶屋			cafe
+33.32654	131.49378	cafe gallon			cafe
+33.32542	131.49361	藤内衣料品店				clothes
+33.32510	131.49362	安達食料品店				supermarket
+33.32436	131.49353	丸石サイクル				sports
+33.32396	131.49353	ローソン				convenience
+33.32363	131.49360	江藤商店　米殻亀川本店				supermarket
+33.32288	131.49355	よしだ化粧品店				cosmetics
+33.32561	131.49385	荒川洋服店				clothes
+33.32471	131.49379	木下薬局亀川店			pharmacy
+33.32416	131.49381	シャルル和田				clothes
+33.32206	131.49372	力 Yakiniku			restaurant
+33.32190	131.49406	ティールーム　ツチダ			cafe
+33.32690	131.49411	亀の甲公園						park
+33.32241	131.49331	四の湯公園						park
+33.32848	131.49389	ローソン				convenience
+33.32863	131.49433	Turtle river			restaurant
+33.33199	131.49313	ファミリーマート				convenience
+33.29969	131.48630	実相寺中央公園						park
+33.32121	131.47407	地獄めぐり					attraction
+33.31564	131.47655	足湯					attraction
+33.26798	131.50519	修福寺			place_of_worship
+33.27534	131.49980	亀塚教会			place_of_worship									別府市		秋葉町	4	15
+33.29396	131.50468	餅ヶ浜海浜公園									beach

@@ -1,0 +1,447 @@
+36.68156	137.20254	フィオーレ ディ ファリーナ			restaurant							italian	"11:30-15:00,17:30-22:30;Mo[3],Tu off"
+36.68186	137.20222	Cafe Verde			cafe								Mo-Su 11:00-21:30
+36.68165	137.20257	鉄木真			restaurant							barbecue
+36.68462	137.20189	松川磯部堤竣工記念碑								memorial
+36.68711	137.20144	ティファニィ			restaurant							italian
+36.69579	137.19267	トイザラス				toys
+36.69564	137.19284	マクドナルド			fast_food							burger
+36.69536	137.19247	アルビス				supermarket
+36.69573	137.19301	李さんの台湾名物屋台			fast_food							唐揚げ
+36.69886	137.19109	豚道場			restaurant							ramen
+36.69924	137.19071	本家かまどや			fast_food							japanese
+36.70096	137.19269	熊野神社			place_of_worship
+36.69660	137.19421	すき家			fast_food							beef_bowl
+36.69633	137.19407	大阪王将		大阪王將	restaurant							japanese;chinese	"11:00-23:00 ""please validate"""
+36.69220	137.20365	セブン-イレブン				convenience
+36.69559	137.20592	ラ・ベットラ・ダ・オチアイ			restaurant							italian	"Mo,We-Fr 11:30-21:00; Su,PH 11:30-20:30"
+36.69458	137.20582	Koffe			cafe
+36.70458	137.19203	大阪屋ショップ				supermarket
+36.71150	137.19007	五百羅漢			place_of_worship
+36.71151	137.19041	長慶寺			place_of_worship
+36.71110	137.19206	ふっきーずくっきーず				confectionery
+36.70418	137.19568	リブラン				confectionery
+36.71640	137.19586	真国寺			place_of_worship
+36.71611	137.20319	バロー				supermarket							Mo-Su 09:00-21:00
+36.71590	137.20150	Chez Takagi				bakery
+36.71078	137.20049	ファミリーマート				convenience							24/7
+36.68153	137.21367	古宮鉱泉浴場									hot_spring
+36.68943	137.20869	まつ川			fast_food							japanese;sushi
+36.68729	137.21107	くすしそば			restaurant
+36.68403	137.20746	☆ ストリート ハッスル ☆				variety_store							11:00-19:00	富山市西田地方町				1-6-11
+36.68951	137.21115	手打ワンタンメン 末弘軒			fast_food							noodle;ramen
+36.68840	137.21144	江戸前寿司正			restaurant							sushi	"11:30-13:30, 17:00-24:00"	富山市	一番町			4-29
+36.68988	137.21212	ファミリーマート				convenience							24/7	富山市	総曲輪	3	1	11
+36.68987	137.21264	TEXAS STEAK & American Bar ROUTE 46			restaurant							steak_house
+36.68647	137.21077	磯寿司			bar
+36.68606	137.21085	ラマンド				bakery
+36.68703	137.21102	くすしそば まるぜん			restaurant
+36.68806	137.21140	赤田屋			ice_cream
+36.68812	137.21139	平野屋			ice_cream
+36.68833	137.21121	エレファントン			bar
+36.68960	137.21215	魚鮮水産			restaurant							sushi
+36.68946	137.21213	御宿 野乃富山					hotel
+36.68774	137.21673	大谷和子こども美術館					museum
+36.68934	137.21342	総曲輪フェリオ				supermarket
+36.68835	137.21494	富山市ガラス美術館					museum						"Mo-Tu,Th-Su 09:30-18:00"	富山県富山市				5番1号
+36.68802	137.21501	旧飛騨街道起点								monument
+36.68639	137.21559	REGAL SHOES				shoes
+36.68704	137.21618	セブン-イレブン				convenience
+36.68937	137.21356	スターバックス			cafe							coffee_shop
+36.68918	137.21351	七越				pastry
+36.69004	137.21313	東京亭			restaurant							soba;ramen
+36.68827	137.21456	西町大喜本店			restaurant							ramen	11:00-20:00	富山市	太田口通り			1-1-7
+36.69001	137.21373	sasaya			pub							seafood
+36.68946	137.21330	満点星			restaurant								11:00-22:00	富山市	総曲輪	3	8	6
+36.68888	137.21354	Grand plaza mae stop					attraction
+36.68886	137.21354	Grand Plaza MAE Stop					attraction
+36.68982	137.21276	シルク				variety_store							10:00-20:00
+36.68980	137.21295	うずまき			bar
+36.68980	137.21296	1 -ichi-			pub
+36.68979	137.21302	オーマツ				shoes
+36.68978	137.21317	bekku				bag
+36.68999	137.21301	LA Yuuki			restaurant							mexican
+36.68989	137.21311	楽			restaurant							japanese
+36.69004	137.21324	魚希			restaurant							seafood
+36.69003	137.21336	DOWN TOWN			pub
+36.68902	137.21707	Hoshino			restaurant
+36.68313	137.22920	ローソン				convenience							24/7
+36.68963	137.22104	焼鳥居酒屋ひびきや			pub							Yakitori & Hoppy		Toyamashi				2-3-18
+36.68556	137.22188	ファミリーマート				convenience
+36.68753	137.23237	不二越							station
+36.68886	137.22671	AUX BONS SOVENIRS			restaurant
+36.68325	137.23657	ほっともっと			fast_food							japanese	"Mo-Su,PH 09:00-22:00"
+36.68160	137.23697	セブンイレブン富山中市店				convenience
+36.68749	137.23437	成田山			place_of_worship
+36.68856	137.23275	グリル不二軒			restaurant							western	"PH,Tu-Su 11:00-21:10"
+36.69471	137.21270	越中万葉の歌碑・歌石板①								memorial
+36.69501	137.21254	D&DEPARTMENT TOYAMA				gift
+36.69202	137.20844	パープル			cafe
+36.69339	137.20943	タイムカプセル								memorial
+36.69372	137.21091	前田正甫公像								memorial
+36.69346	137.20946	戦災復興記念像								memorial
+36.69362	137.21048	殉職警防員團之碑								memorial
+36.69409	137.21052	高見之通之像								memorial
+36.69364	137.20881	ラーメン 一心			fast_food							noodle;ramen
+36.69094	137.20930	ローソン				convenience
+36.69366	137.20878	美乃鮨			restaurant							sushi	"11:30-13:30, 17:00-21:30"	富山市	丸の内			1-5-8
+36.69158	137.21121	コンパクトデリ トヤマ			cafe								Mo-Su 09:00-18:00
+36.69453	137.21256	松川遊覧船乗降場					viewpoint
+36.69168	137.21139	Kokusai Kaigijo mae Stop					attraction
+36.69169	137.21135	kokusai Kaigijo Mae stop					attraction
+36.69380	137.21162	茶筅塚								memorial
+36.69278	137.20956	紀念碑								memorial
+36.69279	137.21150	続日本100名城スタンプ134・富山城					attraction
+36.69204	137.21553	ファミリーマート				convenience							24/7
+36.69132	137.21558	やきとり 風見鶏			pub
+36.69143	137.21340	総曲輪ハイボール酒場			pub
+36.69460	137.21577	萬庵			fast_food							noodle;udon
+36.69371	137.21573	奥田薬局			pharmacy
+36.69227	137.21565	ふくげん			fast_food							noodle;soba;udon
+36.69060	137.21306	富山別院			place_of_worship
+36.69337	137.21334	Cotton Club			cafe
+36.69517	137.21626	Largo			cafe							cake;coffee_shop;curry rice;pasta
+36.69489	137.21623	辛子家			restaurant
+36.69491	137.21617	鯛家			restaurant
+36.69487	137.21628	くろべ			restaurant
+36.69963	137.21216	エクセルホテル東急					hotel
+36.69983	137.21173	ローソン				convenience
+36.69866	137.21209	味心はら			pub
+36.69948	137.21205	あらさん			pub
+36.69945	137.21211	ぼてやん多奈加			restaurant							savory_pancakes
+36.69924	137.21221	千房			restaurant							savory_pancakes
+36.69951	137.21205	麺屋いろは			restaurant							noodle
+36.69792	137.21178	hotel prime Toyama					hotel
+36.70156	137.21262	八兆屋 駅の蔵			pub							japanese
+36.69966	137.21151	ウィークリー翔ホテル富山					hotel
+36.69962	137.21162	串道楽			pub
+36.70006	137.21184	駅前スナック かがやき			pub
+36.70020	137.21198	たけ調剤薬局			pharmacy
+36.69782	137.21049	Bistro de Marche GOZZONI			restaurant
+36.69801	137.21061	おあじ			restaurant
+36.69877	137.21105	博多ラーメン			fast_food							noodle;ramen
+36.69879	137.21111	風の北前や			pub
+36.69953	137.21215	魚民			pub
+36.69961	137.21209	サイゼリヤ			restaurant							italian	10:00-22:00	富山市	新富町	1	2	3
+36.69951	137.21271	harenohi joir				clothes
+36.69972	137.21264	シーアスクワット				clothes
+36.69968	137.21261	ととやま				confectionery
+36.69944	137.21254	マウアマウア				clothes
+36.69940	137.21254	メーキャップスタジオAmano				cosmetics
+36.69997	137.21255	癒楽甘 春々堂			cafe
+36.69993	137.21254	ラ・エミイ・イケダ				jewelry
+36.69990	137.21253	リユースブティックあまの				second_hand
+36.69961	137.21236	池乃端屋				confectionery
+36.69957	137.21238	川上鱒ずし店				deli
+36.69952	137.21238	千両				deli
+36.69941	137.21239	城石支店			pharmacy
+36.69949	137.21215	白木屋			pub
+36.69955	137.21205	笑笑			pub
+36.70159	137.21254	ドラッグセイムス			pharmacy
+36.69835	137.21152	すみれ			pub							chicken
+36.69889	137.21080	えどや			pub							chicken
+36.69833	137.21161	魚富			pub							seafood
+36.69922	137.21238	Hanare			pub
+36.69743	137.21223	天米			restaurant							japanese
+36.69950	137.21156	鱒乃寿し 青山總本鋪				deli						sushi
+36.69704	137.21048	新三陽			restaurant							chinese
+36.70140	137.21240	Tsukemen Maze Soba			restaurant
+36.69870	137.21143	たから			restaurant							japanese
+36.70101	137.21084	Comfort Inn					hotel
+36.70168	137.21001	サントシ			restaurant							indian
+36.69799	137.21062	Lampara coffee			cafe							coffee_shop	We-Th 06:30-14:00	富山市				5-17
+36.69785	137.21170	ジェリコの戦い			pub
+36.69878	137.21023	だい人			pub
+36.70116	137.21223	スターバックス			cafe							coffee_shop
+36.69914	137.21199	釣師の休日			pub
+36.69904	137.21228	さんじゅうまる			pub
+36.69882	137.21194	とりあえずの吾平			pub
+36.69774	137.21242	富山屋本店			pub
+36.69922	137.21282	ローソン				convenience							24/7
+36.69903	137.21361	アパヴィラホテル富山駅前					hotel
+36.69980	137.21370	東横イン 富山駅新幹線口2					hotel							富山市	桜町	1-4-1
+36.69782	137.21704	富山県教育記念館					museum
+36.70074	137.21402	ドトールコーヒーショップ			cafe							coffee_shop
+36.69804	137.21768	高志会館					hotel
+36.69691	137.21580	ローソン				convenience
+36.70002	137.21428	ローソン				convenience
+36.69820	137.21296	やるき茶屋			pub
+36.69748	137.21712	サンカレー			restaurant							Curry	Mo-Fr 11:30-15:00
+36.70069	137.21386	スターバックス			cafe							coffee_shop
+36.70176	137.21346	富山							station
+36.70142	137.21336	富山							station
+36.69979	137.21280	Seattle's Best Coffee			cafe							coffee_shop
+36.69841	137.21449	五万石本店			restaurant
+36.70013	137.21404	PRONTO			cafe							coffee_shop
+36.69719	137.21718	ゼ・フィール			restaurant
+36.70079	137.21409	アルビス				supermarket							Mo-Su 10:00-20:00
+36.69913	137.21537	華			restaurant							chinese
+36.69935	137.21487	洋服のヨシダ				clothes
+36.69925	137.21513	駅前ラーメン ひげ			fast_food							noodle;ramen
+36.70114	137.21344	立山そば			fast_food							japanese;noodle;buckwheat
+36.69973	137.21623	ラーメン 一心 富山駅前本店			restaurant							ramen
+36.70100	137.21408	西町 大喜			restaurant							ramen	Su-Mo 10:00-21:30
+36.69847	137.21344	チロル				sports
+36.70151	137.21274	セブン-イレブン				convenience
+36.69947	137.21280	ダイソー				variety_store
+36.70064	137.21383	神戸屋キッチン			restaurant
+36.70044	137.21450	ポムの樹			restaurant
+36.70038	137.21447	自家製麺　杵屋			restaurant
+36.70032	137.21443	岡万			restaurant
+36.70026	137.21440	だいこくや			restaurant
+36.70020	137.21436	とんかつ新宿さぼてん			restaurant
+36.70013	137.21433	ドラゴン レッド リバー			restaurant
+36.70008	137.21429	カプリチョーザ			restaurant							italian
+36.70048	137.21441	清明堂書店				books
+36.70031	137.21432	3COINS				variety_store
+36.70054	137.21432	スーツセレクト				clothes
+36.70049	137.21429	きものやまと				clothes
+36.70038	137.21424	ABC-MART				shoes
+36.70032	137.21421	好日山荘				outdoor
+36.70026	137.21418	ビューティー ライフ トーキョー				clothes
+36.70059	137.21421	フォルムプラス				clothes
+36.70055	137.21419	靴下屋				clothes
+36.70050	137.21417	ノーザリー				clothes
+36.70044	137.21415	ローリーズファーム				clothes
+36.70041	137.21412	earth music&ecology				clothes
+36.70032	137.21407	ロペピクニック				clothes
+36.70027	137.21405	マリークヮント				cosmetics
+36.70024	137.21403	オッズ・オン・コンプレックス				clothes
+36.70022	137.21400	サマンサモスモス				clothes
+36.70022	137.21410	セポスターチス				clothes
+36.70019	137.21409	エルディープライム				clothes
+36.70018	137.21406	レディス＆メンズエステ　ラ・パルレ				clothes
+36.70064	137.21409	ルゥデルゥ				clothes
+36.70060	137.21406	ファンケル				cosmetics
+36.70056	137.21404	オムニバス				clothes
+36.70052	137.21402	クリア インプレッション				clothes
+36.70047	137.21399	ラチェルカ				watches
+36.70043	137.21397	オルビス・ザ・ショップ				cosmetics
+36.70039	137.21395	バークレー				shoes
+36.70035	137.21391	示野珈琲			cafe
+36.70032	137.21389	インデックス				clothes
+36.70029	137.21388	テチチ				clothes
+36.70027	137.21386	アルカリ				clothes
+36.70024	137.21385	Pure Nail				cosmetics
+36.70028	137.21393	エリフェ				clothes
+36.70026	137.21393	トゥデイリュクス				clothes
+36.70024	137.21391	リュクスヒルズバイフォーユー				clothes
+36.70049	137.21383	Kコスメ・ボーテ				cosmetics
+36.70039	137.21376	ザ・キッス				jewelry
+36.70056	137.21379	MOMI&TOY’S			cafe
+36.70052	137.21376	銀座かねまつ				shoes
+36.70065	137.21398	リュテス				bag
+36.70062	137.21397	プールサイド				shoes
+36.70059	137.21392	ブルーブルーエ				clothes
+36.69974	137.21330	ファミリーマート				convenience
+36.70329	137.21290	Q’z cafe			cafe
+36.69785	137.21748	リトル上海			restaurant							chinese
+36.69845	137.21348	喫茶 小馬			cafe
+36.69832	137.21347	ホテルリラックスイン富山					hotel
+36.69845	137.21297	うーたんはうす			cafe
+36.69852	137.21295	丹霞堂			cafe
+36.70112	137.21352	Ferver				confectionery							Mo-Su 08:30-20:30
+36.69980	137.21341	リコモンテ			restaurant							steak_house
+36.70069	137.21391	松川遊覧船 チケット売場					viewpoint
+36.69784	137.21299	まるたかや			restaurant							noodle;ramen
+36.70108	137.21387	白えび亭富山駅			restaurant							japanese;sushi						〒930-0001
+36.70175	137.21739	とんちゃんや			restaurant
+36.70049	137.21473	電鉄富山							station
+36.70191	137.21294	マクドナルド			fast_food							burger	Mo-Su 06:30-22:30
+36.70195	137.21280	サンマルクカフェ			cafe							coffee_shop
+36.70130	137.21440	麺屋つくし			restaurant							ramen
+36.70140	137.21413	魚どん亭			restaurant							fish;japanese;sushi
+36.69879	137.21384	Daiwa ryonet Seafood donburi			restaurant
+36.70206	137.21287	8番らーめん			restaurant							ramen
+36.70198	137.21298	はなまるうどん			restaurant							japanese;udon
+36.69995	137.21335	ガッツリ！えびすこ			restaurant							ramen	"Mo-Th,Su 11:00-14:00,17:00-24:30; Fr-Sa 11:00-14:00,17:00-01:30"	富山市	桜町	1-4-20
+36.69993	137.21330	ファミリーマート				convenience
+36.69821	137.21288	Kaimare			restaurant							seafood
+36.69778	137.21301	囲炉裏			pub
+36.69957	137.21430	セブン-イレブン				convenience
+36.70070	137.21398	Book Off				books
+36.69879	137.21343	魚貝バルUMIYAMA			restaurant							fish;italian	Mo-Su 16:00-23:00
+36.70110	137.21482	テジカエン			restaurant							korean
+36.70119	137.21489	富山餃子 翔和軒			restaurant							chinese
+36.70133	137.21462	氷見牛屋			restaurant							barbecue
+36.70141	137.21433	氷見きときと寿し			restaurant							fish;japanese;sushi
+36.70092	137.21429	廻る富山湾すし玉			restaurant							sushi
+36.70070	137.21414	富山地鉄ホテル					hotel
+36.70117	137.21435	とやマルシェ				mall
+36.70067	137.21425	せいそ			pharmacy
+36.70086	137.21406	ゼッテリア			fast_food							burger	07:00-21:30
+36.69815	137.21437	Shiny Mountain Irish Pub			bar													2-26
+36.69120	137.21974	Ebizushi			restaurant
+36.69629	137.22101	成円寺			place_of_worship
+36.69407	137.22233	信願寺			place_of_worship
+36.69299	137.22372	正龍寺			place_of_worship
+36.69312	137.22338	長安寺			place_of_worship
+36.69312	137.22450	極成寺			place_of_worship
+36.69565	137.22450	教真寺			place_of_worship
+36.69567	137.22539	明栄寺			place_of_worship
+36.69658	137.22635	にこっと薬局			pharmacy
+36.69683	137.22956	アルビス				supermarket
+36.69659	137.22971	パン工房 ラ・メール				bakery
+36.69679	137.23013	100円ショップ ワッツウィズ				variety_store
+36.69759	137.22022	味覚亭			restaurant							noodle
+36.69701	137.22150	アシュアランス				cosmetics
+36.69732	137.22954	ひばり薬局			pharmacy
+36.70330	137.22759	セカンドストリート				second_hand
+36.69691	137.23154	稲荷町							station
+36.70807	137.20920	ドトールコーヒーショップ			cafe							coffee_shop	Mo-Fr 07:30-18:00 ;Sa 09:00-17:00;PH off
+36.70840	137.20871	ヤマザキショップ				convenience
+36.70920	137.21216	天門橋					viewpoint
+36.70367	137.21413	euro cafe et vous			restaurant							coffee_shop;ice_cream	"Mo-Th,Su 06:30-22:00;Fr-Sa 06:30-23:30"
+36.70500	137.21602	本格長崎ちゃんぽん 皿うどん ばってん			restaurant
+36.70640	137.21724	楽翠亭美術館					museum
+36.71457	137.21618	大人のお子様ランチ			restaurant							steak_house
+36.71022	137.21446	ラロカンダデルピットーレ			restaurant							italian
+36.70357	137.22357	奥田中学校前							station
+36.70700	137.23068	アパホテル富山					hotel							富山市	窪新町			6-1
+36.70389	137.22989	V・ドラッグ			pharmacy
+36.71487	137.22027	Anshoji 安正寺			place_of_worship
+36.71205	137.22458	下奥井							station
+36.69216	137.23743	タリーズコーヒー			cafe							coffee_shop
+36.69164	137.23338	栄町							station
+36.70019	137.23559	クスリのアオキ			pharmacy								Mo-Su 09:00-22:00
+36.70266	137.23812	ディスカウントドラッグコスモス 綾田店				chemist
+36.71637	137.23336	松屋		松屋	fast_food							beef_bowl
+36.71940	137.19607	八坂神社			place_of_worship
+36.71924	137.22484	粟島 (大阪屋ショップ前)							station
+36.71667	137.23358	マクドナルド			fast_food							burger
+36.71907	137.23295	ダイソー				variety_store
+36.71876	137.23347	なか卯			fast_food							udon
+36.71975	137.23368	セブン-イレブン				convenience
+36.68167	137.19123	有沢神明宮			place_of_worship
+36.68778	137.19230	有沢新町公園						park
+36.68703	137.19288	有沢公園						park
+36.68999	137.20183	富山縣護國神社			place_of_worship
+36.68581	137.19338	有沢第2公園						park
+36.68833	137.20394	鹿嶋神社			place_of_worship
+36.68401	137.20418	ファミリーマート				convenience
+36.68584	137.20074	布瀬公園						park
+36.68865	137.20116	磯部町公園						park
+36.69557	137.19254	五幅ショッピングセンターアリス				mall
+36.69695	137.18947	富山県五福公園						park
+36.69694	137.19238	スターバックス			cafe							coffee_shop
+36.69882	137.19151	かれえてい			restaurant							curry
+36.69892	137.19104	丼丸			restaurant							fish
+36.69918	137.19079	高浪 時計店				watches
+36.69460	137.19379	とんかつ ひよどり亭			restaurant							japanese
+36.69461	137.19546	中田印房				stationery
+36.69477	137.19369	中華料理ひよどり			restaurant							chinese
+36.69660	137.19422	すき家			fast_food							beef_bowl
+36.69562	137.20588	高志の国文学館					museum
+36.69584	137.20510	ローソン				convenience
+36.69212	137.20588	ローソン				convenience
+36.70341	137.19752	小鍛治				confectionery
+36.69218	137.20617	更科			restaurant
+36.69545	137.20639	高志の国文学館					museum
+36.69890	137.19665	"富山県水墨美術館 (Suiboku Museum, Toyama)"					museum							富山市	五福	777
+36.69992	137.19544	ローソン				convenience
+36.70130	137.19713	クスリのアオキ			pharmacy	chemist
+36.70460	137.19194	ショッピングセンター　ハロー				mall
+36.70475	137.19051	五福四区公園						park
+36.70412	137.19691	ウエルシア薬局			pharmacy	chemist
+36.70456	137.19436	セブン-イレブン				convenience
+36.71384	137.19573	富山市五艘運動広場						park
+36.68084	137.21185	富山市科学博物館(Toyama Science Museum)					museum						Mo-Sa 09:00-17:00	富山市	西中野町	1-8-31
+36.68087	137.21361	西中野公園						park						富山市	西中野町		1-12
+36.68940	137.21309	大和				department_store							10:00-19:00	富山市	総曲輪	3	8	6
+36.68015	137.21277	"富山県立近代美術館 (Museum of Modern Art, Toyama)"					museum
+36.68029	137.21208	城南公園						park
+36.68653	137.20821	デイリーヤマザキ				convenience
+36.68982	137.20814	ムッシュー・ジー			cafe							cake
+36.68948	137.21184	ユウタウン				mall
+36.68839	137.21510	TOYAMAキラリ					gallery
+36.68936	137.21374	グランドプラザ						park
+36.69006	137.21294	居酒屋ちゃかちゃか			restaurant
+36.68233	137.22217	かれー屋伊東			restaurant							curry
+36.68066	137.22096	東中野公園						park
+36.68234	137.22281	ウエルシアフジイ富山大泉店			pharmacy
+36.68275	137.22273	ローソン富山大泉店				convenience
+36.68296	137.22263	ジョイフル富山大泉店			restaurant
+36.68982	137.23266	アップルサンショウ				supermarket
+36.68668	137.22075	光厳寺			place_of_worship
+36.68457	137.21963	本寿寺			place_of_worship
+36.68573	137.22485	こばと広場						park
+36.68610	137.22400	バロー清水町店				supermarket
+36.68619	137.22490	Vdrug清水町店			pharmacy
+36.68715	137.22603	ローソン富山清水店				convenience
+36.68731	137.23325	満天の湯富山店			public_bath
+36.69572	137.20948	Daily Yamazaki				convenience
+36.69058	137.21210	ドーミーイン富山					hotel
+36.69275	137.21150	富山市郷土博物館					museum						Mo-Sa 09:00-17:00	富山市	本丸	1-62
+36.69396	137.21192	富山市佐藤記念美術館					museum						Mo-Sa 09:00-17:00	富山市	本丸	1-33
+36.69157	137.21194	ANAクラウンプラザ ホテル富山					hotel
+36.69192	137.20854	きもの ・ 洋品 高林				clothes
+36.69283	137.20665	諏訪社			place_of_worship
+36.69329	137.21088	富山城址公園						park
+36.69063	137.20987	ナチュラルカフェ　広貫堂			cafe
+36.69515	137.21629	マンテン ホテル					hotel
+36.69154	137.21293	セブン-イレブン				convenience
+36.69549	137.21241	富山県民会館美術館					gallery
+36.69974	137.21241	富山ステーションフロントCiC				mall								富山市	新富町	1	2	3
+36.69656	137.21693	富山電気ビルディング								building
+36.70330	137.21124	牛島公園						park
+36.70362	137.20990	立正佼成会			place_of_worship
+36.69643	137.21093	県庁前公園						park
+36.69727	137.21003	ホテル よし原					hotel
+36.69851	137.21202	ローソン				convenience							24/7
+36.70024	137.21178	ホテルα-1					hotel
+36.69730	137.21141	大観園			restaurant							chinese
+36.69893	137.21182	ホテル ルートイン 富山駅前					hotel
+36.69901	137.21047	花より 魚			restaurant
+36.70197	137.20956	ドラッグセイムス			pharmacy								Mo-Su 08:00-22:00
+36.69882	137.21160	ひよこ			restaurant
+36.69906	137.21181	大喜			restaurant							ramen
+36.69898	137.21064	しゅん家			restaurant
+36.69911	137.21123	ミライザカ			pub
+36.69850	137.21083	城石 薬局			pharmacy
+36.70162	137.21042	和休					hotel
+36.70129	137.21180	マルート				mall								富山市	明輪町		1	231
+36.70131	137.21187	ホテルヴィスキオ富山					hotel
+36.70012	137.20925	東横INN					hotel
+36.70119	137.21027	JAL City					hotel
+36.70037	137.21411	マリエ とやま				mall
+36.70075	137.21419	エスタ				mall
+36.69784	137.21652	ホテルグランテラス富山 （旧 名鉄トヤマホテル）					hotel
+36.69731	137.21781	ファミリーマート				convenience							24/7
+36.69968	137.21402	とやま 鮨			restaurant							sushi
+36.70021	137.21738	アパホテル					hotel
+36.70221	137.21457	ローソン				convenience
+36.69937	137.21461	ウィステリア ホテル 富山					hotel
+36.69934	137.21473	近江屋			restaurant
+36.69905	137.21529	アラジン2			restaurant							indian
+36.69947	137.21422	ダイワロイネットホテル富山駅前					hotel
+36.69239	137.22043	カフェ・ブリッジ			cafe
+36.69413	137.22034	大阪屋ショップ 北新町店				supermarket							Mo-Fr 10:00-21:00; Sa 09:30-21:00; Su 09:30-21:00; PH 09:30-21:00	富山市
+36.69467	137.23133	ファミリーマート				convenience
+36.69878	137.23246	稲荷公園						park
+36.69723	137.21970	千歳神社			place_of_worship
+36.69932	137.22138	富山県流通センター				second_hand
+36.69922	137.22749	いなり鉱泉					hotel							Toyama		Inarimotomachi		3-11-36
+36.70293	137.22821	ローソン				convenience
+36.70782	137.20992	さくら薬局			pharmacy
+36.70778	137.21004	チューリップ牛島薬局			pharmacy
+36.70711	137.21090	ローソン				convenience
+36.70787	137.20969	牛島本町二丁目第2公園						park
+36.70395	137.21414	オークスカナルパークホテル富山					hotel
+36.70425	137.21559	セブン-イレブン				convenience
+36.70917	137.21352	スターバックス			cafe							coffee_shop
+36.70967	137.21260	富岩運河環水公園						park
+36.71085	137.21017	富山県美術館					museum
+36.71020	137.21106	キュイジーヌフランセーズ ラ・シャンス			restaurant
+36.71163	137.21654	下新町中央公園						park
+36.71154	137.21702	神明社			place_of_worship
+36.70644	137.23050	セブン-イレブン				convenience
+36.70412	137.22944	バロー				supermarket
+36.71155	137.22027	奥田公園						park
+36.71535	137.22003	アルビス 奥田店				supermarket
+36.71350	137.22142	奥田神社			place_of_worship
+36.69623	137.23788	Joshin				electronics
+36.69608	137.23961	ビッグボーイ			restaurant							western;japanese
+36.71920	137.22449	大阪屋ショップ				supermarket
+36.71979	137.23355	セブン-イレブン				convenience
+36.71888	137.23948	慈雲寺			place_of_worship									富山市	下冨居	2丁目	7	13
+36.68983	137.20145	富山縣護國神社			place_of_worship
+36.68659	137.21351	日枝神社			place_of_worship

@@ -1,0 +1,117 @@
+43.32068	142.37721	富良野チーズ工房				deli
+43.33545	142.36783	Resort Inn North Country					hotel
+43.34198	142.36093	ペンションやんぐはうす					guest_house
+43.34224	142.36074	旅館ふる峰荘					hotel
+43.33826	142.36079	Furano Delice Honten			restaurant
+43.34304	142.36075	Furano Fresh Powder Apartments					hotel
+43.34363	142.36121	Snow crystal pension					guest_house
+43.34291	142.36074	くつろぎの宿 北誠荘					hotel
+43.34263	142.36164	ニュー富良野ホテル					hotel
+43.34300	142.36171	ペンションやまばと					guest_house
+43.34266	142.36385	ペンションフラヌイ					guest_house
+43.34247	142.36078	ホテルナトゥールワルト富良野					hotel
+43.34386	142.36174	ホテルベルヒルズ					hotel
+43.34320	142.36071	北の宿もね					guest_house
+43.34326	142.36291	千葉荘					hotel
+43.34392	142.36080	宿フェニックス					hotel
+43.34380	142.36015	rojo coffee			cafe
+43.34270	142.36320	Rising Sun 富良野					guest_house
+43.34332	142.36238	Rythm				sports							Mo-Su 08:00-20:00
+43.34582	142.36896	セイコーマート				convenience
+43.34357	142.36411	Furano					guest_house
+43.34289	142.36652	ペンションクレヨンハウス					guest_house
+43.34299	142.36538	リゾートホテルエーデルヴェルメ					hotel
+43.34320	142.36486	民宿ふじ峰荘					guest_house
+43.34332	142.36800	ジョリーパスタ			restaurant							pasta
+43.34291	142.36760	Forum furano			restaurant
+43.34317	142.36769	風見鶏			restaurant
+43.34272	142.36870	Yuki House					guest_house
+43.34321	142.36425	北の味 山人			restaurant
+43.34384	142.37058	ローソン				convenience
+43.34388	142.38189	富良野神社			place_of_worship
+43.34298	142.38260	カレーの ふらのや			restaurant							curry
+43.34478	142.38116	マクドナルド			fast_food							burger
+43.34675	142.38242	ベスト電器				electronics
+43.34177	142.38664	熊ッ子ラーメン			restaurant							noodle
+43.34157	142.38777	支那虎			restaurant								"Th 11:00-15:00; Tu-We, Fr-Su 11:00-20:30"
+43.34178	142.38745	小玉家			restaurant							soba
+43.33832	142.39287	ダイソー				variety_store
+43.33852	142.39497	DZマート				supermarket
+43.33791	142.39522	ツルハドラッグ			pharmacy
+43.33861	142.39227	サツドラ			pharmacy								09:00-21:00
+43.33731	142.39253	若葉公園						park
+43.34286	142.38546	セブン-イレブン				convenience							24/7
+43.34355	142.38422	ローソン				convenience
+43.34772	142.38667	池田屋			restaurant
+43.34451	142.38772	Sunfuraton Hotel					hotel
+43.34399	142.38997	Masaya			restaurant							japanese	"Fr-We 11:30-14:30, 17:00-20:30"					11-15
+43.34498	142.38712	Sunfuraton Hotel					hotel
+43.34480	142.38746	小玉家 (Soba restaurant)			restaurant							soba
+43.34488	142.38948	唯我独尊			restaurant							curry
+43.34318	142.38460	ラーメン山岡家			restaurant							ramen
+43.34665	142.38756	Sushi / sashimi restaurant			restaurant
+43.34694	142.38777	Hostel Tomar					hostel							富良野市		本町	2	27
+43.34682	142.38727	K-Sports				sports							Th-Tu 10:00-19:00
+43.34386	142.38924	お好み焼 鮮弥			restaurant							japanese						2-22
+43.34667	142.38923	富良野侘助			restaurant							japanese
+43.34422	142.38499	Kaiten Sushi Tropical			restaurant							japanese
+43.34737	142.38425	セイコーマート				convenience								富良野市	本町		12	29
+43.34726	142.38815	BARISTART COFFEE			cafe							coffee_shop		富良野市		本町	2	27
+43.34727	142.38810	"Café Lounge ""EVELSA"""			cafe									富良野市		本町	2	27
+43.34734	142.38939	ラルズマート				supermarket
+43.34690	142.39166	富良野							station
+43.34524	142.39121	くまげら			restaurant
+43.35043	142.37878	日本調剤桂木薬局			pharmacy
+43.35608	142.37280	富良野ワインハウス			restaurant
+43.35856	142.37370	ふらのワイン工場					museum
+43.35286	142.39040	谷. 成吉思汗			restaurant
+43.33194	142.39824	セブン-イレブン				convenience							24/7
+43.33606	142.41158	ブーランジェリー ラフィ				bakery							Tu-Fr 10:00-14:00; Sa-Su 10:00-16:00
+43.33237	142.35719	ピクニックガーデン						park
+43.33782	142.37273	朝日ヶ丘公園						park
+43.34146	142.37024	朝日ヶ丘総合公園						park
+43.34322	142.36258	Alpine Backpackers					hostel
+43.34644	142.36474	創価学会			place_of_worship									富良野市
+43.33163	142.39473	双葉公園						park
+43.34169	142.37879	なの花薬局			pharmacy
+43.34537	142.38131	フォレスト				mall
+43.34466	142.37893	ツルハドラッグ			pharmacy
+43.34428	142.38022	富良野地方卸売市場			marketplace
+43.34155	142.38845	興仁寺			place_of_worship
+43.34200	142.38782	ラルズマート				supermarket							"Mo-Su,PH 09:00-21:00"
+43.33830	142.39281	コープ				supermarket
+43.33722	142.39559	ローソン				convenience
+43.33957	142.39225	東京靴流通センター				shoes
+43.34012	142.39110	はるやま				clothes
+43.34758	142.39024	Natulux Hotel Furano					hotel
+43.34885	142.38435	桂木緑地						park
+43.34357	142.39652	セイコーマート				convenience
+43.34304	142.38482	富良野五郎ラーメン			restaurant							noodle
+43.34694	142.38380	三番館				clothes
+43.34835	142.38507	セイコーマート				convenience
+43.34300	142.38841	テン・フォー			fast_food							pizza
+43.34274	142.38820	紅屋薬局			pharmacy
+43.34439	142.38914	鉄板焼きまさ屋			restaurant							japanese	Fr-We 14:30-17:00					11-15
+43.34464	142.38932	寿司処たかはし			restaurant							sushi
+43.34475	142.38932	となりの独尊				bakery
+43.34506	142.38981	そば春			restaurant							noodle
+43.34543	142.38873	Robata			restaurant
+43.34419	142.38951	鎌田靴店				shoes
+43.34452	142.38976	恵比寿田じま			pub
+43.34440	142.38978	メナード化粧品富良野東台お香店				cosmetics
+43.34734	142.38763	つぼ八富良野店			pub
+43.34588	142.38645	かりん			restaurant							cafetaria
+43.34714	142.38959	リンコントロ			restaurant							italian
+43.34242	142.38792	翠月			restaurant							chinese
+43.34294	142.38832	ビーグル			cafe
+43.34622	142.39130	ラベンダーショップもりや				gift
+43.34950	142.38160	学田公園						park
+43.35242	142.38560	富良野スポーツ公園						park
+43.34956	142.38432	崇教新光富良野準道場			place_of_worship
+43.34913	142.38487	ほっともっと				deli
+43.34955	142.39169	セブン-イレブン				convenience								富良野市		錦町	7	1
+43.33473	142.40037	扇瀬緑地						park
+43.33407	142.39688	山香食堂			restaurant
+43.33452	142.39885	東町幼児公園						park
+43.33115	142.39862	みどり公園						park
+43.34262	142.38697	フラノマルシェ				mall

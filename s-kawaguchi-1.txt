@@ -1,0 +1,444 @@
+35.48016	138.70078	まるしげ			restaurant
+35.48091	138.70604	富士山撮影ポイント					viewpoint
+35.48137	138.70927	やおや 鳴沢店				supermarket
+35.48355	138.72152	ローソン				convenience
+35.48324	138.72441	セブン-イレブン				convenience
+35.48367	138.72082	吉野荘					hotel
+35.48123	138.72132	ジューデンコーヒー			cafe							coffee_shop;japanese
+35.50349	138.71931	Gris Cafe			cafe
+35.52056	138.70450	毛無山									peak
+35.52117	138.70043	四ヶ岳					viewpoint
+35.51134	138.71819	cafe HANENOHA			cafe								"Mo,We-Fr 10:30-16:00"
+35.51811	138.72649	天神山 (1053m)					viewpoint
+35.52332	138.72289	People					guest_house
+35.52380	138.72335	ZOZAN					guest_house
+35.52313	138.72317	ローザンヌ					guest_house
+35.52342	138.72370	Crayon					guest_house
+35.52355	138.72284	ウッドスティック					guest_house
+35.52380	138.72284	アルカディア					guest_house
+35.48374	138.72888	手打ちそば あづま			restaurant							noodle
+35.47672	138.76007	ガストホフリュミエール					guest_house
+35.48435	138.76499	富士ビジターセンター					museum							富士河口湖町		船津	6663	1
+35.48239	138.77857	ドン・キホーテ				variety_store							Mo-Su 08:00-25:00	富士吉田市	松山	1590
+35.48290	138.77864	ステーキガスト			restaurant							steak
+35.48203	138.77463	コニファーフォレスト					attraction	park
+35.48508	138.73142	ROCKEY			cafe
+35.48562	138.73240	桜庵					hotel
+35.48665	138.73371	リゾートイン白樺					hotel
+35.48687	138.73409	RICETTA			restaurant							pizza
+35.48954	138.74541	RESTAURANTいこい			restaurant
+35.48997	138.74278	モスバーガー			fast_food							burger
+35.48935	138.74012	砂場			restaurant							noodle;soba
+35.48973	138.74166	スポーツデポ				sports
+35.49006	138.74167	GOLF5				sports
+35.49093	138.74444	ダイソー				variety_store
+35.49077	138.74866	どさん子			fast_food							ramen
+35.49052	138.75001	弾岩そば			restaurant							noodle
+35.49028	138.74910	庄屋乃家			restaurant							noodle
+35.49011	138.74828	グリーンヒル中道					guest_house
+35.49110	138.74311	マックスバリュ				supermarket
+35.49108	138.74351	サンドラッグ			pharmacy
+35.50407	138.73411	Yesterday			cafe
+35.51054	138.74600	富士御室浅間神社			place_of_worship
+35.50589	138.74528	セブン-イレブン				convenience
+35.50635	138.74591	司食堂			restaurant
+35.50970	138.75091	妙法寺			place_of_worship
+35.51047	138.75194	不曹庵			cafe								"Mo-Th, Sa, Su 11:00-17:00"
+35.50736	138.75225	居酒屋 ハイ スピリッツ			bar							japanese	Th-Fr 18:00-22:00; Sa-Su 18:00-23:00	富士河口湖町小立			1807	1
+35.50556	138.74947	Guesthouse Honobono					hostel
+35.50659	138.74696	Kaseido				chemist
+35.48631	138.75705	とも花			restaurant							soba
+35.48856	138.76262	牛角			restaurant							barbecue
+35.48987	138.76234	ローソン				convenience
+35.48917	138.76334	セイムス			pharmacy
+35.48951	138.76323	鉄庵			restaurant
+35.48916	138.76413	オフハウス				second_hand
+35.48807	138.76564	ホテルレジーナ河口湖					hotel
+35.48874	138.76515	富士の高原そば			restaurant							noodle
+35.48946	138.76349	すし兵衛			restaurant
+35.49062	138.76060	歩成			restaurant							noodle
+35.49100	138.75951	ガンジス川			restaurant							indian;curry
+35.49066	138.76220	きじ亭			restaurant
+35.49024	138.76427	セルバ				supermarket
+35.48977	138.76427	ココカラファイン			pharmacy	chemist
+35.48992	138.76439	ミスタードーナツ			fast_food							donut
+35.49016	138.76414	ダイソー				variety_store
+35.48956	138.76281	富士山パンケーキ			restaurant							dessert;pancake	"Mo-Fr 11:00-18:00; Sa-Su,PH 10:00-20:00; Jan 01-02 off"	富士河口湖町	船津	6832
+35.49070	138.76227	富士の駅 地震体験館					museum
+35.48934	138.76531	Super Hotel					hotel
+35.49578	138.75683	小作(Kosaku)			restaurant							noodle
+35.49105	138.75844	レストラン 野の花			restaurant
+35.49695	138.75567	ホテル セントビレッヂ					hotel
+35.49651	138.75587	ほうとう不動 南店			restaurant
+35.49574	138.75603	和風れすとらん一句			restaurant
+35.49112	138.75421	吉田のうどん蔵ノ介			restaurant								Tu-Su 11:00-14:00
+35.49192	138.75886	富士山 Resort Hotel					hotel
+35.49176	138.76387	セブン-イレブン				convenience
+35.49641	138.76399	河口湖ユースホステル (Kawaguchiko youth hostel)					hostel
+35.49130	138.76308	GEO				books
+35.49758	138.76455	ファミリーマート				convenience							24/7
+35.49667	138.76392	きじ亭			restaurant
+35.49466	138.76385	Kawaguchiko Business & Resort SAWA Hotel					hotel
+35.49499	138.76383	マツモトキヨシ			pharmacy
+35.49144	138.76316	韓国家庭料理 とん太郎			restaurant							korean	Mo-Su 11:00-14:00; Mo-Su 17:00-24:00	富士河口湖町	船津	6871	1
+35.48486	138.77788	Highland Resort Hotel & Spa					hotel
+35.48525	138.77741	Shop Fujiyama				gift
+35.48585	138.77882	Moonsault Scramble					attraction
+35.48582	138.77885	Zola7					attraction
+35.48579	138.77887	ド・ドドンパ					attraction
+35.48575	138.77889	Mad Mouse					attraction
+35.49720	138.76926	Mt. Fuji Hostel Samurise					hostel
+35.49284	138.76781	たけ川うどん			restaurant
+35.49714	138.77289	セブン-イレブン				convenience
+35.49595	138.77520	ビジネスホテル河口湖					hotel
+35.49332	138.77665	綿半スーパーセンター				supermarket							09:30-20:00	富士河口湖町	船津		4910
+35.50359	138.75724	バーミヤン			restaurant							chinese
+35.50289	138.75768	ガスト			restaurant							western;japanese
+35.49856	138.75628	ローソン				convenience
+35.50156	138.75912	サンロード			pharmacy	supermarket							Mo-Su 09:00-24:00
+35.49979	138.75558	らーめん食堂れんげ 河口湖店			restaurant
+35.50093	138.75663	石の博物館					museum
+35.50288	138.75710	焼豚食道			restaurant
+35.50268	138.75748	熟成豚骨ラーメンそだし 河口湖店			restaurant							japanese;ramen	Mo-Su 11:00-21:30	富士河口湖町		船津	568	6
+35.50059	138.75545	AWAUMI					hotel
+35.50136	138.75618	38 KAWAGUCHIKO			restaurant
+35.50161	138.75629	フードショップ上奈			marketplace
+35.49964	138.75606	crepe & gelato MONT			ice_cream
+35.50116	138.75697	恵比寿 夜ノ森 河口湖			pub
+35.50320	138.75863	丸弥荘					guest_house
+35.50206	138.76537	Ide Sake Brewery					attraction
+35.49814	138.76406	Chante le Vente			restaurant							japanese
+35.49890	138.76520	食パン専門店 Fujisan Shokupan				bakery							"Mo-We, Fr-Su 11:00-18:00"
+35.50359	138.76044	Haostay - Fujikawaguchiko					hotel
+35.50466	138.75890	アラジン			restaurant							indian
+35.50464	138.75883	キン・カオ・コン			restaurant							thai
+35.50468	138.75897	cuisine R			restaurant
+35.50470	138.75904	スナック　オリビア			bar
+35.51044	138.75680	みづのさと					hotel
+35.51045	138.75295	八木崎園					apartment
+35.51057	138.75480	マルシゲ			restaurant							steak
+35.50479	138.75919	和花			restaurant							japanese
+35.50837	138.75878	たんぽぽ			pub							japanese
+35.50540	138.75908	ラーメン金行			restaurant							ramen
+35.50433	138.75810	リゾートイン富士橋					hotel
+35.50750	138.76055	泰平館					hotel
+35.50844	138.76126	レイクサイドホテル					hotel
+35.50799	138.76102	旅館 梨館温泉					guest_house
+35.50579	138.76312	宝石博物館					museum						Th-Tu 09:00-17:30
+35.50707	138.76201	四季の宿　富士山					hotel							南都留郡富士河口湖町				船津6713-19
+35.50750	138.76187	ハーブホール					attraction
+35.50856	138.76226	河口湖おもちゃ博物館					museum											1204-2
+35.50652	138.76055	lawson				convenience							24/7
+35.50586	138.75993	河口湖温泉寺			public_bath
+35.50654	138.76122	美くり			restaurant
+35.50636	138.76296	Kawaguchi-Dog			fast_food
+35.50630	138.76266	ロイヤルホテル河口湖					hotel											6713-22
+35.50494	138.76016	東横INN					hotel
+35.50856	138.76253	Happy Days Cafe			cafe								"Mo-Fr 10:00-16:00; Sa-Su,PH 10:00-17:00"
+35.50506	138.76244	Kawaguchiko Park Hotel					hotel
+35.50654	138.75972	サンレーク					hotel
+35.50522	138.76170	Indian Cuisine Taj			restaurant
+35.50343	138.76606	富士博物館					museum
+35.49884	138.76973	土浦			restaurant
+35.49901	138.76968	プラザイン河口湖					hotel
+35.49852	138.77014	エビスや			restaurant
+35.49885	138.76939	河口湖ステーション・イン					hotel
+35.50201	138.76761	Takadaya				supermarket							09:00-20:00	富士河口湖町	船津		3860
+35.50332	138.76974	Alladin Indo Restaurant & Kebab House			restaurant							indian;kebab	10:30-19:30	富士河口湖町	船津		4035
+35.49933	138.76876	Koe House					hostel
+35.49884	138.76862	ほうとう不動駅前店			restaurant							japanese;noodles;regional
+35.49854	138.76624	鉄焼			restaurant							japanese	"Mo-Su 11:30-14:00, 17:00-22:00"
+35.50376	138.77101	Apple Pie Lab			cafe								Mo-Su 09:00-17:00
+35.49874	138.76626	冨士天ぷら いだ天			restaurant							japanese	Mo-Su 11:00-21:00
+35.50316	138.76985	ふなつや			restaurant
+35.50302	138.76973	Peace Kawaguchiko Hostel					hotel
+35.50098	138.76831	お惣菜の店ふるや		串炸	restaurant
+35.50026	138.76894	てんぷら 忍者			restaurant							japanese
+35.49931	138.76851	Fujinokura			restaurant							regional
+35.50387	138.77027	Ensoleille Pleasure Boat cruise					attraction
+35.49803	138.76898	河口湖							station
+35.50365	138.76656	Le pain de Daniel				bakery							24/7
+35.49884	138.76825	そらのした 河口湖駅前店				clothes
+35.50011	138.76872	Hao Stay Kitchen			restaurant
+35.50276	138.76848	Café Dina			cafe							el_salvador;coffee	Fr-Su 09:00-15:00	富士河口湖町	船津		3921
+35.50067	138.76870	あきちゃん			fast_food
+35.50191	138.76787	Yoshimura Cottage					guest_house
+35.50341	138.77026	香り＆HERBのお店			restaurant
+35.49930	138.76878	Tocoro Yakitori			restaurant
+35.49898	138.76868	Cafe Gen			cafe
+35.49929	138.76873	TOCORO HOSTEL Kawaguchiko					hotel
+35.50193	138.76821	Oar Blue			bar								Mo-Sa 15:00-21:00	富士河口湖町	船津			4055
+35.50116	138.76780	抹茶専門店 R&K			cafe							tea;ice_cream;dessert	10:30-18:00	富士河口湖町	船津		4100
+35.50298	138.76935	Ah Karai			fast_food							mexican	11:00-18:00	富士河口湖町	船津		4224	1
+35.49876	138.76665	Plant nation - Vegan kitchen -			restaurant
+35.50330	138.76880	Kasuitei Ooya					hotel
+35.50362	138.77708	たぬき茶屋			cafe								Mo-Su 09:30-16:30
+35.50431	138.77174	フジヤマクッキー		富士山餅乾		confectionery							Mo-Su 10:00-17:00	富士河口湖町		浅川	1165	1
+35.50832	138.77556	白山神社			place_of_worship
+35.46443	138.78723	富士パインズパーク						park
+35.46899	138.78930	大塚丘			place_of_worship
+35.46934	138.79794	小俣商店			fast_food
+35.46684	138.79734	新屋山神社			place_of_worship
+35.47037	138.79342	浅間茶屋			restaurant							noodle;regional
+35.47129	138.79749	ローソン				convenience
+35.47070	138.79854	昌苑			restaurant							chinese
+35.47104	138.79806	ゴリラーズ				second_hand
+35.47136	138.79276	修築記念碑								memorial
+35.47486	138.77952	麺'ズ 冨士山			restaurant								11:00-15:00
+35.47534	138.79089	ココス			restaurant							western;japanese
+35.47547	138.79031	セブン-イレブン				convenience								富士吉田市	上吉田	51	5
+35.47754	138.78741	源助			restaurant							noodle;ramen
+35.47742	138.78821	奥藤			restaurant							noodle;soba
+35.47675	138.78928	仔馬			cafe
+35.48447	138.77947	フジヤマミュージアム					museum
+35.48023	138.78461	藍屋			restaurant							japanese
+35.48041	138.78432	ケンタッキーフライドチキン			fast_food							chicken	Mo-Su 10:00-22:00
+35.48068	138.78405	マクドナルド			fast_food							burger
+35.47968	138.78542	デイリーヤマザキ				convenience
+35.47930	138.78441	ダイソー				variety_store							Mo-Su 10:00-20:00	富士吉田市	松山	1390	1
+35.48011	138.78399	松屋		松屋	fast_food							beef_bowl
+35.47897	138.78542	どん兵衛			restaurant							noodle
+35.47983	138.78431	吉田のうどん			restaurant							noodle;udon
+35.48227	138.78014	ジョリーパスタ			restaurant							pasta
+35.48257	138.77943	ガスト			restaurant							western;japanese
+35.48271	138.78015	なか卯			fast_food							udon
+35.48258	138.78044	ビッグボーイ			restaurant							western;japanese
+35.48250	138.78068	満北亭			restaurant							noodle;ramen
+35.48209	138.78173	道とん堀			fast_food							okonomiyaki
+35.48175	138.78243	大黒天			restaurant							chinese
+35.48162	138.78276	三ツ星			restaurant
+35.48146	138.78292	おひさま			restaurant							noodle;ramen
+35.48120	138.78320	幸楽苑			fast_food							ramen
+35.47944	138.78555	サイゼリヤ			restaurant							italian	11:00-02:00	富士吉田市	新西原	2	32	13
+35.48186	138.78215	Mt.Fuji ecokart					attraction						Mo-Su 06:30-21:00	富士吉田市		新西原四丁目	11	13
+35.47832	138.78642	CoCo壱番屋			restaurant							curry;japanese
+35.47858	138.78608	鶏焼やみつき			restaurant
+35.47850	138.78602	ホームラン軒			restaurant							noodle;ramen
+35.47913	138.78606	かっぱ寿司			fast_food							sushi
+35.47866	138.78669	糸車			restaurant
+35.47169	138.79774	ロイヤルホスト			restaurant							japanese;italian;french
+35.47512	138.79650	手打ちうどん あかり亭			restaurant							noodle;japanese	11:00-14:00
+35.47407	138.79969	ベスト電器				electronics
+35.47522	138.79965	業務スーパー				supermarket
+35.48355	138.79545	富士山							station
+35.48196	138.79721	一富士商店				supermarket								富士吉田市		上吉田一丁目	11	11
+35.48009	138.79643	御師 旧外川家住宅					attraction
+35.48361	138.79574	モスバーガー			fast_food							burger	Mo-Su 09:00-20:00
+35.48394	138.79592	珈琲茶論			cafe
+35.48346	138.79560	めし屋仙瑞			restaurant
+35.48351	138.79585	ゲートウェイフジヤマ				gift
+35.48354	138.79604	ブックスQ				books
+35.48368	138.79564	ダイソー				variety_store
+35.48366	138.79588	無印良品				variety_store
+35.48366	138.79552	魚民			pub
+35.47831	138.79446	ファミリーマート				convenience
+35.48333	138.79879	魚屋路 (Totoyamichi)			fast_food							sushi	Mo-Su 11:00-23:00
+35.48990	138.78452	サンドラッグ			pharmacy	chemist
+35.49024	138.78360	いちやまマート				supermarket							"Mo-Su,PH 09:30-21:00"	富士河口湖町		船津	5165	2
+35.48979	138.78176	ローソン				convenience							24/7
+35.48941	138.78246	バーミヤン			restaurant							chinese
+35.48954	138.78206	村さ来			pub
+35.48769	138.78438	コメダ珈琲店			cafe							coffee_shop
+35.48687	138.78533	ブックオフ				books
+35.48937	138.78194	富士急ハイランド							station
+35.48959	138.78192	キャビン&ラウンジ　ハイランドステーション　イン					hotel
+35.48906	138.78183	ナチュラルチョイス				gift
+35.48567	138.78017	ナポリマスカ			fast_food							pizza
+35.48583	138.77999	サーティワンアイスクリーム			ice_cream							ice_cream
+35.48576	138.78012	戦慄麺Q			fast_food							ramen
+35.48571	138.78015	高B舎			fast_food
+35.48676	138.77969	Tiki Bar			fast_food
+35.48694	138.78277	Wishing Well								memorial
+35.48662	138.78079	ピザーラ			fast_food							pizza
+35.48749	138.78037	Stanley cafe&bar			fast_food							burger
+35.48897	138.78148	ゲゲゲの妖怪屋敷 妖怪小噺					attraction
+35.48736	138.78019	LONG! LONGER!! LONGEST!!!			fast_food
+35.48739	138.78024	MOMI & TOY'S			fast_food							crepe
+35.48743	138.78028	SNOWY VILLAGE			fast_food
+35.48686	138.78283	トーマス								memorial
+35.48451	138.77955	カフェブリオッシュ			cafe							pasta;sandwich
+35.48930	138.78264	鈴木せいざえもん			restaurant							barbecue	Mo-Su 11:00-22:00	富士河口湖町		船津	6663	11
+35.48760	138.78185	土産処				gift							09:00-17:00
+35.48770	138.78164	うちはサスケ - 体術の試練の情報					attraction
+35.48750	138.78137	うずまきナルト - 体術の試練の情報					attraction
+35.48765	138.78183	春野サクラ - 体術の試練の情報					attraction
+35.48765	138.78156	ラーメン一楽			restaurant		attraction					ramen
+35.48768	138.78161	焼肉Q			restaurant							yakiniku
+35.48762	138.78154	若楽			bar
+35.48746	138.78141	絵馬					attraction
+35.48749	138.78134	参拝所					attraction
+35.48513	138.78803	ワークマン				clothes
+35.48513	138.78740	美也川			restaurant
+35.48533	138.78954	セブン-イレブン				convenience
+35.49205	138.78686	セブン-イレブン				convenience
+35.49657	138.78797	Shuju			restaurant							okonomiyaki;japanese	Mo-Sa 18:00-23:00	富士吉田市	旭	5	10	15
+35.48495	138.79472	富士吉田シティホテル					hotel
+35.49021	138.79364	Jazz House On LAVA			cafe							coffee_shop	Sa 15:00-22:00; Su 12:00-18:00	富士吉田市	竜ケ丘	1	38
+35.48706	138.79848	Yoshida			restaurant							japanese
+35.48456	138.79687	Sai Breakfast and Cafe			restaurant
+35.49320	138.79811	月江寺							station
+35.49215	138.79433	ファミリー			restaurant							japanese	Tu-Sa 11:30-15:00	富士吉田市		竜ケ丘一丁目	6	2
+35.49229	138.79925	Barnum Crêpe			fast_food							crepe;ice_cream	10:00-21:00	富士吉田市	緑ケ丘	1	4	17
+35.49218	138.79877	セブン-イレブン				convenience
+35.49238	138.79936	パンカリネ				bakery							Th-Tu 07:00-17:00	富士吉田市	緑ケ丘	1	2	4
+35.49226	138.79943	梅新			restaurant							chinese	18:00-25:00	富士吉田市	緑ケ丘	1	2	3
+35.50332	138.78049	天上山									peak
+35.50353	138.78046	P.1140									peak
+35.50648	138.78447	P.1151									peak
+35.49893	138.79895	cafe zakka cherry			cafe
+35.51265	138.73237	扇崎					viewpoint
+35.51284	138.73356	イグニス岬								memorial
+35.51430	138.74398	うの島神社			place_of_worship
+35.52311	138.74537	河口湖自然生活館				gift							Mo-Su 09:00-18:00
+35.52287	138.74326	Yamazaki Shop				convenience
+35.52288	138.74558	ブルーベリーの里 河口湖自然生活館		河口湖自然生活館			attraction
+35.52295	138.74588	富士山の集いモニュメント								memorial
+35.52115	138.74441	花小富士山								memorial
+35.52280	138.74562	富士山の見えるカフェ			cafe
+35.52273	138.74541	KITCHEN FUJIYAMA VIEW			restaurant
+35.52282	138.74449	ドライフルーツ 壱の蔵				mall
+35.52303	138.74492	□○堂 富士大石				fashion_accessories
+35.52297	138.74490	コーヒー＆ピッツェリア BRAND NEW DAY COFFEE			restaurant							pizza
+35.52278	138.74505	山梨県産生乳使用ソフトクリームカフェ T’s cafe			cafe
+35.52289	138.74500	葡萄屋kofuハナテラスcafé			cafe
+35.52255	138.74498	お土産とカフェ HanaCafe Kikyou			cafe
+35.52298	138.74320	ふあみりい					guest_house
+35.52205	138.74217	マーメイド			restaurant
+35.52281	138.74293	流石薬局			pharmacy
+35.52377	138.74473	みずの風			restaurant							noodle
+35.52329	138.74509	山水縁			restaurant
+35.52323	138.74365	金けい					hotel
+35.52672	138.73305	さくや					guest_house
+35.52441	138.74380	砧				bakery
+35.52531	138.74513	星のや富士					hotel
+35.52680	138.74765	星のや富士					hotel							富士河口湖町	大石	1408
+35.52393	138.74750	レイクベイク				bakery
+35.51078	138.75305	Cisco Coffee			cafe
+35.51100	138.75392	外川荘					hotel							富士河口湖町		小立	939
+35.51079	138.75431	ミルキーウェイ			cafe
+35.51081	138.75514	湖の家					apartment
+35.51285	138.76613	産屋ヶ崎神社			place_of_worship
+35.51235	138.77476	Asafuji			restaurant							asian
+35.51326	138.77349	Hotel New Century					hotel
+35.52238	138.76869	河口湖オルゴールの森美術館		河口湖森林音樂美術館			museum						Mo-Su 09:00-17:30
+35.52140	138.77083	セブン-イレブン				convenience
+35.52212	138.77024	ファミリーマート				convenience
+35.52261	138.77399	ほうとう不動 本店			restaurant							japanese
+35.52340	138.77408	ローソン				convenience
+35.51916	138.77797	ﾊｰﾌﾞの里ｷｬﾝﾌﾟ場					attraction
+35.52015	138.77684	セブン-イレブン				convenience
+35.52559	138.76244	もみじ回廊		紅葉迴廊			attraction
+35.52521	138.76343	もみじ亭			restaurant							noodle;regional;soba
+35.52989	138.76410	富士ビュースポット					viewpoint
+35.52412	138.77267	富士山と河口湖とホテル風鈴					hotel
+35.51080	138.78715	P.1234									peak
+35.51539	138.78964	P.1234									peak
+35.51233	138.79569	大棚の滝					attraction
+35.52006	138.79568	富嶽霜山景					viewpoint
+35.52186	138.79840	霜山									peak
+35.51983	138.79504	霜山									peak
+35.48714	138.77996	富士急ハイランド					theme_park						Mo-Su 09:00-18:00
+35.48509	138.77897	リサとガスパール タウン					attraction
+35.49023	138.74533	ファミリーマート				convenience
+35.49946	138.72730	天神社			place_of_worship
+35.51211	138.75471	八木崎公園		八木崎公園				park
+35.50591	138.75246	Kodachi Cafe			cafe							coffee_shop;cake;dessert	Mo-Su 08:00-17:00	富士河口湖町小立			1814
+35.48999	138.76427	Bell				mall
+35.48724	138.76107	YAKINIKU HIMAWARITEI			restaurant
+35.48682	138.76211	金多留満				confectionery								富士河口湖町		船津	7407
+35.48599	138.76281	ふなつ薬局			pharmacy								"Mo-Fr 08:30-18:00; Sa 08:30-14:00; Sa, PH off"	富士河口湖町		船津	7463	1
+35.48773	138.76329	café Prada			cafe
+35.49068	138.76221	JTC 富士の駅				mall							Mo-Su 09:00-17:30	富士河口湖町	船津		6858
+35.48801	138.76250	シャトレーゼ				confectionery							Mo-Su 09:00-20:00
+35.48939	138.76257	登り坂ホテル 本館					hotel							富士河口湖町	船津	6832
+35.49058	138.76278	赤から			restaurant							japanese;barbecue		富士河口湖町	船津	6854
+35.48997	138.76362	スシロー		壽司郎	fast_food							sushi
+35.48724	138.76268	ファミリーマート				convenience
+35.48631	138.76332	マルサンベーカリー				bakery							We-Su 07:30-15:00	富士河口湖町		船津	7456	1
+35.48618	138.76397	ふたば薬局			pharmacy
+35.48563	138.76157	ローソン				convenience
+35.49107	138.75709	ほうとう不動		不動茶屋東戀路店	restaurant							japanese
+35.49243	138.75993	ケイズハウス富士ビュー	K's House 富士景觀				hostel							富士河口湖町	船津	2203
+35.49133	138.76322	一品軒			restaurant							japanese;chinese;asian
+35.49552	138.76527	kagelow					hostel
+35.48530	138.77866	リサとガスパール タウン ショップ				gift
+35.48542	138.77678	セブン-イレブン				convenience
+35.48515	138.77908	レ レーヴ サロン・ド・テ			cafe							tea
+35.49604	138.77598	ごはん亭　まえふじ			restaurant							coffee_shop;steak_house;international
+35.50178	138.75748	オギノ		Ogino		supermarket							Mo-Su 09:00-21:00	富士河口湖町		船津	545	3
+35.50379	138.75746	ファミリーマート				convenience
+35.50222	138.75760	OGINO ファミリーファッション				clothes
+35.49998	138.75453	小池うどん			restaurant							udon	Tu-Su 11:00-14:00; Mo off	富士河口湖町		船津	1317	1
+35.50417	138.76622	Fuji Lake hotel					hotel
+35.51175	138.76457	河口湖大橋					attraction
+35.50579	138.76060	K's House Mt.Fuji					hostel
+35.50550	138.76057	Zero Station			bar
+35.50726	138.76311	大池公園						park
+35.50316	138.76927	ローソン				convenience							24/7
+35.50334	138.76841	Fuji Kawaguchiko Onsen Konansou					hotel
+35.50346	138.76791	八王子神社			place_of_worship
+35.49843	138.76917	富士山麓電気鉄道 モ1号								memorial
+35.49879	138.77047	SUGEEZ burger stnd			restaurant							burger	Mo-Sa 10:00-19:00	富士河口湖町			3646−1
+35.49877	138.77009	81 Cafe			cafe
+35.49899	138.76781	セブン-イレブン				convenience							24/7
+35.49858	138.76712	Lawson				convenience							24/7
+35.50361	138.77704	天上山公園						park
+35.47102	138.79269	北口本宮冨士浅間神社			place_of_worship								24/7
+35.47004	138.79895	正一位漣神社			place_of_worship									富士吉田市富士吉田市	新屋新屋		276
+35.48140	138.78155	ウェストイン富士吉田(Westinn Fujiyoshida)					hotel
+35.48181	138.78129	ファミリーマート				convenience
+35.48241	138.78145	セブン-イレブン				convenience
+35.48390	138.77935	ふじやま温泉			public_bath
+35.48056	138.78012	あらきうどん			restaurant
+35.48354	138.79578	キュースタ				mall								富士吉田市		上吉田二丁目	5	1
+35.48321	138.79796	金鳥居					attraction
+35.48893	138.78219	Garden Kitchen			restaurant
+35.48703	138.78032	ティーカップ					attraction
+35.48582	138.78002	フードスタジアム			food_court
+35.48671	138.78263	Mrs.Kindley’s Kitchen			restaurant
+35.48670	138.77962	鐵食堂			fast_food							kakigoori;takoyaki;yakisoba;okonomiyaki
+35.48745	138.78370	戦慄迷宮 ～闇に蠢く病棟～					attraction
+35.48636	138.78143	Lady Hatt's afternoon tea			restaurant
+35.48638	138.77922	スターバックス			cafe							coffee_shop
+35.48599	138.78153	トーマスステーションショップ				gift
+35.48752	138.78147	木ノ葉茶屋			cafe							tea
+35.48745	138.78063	モスバーガー			fast_food							burger
+35.48764	138.78174	Naruto x Boruto 富士 木ノ葉隠れの里					attraction
+35.48648	138.78222	トーマスランド					attraction
+35.48586	138.78095	テンテコマイ					attraction
+35.49199	138.77999	HOTEL MYSTAYS Fuji					hotel							富士吉田市		新倉	2654
+35.48510	138.79278	ファミリーロッジ旅籠屋富士吉田店					motel
+35.49918	138.79157	セブン-イレブン				convenience
+35.49868	138.79662	正福寺			place_of_worship								Mo-Su 08:00-19:00	富士吉田市		浅間一丁目	5	38
+35.50051	138.80157	新倉山浅間公園						park
+35.51103	138.75284	河口湖ミューズ館					museum
+35.52327	138.74654	大石公園		大石公園				park
+35.52311	138.74535	農産物直売所おおいし屋（大石観光協会）				mall								富士河口湖町	大石		2585
+35.52274	138.74535	OISHI PARK CAFE			restaurant
+35.52359	138.74372	Dot Hostel & Bar					hostel
+35.52288	138.74551	河口湖自然生活館				mall
+35.52213	138.74375	民宿 やまと					guest_house
+35.52347	138.74387	民宿富士景					guest_house
+35.52274	138.74482	富士大石ハナテラス				mall								富士河口湖町	大石		1477-1
+35.52356	138.74548	ほうとう大			restaurant							japanese
+35.52592	138.74712	峰山荘					hotel
+35.51294	138.75860	六角堂			place_of_worship		attraction
+35.52181	138.75699	長崎公園		長崎公園			attraction	park
+35.51314	138.77063	富ノ湖ホテル					hotel
+35.51288	138.76948	湖山亭うぶや		湖山亭產屋			hotel							富士河口湖町		浅川	10
+35.51345	138.77146	くくな					hotel
+35.51368	138.77224	プチホテルグリーンレイク					hotel
+35.51344	138.77206	河口湖芙蓉荘					hotel
+35.51222	138.77496	湖風の宿 あさふじ		富士河口湖溫泉酒店			hotel
+35.51245	138.77448	ホテルルートイン河口湖					hotel
+35.51326	138.77349	ホテルニューセンチュリー					hotel							富士河口湖町
+35.51846	138.77096	河口湖美術館芝生広場						park
+35.51930	138.77067	河口湖美術館					gallery						We-Mo 09:30-17:00; Tu off	富士河口湖町		河口	3170
+35.52215	138.77028	ほとりのホテル Ban					hotel
+35.52337	138.76997	Hidamari Coffee			cafe							cake;coffee_shop					2865	3
+35.52194	138.77745	まんぷく			restaurant
+35.52395	138.76467	カフェ　ラ・ボエーム　mimi			cafe
+35.52733	138.75976	久保田一竹 美術館					museum
+35.52582	138.76254	ESPERANCE				pastry
+35.52641	138.76605	河口湖猿まわし劇場					attraction
+35.48569	138.77062	山梨県立富士山世界遺産センター					museum

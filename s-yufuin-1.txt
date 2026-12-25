@@ -1,0 +1,139 @@
+33.24222	131.33346	南由布							station
+33.25308	131.35494	夢想園		湯布院御三家山之飯店夢想園			hotel											1243
+33.25273	131.35766	大杵社			place_of_worship
+33.24312	131.37860	倉木山									peak
+33.26270	131.35578	レンタサイクル菊水					attraction
+33.26237	131.35564	Ramen Samurai			restaurant
+33.26240	131.35558	Ramen Samurai			restaurant
+33.25756	131.35701	いよとみ旅館					hotel
+33.25793	131.35679	ただいま					hotel
+33.26132	131.35645	A:cosse				pastry
+33.26256	131.35788	Yufu Sole			cafe
+33.26206	131.35880	百合旅館					hotel
+33.25936	131.35698	ゆふいん山水館					hotel
+33.26182	131.35637	焼肉			restaurant
+33.25922	131.35700	山水館			public_bath								12:00-17:00
+33.25845	131.35658	おかえり					hotel
+33.26245	131.35500	由布院	由布院						station
+33.26216	131.35592	ヨロずメイカー青鹿			cafe
+33.26478	131.35604	酒屋				supermarket
+33.26564	131.35987	B-Speak				bakery
+33.26305	131.35562	由布まぶし心			restaurant							japanese	"Fr-We 11:00-16:00, 17:30-21:00"					川北5-3 2F
+33.26543	131.35942	P Speak				bakery							Mo-Su 10:00-17:00					3004-2
+33.26392	131.35592	セブン-イレブン				convenience
+33.26387	131.35638	和			restaurant
+33.26323	131.35615	ゆふふ				bakery
+33.26297	131.35563	マツモトキヨシ			pharmacy	chemist
+33.26301	131.35575	食咲			restaurant							japanese
+33.26306	131.35679	"Hidamari Shokudo, Family restaurant"			restaurant
+33.26411	131.35691	Wasak BBQ			restaurant
+33.26514	131.35878	Wangyouken BBQ AUCE			restaurant
+33.26427	131.35815	Fukusuke Ramen			restaurant
+33.26514	131.35881	"BBQ,AUCE"			restaurant
+33.26425	131.35818	Fukusuke Ramen			restaurant
+33.26309	131.35678	Hidamari Shokudo Family Restaurant			restaurant
+33.26378	131.35705	Toki No Iro				pastry
+33.26402	131.35727	Takakura			cafe
+33.26375	131.35699	Tèlato			ice_cream
+33.26394	131.35721	Nico			cafe
+33.26439	131.35732	Nenlin (Jap Set meal)			restaurant
+33.26410	131.35686	Nenlin Set Meal			restaurant
+33.26306	131.35579	花水木			restaurant							japanese
+33.26289	131.35583	ミルヒ			cafe
+33.26286	131.35573	四季彩			restaurant							japanese
+33.26299	131.35537	足湯			public_bath
+33.26357	131.35924	さとう			restaurant							japanese
+33.26767	131.36578	湯布院金賞コロッケ			restaurant
+33.26708	131.36423	SNOOPY茶屋 由布院店			restaurant
+33.26723	131.36406	花麴菊家				confectionery
+33.26835	131.36627	由布院夢美術館					museum
+33.26837	131.36633	由布院昭和館					museum
+33.26710	131.36473	吉祥開運亭 無尽蔵					hotel
+33.26699	131.36345	Bakuda Yaki Hompo Oita Yufuin			restaurant
+33.26709	131.36355	Bakuda Yaki Hompo Oita Yufuin: Tako Balls			restaurant
+33.26745	131.36413	"Yorozuya ,covered shopping St"					attraction
+33.26731	131.36410	Yorozuya covered shopping St					attraction
+33.26662	131.36532	Kyushu Yufuin Folk Craft Village					attraction
+33.26637	131.36510	Kyushu Yufuin Folk Craft Village					attraction
+33.26630	131.36163	"Milch, Cheese Cake"			restaurant
+33.26749	131.36238	"Inaka-an, Tempura Udon"			restaurant
+33.26693	131.36082	Joyfull restaurant			restaurant
+33.26686	131.36078	Joyfull Restaurant			restaurant
+33.26631	131.36155	Milch cheese Cakes			restaurant
+33.26738	131.36231	Inaka an Tempura Udon			restaurant
+33.26611	131.36063	Grocery				department_store
+33.26561	131.36302	玉の湯					hotel
+33.26611	131.36054	A・COOP				supermarket							Mo-Su 10:00-19:00
+33.26617	131.36123	どんぐりの森				gift
+33.26823	131.36619	View point on the roof					viewpoint
+33.26799	131.36519	Foot Hot Spring Cafe			cafe
+33.26670	131.36308	元祖豊後肉汁うどん			restaurant
+33.26770	131.36431	パンとコーヒーとゆふいんと				bakery							10:00-16:00
+33.26648	131.36224	さんりお屋				gift
+33.26527	131.36158	Comico Art Museum Yufuin					museum
+33.26727	131.36909	下ん湯			public_bath		attraction	sauna
+33.26828	131.36766	floral village					attraction
+33.26800	131.36744	yufuin star coffee			cafe							coffee_shop		大分県由布市				川上1487-2
+33.26725	131.36776	由布まぶし心			restaurant								We-Mo 10:30-18:30
+33.26665	131.36966	豊の国					hotel
+33.26737	131.36883	Café La Ruche			cafe
+33.26674	131.36960	"Lamp Sha, Bungo beef"			restaurant
+33.26670	131.36968	Toyonokuni Lodge					hotel
+33.26673	131.36961	Lamp Sha Restaurant			restaurant
+33.26697	131.36781	Bungo beef			restaurant
+33.26391	131.36999	Sanctuary Mountain Dragon					attraction
+33.26742	131.36856	Izumi			restaurant
+33.26008	131.37839	七色の風					hotel
+33.26022	131.38244	狭霧台					viewpoint
+33.27292	131.36589	kaede no shoja					hotel
+33.27263	131.36633	清孔苑					hotel
+33.27578	131.36975	山荘 無量塔					hotel
+33.27874	131.36903	Country Roads Hostel					hostel
+33.27644	131.36706	庄屋の館					attraction
+33.26254	131.39665	青梅台									peak
+33.27122	131.38836	飯盛ヶ城									peak
+33.28082	131.39267	由布岳東峰									peak
+33.28229	131.39024	由布岳									peak
+33.25491	131.35597	冨季の舎					hotel
+33.25835	131.33355	山荘 紗羅樹					hotel
+33.26446	131.34112	岩下コレクション					museum
+33.26182	131.35809	マックスバリュ湯布院店				supermarket							08:00-23:00
+33.26270	131.35553	一休				gift								由布市				4-1
+33.26190	131.35696	上の湯					hotel
+33.26019	131.35601	小松屋おはぎ店			restaurant
+33.26239	131.35860	由布院美術館					museum
+33.26125	131.35985	クアージュゆふいん					hotel
+33.26619	131.36152	湯之坪街道					attraction
+33.26059	131.35991	湯布院健康温泉館			public_bath		museum
+33.26332	131.35624	くすりのオオタニ			pharmacy
+33.26359	131.35867	法蓮寺			place_of_worship
+33.26412	131.35822	億丸温泉			public_bath								06:30-22:00
+33.26541	131.35461	ローソン				convenience
+33.26626	131.35762	ローソン				convenience
+33.25685	131.36550	宇奈岐日女神社			place_of_worship
+33.26101	131.36138	ゆふいん山椒郎			restaurant							japanese
+33.25981	131.36272	ゆふいんホテル秀峰館					hotel
+33.25880	131.36958	由布院 梅園 GARDEN RESORT			public_bath		hotel							Yufu				2106-2
+33.26942	131.36579	中島児童公園						park
+33.26742	131.36147	コスモス				chemist
+33.26609	131.36321	湯の坪温泉			public_bath
+33.26573	131.36067	湯布院 ぽてはに			cafe
+33.26619	131.36194	くくち			cafe
+33.26580	131.36087	プチカフェ 華木馬			cafe
+33.26647	131.36263	レモネードアンドスイーツ LIMO			cafe
+33.26695	131.36333	中津唐揚げ吉吾　由布院店			restaurant
+33.26739	131.36476	ユフインドッグ			restaurant
+33.26762	131.36533	LINGON			cafe
+33.26811	131.36612	五右衛門チーズタルトアンドスイーツ			cafe
+33.26831	131.36631	湯布院昭和館					museum
+33.26689	131.36216	セブン-イレブン				convenience
+33.26781	131.36539	GABUGABU			restaurant
+33.26573	131.36134	中央児童公園						park
+33.26745	131.36434	由布院の四季　なな蔵				gift							Mo-Su 09:00-17:00
+33.26748	131.36562	湯布院フローラルビレッジ					attraction						Mo-Su 09:30-17:30
+33.26898	131.36801	ローソン				convenience								由布市				1445-1
+33.26831	131.36707	カントリーイン麓舎					hotel							大分県由布市				1469-2
+33.26832	131.36737	西風和彩食館夢鹿			restaurant									大分県由布市				1469-2
+33.26634	131.36968	天祖神社			place_of_worship									大分県由布市
+33.26780	131.36897	キャラバンコーヒー 由布院館		Caravan 珈琲 由布院館	restaurant							coffee_shop	Mo-Su 09:30-17:00
+33.26744	131.36933	堂本の湯		堂本之湯	public_bath

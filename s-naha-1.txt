@@ -1,0 +1,1470 @@
+26.20273	127.65317	琉風			restaurant
+26.20217	127.66304	ローソン				convenience							24/7	那覇市	金城	2	18	3
+26.20168	127.66375	なかざ屋			restaurant							noodle
+26.20232	127.66231	那覇そば			restaurant							noodle
+26.20611	127.65055	A&W			fast_food							burger	Mo-Su 06:30-20:00	那覇市	鏡水		150
+26.20684	127.65091	ローソン				convenience							Mo-Su 06:00-24:00	那覇市		鏡水	150
+26.20963	127.65062	ローソン				convenience							Mo-Su 07:00-21:00
+26.20769	127.65012	スターバックス		星巴克	cafe							coffee_shop
+26.20589	127.65055	回転寿司海來			restaurant							sushi
+26.20749	127.65098	ローソン				convenience							Mo-Su 06:00-21:00	那覇市	鏡水		150
+26.20554	127.65094	空港食堂			restaurant								09:00-20:00
+26.21118	127.65037	海來2nd			restaurant							seafood	11:00-19:00
+26.20653	127.65104	ファミリーマート				convenience							Mo-Su 06:00-21:00	那覇市	鏡水		150
+26.20649	127.65221	那覇空港	那覇機場						station					那覇市	鏡水		938	5
+26.20645	127.65215	日本最西端の駅								memorial
+26.20392	127.67056	山下食堂			restaurant							regional
+26.20458	127.66595	花風の港 歌碑								memorial
+26.20402	127.66729	住吉神社			place_of_worship
+26.20406	127.66911	アティティ			restaurant							indian;nepalese
+26.20040	127.66724	ほっともっと			fast_food							japanese
+26.20061	127.66704	ピザハット			fast_food							pizza
+26.20021	127.67357	クライム			cafe
+26.20084	127.67608	Roots			cafe
+26.20088	127.67617	TWO-THREE			bar
+26.20072	127.67568	ギャラリー小禄			restaurant
+26.20006	127.67512	いこい			restaurant
+26.20055	127.67440	フェンディ			cafe
+26.20329	127.67586	護国神社			place_of_worship
+26.20375	127.67420	世持神社			place_of_worship
+26.20075	127.67533	奥武山公園	奧武山公園						station
+26.20242	127.67688	船越義珍顕彰碑								memorial
+26.20318	127.67654	奈良原繁県知事銅像台座								memorial
+26.20280	127.67593	天祖子あまみ人前 天珥東大主御世			place_of_worship
+26.20324	127.67650	改租記念碑								memorial
+26.20304	127.67639	天主大御神			place_of_worship
+26.20065	127.67454	金城畜産			restaurant
+26.20041	127.67625	ライズキッチン				deli
+26.20192	127.68309	和同開珎			restaurant
+26.20119	127.67729	天下一品			restaurant							ramen
+26.20296	127.67725	天燈山御嶽			place_of_worship
+26.20245	127.68815	ぎおん祭り			pub
+26.20209	127.68751	JOYステーキ			restaurant							steak
+26.20219	127.68768	ボン ファン				confectionery
+26.20333	127.68940	辛ちゃんチキン			fast_food							chicken
+26.20211	127.69256	ローソン				convenience							24/7
+26.20152	127.69473	キャンドゥ				variety_store								那覇市		与儀	373	115
+26.20197	127.69580	セブン-イレブン				convenience
+26.20193	127.69561	エコイート				supermarket							We-Su 11:30-19:00
+26.20440	127.69559	パン屋 トモ。				bakery
+26.20203	127.69620	minami				variety_store
+26.20194	127.69223	ファミリーマート				convenience
+26.20211	127.69679	タートル			restaurant
+26.20179	127.69714	ローソン				convenience							24/7
+26.20138	127.69758	ほっともっと			fast_food							japanese
+26.20212	127.70150	ほっともっと			fast_food							japanese
+26.20450	127.69977	ファミリーマート				convenience
+26.20025	127.70064	やんばる食堂			restaurant							regional		那覇市		長田ニ丁目	5
+26.20166	127.70040	あさひ			restaurant							ramen
+26.20213	127.70037	ビトウィン			pub
+26.20196	127.70039	かさなんとー			pub
+26.20245	127.70055	ゆめや			cafe
+26.20231	127.70042	花紋			pub
+26.20357	127.69974	BIG GOOD			restaurant							ramen
+26.20381	127.70903	尚徳王御陵跡								memorial
+26.20847	127.67133	御物城								castle
+26.20732	127.67459	ファミリーマート 奥武山店				convenience							24/7					沖縄県那覇市奥武山町46
+26.21097	127.67662	ファミリーマート				convenience
+26.21087	127.67580	ローソン				convenience
+26.20627	127.67415	奥武山スポーツ				sports
+26.20646	127.67421	Ricky				deli
+26.20780	127.67438	国道起終点石柱								memorial
+26.21040	127.67397	中華食堂 金串			pub
+26.21437	127.66718	タウンプラザかねひで				supermarket							Mo-Su 09:00-23:00	那覇市	西	3丁目	3	4
+26.21386	127.66504	三重城跡								castle
+26.21524	127.66980	ほっともっと			fast_food							japanese
+26.21502	127.66882	りうぼう				supermarket							Mo-Su 09:00-00:00
+26.21306	127.67061	セブン-イレブン				convenience
+26.21357	127.66813	かみゅう～			restaurant
+26.21288	127.66919	パン・ド・マイン				bakery								那覇市	西	2	11	8
+26.21336	127.67065	台湾物産				supermarket							Mo-Su 10:00-20:00
+26.21756	127.66852	カマル			restaurant							indian;nepalese
+26.21384	127.66569	セブン-イレブン				convenience							Mo-Su 07:00-23:00	那覇市	西	3丁目	2	1
+26.21373	127.66577	Blé d'Or				bakery							Mo-Sa 10:00-21:30	那覇市	西	3丁目	2	1
+26.21308	127.66802	ホテル・アンドルームス那覇ポート					hotel						24/7
+26.21332	127.67280	マリンウエスト那覇					hotel
+26.21374	127.67520	GRGホテル那覇東町					hotel
+26.21322	127.67546	トラットリア ディマーレ			restaurant
+26.21290	127.67246	ジャッキーステーキハウス		傑克牛排	restaurant							steak_house	Mo-Su 11:00-01:00					沖繩縣那霸市 西1-7-3
+26.21596	127.67136	ファミリーマート				convenience							24/7					沖縄県那覇市辻１丁目２−２２
+26.21698	127.67694	ローソン				convenience							24/7
+26.21601	127.67704	マツモトキヨシ			pharmacy													沖縄県那覇市久米2-16-46
+26.21749	127.67450	久米二丁目			pub
+26.21746	127.67444	のみ亭			pub							japanese
+26.21728	127.67410	妃揚来			pub
+26.21236	127.67658	海援隊 福わ内			pub
+26.21206	127.67368	ローソン				convenience							24/7
+26.21139	127.67669	那覇OPA				mall							Mo-Su 10:00-20:00
+26.21116	127.67680	ダイソー				variety_store
+26.21424	127.67546	藍			restaurant
+26.21182	127.67362	しゃぶしゃぶ紺			restaurant
+26.21167	127.67606	あさひ食堂			pub							local;regional;seafood	"Mo-Sa 11:00-15:30, 17:00-22:00; Su 11:00-15:30"
+26.21185	127.67546	旭橋	旭橋						station
+26.21755	127.67342	玉那覇ウシ商店			restaurant							noodle
+26.21241	127.67176	ローソン				convenience
+26.21514	127.67585	Girl's Collection			bar
+26.21371	127.67673	みつ子ばぁばの台所			pub
+26.21724	127.67136	宮良そば			restaurant							noodle	Mo-Su 11:00-14:00
+26.21130	127.67620	スターバックス		星巴克	cafe							coffee_shop
+26.21155	127.67671	星乃珈琲店		星乃珈琲店	cafe							coffee_shop
+26.21207	127.67696	Mr.WU 台湾屋台丸 タンパオ那覇店			restaurant							chinese
+26.21164	127.67641	石崎正通先生歌碑								memorial
+26.21267	127.67190	セブン-イレブン				convenience							24/7	那覇市	西	1丁目	19	1
+26.21732	127.67175	辻スーパー				supermarket							24/7
+26.21742	127.67172	グルメ館つじ			restaurant								Mo-Su 17:00-00:00
+26.21225	127.67596	串かつ酒場 ごんぞう			pub
+26.21233	127.67596	餃子酒場 金五郎			pub
+26.21637	127.67606	Himalayan Curry House and Spice Center			restaurant							indian;nepalese
+26.21223	127.67715	足立屋			pub
+26.21458	127.67664	ファミリーマート				convenience
+26.21186	127.67704	ファミリーマート				convenience							24/7	那覇市	泉崎	1	15	25
+26.21557	127.67681	OM Restaurant			restaurant							nepalese;indian	Mo-Su 11:00-23:00
+26.21251	127.67681	海鮮丼五星 那覇本店			restaurant							seafood;japanese;soba
+26.21369	127.67551	セブン-イレブン				convenience
+26.21070	127.67938	ローソン				convenience							24/7
+26.21050	127.67836	ルートイン那覇旭橋駅東					hotel
+26.20974	127.67744	那覇東急REIホテル					hotel
+26.21097	127.67861	チェントロ			bar
+26.21102	127.67877	とみや			pub
+26.20464	127.68194	ローソン				convenience
+26.20799	127.67880	かねひで				supermarket							Mo-Su 07:00-23:00	那覇市	壺川	3丁目	1	5
+26.21005	127.67760	ローソン				convenience							24/7
+26.20858	127.67848	ミスタードーナツ			fast_food							donut
+26.20977	127.68179	ちはや書房				books
+26.20685	127.68016	浜とん			restaurant
+26.20580	127.67839	壺川	壺川						station
+26.20806	127.67748	ドン・キホーテ				variety_store							Mo-Su 08:00-03:00
+26.20667	127.67832	セブン-イレブン				convenience
+26.20703	127.68002	こどら			restaurant							noodle
+26.21030	127.67731	セブン-イレブン				convenience							24/7	那覇市	旭町		116	37
+26.20924	127.68277	ふく薬局			pharmacy								Mo-Su 09:00-23:00
+26.20916	127.68266	ファミリーマート				convenience								那覇市	泉崎	二丁目	23番地	2
+26.21066	127.68315	ファミリーマート				convenience
+26.20629	127.67996	大戸屋		大戶屋	restaurant							japanese	"Mo-Su,PH 11:00-21:30"
+26.20619	127.68003	ケンタッキーフライドチキン			fast_food							chicken
+26.21054	127.67987	味噌めしや まるたま			restaurant							japanese
+26.20591	127.67868	ファミリーマート				convenience
+26.20797	127.68081	Weekly Harborview Mansion					hotel
+26.21101	127.67795	Santiago Guesthouse Naha					guest_house									泉崎一丁目	18	3
+26.20968	127.68469	城岳									peak
+26.21094	127.68543	第82回夏の甲子園大会出場記念碑								memorial
+26.21096	127.68544	第32回選抜高校野球大会出場記念碑								memorial
+26.21061	127.68781	あめいろ食堂			cafe							japanese	Mo-Fr 12:00-15:00
+26.21007	127.68592	酒ト旨めし ちょうじ			bar
+26.20824	127.68584	パンと紅茶の店 Boule			cafe
+26.20757	127.68588	プーランkichen			restaurant
+26.21378	127.67983	モスバーガー			fast_food							burger
+26.21638	127.68358	Han's			restaurant							steak_house	Mo-Su 11:00-23:00
+26.21736	127.68173	我那覇焼肉店			restaurant							barbecue
+26.21115	127.67856	Ease			cafe
+26.21151	127.67849	肥後勝			restaurant							sushi
+26.21117	127.67803	Curiya			restaurant
+26.21118	127.67838	まこと屋			pub
+26.21757	127.68258	酒来喰			pub
+26.21379	127.68114	南国市場				gift
+26.21398	127.68105	文化屋菓子店				confectionery
+26.21414	127.68153	SILVERS				jewelry
+26.21409	127.68136	わしたショップ				gift
+26.21442	127.68228	サムズアンカーイン			restaurant							ステーキ
+26.21421	127.68176	守礼堂				gift
+26.21401	127.68114	文化屋雑貨店				variety_store
+26.21418	127.68230	琉球MARKET				gift
+26.21444	127.68235	琉球屋				gift
+26.21419	127.68168	琉球民芸ギャラリー 鍵石				gift
+26.21374	127.68109	MANGO HOUSE				gift
+26.21432	127.68270	あずま宝飾				jewelry
+26.21455	127.68264	キャプテンズ イン			restaurant
+26.21452	127.68330	ジャンピングシーサー				gift
+26.21440	127.68293	スタイル洋装店				clothes
+26.21437	127.68283	南国市場				gift
+26.21457	127.68274	守礼堂				gift
+26.21466	127.68371	還元商店			restaurant
+26.21433	127.68203	キッドハウス				gift
+26.21384	127.67970	ケンタッキーフライドチキン			fast_food							chicken
+26.21350	127.67765	コンフォートホテル					hotel
+26.21354	127.67948	ブルーシール パレットくもじ店			ice_cream							ice_cream		那覇市				パレットくもじ1階110号
+26.21443	127.68075	そら食堂			restaurant							jerk_chicken	11:00-22:00	那覇市				3-9-3
+26.21461	127.68365	響			restaurant
+26.21263	127.68318	民宿月桃					hostel
+26.21518	127.67804	ファミリーマート				convenience							24/7					沖縄県那覇市久茂地1-7-1
+26.21408	127.68347	琉家拉麵			restaurant								Su-We 11:30-00:00; Fr-Sa 11:30-01:00
+26.21723	127.67973	みかど			restaurant							japanese
+26.21590	127.68112	くもじ荘					hostel
+26.21522	127.67959	麺や 偶もとなり			restaurant							ramen
+26.21467	127.68306	ラマヤナ				clothes
+26.21590	127.67895	ローソン				convenience							24/7					沖縄県那覇市久茂地２丁目２−２
+26.21401	127.68185	碧			restaurant
+26.21500	127.68321	なんくる			restaurant
+26.21567	127.68203	En Garden			restaurant
+26.21564	127.68237	Applause			restaurant
+26.21531	127.68260	琉歌			restaurant
+26.21556	127.68214	えん			restaurant
+26.21416	127.68236	いつでも朝ごはん 本店			restaurant							regional	Mo-Su 07:00-17:00	那覇市	松尾	1	3	4
+26.21170	127.68194	グレイス沖縄					hostel
+26.21381	127.68086	国際通り		國際通			attraction
+26.21447	127.68186	ゆうなんぎい			restaurant							noodle	"Mo-Sa 12:00-15:00, 17:30-22:30"
+26.21529	127.68301	スチームダイニング しまぶた屋			restaurant							regional	Th-Tu 17:00-00:00
+26.21709	127.67867	まつもと			restaurant							japanese	Mo-Su 17:00-23:00
+26.21587	127.68207	幸ビル 5 0 1		"Sachi Building 501, 3-15-6 Kumoji, Naha-City, Okinawa-ken 900-0015  沖縄県那覇市久茂地 3-15-6, 幸ビル 5 0 1"			hostel
+26.21764	127.67907	三笠 松山店			restaurant							japanese;traditional	Mo-Su 08:15-00:00
+26.21326	127.68148	Smugglers Irish Pub			pub								Tu-Su 18:00-02:00
+26.21653	127.68369	Shell Garden Queen			restaurant							seafood
+26.21361	127.68079	A&W			fast_food							burger		那覇市	松尾	1丁目	1	1
+26.21387	127.67932	無印良品		無印良品		variety_store
+26.21366	127.68093	ファミリーマート				convenience							24/7	那覇市	松尾	1	1	2
+26.21323	127.67735	ローソン				convenience							24/7
+26.21508	127.68141	ローソン				convenience							24/7
+26.21411	127.68122	牛角			restaurant							barbecue
+26.21368	127.67947	リウボウ食品館				supermarket							Mo-Su 10:00-22:00
+26.21629	127.67777	ほっともっと				deli
+26.21447	127.68193	ほっともっと			fast_food							japanese
+26.21374	127.67957	リウボウ				department_store
+26.21333	127.67783	ダイコクドラッグ		大國藥妝	pharmacy
+26.21459	127.68105	焼肉バカ一代			restaurant							kebab;yakiniku	Mo-Sa 18:00-03:00; Su 18:00-00:00					9
+26.21555	127.68269	古都里			restaurant
+26.21532	127.67941	もとぶ牧場			restaurant							steak;meat
+26.21735	127.68269	魚酔			restaurant							japanese	Mo-Sa 17:30-00:00					1-13-17
+26.21680	127.67751	食彩倶楽部 愛魚人			restaurant							regional		那覇市
+26.21458	127.68151	Y's CABIN&HOTEL 那覇国際通り					hotel							那覇市	久茂地	3	9	18
+26.21438	127.67933	県庁前	縣政府前						station
+26.21759	127.68005	セブン-イレブン				convenience							24/7
+26.21380	127.68127	セブン-イレブン				convenience							24/7
+26.21458	127.68347	セブン-イレブン				convenience							24/7
+26.21261	127.67826	万丸		甘味處萬丸	cafe								Mo-Fr 07:00-15:00; Sa 09:00-17:00
+26.21389	127.67757	あげパン工房アントシモ		Antoshimo炸麵包		bakery							Mo-Sa 10:30-19:00; Su 10:30-18:00
+26.21411	127.68142	MANGO CAFE 旬青果店			ice_cream								Mo-Su 10:00-22:00
+26.21575	127.68280	三丁目そば			restaurant							noodle
+26.21736	127.68326	PungaPonga			cafe							brazilian
+26.21153	127.67841	わたんじ			restaurant
+26.21463	127.68364	OKINAWA POP.JP				clothes
+26.21538	127.68232	セブン-イレブン				convenience
+26.21735	127.68044	ダンロップクラブハウス				sports
+26.21462	127.67817	辛ちゃんチキン			fast_food							chicken
+26.21318	127.67754	セブン-イレブン				convenience
+26.21473	127.68323	御菓子御殿				confectionery
+26.21380	127.68157	沖縄ダイニング 松尾			restaurant
+26.21479	127.68172	黒うさぎ			restaurant							okinawan
+26.21323	127.67840	ファミリーマート				convenience
+26.21392	127.68084	ダイコクドラッグ			pharmacy
+26.21447	127.68247	サツドラ			pharmacy
+26.21747	127.67941	阿蘇			restaurant								Mo-Fr 11:30-14:00
+26.21534	127.68346	夜カフェ&BAR MONTECRISTO～モンテクリスト～			cafe							cake	Mo-Su 18:00-03:00
+26.21559	127.68314	七福神			pub								Mo-Sa 17:00-00:00
+26.21678	127.68326	BAR/Cafe Gold Dust			cafe								"Tu-Su 11:30-17:00, 19:30-03:00"
+26.21358	127.68073	シーサークッキー				confectionery
+26.21391	127.68166	鳥貴族			pub								Mo-Su 17:00-01:00	那覇市	松尾	1丁目	2	7
+26.21587	127.67817	セブン-イレブン				convenience
+26.21464	127.68372	ちゅらちゅら			restaurant
+26.21670	127.68295	那覇市立久茂地小学校・久茂地幼稚園閉校記念碑								memorial
+26.21652	127.68374	琉球餃子マニア			restaurant							chinese
+26.21248	127.68171	琉球政府立法院跡								memorial
+26.21581	127.68271	我部祖河そば げんじゃー 久茂地店			restaurant								Sa-Su 11:30-15:30; Mo 00:00-24:00
+26.21490	127.68145	ベーカリーファリーヌ				bakery							Mo-Fr 05:30-20:00; Sa 05:30-19:00
+26.21499	127.68171	南の島のビストロ ocean good table			restaurant
+26.21579	127.67881	Yellou Bar & Grill			restaurant								Tu-Sa 11:00-23:00
+26.21594	127.68252	Bar K			bar								Mo-Sa 21:00-03:00
+26.21518	127.67950	中村麵兵衛			restaurant							noodle
+26.21270	127.67841	ぶうや			restaurant
+26.21490	127.68294	リューネス（ゆかるひ店）			restaurant									那覇市	久茂地	3	4	10
+26.21460	127.68241	スシロー		壽司郎	fast_food							sushi
+26.21354	127.68091	金沢まいもん寿司			restaurant							sushi	Mo-Su 11:00-22:00	那覇市	松尾	1	1	2
+26.21709	127.68120	一巡			pub
+26.21389	127.67950	RYUBO FOOD HALL			food_court
+26.21395	127.68175	HANDA WATCH WORLD				watches
+26.21348	127.67744	The Kitchen Hostel Ao					hostel
+26.21375	127.67727	くもざき			restaurant								Mo-Sa 11:30-23:30
+26.21348	127.68113	ホテルモントレ					hotel							那覇市	松尾	1	1	2
+26.21352	127.68097	ロイヤルホスト			restaurant							japanese;italian;french	"Mo-Su 06:30-10:00,11:00-22:00"	那覇市	松尾	1	1	2
+26.21489	127.68367	ビックカメラ				electronics							Mo-Su 11:00-23:00	那覇市	久茂地	3	29	2
+26.21498	127.68359	とりいちず			pub								Mo-Su 12:00-05:00	那覇市	久茂地	3	29	2
+26.21498	127.68368	もんじゃ酒場 だしや			pub								Mo-Su 12:00-05:00	那覇市	久茂地	3	29	2
+26.21493	127.68366	Cat Café MOFF			cafe								Mo-Su 10:00-20:00	那覇市	久茂地	3	29	2
+26.21512	127.68349	江戸ロック			restaurant							barbecue
+26.21337	127.67901	スターバックス			cafe							coffee_shop
+26.21493	127.68372	Ippudo			restaurant							ramen	Mo-Su 11:00-23:00
+26.21447	127.68119	Baku			bar								Tu-Fr 17:30-00:00; Sa-Su 16:00-00:00
+26.21470	127.68187	Aburu Cheri Cheri			restaurant							japanese	Fr-Sa 17:30-01:00; Su-Th 17:30-00:00
+26.21572	127.68741	麻月			pub								"11:00-14:30,17:00-01:00"
+26.21502	127.68503	ローソン				convenience							24/7					沖縄県那覇市松尾２丁目１−２
+26.21629	127.68557	Blanca				clothes
+26.21687	127.68965	ファミリーマート		全家		convenience							24/7					沖縄県那覇市牧志2丁目4−18
+26.21631	127.68946	ローソン				convenience							24/7
+26.21513	127.68381	ぱいかじ			restaurant
+26.21564	127.68578	ファミリーマート				convenience							24/7
+26.21559	127.68565	Herios Pub			pub
+26.21562	127.68548	琉球珈琲館			cafe
+26.21566	127.68562	百甕			restaurant							regional
+26.21549	127.68534	波照間			pub
+26.21677	127.68941	#FR2月桃				clothes
+26.21638	127.68814	スターバックス		星巴克	cafe							coffee_shop	Mo-Fr 09:00-18:00; Sa-Su 08:00-00:00
+26.21690	127.68921	マクドナルド			fast_food							burger	24/7	那覇市	牧志	2	3	1
+26.21677	127.68912	久高民藝店				gift
+26.21692	127.68914	吉浜さんご				jewelry
+26.21684	127.68912	守礼			restaurant
+26.21526	127.68474	ジュエリー関西				jewelry
+26.21522	127.68464	ハイサイおじさん				gift
+26.21528	127.68481	ハイサイおばさん				gift
+26.21506	127.68480	仲間民芸				gift
+26.21490	127.68442	共和宝石				jewelry
+26.21521	127.68460	大栄サンゴ				jewelry
+26.21494	127.68384	山田宝石				jewelry
+26.21503	127.68473	東宝堂				gift
+26.21538	127.68508	ブルーシールリックビット			ice_cream								Mo-Su 10:00-22:30
+26.21536	127.68502	BlueCoco				clothes
+26.21544	127.68519	おきなわ屋				gift
+26.21556	127.68558	森田さんごの店				jewelry
+26.21622	127.68843	そば街角			restaurant							noodle;soba
+26.21615	127.68831	サムズセーラーイン			restaurant							steak
+26.21627	127.68854	ステーキハウス88			restaurant							steak_house
+26.21519	127.68452	kukuru loco				jewelry
+26.21552	127.68543	ちぬまん			restaurant
+26.21508	127.68418	平識宝石店				jewelry
+26.21497	127.68391	琉球民芸センター				gift
+26.21281	127.68927	ジェフ			fast_food							burger	Mo-Su 09:00-20:00
+26.21440	127.68817	きらく			restaurant							regional;chinese	Mo-Su 10:00-20:00
+26.21629	127.68915	カルビープラス				confectionery							10:00-21:00	那覇市				3-2-2
+26.21682	127.68634	ななしん屋			pub
+26.21505	127.68385	SOUND M'S			bar									那覇市
+26.21138	127.68862	ひがわ薬局			pharmacy
+26.21621	127.68740	ホテルシーサーイン					hotel
+26.21580	127.68946	那覇大綱モニュメント								monument
+26.21496	127.68816	お食事処 信			pub									那覇市
+26.21587	127.68768	ちゅらさんだる				shoes								沖縄県那覇市松尾				2-8-19
+26.21383	127.68978	民衆大城化粧品店				cosmetics
+26.21522	127.68646	南ヌ窯					attraction
+26.21632	127.68399	神戸Bar仲々			restaurant
+26.21505	127.68799	C&C Breakfast			restaurant							american	We-Mo 09:00-17:00
+26.21501	127.68815	Cafe' Street			cafe
+26.21673	127.68603	大東そば		大東沖繩麵	restaurant							noodle	Mo-Su 11:00-21:00
+26.21721	127.69003	沖繩の風				gift
+26.21490	127.68895	花笠食堂		花苙	restaurant							japanese	Mo-Su 11:00-20:00					沖縄県那覇市牧志3-2-48
+26.21506	127.68412	レキオス				gift
+26.21302	127.68943	Taste of Okinawa			bar								19:00-23:00	那覇市	壺屋	1	6	21
+26.21500	127.68398	ふくぎや				confectionery
+26.21485	127.68408	kurto kalacs			restaurant								Mo-Su 10:00-22:00
+26.21550	127.68874	ココカラファイン			pharmacy
+26.21764	127.68718	まほろば			restaurant							noodle
+26.21481	127.68821	琉球菓子処 琉宮				confectionery							Mo-Su 10:00-19:00
+26.21610	127.68796	市場本通					attraction
+26.21590	127.68463	ラージャ			restaurant							indian	"Mo-Su 11:00-14:30, 17:00-22:00"
+26.21718	127.68963	Jirocho			restaurant
+26.21541	127.68494	アニメイト				anime							"Mo-Fr 11:00-20:00, Sa-Su 10:00-19:00"	那覇市	牧志	1	2	1
+26.21637	127.68578	フットボールカフェ･カンプノウ			cafe
+26.21641	127.68898	焼肉パナリ			restaurant							steak_house
+26.21675	127.68797	どん亭			restaurant							beef_bowl;noodle;japanese;curry;local;friture	24/7
+26.21632	127.68874	T−SHIRT−YA.COM				clothes
+26.21612	127.68823	コスミック				clothes
+26.21602	127.68810	鳩間島			pub
+26.21711	127.69005	Firenze			bar
+26.21588	127.68661	ブルーシールパーラー大湾			ice_cream									那覇市	牧志	1	3	63
+26.21624	127.68411	安木屋				stationery
+26.21446	127.68863	市場の古本屋 ウララ		烏拉拉二手書店		books
+26.21278	127.68869	ファミリー書房				books							Mo-Su 13:00-19:00
+26.21337	127.68918	じーさーかす				variety_store							11:00-19:00
+26.21546	127.68833	鉄板焼き ししや		肉屋ししゃ	restaurant								Mo-Su 11:00-22:00
+26.21742	127.68695	Borrachos			restaurant
+26.21669	127.68803	貢茶		貢茶	cafe							bubble_tea
+26.21397	127.68974	SHAKE HAND 大工の手				variety_store							We-Mo 11:00-19:00
+26.21515	127.68801	ポークたまごおにぎり本店		豬肉蛋飯糰總店	fast_food								Th-Tu 07:00-17:00; Mo-Su 07:00-18:00
+26.21679	127.68809	ロハスヴィラ					guest_house
+26.21376	127.69022	MAJUN OKINAWA				clothes
+26.21633	127.68922	琉球の牛		琉球之牛 那霸國際通	restaurant							japanese;kebab
+26.21652	127.68837	X-LARGE				clothes
+26.21577	127.68624	新垣ちんすこう本舗 牧志店				confectionery								那覇市	牧志	1	3	68
+26.21341	127.68959	リトルアジア					guest_house
+26.21335	127.68927	パンの木				bakery
+26.21445	127.68786	Coffee Stand			cafe
+26.21664	127.68585	Cinnamon Café			cafe
+26.21534	127.68831	外間菓子店				confectionery
+26.21511	127.68826	松原菓子店				confectionery
+26.21695	127.68996	セブン-イレブン				convenience
+26.21488	127.68694	やっぱりステーキ			restaurant							steak_house
+26.21493	127.68714	節子鮮魚店			restaurant							seafood
+26.21425	127.68856	Owls Adventure Park			cafe
+26.21267	127.68959	Dormitory Okinawa					guest_house
+26.21325	127.68956	ブンコノブンコ				books
+26.21177	127.68909	オブリガート			cafe
+26.21251	127.68857	OKINAWA VINTAGE				clothes
+26.21390	127.68937	韓琉苑			restaurant							korean
+26.21740	127.68968	餃子屋 弐ノ弐			restaurant							chinese
+26.21524	127.69034	Barサクラザカ			bar
+26.21605	127.68493	トックリキワタ珈琲店			cafe							coffee_shop
+26.21678	127.68926	ブルーシールアイスクリーム			ice_cream
+26.21397	127.68847	田舎			restaurant							noodle
+26.21402	127.68845	足立屋			pub							japanese
+26.21369	127.69008	シーサー神社				gift
+26.21393	127.68946	蛸屋のカレー屋さん			restaurant							indian
+26.21378	127.68970	Restaurant & Bar VERY			restaurant							italian;pizza
+26.21739	127.68736	タンパラヤ			pub
+26.21441	127.68756	飯ト寿小やじ			bar								Mo-Su 13:00-23:00
+26.21478	127.68616	JOJO'S			restaurant							italian	"Mo-Tu 18:00-00:00; We, Fr-Su 15:00-00:00"
+26.21436	127.68851	ファミリーマート				convenience							24/7	那覇市	牧志	2	10	10
+26.21563	127.68566	一蘭			restaurant							noodle
+26.21594	127.68678	珈琲茶館			cafe								Mo-Su 15:00-21:00
+26.21609	127.68806	KOI Thé	50嵐		cafe							bubble_tea	Mo-Su 11:00-21:00
+26.21319	127.68930	こうちゃん			fast_food							tacos
+26.21328	127.68955	Akoh Kloh				clothes
+26.21591	127.68827	ダイコクドラッグ			pharmacy
+26.21567	127.68594	セブン-イレブン				convenience
+26.21608	127.68982	#FR2GOLF				sports
+26.21689	127.68974	ダイコクドラッグ			pharmacy
+26.21187	127.68917	ホシのシズク				confectionery
+26.21673	127.68927	ふしぎブルー				gift
+26.21534	127.68496	ドラッグストアモリ				chemist
+26.21668	127.68984	稲嶺泡ガラス工房				gift
+26.21693	127.68982	アカインコ			pub
+26.21272	127.69005	ソイトビオ				bakery							Th-Sa 09:30-16:00	那覇市	壺屋	一丁目	5	14
+26.21492	127.68507	ステーキハウス88			restaurant							steak_house
+26.21584	127.68426	ぼんぢりや			pub
+26.21546	127.68609	ダイコクドラッグ			pharmacy
+26.21381	127.68470	謝花きっぱん店				confectionery
+26.21474	127.68676	Cult Bar 'Freaks a Go-Go'			bar								Mo-Sa 21:00-05:00
+26.21494	127.68464	金武アグーと山城牛のしゃぶしゃぶ琉球			restaurant
+26.21674	127.68910	ソジュハンザン029			pub
+26.21607	127.69020	HEAVY SASORI BREWING			bar								Mo-Sa 16:00-23:00; Su 15:00-22:00
+26.21507	127.68403	ドン・キホーテ				variety_store
+26.21585	127.68734	輪っしょい			restaurant
+26.21381	127.68803	SABORAMI			restaurant								"Mo-We, Fr-Sa 12:00-19:00"	那覇市	松尾	2	11	23
+26.21383	127.68796	キッチンカノン			restaurant								"Tu-Fr 11:00-15:00, Sa 11:00-16:00"	那覇市	松尾	2	11	24
+26.21300	127.68988	自然食とおやつmana			restaurant								We-Sa 11:00-15:00	那覇市	壺屋	1丁目	6	9
+26.21565	127.68648	牛屋			restaurant
+26.21422	127.68898	MAKISHI CARNIVAL			food_court
+26.21199	127.68838	Poem			cafe
+26.21521	127.68632	Mojito & Caipirinha STAND BAR			bar
+26.21419	127.68446	LaLa Zorba			restaurant								Th-Mo 17:30-22:00
+26.21367	127.68994	Kintsubo Shokudo			restaurant							chinese	Fr-We 08:00-13:30
+26.21504	127.68412	Okinawa Sweets Cafe Pancake & Gelato			restaurant								Mo-Su 12:00-03:00
+26.21683	127.68840	旬菜庵 豚球			restaurant							shabu-shabu	Fr-Tu 15:00-22:00; We-Th 12:00-22:00
+26.21280	127.69011	海鮮丼五星 壺屋店			restaurant							seafood
+26.21687	127.68758	セブン-イレブン				convenience							24/7	那覇市	牧志	1	3	43
+26.21293	127.68975	ラーメン二郎			fast_food							ramen	"Mo,Tu,Th-Sa 11:00-14:00,17:00-20:00; Su 11:00-15:00"	那覇市	壺屋	1	6	16
+26.21379	127.68773	ハンガンラーメン HANORI			fast_food							noodle	Fr-We 00:00-24:00
+26.21446	127.68962	カラーズ			cafe							mexican	Tu-Sa 13:00-20:00
+26.21469	127.68508	jaBBer				clothes
+26.21432	127.68544	萬珍園			restaurant							chinese
+26.21445	127.68528	ギャラリー象					gallery
+26.21429	127.68549	琉球ぴらす				clothes
+26.21440	127.68531	WORTH WEAR WORKS				clothes
+26.21501	127.68507	康　和牛すき焼きと牛骨ラーメン			restaurant							ramen
+26.21498	127.68508	bloom k2				cosmetics
+26.21539	127.68394	Takahara Coffee Roastery			cafe								Su-Fr 09:00-18:00; Sa 09:00-16:00
+26.22049	127.66444	波の上うみそら公園					attraction
+26.22004	127.66876	サブウェイ			fast_food							sandwich
+26.21776	127.66849	なかむら屋			restaurant							noodles;traditional
+26.22017	127.66890	貢茶		貢茶	cafe							bubble_tea
+26.21897	127.67345	高良食堂			restaurant							asian;regional;noodles
+26.21788	127.67358	ファミリーマート				convenience							24/7	那覇市	久米	2丁目
+26.21828	127.67503	久米孔子廟			place_of_worship
+26.21772	127.67155	ステーキハウス88		88牛排	restaurant							steak_house	"Mo-Su 11:30-14:30, 17:00-23:55"
+26.21775	127.67327	千日			restaurant								Tu-Su 11:30-19:00
+26.21846	127.67546	福州園-GARDEN			restaurant							chinese
+26.22018	127.67615	ローソン				convenience							24/7					沖縄県那覇市若狭２丁目３−２１
+26.21778	127.67427	スマイルホテル那覇シティリゾート					hotel
+26.21832	127.67374	ほっともっと			fast_food							japanese	24/7
+26.22062	127.67681	スビードキング			restaurant
+26.22038	127.67683	ふく薬局			pharmacy
+26.22248	127.67492	不屈館					museum
+26.22041	127.67650	NT Hội Quán			restaurant							vietnamese
+26.21775	127.67655	久米村600年記念碑								memorial
+26.21791	127.67657	沖縄県立第二高等女学校跡;白梅の乙女たち								memorial
+26.22049	127.67650	Hà nội quán			restaurant							vietnamese
+26.21837	127.67306	亀そば			restaurant							noodle
+26.21994	127.67681	ホテル カクテルステイナハ					hotel											29-7
+26.21850	127.67364	24 Sweets Shop				confectionery							24/7
+26.21973	127.67159	護国寺								memorial
+26.22085	127.67679	Coffee Barista			cafe							coffee_shop
+26.22104	127.67281	ニジイロカフェ /Nijiiro Cafe			cafe							chicken;hot_dog;regional;bento;takeout;beer	Th-Tu 11:00-20:00	那覇市	若狭	1丁目	21	5
+26.21812	127.67577	Fukushuen - Fukushuen Garden						park
+26.21953	127.67074	CITY HOTELL HB SUN					hotel
+26.21919	127.68274	ローソン				convenience							24/7					沖縄県那覇市久茂地２丁目２１−１４
+26.22284	127.68362	ほっともっと			fast_food							japanese	Mo-Su 08:00-01:00	那覇市	前島	3	3	7
+26.22195	127.68364	ホテルルートイン 那覇泊港					hotel
+26.22320	127.68249	沖縄オリエンタルホテル					hotel
+26.22311	127.68360	スマイルホテル沖縄那覇					hotel
+26.22338	127.68370	ローソン				convenience							24/7
+26.22241	127.68179	ゲストハウスけらま					hostel
+26.21803	127.67995	彩食酒蔵OUKA			restaurant
+26.21824	127.68032	兄弟鮨			restaurant							sushi
+26.21845	127.68059	養老乃瀧 松山第一支店			pub
+26.22037	127.68226	焼肉本舗 島牛			restaurant							grill	"Mo-Su 11:30-14:00,17:00-24:00"
+26.21822	127.67910	築地青空三代目			restaurant							sushi	Mo-Sa 18:00-03:00
+26.22140	127.68082	マックスバリュ				supermarket							24/7
+26.21812	127.67978	ファミリーマート				convenience							24/7					沖縄県那覇市松山１丁目５−１
+26.21883	127.67986	ローソン				convenience
+26.21979	127.67921	ファミリーマート				convenience							24/7					沖縄県那覇市松山２−１７−１７
+26.22160	127.68193	Ijihu			restaurant							noodle
+26.22274	127.68340	我部祖河そば			restaurant							noodle	Mo-Su 11:00-21:00
+26.21946	127.68059	ステーキハウス88Jr 松山店		牛排家88	restaurant							steak_house
+26.21923	127.68091	やっぱりステーキ			restaurant							steak_house
+26.21933	127.68207	焼肉きんぐ		燒肉王	restaurant							japanese
+26.22087	127.68045	赤ひげ			restaurant							noodle;ramen	"Tu-Sa 11:00-15:00, 18:00-20:00"
+26.21815	127.67920	燒肉華			restaurant
+26.21962	127.68102	Sanshin			restaurant							regional;japanese	17:00-24:00	Naha	Matsuyama	2-Chome	7-6
+26.22107	127.68136	もぐもぐキッチン				deli
+26.22300	127.68075	ドミノ・ピザ			fast_food							pizza
+26.22025	127.68275	セブン-イレブン				convenience
+26.21984	127.68299	やまや			restaurant							noodle
+26.22376	127.68137	沖縄船員会館前の錨								memorial
+26.22226	127.68379	オサカナタイガー			restaurant
+26.22376	127.68151	いかり屋			restaurant
+26.22237	127.68157	ハチドリ			bar								We-Mo 16:00-04:00
+26.21992	127.68124	らーめんふぁんくらぶ 歴史を刻め			restaurant							ramen	"11:00-15:00,18:00-22:00; Su 11:00-15:00; Th off"	那覇市		松山2丁目	6	1
+26.21928	127.68049	人生酒場			pub
+26.22303	127.68248	新北投			restaurant							chinese
+26.22259	127.68225	八重山そば ジュネ			restaurant							noodle;regional
+26.22325	127.68375	竜譚			restaurant							regional;noodle
+26.21838	127.68072	とりいちず			pub
+26.22235	127.68328	アクアタッチナハ					hotel
+26.21908	127.68189	CAMBODIAN KITCHEN 71			restaurant							asian
+26.21862	127.68587	ジュンク堂書店				books							Mo-Su 10:00-21:00	那覇市	牧志	1	19
+26.21902	127.68848	ミンク			cafe								24/7
+26.21827	127.68855	那覇セントラルホテル					hotel
+26.22235	127.68384	ファミリーマート				convenience							24/7	那覇市	前島	2	12	12
+26.22411	127.68600	ファミリーマート				convenience							24/7	那覇市	泊	二丁目	2	11
+26.21968	127.68488	我那覇豚肉店			restaurant							japanese	"Mo-Sa 11:30-14:30, 18:00-00:00"
+26.21787	127.68732	ラーメン暖暮		暖幕	restaurant							ramen	Mo-Su 11:00-02:00
+26.21781	127.68738	夢・いおり			restaurant
+26.22276	127.68500	喜作			restaurant							fish	Mo-Sa 18:00-00:00
+26.21848	127.68586	ダイソー				variety_store							Mo-Su 10:00-21:00	那覇市	牧志	1	19	29
+26.22175	127.68590	ローソン				convenience							24/7	那覇市	前島	1	13	1
+26.22106	127.68903	守礼堂				sports							Mo-Sa 09:00-18:30
+26.21778	127.68741	サンキョウビジネスホテル					hotel
+26.21902	127.68509	STEP BY STEP				sports
+26.21809	127.68667	しぃーぶん			restaurant							japanese
+26.22308	127.68879	ファミリーマート				convenience							24/7					沖縄県那覇市泊泊1-16-4
+26.21826	127.68703	8MEN			pub								Su-Th 19:00-03:00; Fr-Sa 19:00+
+26.21922	127.68439	美栄橋	美榮橋						station
+26.22260	127.68630	フリアンディーズ				confectionery
+26.21826	127.68641	エガリテ			pub
+26.21832	127.68695	SHATTLE HOUSE				sports
+26.21830	127.68649	ファミリーマート				convenience
+26.21895	127.68598	トルシィーダ				sports
+26.21985	127.68899	玩拓				toys								那覇市		牧志	18	3
+26.21795	127.68927	エベレストカリーハウス			restaurant							indian
+26.21878	127.68566	イタリアントマトカフェジュニア			restaurant							italian
+26.22176	127.68809	ピザハット			fast_food							pizza
+26.21913	127.68509	新修美栄橋碑								memorial
+26.22048	127.68880	昭和高等女学校跡								memorial
+26.22377	127.68847	ゴルカリーキッチン			restaurant							asian
+26.22344	127.68881	古書ラテラ舎				books
+26.21922	127.68552	鳥貴族			pub
+26.21973	127.68400	Bar stir laboratory			bar								"Mo-Tu, Th-Sa 18:00-01:00"
+26.21956	127.68429	芯酔屋			pub
+26.22004	127.68463	一郎屋			pub
+26.21847	127.68767	夜風にアイス			ice_cream
+26.21855	127.68571	駿河屋				electronics							Mo-Su 10:00-21:00	那覇市	牧志	1	19	29
+26.21968	127.68861	パンにまつわるエトセトラ				bakery							"Mo-Sa 09:30-18:30, Su 11:00-16:00"	那覇市	牧志	二丁目	23	20
+26.22169	127.68816	泊そば			restaurant							noodle
+26.21825	127.68691	ローソン				convenience							24/7	那覇市	牧志	2	17	4
+26.21931	127.68532	Bar Daisy			bar								Mo-Su 19:00-03:00
+26.21934	127.68526	Bar Sou			bar								Mo-Su 20:00-03:00
+26.22061	127.68501	くすりの六正堂			pharmacy
+26.22048	127.68492	ペーニャあまんかい			bar							argentinian
+26.22323	127.68473	City Mart Okinawa			restaurant							nepalese
+26.21814	127.68982	金月そば			restaurant							noodle
+26.21903	127.68461	Sky Salon			bar								Th-Su 15:00-23:00
+26.22380	127.68389	サウスゲートホテル沖縄					hotel
+26.22309	127.68466	魚屋直営すし食堂魚まる			restaurant							sushi
+26.22263	127.68463	セブン-イレブン				convenience
+26.22252	127.68429	海のちんぼらぁ			pub
+26.22193	127.69009	いなり屋ゴン			restaurant
+26.22220	127.68647	季々			restaurant							french
+26.22043	127.69010	Once a week coffee			cafe								Mo-Su 08:00-16:00
+26.22342	127.68990	糸ぐるま			restaurant
+26.21790	127.68729	Lucky Maximum			restaurant							japanese	Mo-Su 17:00-00:00
+26.22674	127.68307	ファミリーマート				convenience							24/7	那覇市	泊	3丁目	15	2
+26.22826	127.68253	天久宮			place_of_worship
+26.22868	127.68159	田舎			restaurant							noodle
+26.22687	127.68063	泊大橋					viewpoint
+26.22671	127.68171	MyPlace					hostel
+26.22825	127.68272	泊龍神宮			place_of_worship
+26.23078	127.68909	スポーツデポ				sports							Mo-Su 09:30-21:00
+26.22678	127.68557	ルビー			restaurant							local	Th-Tu 10:00-23:00
+26.23037	127.69014	ダイソー				variety_store							24/7	那覇市	天久	一丁目	2	１
+26.23053	127.68973	りうぼう				supermarket							24/7
+26.23067	127.68955	はなまるうどん			restaurant							japanese;udon
+26.22431	127.68489	mic21				sports							Mo-Su 12:00-20:00
+26.22677	127.68455	うちなあ屋			restaurant							noodle	Mo-Sa 11:00-14:00
+26.22456	127.68742	富士家･泊本店		富士家‧泊本店	ice_cream								Mo-Su 11:00-19:00
+26.22489	127.68410	バジル・ホール来琉200周年記念碑								memorial
+26.23001	127.68739	ワイズEC新都心上之屋					apartment
+26.22473	127.68458	琉球音樂聲楽譜附工工四発祥の地								memorial
+26.22599	127.68500	buuluu.buuluu			cafe							coffee_shop
+26.22990	127.68923	コスモス新都心ホテル					hotel
+26.20675	127.69094	味平			restaurant							sushi
+26.21095	127.69550	モスバーガー			fast_food							burger
+26.20957	127.69344	かねひで				supermarket							Mo-Su 09:00-23:00					沖縄県那覇市寄宮１丁目８−４５
+26.21065	127.69531	ホワイトテラス壺屋					guest_house
+26.20767	127.69050	開南薬局			pharmacy								Mo-Sa 09:00-19:00					一丁目29-27
+26.20759	127.69047	rokkancoffee			cafe							coffee_shop	We-Mo 07:30-18:00	那覇市	樋川	一丁目	29-9
+26.20481	127.69085	なんでも屋				second_hand
+26.21104	127.69267	CO'M NCON			restaurant							vietnamese
+26.21095	127.69877	りうぼう				supermarket
+26.21021	127.70111	ファミリーマート				convenience							24/7					沖縄県那覇市三原3-16-2
+26.20568	127.69894	通堂 寄宮十字路店			restaurant							ramen
+26.20528	127.70337	ローソン				convenience							24/7
+26.20813	127.69915	養老乃瀧 寄宮第６号店			pub
+26.21005	127.69977	三原大石通りの石碑								memorial
+26.20597	127.69884	セブン-イレブン				convenience
+26.21041	127.69865	サイコロ堂				games
+26.20491	127.69947	Co琉球				books
+26.20550	127.69811	スナック マーリン			bar
+26.20552	127.69813	スナック ジェミニ			bar
+26.21762	127.69382	ダイワロイネットホテル					hotel
+26.21715	127.69046	BlueCoCo				clothes
+26.21720	127.69048	パイレーツ			restaurant							steak;grill
+26.21737	127.69108	ブルーシール			ice_cream							ice_cream						沖縄県那覇市牧志２丁目７−２８
+26.21725	127.69079	八重山			restaurant							regional
+26.21673	127.69611	地球屋			pub
+26.21243	127.69376	ひめゆり薬局			pharmacy
+26.21224	127.69367	アートデンキ				electronics
+26.21489	127.69498	クリオネ			cafe								We-Mo 09:30-23:30
+26.21614	127.69567	スナック ゆうゆう			pub
+26.21236	127.69372	ポンテ			cafe
+26.21285	127.69340	マクドナルド			fast_food							burger		那覇市	壺屋	2丁目	3	7
+26.21385	127.69444	吉野家		吉野家	fast_food							beef_bowl	24/7
+26.21257	127.69292	新垣家住宅					attraction
+26.21259	127.69311	東ヌ窯					attraction
+26.21395	127.69224	微笑那霸					hostel
+26.21763	127.69221	国際通り右入口					attraction
+26.21598	127.69642	和食のすゝめ			restaurant								Mo-Sa 19:00-00:00
+26.21736	127.69645	うりずん			restaurant								Mo-Su 17:30-00:00
+26.21272	127.69302	ぬちがふう			restaurant							japanese
+26.21765	127.69269	うふシーサー像					artwork			monument
+26.21308	127.69048	ファミリーマート				convenience							24/7	那覇市	壺屋	1		833
+26.21475	127.69056	食堂インド			restaurant							indian;curry	Mo-Su 11:30-22:00
+26.21268	127.69232	うちなー茶屋 ぶくぶく			cafe							coffee_shop;tea	Th-Tu 10:00-18:30
+26.21687	127.69663	韓国食堂アリラン			restaurant							korean	Mo-Su 17:00-02:00
+26.21662	127.69043	国際通り屋台村		國際通屋台村			attraction
+26.21719	127.69259	牧志		牧志					station
+26.21680	127.69576	安里		安里					station
+26.21659	127.69047	串焼き 鷠			restaurant								Tu-Su 11:00-00:00
+26.21410	127.69054	山楽			restaurant							noodle
+26.21716	127.69037	餃子、沾麵 竹蘭			restaurant
+26.21258	127.69355	三木家			fast_food							chinese	Mo-Su 09:00-21:00
+26.21234	127.69146	喫茶喫酒 昼もえぴ			bar									那覇市	壺屋	1	18	20
+26.21514	127.69063	餃子の店 新茶屋			pub
+26.21511	127.69065	Bar celona mucho			pub
+26.21494	127.69047	ステーキ松屋			restaurant							steak_house
+26.21404	127.69062	ヤマカスタンド			cafe							coffee_shop	Tu-Fr 10:00-18:00	那覇市	牧志	3	6	329
+26.21114	127.69665	Hải Sản ĐỨC TUYẾN			restaurant							vietnamese
+26.21746	127.69213	ファミリーマート				convenience
+26.21349	127.69638	アベニア				confectionery
+26.21634	127.69594	二十番			restaurant							regional
+26.21611	127.69078	Tamatebako			restaurant							japanese	Fr-We 17:00-21:00
+26.21768	127.69689	Royal Myanmar			restaurant							burmese	"Tu-Sa 11:30-15:00, 17:00-23:00"	那覇市		安里	384	5
+26.21697	127.69687	喫酒ヒデヤ			restaurant							japanese;izakaya	Fr-Tu 18:00-24:00
+26.21683	127.69674	酒処 みき			pub
+26.21688	127.69654	でんすけ商店栄町			pub
+26.21677	127.69649	旅館 若草			pub
+26.21634	127.69687	ヘンサ森			restaurant
+26.21753	127.70086	ローソン				convenience							24/7
+26.21755	127.70104	新洋薬局			pharmacy
+26.21727	127.69867	potohoto			cafe
+26.21743	127.70167	かずさん亭			pub
+26.21746	127.70183	キセ薬局			pharmacy
+26.21754	127.69791	ブラックプール				jewelry
+26.21763	127.70196	ホームラン			restaurant
+26.21722	127.70054	彩花			pub
+26.21717	127.69883	花盛			pub
+26.21576	127.69700	新小屋			pub
+26.21717	127.69714	べんり屋			restaurant							friture	Mo-Sa 18:00-23:00
+26.21734	127.69690	potohoto			cafe							coffee_shop	Mo-Sa 10:00-18:00
+26.21728	127.69708	栄町市場			marketplace
+26.21735	127.69736	ひいき屋			restaurant
+26.21678	127.69703	一番餃子屋			restaurant							chinese;gyoza	Tu-Su 17:00-24:00	那覇市
+26.21710	127.69722	栄町商店街夜市					attraction
+26.21407	127.69940	ファミリーマート				convenience
+26.21633	127.69793	マンダレー食堂			restaurant							asian	"Mo-We 11:30-15:00,18:00-00:00; Th 11:30-15:00; Fr-Sa 17:00-00:00"
+26.21637	127.69703	いまきの芽			pub
+26.21127	127.69708	ナズカニヤ			restaurant							asian
+26.21707	127.69963	エンタメBar ルアナ			bar
+26.21741	127.69997	やきとり大希			pub
+26.21728	127.70054	守礼			pub
+26.21749	127.70052	鶏小屋			pub
+26.21709	127.69961	Jigger Bar Nest			bar
+26.21744	127.69715	寿司亭 暖治			restaurant
+26.21576	127.69745	ダ ヴィレッジ			restaurant							nepalese;indian
+26.21748	127.69722	THE SAKAEMACHI ARCADE BAKERY				bakery							"Mo, We, Fr 11:00-17:00"	那覇市	安里		385	新崎店舗109号
+26.21736	127.69960	ホチホチ			restaurant							thai
+26.21764	127.69705	FAB MART			restaurant							mexican	Mo-Sa 11:00-21:00	那覇市	安里		382	1
+26.21739	127.69732	焼肉韓国キッチン琉球庵			restaurant							barbecue;japanese	Fr-We 17:00-23:00
+26.21734	127.69718	アイタル食堂			restaurant							indian	Tu-Sa 11:30-15:30
+26.21567	127.69769	Namaste the Village Curry & Mexican Food			restaurant							indian;mexican;nepali	"Mo-Su 11:00-15:00, 17:00-01:00"
+26.21727	127.69716	Lavie				pastry						cake	Mo-Sa 12:00-16:30	那覇市	安里			388
+26.21730	127.69726	野菜と果物Factoryコツコツ			restaurant							smoothie;juice;breakfast;lunch	Mo-Sa 08:00-14:00	那覇市
+26.21720	127.69722	二軒目			restaurant							japanese	17:00-23:00
+26.21743	127.69728	おとん			pub								Fr-Sa 18:00-24:00
+26.21686	127.69705	居酒屋大都会			restaurant							japanese;okinawan;izakaya	12:00-26:00	那覇市
+26.21547	127.70085	大衆居酒屋 わんすぽ			pub
+26.21579	127.70168	沖縄そば あん			restaurant							ramen
+26.21084	127.70740	タウンプラザかねひで 繁多川市場				supermarket												沖縄県那覇市繁多川1−5−34
+26.21107	127.70846	いしだ文栄堂				stationery
+26.20458	127.71001	てんtoてん			restaurant							noodle	Tu-Su 11:30-15:00
+26.21027	127.71092	ほっともっと			fast_food							japanese
+26.20734	127.71532	いまいパン 真地本店				bakery							Mo-Su 07:30-19:30	那覇市	真地		12	4
+26.21003	127.71341	識名宮復興記念碑								memorial
+26.21000	127.71345	神応寺跡の石碑								memorial
+26.21031	127.71355	識名宮の洞窟									cave_entrance
+26.20914	127.71330	ウビーガー (ウビー川)			place_of_worship
+26.20909	127.71334	タキグサイ			place_of_worship
+26.20914	127.71337	ヒヌカン (火の神)			place_of_worship
+26.21644	127.70956	ファミリーマート				convenience							24/7					那覇市首里寒川町1-105
+26.21114	127.70812	ローソン				convenience							24/7
+26.21696	127.71284	雪岳山			restaurant							korean
+26.21545	127.71194	ファミリーマート				convenience							24/7					沖縄県那覇市繁多川3丁目8−5
+26.21600	127.71522	金城町石畳道					viewpoint
+26.21613	127.71638	首里金城町の大アカギ入口の石碑								memorial
+26.21418	127.71411	重修金城橋碑								memorial
+26.21701	127.71639	日本の道100選 石畳								memorial
+26.21701	127.71639	人間道路会議賞 真珠道線								memorial
+26.21355	127.71644	喫茶と手作り用品のお店　おんりいわん			cafe
+26.21422	127.71633	琉球料理　いろは庭			restaurant							regional
+26.21368	127.71620	酒処あだん			pub
+26.21757	127.71638	徐葆光顕彰の碑								monument
+26.21715	127.71582	石畳茶屋　真珠			cafe
+26.21586	127.71606	首里金城の大アカギ								monument
+26.21582	127.71173	(有)新垣菓子店 首里寒川店				confectionery							Mo-Sa 10:00-18:00; Su 10:00-17:30
+26.22316	127.69534	ダイワロイネットホテル					hotel
+26.21799	127.69296	どん亭			fast_food							beef_bawl;curry;soba	24/7
+26.21794	127.69275	アメリカ食堂			restaurant
+26.21850	127.69428	マツモトキヨシ			pharmacy								10:00-21:00	那覇市	安里		3	13
+26.21854	127.69548	はな家			pub
+26.21822	127.69425	ほっともっと			fast_food	deli						japanese		那覇市	安里	2	4	２
+26.21887	127.69075	イオンドラッグ				chemist								那覇市	牧志	2	259	4
+26.21879	127.69093	大戸屋		大戶屋	restaurant							japanese
+26.22025	127.69135	沖縄サンプラザホテル					hotel
+26.22011	127.69039	ローソン				convenience							24/7	那覇市	安里	一丁目	8	4
+26.22401	127.69553	サブウェイ			fast_food							sandwich
+26.21800	127.69300	Sand's diner			restaurant							burger;mexican
+26.22339	127.69546	ローソン				convenience							24/7					那覇市おもろまち1-1-12
+26.21938	127.69310	ひまわり薬局 那覇店			pharmacy
+26.21779	127.69346	ファミリーマート				convenience							24/7					沖縄県那覇市安里２丁目１番１号
+26.21838	127.69519	マキシーアルパ					hostel
+26.21852	127.69526	Papa Chicken			restaurant							korean
+26.22075	127.69097	崇元寺御嶽			place_of_worship
+26.21963	127.69308	Crepe no Mori			fast_food
+26.21881	127.69560	鳥貴族			pub
+26.21799	127.69288	セブン-イレブン				convenience							24/7	那覇市	安里	1	1	59
+26.22381	127.69402	ファミリーマート				convenience							24/7	那覇市	おもろまち	1	3	31
+26.22420	127.69571	ダイコクドラッグ			pharmacy
+26.21876	127.69422	El Lequio			bar								Mo-Su 19:00-02:00
+26.22403	127.69547	松屋		松屋	fast_food							beef_bowl
+26.21787	127.69387	ユニオン スカラ				supermarket							Mo-Su 09:00-21:00
+26.21837	127.69628	とりいちず			pub
+26.22242	127.69677	アルファ薬局			pharmacy
+26.21880	127.69422	小梅			pub									那覇市安里1丁目3-3 １F A
+26.21813	127.69696	はんこ屋さん21				stationery
+26.21784	127.69697	宇良薬局			pharmacy
+26.21774	127.69692	SUDAKA			restaurant
+26.21813	127.70213	ゆうなみ			restaurant							Okinawa soba
+26.22277	127.69841	おもろまち		歌町					station					那覇市	おもろまち	四丁目	1
+26.22123	127.70116	ルーラーズ・タコライス			restaurant
+26.22084	127.69862	330サムギョプサル			restaurant							korean
+26.22294	127.69844	ファミリーマート				convenience							Mo-Su 06:30-22:00
+26.21770	127.69706	FAB Inn					hotel
+26.22518	127.69371	東横INN那覇新都心おもろまち					hotel						24/7					那覇市おもろまち1-2-27
+26.22509	127.69652	アルモントホテル					hotel							那覇市	おもろまち	4	3	8
+26.22478	127.69488	和風亭			restaurant							japanese
+26.23010	127.69290	目利きの銀次			pub							japanese	Mo-Su 18:00-02:00
+26.22502	127.69469	スターバックス			cafe							coffee_shop
+26.22602	127.69528	サンエー				supermarket							Mo-Su 09:00-23:00	那覇市		おもろまち四丁目	4	9
+26.22649	127.69214	ヤマダデンキ				electronics							Mo-Su 10:00-20:00
+26.22925	127.69112	びっくりドンキー			restaurant							burger	Mo-Su 11:00-02:00
+26.22794	127.69223	トイザらス				toys
+26.22460	127.69505	ミスタードーナツ			fast_food							donut
+26.22568	127.69436	ハンズ				variety_store							Mo-Su 09:00-22:00	那覇市	おもろまち	4丁目	4	9
+26.22583	127.69568	エディオン				electronics							Mo-Su 09:00-22:00
+26.22427	127.69453	展示広場					museum						Mo-Fr 09:00-15:00
+26.22997	127.69047	無印良品				variety_store							Mo-Su 10:00-22:00
+26.22844	127.69184	コープ				supermarket
+26.22929	127.69138	シュープラザ				shoes
+26.22541	127.69454	サーティワンアイスクリーム			ice_cream							ice_cream
+26.22568	127.69455	球陽堂書店				books
+26.22840	127.69167	ココカラファイン			pharmacy	chemist
+26.22501	127.69510	ケンタッキーフライドチキン			fast_food							chicken
+26.22511	127.69517	マクドナルド			fast_food							burger						那覇市おもろまち4-4-9
+26.22865	127.69175	やざえもん 沖縄新都心あっぷるタウン店			restaurant							sushi
+26.22646	127.69514	ダイソー				variety_store							Mo-Su 09:00-22:00
+26.22759	127.69633	けんぱーのすばやー			restaurant							traditional;noodle	We-Mo 11:00-19:00
+26.22835	127.69208	Seafood Crusine Ichi Naha			restaurant
+26.22510	127.69505	NAHA FOOD COURT			food_court
+26.22857	127.69193	キャンドゥ				variety_store
+26.22530	127.69445	大阪王将		大阪王將	restaurant							japanese;chinese
+26.23015	127.69263	セブン-イレブン				convenience							24/7	那覇市	天久	1丁目	9	1
+26.22488	127.69525	貢茶		貢茶	cafe							bubble_tea
+26.22553	127.69594	無印良品				variety_store
+26.22587	127.69099	Cafeゆんたく			restaurant								Mo-Fr 10:00-18:00
+26.23031	127.69416	FIVE FANTASISTA				sports
+26.22426	127.69532	セブン-イレブン				convenience
+26.22434	127.69548	pizza salvatore cuomo			restaurant							pizza
+26.22518	127.69652	鉢嶺時計店				watches							Mo-Su 10:30-19:30	那覇市	おもろまち	4	3	8
+26.22513	127.69643	ファミリーマート				convenience							24/7	那覇市	おもろまち	4	3	8
+26.22823	127.69178	しゃぶ葉			restaurant							buffet
+26.22815	127.69083	沖縄地区税関広報展示室					museum
+26.22539	127.69530	GLOBAL WORK				clothes
+26.22489	127.69480	かつ乃屋			restaurant							japanese
+26.22496	127.69472	すずらん			restaurant							ramen
+26.22523	127.69231	ホテルストーク					hotel
+26.22934	127.69186	おもろまち薬局			pharmacy
+26.22558	127.69418	ユニクロ				clothes							10:00-22:00	那覇市		4	4	9
+26.22746	127.70076	A&W			fast_food							burger						那覇市おもろまち4−21−22
+26.22511	127.69897	牛角			restaurant							barbecue		那覇市	おもろまち	4	19	23
+26.22990	127.69858	モスバーガー			fast_food							burger
+26.22785	127.69984	BAR 18 ARTIST GUILD			pub
+26.22644	127.69761	ぱいかじ			restaurant							regional
+26.22941	127.69774	ドラッグイレブン			pharmacy
+26.22930	127.70210	焼肉五苑			restaurant							yakiniku
+26.22464	127.69809	ケイウノ				jewelry
+26.22457	127.69819	叙々苑			restaurant							fine_dining
+26.22918	127.70206	くら寿司		藏壽司	fast_food							sushi
+26.22817	127.69697	ほっともっと			fast_food							japanese	Mo-Su 09:00-23:00
+26.23012	127.70189	キャンドゥ				variety_store
+26.22974	127.70183	ドラッグイレブン			pharmacy
+26.22425	127.70319	ふく薬局			pharmacy
+26.22457	127.69812	乃が美				bakery							11:00-19:00
+26.23017	127.70206	ユニオン				supermarket							24/7
+26.22641	127.70086	セブン-イレブン				convenience
+26.22490	127.70047	大戸屋		大戶屋	restaurant							japanese
+26.22597	127.69706	Soup Soup			restaurant							soup	Mo-Su 10:00-21:00	那覇市	おもろまち	4	7	29
+26.23020	127.70195	しまむら				clothes
+26.23002	127.70204	マムズフードオキナワ				supermarket							Mo-Su 10:00-20:00
+26.22876	127.70188	松屋		松屋	fast_food							beef_bowl
+26.21996	127.70691	ピザーラ			fast_food							pizza
+26.22007	127.70667	大新電気				electronics
+26.21998	127.70686	梅八			pub
+26.22006	127.70655	沖縄尚武堂				sports
+26.21969	127.70696	島寿司			restaurant							sushi
+26.21927	127.70871	首里観音堂			place_of_worship
+26.22316	127.70494	ファミリーマート				convenience							24/7					那覇市真嘉比３-１５-２１
+26.22375	127.70559	マクドナルド			fast_food							burger	24/7
+26.21914	127.70821	赤マルソウ入口								memorial
+26.22405	127.70505	BAKERY LAB Stay Gold				bakery							Tu-Sa 11:00-19:00	那覇市	真嘉比	三丁目	15	39
+26.21904	127.70845	萬歳嶺記								memorial
+26.21798	127.71617	首里城公園					museum							那覇市		首里金城町一丁目	2
+26.21891	127.71588	首里聖アンデレ教会			place_of_worship
+26.21893	127.71557	首里城前ストアー				convenience
+26.22028	127.71387	ちゃんるーむ			cafe
+26.21998	127.71488	山城まんじゅう				confectionery
+26.22004	127.71491	SUI			cafe
+26.21952	127.71633	ほりかわ			restaurant							soba	Fr-We 11:00-18:00
+26.21790	127.71419	一中健児の塔								memorial
+26.21960	127.71312	友愛の碑								memorial
+26.22029	127.71476	阿波連商店				confectionery
+26.22032	127.71438	スナック　再会			bar
+26.21965	127.71596	たこ焼き　安さん			restaurant
+26.21960	127.71594	首里そば			restaurant							regional
+26.21995	127.71618	制服指定店　イケハタ				clothes
+26.21910	127.71500	おうちごはんe			restaurant
+26.21901	127.71549	おにぎり処　nana-musubi			restaurant
+26.21887	127.71178	ポケットマーニー			restaurant
+26.22341	127.71468	普天間権現発祥之地			place_of_worship
+26.22043	127.71639	ぶくぶく茶屋かりい山房			cafe
+26.22156	127.71649	金武御殿			place_of_worship
+26.22005	127.71328	ぜんざいの店 純			cafe							ice_cream;japanese	Mo-Su 13:00-19:00					4 8
+26.22016	127.71606	WOLFBRÄU			pub									那覇市	首里池端町		34
+26.22010	127.71289	Gallery - Shuri Terrace					gallery
+26.23065	127.70603	ケンタッキーフライドチキン			fast_food							chicken
+26.22910	127.70763	ほっともっと			fast_food							japanese
+26.23009	127.70355	出雲大社 沖縄分社			place_of_worship
+26.22865	127.70785	イオンドラッグ			pharmacy								Mo-Su 10:00-23:00
+26.22882	127.70769	ダイソー				variety_store							Mo-Su 09:00-21:00
+26.22572	127.70668	丸玉				confectionery
+26.22936	127.71446	末吉宮			place_of_worship									那覇市		首里末吉町一丁目	8
+26.22878	127.71335	玉城朝薫生誕三百年記念碑								memorial
+26.22648	127.71185	クイニー				bakery
+26.22753	127.71005	市立病院前	市立醫院前	市立醫院前					station
+26.20452	127.72269	ローソン				convenience							24/7	南風原町	新川		64
+26.20334	127.71734	真地大橋					viewpoint
+26.20629	127.72373	ドトールコーヒーショップ			cafe							coffee_shop
+26.21726	127.71730	西のアザナ					viewpoint
+26.21700	127.71937	首里城		首里城						castle			Dec-Mar Mo-Su 08:30-18:00; Apr-Jun Mo-Su 08:30-19:00; Jul-Sep Mo-Su 08:30-20:00; Oct-Nov Mo-Su 08:30-19:00	那覇市	首里金城町	１丁目	2
+26.21225	127.71881	金城ダム					viewpoint
+26.21404	127.72038	空手古武術首里手発祥の地								memorial
+26.21499	127.72153	末衛増獄　シーマタキ			place_of_worship
+26.21713	127.71673	真珠道 (シマシービラ)								memorial
+26.21654	127.71813	真玉森御嶽			place_of_worship
+26.21698	127.71865	首里森御嶽			place_of_worship
+26.21385	127.72045	雨乞嶽			place_of_worship									那覇市	首里崎山町	一丁目	77
+26.21687	127.72018	アカタ御ヂヤウノ御嶽			place_of_worship
+26.21561	127.72021	沖縄黒糖カレー　あじとや			restaurant							regional
+26.21298	127.71798	Dessert Labo Chocolat			restaurant
+26.21707	127.72169	ホームシェフのパン　クロックムシュー				bakery							11:30+
+26.21725	127.72060	東のアザナ					viewpoint
+26.21411	127.72026	Amagoidake observatory					viewpoint
+26.21748	127.72121	View of Naha and Ocean					viewpoint
+26.21724	127.71976	ミュージアムショップ球陽				gift
+26.21722	127.72037	御内原ノマモノ内ノ御嶽(ウチアガリノ御イベ)			place_of_worship
+26.21643	127.72477	CAMPUSヤカビ				clothes
+26.21769	127.72360	MAL食堂			restaurant
+26.21746	127.72342	咲元酒造創業の地								memorial
+26.21740	127.72340	炭焼 鳥ほり			pub
+26.21809	127.71705	石門					viewpoint
+26.21937	127.72156	首里教会			place_of_worship
+26.21815	127.72297	国王頌徳碑								memorial
+26.21969	127.71978	ローソン				convenience							24/7	那覇市	首里当蔵町	二丁目	13
+26.21809	127.72309	ワールド伊志嶺				jewelry
+26.21956	127.71964	琉球茶房			restaurant
+26.21964	127.71953	Ryukyu sabo Aibiuna		琉球茶坊	restaurant								"Mo-Su 11:00-15:00, 17:00-23:00"
+26.22325	127.72054	アジア物産				supermarket								那覇市		首里赤平町二丁目	12	101
+26.22416	127.71981	キンジョー				bakery
+26.21860	127.72284	セブン-イレブン				convenience							24/7	那覇市	首里汀良町	一丁目	29	2
+26.22399	127.71824	琉球新麺 通堂 儀保駅前店			restaurant							noodle
+26.21769	127.72255	西来院			place_of_worship
+26.21801	127.71710	国王頌徳碑								memorial
+26.21805	127.71697	真珠湊之碑								memorial
+26.21771	127.71698	史跡　首里城跡								memorial
+26.21771	127.71709	琉球大学跡								memorial
+26.21856	127.71892	沖縄師範学校跡								memorial
+26.21848	127.71906	円覚寺跡								memorial
+26.21840	127.71814	重修天女橋碑記								memorial
+26.21931	127.71925	沖縄県師範学校附属小学校跡								memorial
+26.21948	127.72218	首里汀良町の獅子舞い								memorial
+26.21797	127.72243	天水龍大御神の御嶽			place_of_worship
+26.21968	127.72036	KAZUHUMI GANAHA ART GALLERY					gallery
+26.21986	127.71949	SuiSavon 首里石鹸　当蔵ギャラリーショップ本店				cosmetics
+26.22015	127.71915	Nepal Spice Kitchen KASTHAMANDAP			restaurant							nepalese;indian;curry
+26.21996	127.71998	おっぱアイスジェラート			ice_cream
+26.21903	127.72189	トレンドさつき				electronics
+26.21997	127.71992	スナック　Rookie			bar
+26.22007	127.71957	RYUKYU-LIFE			restaurant
+26.21966	127.72046	Blups Greentea&coffee			cafe
+26.21782	127.72295	TOUCHA BAKE SHOP				pastry
+26.21796	127.72297	コミュニティカフェ			cafe
+26.21901	127.72282	うない			pub
+26.22350	127.71713	キクムラ				sports
+26.22367	127.71787	知念商店				variety_store
+26.22090	127.71850	富久屋			restaurant							japanese
+26.22055	127.71958	山下珈琲店			cafe							coffee_shop
+26.22053	127.71987	A demain			restaurant
+26.22099	127.71851	楽茶陶房うらら			cafe
+26.22006	127.71962	suisui			restaurant
+26.22047	127.71695	engastronomia Giulietta			restaurant							italian	Tu-Sa 11:30-20:00	那覇市	首里池端町		2	1F
+26.22032	127.71832	rokkan COFFEE SHURI			cafe									那覇市	首里当蔵町	二丁目	14	やまごうビル1F
+26.21970	127.71974	ローソン				convenience								那覇市	首里当蔵町	二丁目	13
+26.22394	127.71723	玉城朝薫生誕之地								memorial
+26.21998	127.72149	伊江御殿跡					attraction
+26.21779	127.72402	くいものBar TANTO			bar
+26.21809	127.72365	カフェ スマイリー			cafe
+26.21816	127.72391	スナック さち			pub
+26.21852	127.72468	南谷茶房			cafe							coffee_shop	Th-Tu 10:00-18:00					4-8-2
+26.21870	127.72496	屋台赤道ラーメン　首里駅前店			restaurant							noodle
+26.21910	127.72498	pico食堂			restaurant
+26.21808	127.72389	麺どころ　米井加			restaurant							noodle
+26.21808	127.72391	B×M			pub
+26.21808	127.72383	ストリートパーラー			restaurant
+26.21813	127.72390	ラウンジ楓			restaurant
+26.21813	127.72388	TSUKA2			bar
+26.21815	127.72399	琉球ぱおず			restaurant
+26.21889	127.72456	首里ここち			pub									那覇市	首里汀良町	三丁目	14
+26.21815	127.72380	のみくい屋台			pub
+26.21818	127.72389	Chichimun			restaurant
+26.21791	127.72386	Cafe Lotta			cafe								Tu-Fr 12:00-16:00	那覇市	首里鳥堀町	一丁目	45
+26.21791	127.72389	東京下町の味　もんじゃ焼　お好み焼			restaurant							japanese
+26.21789	127.72395	ななほし食堂			restaurant								"Tu-We, Fr-Sa 14:00-21:30"	那覇市	首里鳥堀町	一丁目	45	那覇市首里鳥堀町1丁目45-2
+26.22835	127.72001	養老乃瀧 首里第７支店			pub
+26.22459	127.71908	儀保	儀保						station					那覇市		首里儀保町三丁目	14	3
+26.22493	127.71807	タコちゃんハウス			fast_food
+26.23651	127.67773	那覇港新港埠頭					viewpoint
+26.23217	127.68284	天龍大御神			place_of_worship
+26.23558	127.68685	ローソン				convenience							24/7	那覇市	天久	2	31	10
+26.23534	127.68862	こなや			restaurant							regional
+26.23420	127.68556	琉球新報 新聞博物館					museum						Mo-Fr 10:00-17:00
+26.23247	127.68586	KIMONO HEARTS OKINAWA				clothes
+26.23403	127.68551	セブン-イレブン				convenience							24/7
+26.23105	127.68731	Le Cuip				bakery
+26.23098	127.68638	吉野家	吉野家	吉野家	fast_food							beef_bowl	24/7
+26.23552	127.68844	オフィスセンター善林堂				stationery							Mo-Fr 10:00-20:00; Sa-Su 09:00-20:00
+26.23470	127.68943	しゃぶしゃぶ温野菜			restaurant							japanese
+26.23856	127.68228	臨海寺			place_of_worship
+26.23840	127.68176	ほっともっと			fast_food							japanese
+26.23971	127.68513	Naha Players Cafe			bar
+26.23961	127.68709	業務用食品スーパー				supermarket
+26.23992	127.68460	まるたま			fast_food							fish_and_chips
+26.23335	127.69301	CoCo壱番屋			restaurant							curry;japanese						沖縄県那覇市天久1-2-8
+26.23411	127.69215	ほっともっと			fast_food							japanese
+26.23301	127.69358	牛角			restaurant							barbecue						沖縄県那覇市天久1-28-28
+26.23276	127.69547	共伸事務機				stationery							Mo-Fr 09:00-18:00; Sa 09:00-15:00
+26.23367	127.69246	セブン-イレブン				convenience
+26.23424	127.69085	Food & Package Ribbon				supermarket
+26.23102	127.69468	MAJOPAN				bakery
+26.23537	127.70080	ゼッテリア			fast_food							burger
+26.23319	127.70221	ローソン				convenience							24/7
+26.23086	127.70305	古島		古島					station
+26.23182	127.69916	JAPANESE ROBATA ぴかり魚			pub									那覇市	銘苅	2	5	28
+26.23990	127.69129	イオンドラッグ			pharmacy
+26.23779	127.69557	アイランドグリル那覇			restaurant								"Mo-Su 11:00-15:30, 17:30-21:00"
+26.23644	127.70734	すき家			fast_food							beef_bowl
+26.23648	127.70472	ブエノチキン			fast_food							chicken
+26.23705	127.70480	hoppepan				bakery							Th-Su 10:00-19:00	浦添市	内間	二丁目	10	10
+26.23634	127.70956	沢岻グスク								castle
+26.23511	127.71143	小雨堂				books
+26.23446	127.71412	ファミリーマート				convenience
+26.23755	127.70475	ファミリーマート				convenience							24/7	浦添市	内間	3丁目	30	-20
+26.23897	127.70573	かつ屋			restaurant							fries
+26.23717	127.72232	サンエー				supermarket							Mo-Su 09:00-23:00
+26.23326	127.71992	マツモトキヨシ			pharmacy								Mo-Su 09:00-22:00	那覇市	首里大名町	３丁目	80
+26.23543	127.72015	慈伴賜 (ジバンシー)			cafe								24/7
+26.23752	127.72304	A&W サンエー経塚店			fast_food							burger		浦添市	経塚		652	1
+26.23774	127.72242	マツモトキヨシ			pharmacy													沖縄県浦添市経塚652-1
+26.23736	127.72227	ダイソー				variety_store								浦添市	経塚		652	1
+26.23789	127.72292	ヴィレッジヴァンガード				variety_store
+26.23801	127.72272	無印良品				variety_store
+26.23790	127.72200	ローズガーデン			restaurant							american
+26.23774	127.72261	ABCマート				shoes
+26.23810	127.72324	エディオン				electronics
+26.23765	127.72315	スターバックス		星巴克	cafe							coffee_shop
+26.23798	127.72338	宮脇書店				books
+26.23767	127.72453	ルーナ薬局			pharmacy									浦添市	経塚		676	1
+26.20390	127.66329	小禄すみれ児童公園						park
+26.20344	127.66260	NAHA RAYMOND IN HOTEL					hotel
+26.22102	127.66566	波の上うみそら公園						park
+26.20435	127.67475	奥武山公園						park
+26.20266	127.67711	沖宮		沖宮	place_of_worship									那覇市		奥武山町	44
+26.20275	127.66816	がじゃんびら公園						park
+26.20151	127.66755	こすもす児童公園						park
+26.20408	127.66762	山下西児童公園						park
+26.20264	127.66897	山下東児童公園						park
+26.20015	127.66770	セブン-イレブン				convenience
+26.19923	127.66570	小禄金城公園						park
+26.20081	127.66692	ファミリーマート				convenience
+26.20047	127.67524	セブン-イレブン				convenience
+26.19831	127.68641	漫湖公園						park
+26.20463	127.68280	壺川東公園						park
+26.19796	127.68049	漫湖公園 (鏡原側)						park
+26.20126	127.67817	七段			pub
+26.20404	127.68116	ザ・ビッグ				supermarket							Mo-Fr 08:00-00:00
+26.20222	127.68355	サンエー				supermarket
+26.20094	127.68493	ローソン				convenience							24/7	那覇市	古波蔵	3丁目	8	1
+26.20035	127.68811	古波蔵公園						park
+26.20015	127.68542	すき家			fast_food							beef_bowl
+26.20281	127.68397	SOBE Residence X Hotel					hotel
+26.20078	127.69309	与儀わんぱく公園						park
+26.20038	127.69119	与儀ちびっこ公園						park
+26.20072	127.69664	与儀げんき公園						park
+26.20167	127.69645	サンエー				supermarket
+26.20157	127.69601	ブックオフ				books
+26.20243	127.69084	与儀なかよし公園						park
+26.20130	127.69457	グリーンドラッグ			pharmacy
+26.20211	127.70114	長田北公園						park
+26.20041	127.70155	長田南公園						park
+26.20363	127.70286	長田西公園						park
+26.20287	127.70148	丸大				supermarket
+26.20263	127.69844	りうぼう				supermarket												沖縄県那覇市国場７０３
+26.20113	127.70116	ローソン				convenience
+26.20411	127.71572	識名園						park					Th-Tu 09:00-17:30
+26.20400	127.70728	ファミリーマート				convenience							24/7					沖縄県那覇市識名3-12-18
+26.20126	127.71236	識名公園						park
+26.20015	127.71487	あけぼのラーメン			restaurant							chinese
+26.20096	127.71499	識名そば			restaurant							noodle
+26.20010	127.71403	ローソン				convenience							24/7	那覇市	上間		205番地	1
+26.20638	127.67423	沖縄ユニフォーム				clothes
+26.20655	127.67543	沖縄国際ユースホステル					hostel
+26.21012	127.67627	Hotel Resol Trinity Naha					hotel
+26.21060	127.67362	Re:TIME					hotel
+26.20785	127.67463	明治橋の由来								memorial
+26.21776	127.67595	福州園		福州园				garden
+26.21856	127.67747	松山公園						park
+26.21510	127.67717	コンドミニアム ピースランド久米					hotel
+26.21316	127.67715	EXES					hotel
+26.21766	127.67265	料亭那覇			restaurant
+26.21750	127.67065	HOTEL BRICK					hotel
+26.21765	127.67082	BiBi Hotel 波之上					hotel
+26.21137	127.67072	那覇埠頭前緑地						park
+26.21447	127.66712	かねひで				supermarket							Mo-Su 07:00-23:00
+26.21382	127.66685	千代田ブライダルハウス				clothes
+26.21258	127.66946	西児童公園						park
+26.21596	127.66746	パシフィックホテル沖縄					hotel
+26.21700	127.66926	旅の宿らくちん					hotel
+26.21678	127.66999	辻南公園						park
+26.21347	127.66627	ロワジールホテル沖縄					hotel
+26.21505	127.66882	りうぼう				supermarket
+26.21395	127.66985	TISSAGE HOTEL					hotel							那覇市	西	2	14	1
+26.21345	127.66785	Rembrandt Style NAHA					hotel
+26.21339	127.66811	民宿那覇					guest_house
+26.21754	127.66957	沖縄ホテルコンチネンタル					hotel							那覇市	辻	2	19	2
+26.21408	127.67348	ファミリーマート				convenience							24/7					沖縄県那覇市東町２７−９
+26.21336	127.67551	ホテルリビングイン旭橋駅前 アネックス					hotel
+26.21316	127.67541	ホテルユクエスタ旭橋					hotel
+26.21410	127.67592	東横イン					hotel
+26.21325	127.67669	ダイワロイネットホテル					hotel
+26.21204	127.67499	ダブルツリー・バイ・ヒルトン那覇					hotel							Naha	東町			3-15
+26.21330	127.67690	燕郷房			restaurant							chinese
+26.21542	127.67605	久米公園						park
+26.21265	127.67236	THE NEST					hotel
+26.21168	127.67103	ホテルナハ港					hotel
+26.21715	127.67126	HOTEL PRECIA					hotel
+26.21533	127.67655	那覇中央教会			place_of_worship
+26.21380	127.67482	ファミリーマート				convenience							24/7	那覇市	東町	7	14
+26.21433	127.67278	ホテル・トリフィート那覇旭橋					hotel							那覇市	西	1	11	19
+26.21239	127.67133	ネストホテル					hotel
+26.21315	127.67108	NAHA WEST INN					hotel							那覇市		西１丁目	16	7
+26.21333	127.67104	NAHA WEST INN					hotel
+26.21254	127.67605	Mr.KINJO					hotel
+26.21750	127.67315	すき家			fast_food							beef_bowl	Mo-Su 04:00-03:00
+26.20562	127.67902	メルキュールホテル					hotel
+26.20797	127.67880	タウンプラザかねひで				supermarket
+26.20808	127.68014	阿手川公園						park
+26.20918	127.68158	泉公園						park
+26.21093	127.68363	セブン-イレブン				convenience							24/7	那覇市	松尾	1	21	55
+26.20633	127.68007	Shakey's			restaurant							pizza
+26.20546	127.68045	エープライス				supermarket							Mo-Su 10:00-19:00
+26.20485	127.68084	ドラッグイレブン			pharmacy
+26.20494	127.68103	吉野家	吉野家	吉野家	fast_food							beef_bowl
+26.20805	127.67764	東急ステイ那覇					hotel
+26.21102	127.67807	泉崎公園						park
+26.20599	127.68085	鶴小			restaurant							noodle;traditional
+26.20881	127.67899	グランドストーン			cafe
+26.20518	127.68136	セブン-イレブン				convenience
+26.20881	127.68037	沖縄ハーバービューホテル					hotel
+26.20953	127.68512	城岳公園						park
+26.20681	127.68696	中央公園						park
+26.20553	127.68984	セブン-イレブン				convenience							24/7					36-1
+26.20699	127.68519	サンエー				supermarket
+26.20967	127.68555	セブン-イレブン				convenience							Mo-Su 00:00-00:00
+26.21459	127.68375	沖縄国際プラザホテル					hotel
+26.21788	127.68854	りっかりっか湯			public_bath								06:00-24:00	那覇市		2	16	36
+26.21115	127.69000	のうれんプラザ			marketplace
+26.21763	127.68175	ファミリーマート				convenience							24/7	那覇市	久茂地	2	12	5
+26.21118	127.68877	セブン-イレブン				convenience							24/7	那覇市		樋川二丁目	1	35
+26.21401	127.68076	オーガストイン久茂地					hotel
+26.21561	127.68124	ファミリーマート				convenience
+26.21418	127.68095	普天間洋服店				clothes
+26.21383	127.68155	御菓子御殿				confectionery
+26.21452	127.68346	HOTEL NAHA CITY					hotel
+26.21311	127.67734	OKINAWA KARIYUSHI LCH.					hotel
+26.21752	127.67984	OMO5沖縄那覇					hotel							那覇市	松山	1	3	16
+26.21274	127.67952	愛のシーサー公園						park
+26.21679	127.68056	沖縄ゲストハウス グラン那覇					guest_house
+26.21510	127.68074	美栄橋公園						park
+26.21551	127.67749	西鉄リゾートイン那覇					hotel
+26.21339	127.67819	アルモントホテル					hotel
+26.21704	127.68034	ファミリーマート				convenience
+26.21236	127.68234	HOTEL GRAND CONSORT NAHA					hotel
+26.21405	127.68275	ホテルグレイスリー那覇					hotel
+26.21309	127.67749	ダイワロイネットホテル					hotel
+26.21676	127.67797	大典寺			place_of_worship
+26.21578	127.68102	セブン-イレブン				convenience
+26.21239	127.67835	グラヴィトン					hotel
+26.21480	127.67881	THE ROYAL PARK ICONIC HOTEL NAHA					hotel
+26.21613	127.68931	那覇市伝統工芸館					museum
+26.21536	127.68620	HOTEL LANTANA					hotel
+26.21512	127.68550	ホテルコレクティブ					hotel
+26.21583	127.68592	ホテルJALシティ那覇					hotel											沖縄県那覇市牧志１丁目３−７０
+26.21640	127.68990	ホテル パームロイヤルNAHA					hotel							那覇市				3-9-10
+26.21683	127.68755	ホテル アートステイ 那覇国際通り					hotel							那覇市	牧志	1	3	43
+26.21532	127.68709	牧志南公園						park
+26.21586	127.68779	ドン・キホーテ		唐吉訶德		variety_store							Mo-Su 09:00-05:00	那覇市	松尾	2丁目	8	19
+26.21661	127.68979	ホテル パームロイヤルNAHA					hotel
+26.21440	127.69002	ハイアットリージェンシー那覇沖縄					hotel
+26.21524	127.68949	希望が丘公園						park
+26.21636	127.68977	我部祖河そば			restaurant							noodle
+26.21265	127.68925	CABIN&HOTEL CONSTANT NAHA					hotel
+26.21688	127.68800	ドラッグイレブン			pharmacy
+26.21454	127.68829	第一牧志公設市場		第一牧志公设市场	marketplace								Mo-Su 08:00-20:00
+26.21224	127.68622	松尾公園						park
+26.21730	127.68782	JR九州ホテル ブラッサム那覇					hotel
+26.21330	127.68623	松尾公園						park
+26.21203	127.68901	LESTEL NAHA					guest_house
+26.21353	127.68858	セブン-イレブン				convenience							24/7
+26.21375	127.68942	Mr.KINJO					hotel
+26.21608	127.68422	沖縄第一ホテル					hotel
+26.21280	127.68517	ファミリーマート				convenience							24/7	那覇市	松尾	1	13	10
+26.21394	127.68993	琉球ステーキ KIWAME			restaurant							steak_house
+26.21629	127.68583	花はな商店			restaurant							noodle;regional	"Mo-Tu 10:30-15:30; Th-Fr 10:30-15:30; Sa-Su 10:30-16:00, 17:30-20:00"
+26.21501	127.69016	きじむなぁ			restaurant							regional
+26.21565	127.68403	サウスウエストグランドホテル					hotel
+26.21466	127.68435	美らキャビン					hostel
+26.21464	127.68544	かりゆしコンドミニアムリゾート那覇 龍神ホテル浮島					hotel
+26.21850	127.66922	三文殊公園						park
+26.21993	127.66701	那覇ビーチサイドホテル					hotel
+26.22012	127.66628	波の上緑地						park
+26.21862	127.66973	HOTEL SANSUI NAHA					hotel
+26.22132	127.67198	波の上ビーチ									beach
+26.22069	127.67215	旭ヶ丘公園						park
+26.22009	127.67158	護国寺			place_of_worship
+26.22008	127.67279	対馬丸記念館		對馬丸紀念館			museum						Fr-We 09:00-17:00
+26.22212	127.67313	若狭海浜公園						park
+26.21857	127.67482	松山公園						park
+26.22105	127.67363	マックスバリュ				supermarket							24/7	那覇市	若狭	1	19	1
+26.22010	127.67597	ビクトリアホテル					hotel
+26.21917	127.67151	天理教			place_of_worship
+26.22091	127.67323	波之上クリスタルホテル					hotel
+26.21818	127.67197	Mr.KINJO					hotel
+26.21983	127.67616	アパホテル					hotel
+26.21878	127.67178	New Normal Hotel in Naminoue					hotel
+26.22041	127.67119	波上宮		波上宮	place_of_worship									那覇市	若狭	1丁目	5	11
+26.22376	127.67724	若狭公園						park
+26.22367	127.67615	若狭海浜公園						park
+26.21934	127.67018	辻・若狭緑地						park			wood
+26.21821	127.67082	辻公園						park
+26.22063	127.68236	ファミリーマート		全家		convenience							24/7					沖縄県那覇市松山２丁目４−１１
+26.22284	127.68110	前島北公園						park
+26.22027	127.68288	リッチモンドホテル					hotel
+26.21797	127.68021	アパホテル					hotel
+26.21991	127.68185	エスティネート ホテル					hotel
+26.21938	127.68143	La'gent					hotel
+26.22138	127.68272	コンフォートイン 那覇泊港					hotel
+26.21998	127.68042	ホテルブライオン那覇					hotel
+26.21955	127.67997	GRGホテル那覇					hotel
+26.21973	127.67940	ソルヴィータホテル那覇					hotel
+26.22006	127.67942	若松公園						park
+26.21838	127.68129	ホテルエアウェイ					hotel
+26.21868	127.68045	セブン-イレブン				convenience
+26.22183	127.68135	リゾネックス那覇					hotel
+26.22096	127.68068	花笠食堂			restaurant							traditional
+26.22240	127.68327	ホテルアクアチッタナハ by WBF					hotel
+26.22358	127.68065	若狭小公園						park
+26.21892	127.68228	久茂地公園						park
+26.22385	127.68140	沖縄船員会館					hotel							那覇市	前島	三丁目	25	50
+26.22240	127.68007	Hotel cuculu					hotel
+26.22245	127.67994	Lang Tang【ランタン】			restaurant							japanese;ラーメン;創作料理;コース料理		那覇市	前島	三丁目	21	1
+26.21949	127.68231	ネストホテル那覇					hotel
+26.22326	127.68072	ローソン				convenience							24/7	那覇市	若狭	三丁目	43	15
+26.22053	127.68225	PRINCE SMART INN					hotel							那覇市	Matsuyama	松山2丁目	4	13
+26.22339	127.68140	ホテルピースアイランド那覇					hotel
+26.22002	127.68332	ファミリーマート				convenience							24/7	那覇市	久茂地	2	23	20
+26.21861	127.68582	D-naha				mall							Mo-Su 10:00-22:00	那覇市	牧志	1	19	29
+26.22033	127.68855	前島南公園						park
+26.21990	127.68456	セブン-イレブン				convenience
+26.22249	127.68429	海のちんぼらぁ			pub
+26.21806	127.68747	エナジックホテル山市					hotel
+26.21932	127.68814	ファミリーマート				convenience							24/7	那覇市	牧志	二丁目	20	20
+26.22023	127.68574	前島中公園						park
+26.22164	127.68694	前島東公園						park
+26.22411	127.68598	ファミリーマート				convenience
+26.21889	127.68446	ホテル ストレータ 那覇					hotel
+26.22367	127.68673	セブン-イレブン				convenience
+26.22307	127.68471	魚屋直営すし食堂魚まる			restaurant							sushi
+26.22105	127.68927	セブン-イレブン				convenience							24/7	那覇市	泊	1	7	1
+26.21905	127.68815	セブン-イレブン				convenience
+26.21799	127.68661	月光荘					hostel
+26.22260	127.68463	セブン-イレブン				convenience
+26.22333	127.68496	LACER OKINAWA NAHA TOMARIPORT					hotel
+26.21858	127.68478	MOSS okinawa			restaurant								17:00-22:30
+26.22191	127.69010	いなり屋ゴン			restaurant
+26.22180	127.69016	とまり薬局			pharmacy
+26.22967	127.69089	天久りうぼう楽市				mall							24/7	那覇市	天久	一丁目	1	1
+26.23063	127.68953	天久りうぼう楽市				mall							24/7	那覇市	天久	１丁目	2	1
+26.21862	127.68377	東横イン 那覇美栄橋駅					hotel
+26.22539	127.69044	黄金森公園						park
+26.22417	127.68957	泊北公園						park
+26.23203	127.68115	新港ふ頭東緑地						park
+26.22055	127.69062	崇元寺公園						park
+26.23088	127.68638	ファミリーマート				convenience
+26.23001	127.68025	泊港漁市場 (泊いゆまち)		泊港漁市場	marketplace								Mo-Su 06:00-18:00
+26.22846	127.68226	聖現寺			place_of_worship
+26.22677	127.68305	ファミリーマート				convenience
+26.22710	127.68131	那覇ハーリー会館					museum
+26.22558	127.67922	ホテルアンテルーム那覇					hotel
+26.23050	127.68643	ガスト			restaurant
+26.22487	127.68445	泊埠頭緑地						park
+26.22975	127.68437	上之屋北公園						park
+26.22984	127.68588	パーフェクトリバティー教団			place_of_worship
+26.22905	127.68746	上之屋フレンドパーク						park
+26.22670	127.68798	タカマサイ公園						park
+26.22818	127.68483	上之屋南公園						park
+26.22685	127.68421	新屋敷公園						park
+26.22719	127.68545	Sea-PaっPa					hotel							那覇市泊3丁目5－11カデナビル2F
+26.22603	127.68507	ホテルトーマス泊					hotel
+26.22964	127.68940	セブン-イレブン				convenience
+26.22646	127.68411	セブン-イレブン				convenience
+26.20856	127.69262	与儀公園						park
+26.20970	127.69338	かねひで				supermarket
+26.21029	127.69980	(株) 屋良電化ストア				electronics								那覇市	三原	二丁目	1	35
+26.20626	127.70112	ファミリーマート				convenience
+26.21056	127.69858	Mr.KINJO in MIHARA					hotel							那覇市	三原	1	1	19
+26.21768	127.69370	さいおんスクエア				mall
+26.21795	127.69189	牧志公園						park
+26.21729	127.69700	栄町市場		荣町市场	marketplace		attraction			yes
+26.21642	127.69524	ホテルアザット					hotel
+26.21643	127.69659	りうぼう				supermarket							24/7
+26.21737	127.69210	南西観光ホテル					hotel
+26.21279	127.69633	マツモトキヨシ			pharmacy
+26.21309	127.69646	ローソン				convenience
+26.21386	127.69085	壺屋焼物博物館					museum
+26.21695	127.69117	餃子屋 弐ノ弐			pub
+26.21672	127.69062	小料理 小桜			pub									那覇市牧志3丁目12-21
+26.21430	127.69430	ファミリーマート				convenience							24/7	那覇市	壺屋	1丁目	26	-13
+26.21616	127.69342	沖縄逸の彩 温泉リゾートホテル那覇					hotel
+26.21318	127.69579	セブン-イレブン				convenience							24/7	那覇市	壺屋	2	14	14
+26.21451	127.69117	Mr.KINJO					hotel
+26.21604	127.69674	セブン-イレブン				convenience							24/7	那覇市	安里		388	39
+26.21446	127.70082	松川公園						park
+26.21735	127.69724	栄町リトルパーク						park
+26.20813	127.70553	大石公園						park
+26.20948	127.71464	ファミリーマート				convenience
+26.21065	127.71226	サンエーV21食品館				supermarket							09:00-23:00	那覇市	繁多川	二丁目	17	15
+26.21016	127.71341	識名宮			place_of_worship									那覇市	繁多川	四丁目	1	43
+26.20995	127.71353	神応寺の石段と石垣								ruins
+26.21743	127.71826	首里城公園	首里城公園	首里城公园				park						那覇市	首里金城町	１丁目	2
+26.21113	127.70811	ローソン				convenience
+26.21716	127.70795	コープ				supermarket
+26.21611	127.70987	うえず荘					hotel
+26.21567	127.71468	琉球料理の店　ゆくい処　石だたみ			restaurant							asian
+26.21258	127.71436	繁多川公園						park					24/7
+26.21777	127.69597	RyuSpa				cosmetics
+26.21826	127.69345	ホテル沖縄 with サンリオキャラクターズ					hotel
+26.21849	127.69372	オリオンホテル那覇					hotel
+26.21825	127.69500	ホテルオーシャン					hotel
+26.21816	127.69437	Sun Queen Hotel					hotel
+26.21880	127.69084	マックスバリュ		Aeon超市		supermarket							24/7	那覇市	牧志	2	10	1
+26.22377	127.69584	魚彩工房 一鮮満			pub
+26.21847	127.69518	G-shelter			cafe								Mo-Su 11:30-19:00
+26.22368	127.69606	洋服の青山				clothes							Mo-Fr 10:30-20:30; Sa-Su 10:00-20:30	那覇市	おもろまち	四丁目	2	３
+26.22094	127.69127	安里公園						park
+26.21812	127.69574	ヒューイットリゾート那覇					hotel
+26.22114	127.69498	琉球八社 安里八幡宮			place_of_worship
+26.22063	127.69567	はちまんむい公園						park
+26.22058	127.69451	八幡神徳寺			place_of_worship
+26.22215	127.69740	東横イン		東橫Inn			hotel							那覇市	おもろまち一丁目		6	6
+26.22136	127.70255	サンエー				supermarket								那覇市	真嘉比	一丁目	22
+26.22226	127.69702	ジョイフル			restaurant							western
+26.22250	127.69882	ローソン				convenience							24/7	那覇市	真嘉比	一丁目	2	1
+26.22282	127.70179	真嘉比南公園						park
+26.22176	127.69751	カトリック安里教会		天主教安里教會	place_of_worship									那覇市	安里	三丁目	7	2
+26.22287	127.70243	ファミリーマート				convenience
+26.22272	127.70263	ステーキハウス88 Jr.			restaurant							steak_house
+26.21821	127.70040	沖縄ホテル					hotel
+26.22030	127.70034	大道森公園						park
+26.22177	127.70109	ドミノ・ピザ			fast_food							pizza
+26.22886	127.69565	新都心公園						park
+26.22477	127.69744	新都心公園						park
+26.23079	127.69551	はるやま				clothes
+26.23280	127.69653	新都心公園						park
+26.23074	127.69428	Cafe ONE OR EIGHT			cafe
+26.22421	127.69848	ワタベウェディング				clothes
+26.22428	127.69545	ダイワロイネットホテル那覇おもろまちPREMIER					hotel
+26.22829	127.69200	あっぷるタウン APPLE TOWN				mall
+26.22719	127.69372	沖縄県立博物館・美術館 (おきみゅー)	沖繩縣立博物館・美術館				museum							那覇市		おもろまち三丁目	1	1
+26.22561	127.69512	那覇メインプレイス				mall							09:00-23:00	那覇市		おもろまち四丁目	4	9
+26.22846	127.69066	焼肉きんぐ		燒肉王新都心店	restaurant							barbecue	Mo-Fr 17:00-24:00; Sa-Su 11:30-24:00	那覇市	上之屋	一丁目	1	1
+26.22572	127.69300	ローソン				convenience							24/7	那覇市		おもろまち二丁目	5	1
+26.23034	127.69298	ファミリーマート				convenience							24/7					沖縄県那覇市天久1-9-18
+26.23067	127.69416	すき家			fast_food							beef_bowl	Mo-Su 04:00-03:00	那覇市	おもろまち	三丁目	6	13
+26.22918	127.69079	マクドナルド			fast_food							burger	24/7	那覇市	天久	一丁目	1	1
+26.22909	127.69218	真如苑			place_of_worship
+26.22632	127.69601	新都心公園						park
+26.22667	127.69134	新都心公園						park
+26.22791	127.69301	新都心公園						park
+26.22499	127.69239	ファミリーマート				convenience							24/7	那覇市	おもろまち	二丁目	6	2
+26.22534	127.69359	NAHA新都心HOTEL					hotel
+26.23023	127.69395	ドラッグイレブン薬局			pharmacy
+26.22771	127.69539	Kona's Coffee			cafe							coffee_shop
+26.22987	127.69374	ふく薬局			pharmacy
+26.23004	127.70194	アクロスプラザ				mall
+26.22888	127.69973	銘苅かりゆし公園						park
+26.23041	127.70024	マックスバリュ				supermarket							24/7
+26.22618	127.70124	真嘉比西公園						park
+26.22533	127.69902	ローソン				convenience							24/7	那覇市	おもろまち	４丁目	19	20
+26.22565	127.69732	セブン-イレブン				convenience							24/7
+26.22798	127.69878	シュープラザ				shoes
+26.22620	127.69873	彦本店			restaurant							japanese
+26.22991	127.69932	杏屋			pub
+26.22690	127.69797	ローソン				convenience
+26.22865	127.69924	セブン-イレブン				convenience
+26.22317	127.70644	真嘉比東公園						park
+26.22377	127.70561	マクドナルド			fast_food							burger	24/7	那覇市	真嘉比	3	15	11
+26.22379	127.70821	ファミリーマート				convenience
+26.22365	127.70756	COZY' STAY					hotel
+26.22260	127.70487	スターバックス			cafe							coffee_shop
+26.22259	127.70386	ジョリーパスタ			restaurant							pasta
+26.22345	127.70541	すき家			fast_food							beef_bowl
+26.22383	127.70604	モスバーガー			fast_food							burger
+26.22270	127.70360	ほっともっと			fast_food							japanese	24/7
+26.21949	127.70559	そよ風薬局			pharmacy
+26.22064	127.71063	ダブルツリー by ヒルトンホテル那覇首里城					hotel							Naha				1-132-1
+26.21870	127.71346	安国寺			place_of_worship
+26.22882	127.71437	末吉公園						park
+26.22388	127.70462	真嘉比中央公園						park
+26.22434	127.70387	ユニオン				supermarket							24/7
+26.23088	127.70589	はま寿司			fast_food							sushi
+26.22997	127.70401	かねひで				supermarket								那覇市		古島1丁目	13	1
+26.22960	127.70483	宇久増公園						park
+26.23037	127.70660	ヴァインドラッグ				chemist
+26.22627	127.70494	セブン-イレブン				convenience
+26.22671	127.71172	ローソン				convenience							24/7	那覇市		首里末吉町一丁目	187	1
+26.20710	127.72354	すこやか薬局			pharmacy
+26.21005	127.72350	ちらー小			restaurant							regional
+26.21779	127.72190	上の毛公園						park					24/7
+26.21424	127.72022	首里崎山公園						park
+26.21755	127.72276	首里そば			restaurant							okinawan	Mo-Sa 11:30-14:00	那覇市		首里赤田町一丁目	7
+26.21504	127.71987	崎山御嶽			place_of_worship
+26.21810	127.71733	園比屋武御嶽		園比屋武御嶽	place_of_worship		attraction							那覇市	首里真和志町	１丁目
+26.21960	127.71923	沖芸食堂			restaurant
+26.21813	127.72172	万松院			place_of_worship								09:00-18:00	那覇市	首里当蔵町	三丁目	4	1
+26.22302	127.72241	虎頭公園						park
+26.21953	127.72233	汀良公園						park
+26.21845	127.71923	円覚寺総門			place_of_worship
+26.21806	127.72321	茶屋首里とうふ			restaurant							dessert
+26.22285	127.72410	久場川ガー			place_of_worship
+26.22851	127.72072	ファミリーマート城北小学校前店				convenience
+26.22997	127.72182	セブン-イレブン				convenience
+26.22862	127.72455	石嶺西公園						park
+26.23465	127.68139	新港ふ頭東緑地						park
+26.23553	127.68687	ローソン				convenience
+26.23206	127.68530	ファミリーマート				convenience							24/7	那覇市	字天久		1068	9
+26.23174	127.68874	天久ちゅらまち公園						park
+26.23157	127.68550	スシロー		壽司郎	fast_food							sushi
+26.23402	127.68810	天久緑風公園						park
+26.23583	127.68413	サンセットヒルズインナハ					hotel
+26.23345	127.68540	共創未来 天久薬局			pharmacy
+26.23433	127.68635	HOTEL OMORO 58					hotel
+26.23150	127.68774	ローソン				convenience
+26.23559	127.68809	TERRACE RESORT 新都心					hotel
+26.23457	127.68469	アイン薬局			pharmacy
+26.23524	127.68801	はま寿司			fast_food							sushi
+26.24021	127.68997	コジマ×ビックカメラ				electronics							Mo-Su 10:00-21:00
+26.23974	127.68406	曙公園						park
+26.23994	127.68709	田舎			restaurant							noodle
+26.23980	127.68575	恵比寿神社			place_of_worship
+26.23647	127.69349	安謝東原公園						park
+26.23377	127.69562	東洋飯店			restaurant							chinese
+26.23205	127.69524	ファミリーマート				convenience							24/7					沖縄県那覇市安謝１丁目１−２
+26.23302	127.69250	天久プリン山公園						park
+26.23160	127.69597	サンエー				supermarket							09:00-23:00	那覇市	銘苅	2	11	12
+26.23290	127.69927	銘苅てんとうむし公園						park
+26.23540	127.69985	ビッグワン				supermarket							Mo-Su 09:00-00:00
+26.23466	127.69758	安岡ガジュマル公園						park
+26.23383	127.69757	銘苅じんじん広場						park
+26.23539	127.70082	ゼッテリア			fast_food							burger		那覇市	銘苅		227
+26.23435	127.70098	ファミリーマート				convenience							24/7	那覇市	銘苅	三丁目	22番地	19
+26.23641	127.69701	唐揚げ専門 たけ田商店				deli							Mo-Su 10:30-21:00
+26.23418	127.70123	トマト&オニオン			restaurant
+26.23125	127.70031	セブン-イレブン				convenience
+26.23657	127.69753	やすおか薬局			pharmacy									那覇市	銘苅		301番地	8
+26.23612	127.69992	セブン-イレブン				convenience
+26.23742	127.69867	内間西公園						park
+26.23763	127.69564	ジミー				supermarket
+26.23627	127.69582	新都心公園						park
+26.23600	127.69687	セブン-イレブン				convenience
+26.24000	127.69100	マックスバリュ				supermarket							24/7
+26.23804	127.69423	安謝東公園						park
+26.23833	127.69583	星乃珈琲店		星乃珈琲店	cafe							coffee_shop
+26.23857	127.69591	牛角			restaurant							barbecue
+26.23884	127.69894	ファミリーマート				convenience							24/7	浦添市	内間	5	8	31
+26.23565	127.70686	業務スーパー				supermarket							Mo-Su 09:30-21:30
+26.23553	127.70459	内間東公園						park
+26.23364	127.70935	末吉ちょうちょう公園						park
+26.23586	127.70451	セブン-イレブン				convenience
+26.23437	127.71137	沢岻端川原東公園						park
+26.23831	127.70498	ローソン				convenience							24/7	浦添市	内間	4丁目		1−5
+26.23992	127.70879	セブン-イレブン				convenience
+26.23441	127.71986	ローソン				convenience							24/7					沖縄県浦添市経塚５６８−１
+26.23367	127.72004	サンエー				supermarket												沖縄県浦添市経塚581番2
+26.23380	127.72212	ドラッグストアモリ				chemist
+26.23438	127.72031	ドラッグイレブン				chemist
+26.23298	127.71991	セブン-イレブン				convenience
+26.23369	127.72409	ファミリーマート				convenience
+26.23412	127.72490	セブン-イレブン				convenience
+26.23766	127.72270	サンエー経塚シティ				mall
+26.23879	127.72414	龍巻松の木公園						park
+26.23808	127.72417	コメダ珈琲店			cafe							coffee_shop
+26.20120	127.67780	しゃぶしゃぶ温野菜			restaurant
+26.20925	127.68277	ファミリーマート+りうぼう				convenience							24/7					沖縄県那覇市泉崎2-23-2
+26.21726	127.68504	緑ヶ丘公園						park
+26.21381	127.67930	パレットくもじ				department_store							Mo-Su 10:00-21:00	那覇市		久茂地一丁目	1	1
+26.22344	127.67857	夫婦瀬公園						park
+26.22408	127.69567	TSUTAYA				books							Mo-Su 09:00-00:00	那覇市	おもろまち	四丁目	2	8
+26.22310	127.69722	DFSギャラリア沖縄				mall							Mo-Su 11:00-20:00	那覇市	おもろまち	四丁目	1
+26.23132	127.69586	マツモトキヨシ				chemist							09:00-22:00	那覇市	銘苅	2	11	6

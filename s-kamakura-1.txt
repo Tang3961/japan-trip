@@ -1,0 +1,1755 @@
+35.30009	139.48014	沼田頼輔の歌碑								memorial
+35.30006	139.48006	菊和会記念碑								memorial
+35.30019	139.48021	感戴碑								memorial
+35.30008	139.48011	宋国伝来の古碑								memorial
+35.30006	139.48000	秋葉社			place_of_worship
+35.30007	139.47999	稲荷社			place_of_worship
+35.30057	139.48000	福石銘庚申供養塔								memorial
+35.30066	139.47995	永野泉山の句碑								memorial
+35.30051	139.48004	永代祭礼講碑								memorial
+35.30042	139.48016	百度供養塚								memorial
+35.30008	139.48023	震柳居九江句碑								memorial
+35.30057	139.47997	江の島弁財天道標								memorial
+35.30072	139.47762	内っ海									bay
+35.30060	139.47705	松ヶ崎									cape
+35.30024	139.47739	弘法ヶ嶽									peak
+35.30094	139.47788	平崎									cape
+35.30039	139.47652	不動カ崎									cape
+35.30018	139.47587	井カ崎									cape
+35.30056	139.48558	さざえ島					viewpoint
+35.30002	139.48039	猿田彦大神								memorial
+35.30051	139.48028	最勝銘碑								memorial
+35.30003	139.55229	六角ノ井								memorial
+35.30081	139.55255	和賀江嶋								memorial
+35.30024	139.56344	ファミリーマート				convenience
+35.30107	139.47870	小しんだる崎									cape
+35.30107	139.47815	おおしんだる崎									cape
+35.30148	139.47936	西浦									bay
+35.30132	139.47892	Mt. Fuji Beach Viewpoint					viewpoint
+35.30144	139.47969	富士見浜									beach
+35.30131	139.48022	岩本楼本館					hotel
+35.30141	139.48062	ハルミ食堂			restaurant									藤沢市	江の島
+35.30170	139.48092	かいしま			restaurant
+35.30196	139.48139	江の島モース臨海実験所跡推定地								memorial
+35.30221	139.48133	貝作			restaurant
+35.30202	139.48057	江ノ島アイランドスパ			public_bath
+35.30583	139.48269	名勝及史蹟江ノ島 石碑								memorial
+35.30315	139.48156	Mt. Fuji Viewpoint					viewpoint
+35.30148	139.48047	民宿ゑじま					guest_house
+35.30162	139.48203	江の島ホテル					hotel
+35.31138	139.47916	レッドロブスター 江ノ島店			restaurant
+35.31008	139.47928	オーシャンカフェ			cafe									藤沢市		片瀬海岸二丁目	19	1
+35.30956	139.48002	メインショップ				gift								藤沢市		片瀬海岸二丁目	19	1
+35.30975	139.47961	オッターショップ				gift							Mo-Su 11:00-17:00
+35.31030	139.47920	しんかい2000					attraction
+35.31097	139.47872	スタジアムカフェ			fast_food
+35.30887	139.48350	片瀬江ノ島		片瀨江之島					station					藤沢市
+35.30876	139.48595	ENOSHIMA PUDDING			fast_food							noodle;ice_cream;pudding	10:00-17:00
+35.30850	139.48346	ファミリーマート				convenience							24/7	藤沢市		片瀬海岸二丁目	16	1
+35.30841	139.48356	KUA`AINA			fast_food							burger;fast_food	Mo-Su 09:00-21:30	神奈川県藤沢市片瀬海岸		2丁目	16	10
+35.30853	139.48198	エッグスンシングス			restaurant								09:00-22:30	藤沢市		片瀬海岸
+35.30796	139.48516	清光園 大崎			restaurant									藤沢市		片瀬海岸一丁目	12	23
+35.30788	139.48484	ファーストキッチン			fast_food							burger	"Mo-Fr 10:00-19:00; Sa-Su,PH 09:00-19:00"	藤沢市		片瀬海岸一丁目
+35.30970	139.48579	LAWDY BREW			cafe								10:00-02:00	藤沢市		片瀬海岸一丁目	13	8
+35.30838	139.48217	マイアミ貝新			restaurant							seafood
+35.30839	139.48600	ほてる彩夏					hotel
+35.30839	139.48134	イルキャンティ・ビーチェ			restaurant							italian	Mo-Su 11:00-23:00	藤沢市	片瀬海岸	2丁目	20	3
+35.30872	139.48274	ビストロ ラ ブリーズ			restaurant							french		藤沢市	片瀬海岸	2丁目	16	5
+35.30973	139.48588	DIEGO BY THE RIVER			restaurant									藤沢市		片瀬海岸一丁目	13	8
+35.30815	139.48508	ローソン				convenience							24/7	藤沢市		片瀬海岸一丁目	13	18
+35.30856	139.48385	Chabadi			fast_food							thai
+35.30876	139.48388	道楽や ねこん家			restaurant							多国籍料理	10：00～22：00（不定休／季節に応じて変動）	神奈川県藤沢市片瀬海岸		2丁目	8番	17号
+35.30882	139.48381	日の出屋				gift
+35.30886	139.48378	Katase食堂			cafe
+35.30903	139.48147	カプリチョーザ			restaurant							italian	Mo-Su 11:30-22:00	藤沢市	片瀬海岸	2丁目	17	2
+35.31221	139.48461	カトリック片瀬教会			place_of_worship									藤沢市	片瀬海岸	2丁目	2	35
+35.30841	139.48262	ローソン				convenience							24/7	藤沢市	片瀬海岸	2丁目	16	21
+35.30995	139.48672	らーめん 晴れる屋			restaurant							ramen	"Fr-We 11:30-15:00, 18:00-21:00"					片瀬海岸1-8-33
+35.31045	139.48682	Arrows Cafe			cafe							coffee_shop	11:00 - 19:00
+35.30780	139.48494	大喜				gift
+35.30777	139.48491	塩カフェ			cafe							ice_cream	10:00-17:00
+35.30916	139.48625	PICO			restaurant							italian
+35.30936	139.48642	セブン-イレブン				convenience							24/7
+35.31040	139.48677	Grand Line			cafe							coffee_shop
+35.30909	139.48139	Nalu-Restaurant			restaurant							hawaiian;western;seafood	Mo-Su 10:00-00:00	"Katasekaigan, 2 Chome−17−27 ShonanGorfResort 3F"
+35.30994	139.48680	なみのりチキン			pub								15:00-24:00;Th off
+35.31015	139.48665	Gallery-T					gallery
+35.30944	139.48647	Bono				boutique
+35.30801	139.48497	L&L Hawaiian BBQ			restaurant							american
+35.30924	139.48633	IZA			cafe		guest_house					"ice_cream,drink,coffee"	"08:00-17:00,17:00-22:30"
+35.30927	139.48634	あさひ本店			fast_food
+35.30887	139.48586	LITTLE OAK			cafe	antiques							11:00-17:00
+35.30887	139.48575	ROCKERS CUT CLUB			restaurant
+35.30883	139.48577	韓バル GOKAN			restaurant							korean
+35.30870	139.48585	らーめん タマヤ			restaurant							noodle
+35.30890	139.48605	Pink Sunset Terrace				variety_store
+35.30900	139.48612	OFF SEASON				variety_store
+35.30905	139.48618	べたなぎ			cafe							かき氷	Mo-Su 11:00-21:00
+35.30910	139.48621	ウミノマチ食堂			restaurant							japanese
+35.30795	139.48487	片瀬江ノ島ホテル					hotel
+35.30811	139.48499	e SHIP					guest_house
+35.30785	139.48502	二楽荘					hotel
+35.30799	139.48513	Lighthouse Keeper				variety_store
+35.30802	139.48516	地球雑貨 LINRYU WORLD UP				variety_store
+35.30807	139.48524	亀屋				gift
+35.30819	139.48533	銀鍋			restaurant							japanese
+35.30834	139.48530	紀伊国屋			restaurant							japanese
+35.30830	139.48544	さのじや			pub
+35.30842	139.48519	紀伊国屋旅館					hotel
+35.30840	139.48580	紀伊国屋旅館別館　ほてる彩夏					hotel
+35.30854	139.48571	LUANA CAFE			cafe							drink
+35.30869	139.48563	Gracia Shonan Enoshima					hotel
+35.30858	139.48575	忠兵衛			restaurant							seafood
+35.30851	139.48271	DOUBLE LEAF SHONAN				sports
+35.30848	139.48267	HEMINGWAY			restaurant							steak_house
+35.30844	139.48212	Kahiko				boutique
+35.30842	139.48235	Billabong				clothes
+35.30833	139.48224	Wailea				jewelry
+35.30821	139.48269	ALOHA TABLE			restaurant							international
+35.30762	139.48482	i-na cafe			cafe
+35.30766	139.48484	花みずき			restaurant							noodle
+35.30899	139.48375	FU-LINDO-				variety_store
+35.30855	139.48332	Yoneyama			restaurant							coffee_shop
+35.30887	139.48408	Lucky Meal Mermaid			restaurant								10:00-21:30
+35.30876	139.48347	セブン-イレブン				convenience
+35.30875	139.48393	Katase Enoshima Fish Market			restaurant
+35.30956	139.48568	G・P COFFEE ROASTER			cafe							coffee_shop
+35.31425	139.47607	MOTOMACHI Union				supermarket
+35.31423	139.47514	サーフ90開催記念碑								memorial
+35.31738	139.48654	諏訪神社(下社)			place_of_worship
+35.31495	139.48365	湘南海岸公園		湘南海岸公園					station
+35.31755	139.48539	セブン-イレブン				convenience
+35.31962	139.48513	全日食チェーンＹＡＯＦＵＫＵ				supermarket
+35.31949	139.48560	OURS /ウルス クマパン屋				bakery
+35.31851	139.48571	みさご寿司			restaurant							sushi
+35.31803	139.48572	スパイスビーチ湘南カレー			restaurant
+35.32160	139.47686	下岡公園						park
+35.32142	139.48260	鵠沼		鵠沼					station
+35.32147	139.48631	くま乃			restaurant							noodle;japanese	Mo-Su 11:00-20:00; We off	藤沢市	片瀬	2	11	20
+35.32161	139.48634	星乃珈琲店		星乃珈琲店	cafe							coffee_shop
+35.32100	139.48619	こじか薬局片瀬店			pharmacy
+35.30733	139.49351	浄泉寺			place_of_worship
+35.30626	139.49339	六天王			place_of_worship
+35.30693	139.49730	鎌倉海岸キリスト教会			place_of_worship
+35.30667	139.49492	道祖神								memorial
+35.31172	139.48761	湘南江の島		湘南江之岛					station
+35.31171	139.48938	龍口寺			place_of_worship								Mo-Su 10:00-16:00	藤沢市		片瀬三丁目	13	37
+35.31234	139.49130	法源寺			place_of_worship
+35.30824	139.49165	吉野屋 134号線江ノ島店			restaurant								"00:00-02:00,05:00-24:00"
+35.30824	139.49191	"Matsubara-An (Closed since September 30, 2026)"			restaurant								"""Closed permanently"""
+35.31109	139.48888	ゆうがた			restaurant								Fr-Tu 11:30-14:30
+35.31062	139.48914	江ノ電もなか 扇屋					attraction
+35.31399	139.49141	目白山下							station
+35.31015	139.49050	鎌倉 大勝軒			restaurant							ramen	"We-Mo 11:30-14:45, 18:00-20:45"					腰越3-17-3
+35.30993	139.49052	中華そば トランポリン			restaurant							ramen	Sa-Tu 11:00-16:00					腰越3-14-9
+35.31165	139.48743	ルーフテラス					viewpoint
+35.31115	139.48728	ENODEN Goods Shop えのしま				gift
+35.31097	139.48706	喜食家			restaurant							japanese	"Tu-Fr 11:00-14:30,17:00-20:00; Sa-Su 11:00-18:00; Mo,Tu off"
+35.31100	139.48722	タリーズコーヒー			cafe							coffee_shop	Mo-Su 08:00-19:30	藤沢市		片瀬海岸一丁目	8	41
+35.31065	139.48708	T-shop HIDE BORN				clothes
+35.31064	139.48712	#imore			cafe							Smoothie
+35.31052	139.48699	CREPE STAND			cafe							coffee_shop
+35.31063	139.48694	lei pikake				jewelry
+35.31068	139.48687	DENO Aladdin			cafe
+35.31066	139.48695	FEEL ALOHA Cafe			cafe
+35.31065	139.48686	IZAKAYA Living room			pub
+35.31034	139.48691	湘南堂				bakery
+35.31057	139.48701	ENO-TACO café Living room			cafe							burger
+35.30837	139.48736	夢告の井戸								memorial
+35.31066	139.48891	土木學會選奨土木遺産 江ノ島電鉄(龍口寺前交差点)								memorial
+35.31104	139.48754	江ノ島		江之島					station
+35.30838	139.49321	腰越		腰越					station
+35.31016	139.48873	HACドラッグ				chemist
+35.31022	139.48923	やまか				supermarket								藤沢市		片瀬海岸一丁目	6	6
+35.30943	139.48875	KKR 江ノ島ニュー向洋					hotel
+35.31209	139.48792	Shōnan Monorail					viewpoint
+35.31098	139.48920	世界之願 交通安全								memorial
+35.31108	139.48935	龍ノ口刑場跡								memorial
+35.30828	139.49302	Le Beau Temps				bakery
+35.31063	139.48916	和菓子司扇屋				pastry
+35.30952	139.49353	本行寺			place_of_worship
+35.30816	139.49473	本成寺			place_of_worship
+35.30848	139.49461	勧行寺			place_of_worship
+35.30880	139.49561	東漸寺			place_of_worship
+35.30771	139.49502	満福寺			place_of_worship								Mo-Su 09:00-17:00	鎌倉市		腰越二丁目	4	8
+35.30954	139.49479	本龍寺			place_of_worship
+35.30846	139.49541	妙典寺			place_of_worship
+35.31286	139.49529	宝善院			place_of_worship
+35.31053	139.49662	お蕎麦 結			restaurant							soba		Kamakura	Koshigoe	4-2-13
+35.30660	139.50209	スラムダンク登場する場所		灌籃高手場景			attraction		level_crossing
+35.30632	139.50645	顕証寺			place_of_worship
+35.30672	139.50071	鎌倉高校前		鎌倉高校前					station
+35.30552	139.51031	行合橋								memorial
+35.30570	139.50861	日本バレエ発祥の地								memorial
+35.30553	139.51014	ビルズ 七里ガ浜			restaurant							pancake
+35.30567	139.50898	Moana Makai 珊瑚礁			restaurant								Tu-Su 11:30-21:00	鎌倉市		七里ガ浜東三丁目	1	2
+35.30628	139.51012	七里ヶ浜		七里濱					station
+35.30590	139.50734	yellow 七里ヶ浜			cafe								Mo-Su 08:00-20:00
+35.31045	139.50634	峯山									peak
+35.30856	139.50170	HOLY RAINBOW			cafe							coffee_shop
+35.30992	139.51045	日蓮上人祈雨旧跡								memorial
+35.31058	139.50931	霊光寺			place_of_worship
+35.30953	139.50772	相模湾眺望					viewpoint
+35.31368	139.51108	うさぎ山									peak
+35.31892	139.48789	泉蔵寺			place_of_worship
+35.31503	139.48818	一菓				confectionery
+35.31727	139.49611	片瀬山							station
+35.32464	139.48693	FUJI				supermarket							Mo-Su 09:30-24:00	藤沢市	鵠沼藤が谷	2	14	10
+35.32401	139.48861	PINY片瀬山本店				bakery							Mo-Su 09:00-19:00	藤沢市	片瀬	2	2-2
+35.31938	139.50431	西鎌倉							station
+35.31914	139.50426	湘南薬品			pharmacy
+35.31682	139.50331	ガスト			restaurant							western;japanese
+35.31476	139.50139	業務スーパー				supermarket
+35.31590	139.50248	クリエイトSD				chemist
+35.31579	139.50233	セブン-イレブン				convenience
+35.31975	139.50502	スズキヤ				supermarket
+35.31967	139.50419	湘南薬品ラポール西鎌倉			pharmacy
+35.31810	139.50704	龍口明神社			place_of_worship
+35.32334	139.50620	ローソン				convenience
+35.32381	139.50616	バーミヤン			restaurant							chinese
+35.32568	139.50813	青蓮寺			place_of_worship
+35.32639	139.50721	熊野神社			place_of_worship
+35.32111	139.51239	佐佐木信綱歌碑								memorial
+35.33203	139.47521	セブン-イレブン				convenience
+35.33213	139.48552	石上		石上					station
+35.32763	139.48518	柳小路		柳小路					station
+35.33900	139.48495	中華東秀			fast_food							chinese
+35.33901	139.48521	なか卯			fast_food							udon
+35.33990	139.48596	松屋			fast_food							japanese	24/7	藤沢市		藤沢		462
+35.33960	139.48632	クリエイトSD			pharmacy								09:00-22:00	藤沢市		藤沢	460	1
+35.33955	139.48658	太虚堂書店				books
+35.33823	139.48654	相鉄フレッサイン藤沢南口					hotel
+35.33817	139.48617	ファミリーマート				convenience
+35.33801	139.48632	藤沢Bistroハンバーグ			restaurant
+35.33775	139.48639	佐助			restaurant
+35.33765	139.48630	竹取御殿			restaurant
+35.33757	139.48617	フランス料理遊心			restaurant
+35.33902	139.48535	ガスト			restaurant							western;japanese
+35.33900	139.48322	東横イン					hotel
+35.33736	139.48531	Grano Pizza Restaraunt			restaurant							pizza
+35.33921	139.48115	ローソン				convenience							24/7
+35.33920	139.48679	靴下屋				clothes
+35.33912	139.48678	世界堂				stationery
+35.33900	139.48681	スターバックス			cafe							coffee_shop
+35.33742	139.48681	ABCマート				shoes								藤沢市		南藤沢	22	3
+35.33604	139.48630	花火			restaurant							yakitori	Mo-Sa 17:00-00:00	藤沢	鵠沼橘	1	1	9
+35.33951	139.48368	ハードオフ				second_hand								藤沢市	藤沢
+35.33908	139.48146	らぁめん鴇			restaurant							noodle
+35.33993	139.48612	マクドナルド			fast_food							burger
+35.33984	139.48624	セブン-イレブン				convenience
+35.33694	139.48622	串カツ田中			pub
+35.33677	139.48629	Sazanami Coffee			cafe							coffee_shop
+35.33645	139.48639	Key & Kool Sports Bar			bar									藤沢市	鵠沼橘	1	1	6-3F
+35.32986	139.48806	セブン-イレブン				convenience
+35.33045	139.48762	クリエイトSD			pharmacy
+35.32991	139.49143	展望台					viewpoint
+35.33332	139.49689	セブン-イレブン				convenience
+35.32729	139.49371	休憩広場						park
+35.33991	139.48888	セブン-イレブン				convenience								藤沢市		藤沢	108
+35.33947	139.48891	ジュリアン			cafe
+35.33953	139.48831	ビックカメラ				electronics							10:00-21:00	藤沢市	藤沢		559
+35.33907	139.48814	Itarian Tomato Café Jr.			restaurant							italian
+35.33810	139.48706	ながつか			restaurant							noodle
+35.33769	139.48697	タリーズコーヒー藤沢オーパ店			cafe							coffee_shop	Mo-Sa 08:00-21:00; Su 09:00-21:00	藤沢市		南藤沢	22	3
+35.33859	139.48751	藤沢		藤澤					station
+35.33882	139.48721	藤沢							station
+35.33767	139.48698	銀座コージーコーナー			restaurant									藤沢市		南藤沢	22	3
+35.33852	139.48791	ブックエキスプレス				books
+35.33827	139.48873	DAISUKI			restaurant
+35.33858	139.48894	炭火焼肉酒家牛角　藤沢店			restaurant
+35.33661	139.48700	カトリック藤沢教会			place_of_worship
+35.33953	139.48849	ドトールコーヒーショップ			cafe							coffee_shop
+35.33997	139.48863	カフェ・ベローチェ			cafe							coffee_shop		藤沢市	藤沢		567	2
+35.33843	139.48791	リトルマーメイド				bakery
+35.33569	139.48865	サンドラッグ			pharmacy									藤沢市	鵠沼石上	一丁目	10	1
+35.33799	139.48908	マクドナルド			fast_food							burger		藤沢市	南藤沢	三丁目	5	1
+35.33749	139.48913	ドン・キホーテ				variety_store							24/7	藤沢市		南藤沢	19	17
+35.33695	139.48935	たちばな書店				books
+35.33488	139.48930	キャンドゥ				variety_store
+35.33555	139.48916	モスバーガー			fast_food							burger
+35.33920	139.48703	横濱フランセ				confectionery
+35.33964	139.48736	鎌倉豊島屋				confectionery
+35.33562	139.48886	バーミヤン			restaurant							chinese
+35.33709	139.48914	いきなり！ステーキ			restaurant							steak_house						藤沢市南藤沢２０－９
+35.33714	139.48818	ファミリーマート				convenience
+35.33814	139.48853	ケンタッキーフライドチキン			fast_food							chicken		藤沢市	南藤沢	三丁目
+35.33821	139.48905	松屋		松屋	fast_food							beef_bowl	24/7	藤沢市	南藤沢		2	10
+35.33724	139.48721	江ノ電グッズショップ				toys
+35.33639	139.49020	ローソン				convenience								藤沢市		鵠沼東	1	1
+35.33958	139.48727	好日山荘				sports
+35.33977	139.48804	ジュンク堂書店				books								藤沢市	藤沢		559
+35.33495	139.48911	サンマルクカフェ			cafe							coffee_shop
+35.33973	139.48737	宗家源吉兆庵				confectionery
+35.33999	139.48839	なお吉			restaurant							yakitori	17:00-00:00	藤沢	藤沢		566
+35.33973	139.48880	アルモントイン					hotel							藤沢			110	4
+35.33551	139.48939	ホテル法華クラブ湘南藤沢					hotel							藤沢	鵠沼石	1	6	1
+35.33718	139.48719	藤沢		藤澤					station
+35.33984	139.48739	タリーズコーヒー			cafe							coffee_shop
+35.33745	139.48862	吉野家	吉野家	吉野家	fast_food							beef_bowl		藤沢市	南藤沢		20	5
+35.33689	139.48999	セブン-イレブン				convenience								藤沢市	南藤沢		19	12
+35.33885	139.48691	高久ぱん				bakery							Mo-Su 10:00-20:00	藤沢市	藤沢		75
+35.33504	139.48911	イトーヨーカドー				supermarket
+35.33640	139.48951	業務スーパー藤沢店				supermarket							Mo-Su 09:00-21:00	藤沢市		鵠沼石上一丁目	5	17
+35.33906	139.48684	クイーンズ伊勢丹				supermarket
+35.33904	139.48692	ユニクロ				clothes
+35.33906	139.48709	ABCマート				shoes
+35.33987	139.48703	さいか屋藤沢店				department_store							"PH,Mo-Su 10:00-19:00"	藤沢市	藤沢		555
+35.33914	139.48692	ルミネ				mall								藤沢市	藤沢		438	1
+35.33806	139.48892	鳥貴族			pub
+35.33803	139.48891	牛角			restaurant							barbecue
+35.33814	139.48839	サブウェイ			fast_food							sandwich
+35.33865	139.48790	スターバックス			cafe							coffee_shop
+35.33762	139.49240	サウンドウェーブコーヒーロースターズ			cafe							coffee_shop
+35.33772	139.49253	清香園			restaurant							chinese
+35.33703	139.48992	ガスト			restaurant							western;japanese
+35.33698	139.48991	しゃぶ葉			restaurant							buffet
+35.33799	139.48947	Aburasoba Specialist: Burabura Fujisawa			restaurant							japanese	Mo-Sa 11:00-24:00	藤沢市	南藤沢４−２ 吉田ビル １Ｆ	"Yoshida Building 1F, 4-2 Minamifujisawa, Fujisawa-shi, Kanagawa 251-0055, Japan"
+35.33662	139.48821	韓杯 藤沢店			restaurant								"Mo-Su 11:30-14:30, 17:00-22:30"
+35.33779	139.48701	バーガーキング			fast_food							burger	10:00-21:00	藤沢市		南藤沢	22	3
+35.33765	139.48696	PRONTO			cafe							coffee_shop	"Mo-Fr 07:30-22:30; Sa 08:00-22:30; Su,PH 08:00-21:00"	藤沢市		南藤沢	22	3
+35.33847	139.48788	鎌倉パスタ			restaurant							cake;coffee_shop;italian;pasta;pizza;tea
+35.33479	139.49448	木曽路			restaurant							japanese
+35.33700	139.49454	セブン-イレブン				convenience
+35.33444	139.49538	木曽路			restaurant							japanese
+35.33405	139.49525	稲荷大神			place_of_worship					wayside_shrine
+35.33236	139.50382	ワットマン				second_hand
+35.33234	139.50408	ブックオフ				books
+35.33173	139.50451	AOKI				clothes
+35.33216	139.50219	ダイソー				variety_store
+35.33200	139.50513	セブン-イレブン				convenience
+35.33185	139.50577	焼肉羅生門			restaurant
+35.33238	139.50959	Kibiya ベーカリー				bakery							Fr-Su 10:00-16:00	鎌倉	梶原			307
+35.33006	139.50928	はま寿司			fast_food							sushi
+35.33006	139.51167	クリエイトSD				chemist
+35.33148	139.50791	スシロー		壽司郎	fast_food							sushi
+35.33119	139.51064	湘和会堂手広			place_of_worship
+35.33213	139.50949	ジョナサン			restaurant							italian;japanese
+35.32995	139.50963	焼肉べこいち			restaurant
+35.33873	139.50263	荒神社			place_of_worship
+35.33984	139.50451	クリエイトSD			pharmacy								10:00-23:00
+35.33993	139.50564	里のうどん			fast_food							noodle
+35.33436	139.50938	ミニストップ				convenience
+35.33490	139.51259	Kahana’s 鎌倉店			restaurant							hawaiian	Tu-Mo 11:00-18:00	鎌倉市	梶原		360	1
+35.30446	139.51348	ファーストキッチン			fast_food								Mo-Su 08:00-20:00
+35.30198	139.52550	ROBERT KOCH								memorial
+35.30242	139.52458	逗子開成中ボート遭難の碑								memorial
+35.30304	139.52444	Main			restaurant							seafood
+35.30280	139.52461	史蹟　稲村ケ崎 新田義貞歩渉傳説地								memorial
+35.30408	139.52346	十一人塚								memorial
+35.30348	139.52118	池田丸			restaurant							seafood
+35.30454	139.52393	よりどころ			restaurant							japanese
+35.30367	139.52175	セブン-イレブン				convenience
+35.30506	139.52157	アブス			restaurant							asian
+35.30446	139.52191	今市				supermarket
+35.30406	139.52179	稲村ストリート			pub
+35.30439	139.52267	稲村カフェ			cafe
+35.30484	139.52425	つきやま			restaurant							japanese
+35.30352	139.52174	ロンディーノ			restaurant
+35.30170	139.52546	稲村ガ崎									cape
+35.30548	139.52506	持法日實法師								memorial
+35.30266	139.52434	関東の富士見百景								memorial
+35.30271	139.52461	稲村崎								memorial
+35.30275	139.52467	明治天皇御製　新田義貞								memorial
+35.30407	139.52351	新田義貞　稲村ケ崎　古戦場入口								memorial
+35.30378	139.52293	庚申供養塔								memorial
+35.30329	139.52294	Aloalo			restaurant								12:00+
+35.30447	139.52362	PIZZA HOUSE KEY WEST			restaurant							pizza
+35.30471	139.52182	MAHALO DELI				deli
+35.30672	139.52277	kaina			cafe
+35.30561	139.52542	たかはし			fast_food
+35.30400	139.52193	カツレツ亭稲村			restaurant
+35.30464	139.52168	Re:Cha			cafe
+35.30436	139.52190	稲村ヶ崎		稻村崎					station
+35.30267	139.52468	西田幾多郎歌碑								memorial
+35.30467	139.52151	Richard le boulanger			cafe
+35.31183	139.52451	熊野権現社			place_of_worship
+35.30741	139.52680	阿佛舊邸蹟								memorial
+35.30736	139.53251	ちえのケーキ			cafe							coffee_shop
+35.30409	139.53114	斉藤養之助氏顕徳碑								memorial
+35.30530	139.53191	鎌倉パークホテル					hotel
+35.30489	139.53193	Venus Cafe			cafe							mexican
+35.30706	139.52913	新田公遺跡陣鐘山之碑								memorial
+35.30714	139.53125	仏法寺跡								memorial
+35.30738	139.52725	大島太郎神社								memorial
+35.30572	139.53246	喫茶由比			cafe
+35.30976	139.53266	虚空蔵堂			place_of_worship
+35.30966	139.52976	上杉憲方墓								memorial
+35.30757	139.53266	ちえのケーキ				confectionery
+35.30800	139.53150	五合枡遺跡								memorial
+35.30759	139.52960	義烈荘石碑								memorial
+35.30974	139.53005	GOKURAKU亭			cafe
+35.31024	139.52928	盛華園			restaurant
+35.30977	139.52953	土木學會選奨土木遺産 江ノ島電鉄(極楽洞)								memorial
+35.30930	139.53226	極楽寺坂								memorial
+35.30910	139.52890	極楽とんぼ			restaurant
+35.30847	139.52832	Boulangerie bebe				bakery
+35.30921	139.52867	極楽寺		極樂寺					station
+35.31375	139.53223	杉聴雨歌碑								memorial
+35.31392	139.53176	日朗上人土牢								memorial
+35.31295	139.53357	弁天窟									cave_entrance
+35.31255	139.53465	浅羽屋			restaurant
+35.31229	139.53296	長谷寺宝物館					museum						Mo-Su 08:00-16:30
+35.30812	139.53398	源実朝句碑								memorial
+35.30978	139.53289	星の井								memorial
+35.30844	139.53352	あじさい荘					guest_house
+35.30998	139.53694	BBハウス					guest_house
+35.30906	139.53401	ローソン				convenience
+35.30932	139.53391	カフェ坂ノ下			cafe							coffee_shop
+35.30980	139.53360	Bread Code				bakery
+35.30958	139.53377	cafe recette 鎌倉			cafe
+35.30996	139.53381	力餅家				confectionery						japanese
+35.31040	139.53716	大太刀稲荷神社			place_of_worship					wayside_shrine
+35.31123	139.53284	石上神社			place_of_worship
+35.31021	139.53849	稲瀬川								memorial
+35.31010	139.53475	IZA Kamakura Guest House Hostel Bar					hostel							鎌倉市		坂ノ下	11	7
+35.31342	139.53875	たい焼きなみへい（NAMIHEI 鯛魚燒）				confectionery
+35.31323	139.53511	カエデナ			restaurant
+35.31299	139.53584	定食屋しゃもじ			restaurant							japanese	"11:30-15:00,17:00-21:00"
+35.31339	139.53860	小花すし			restaurant
+35.31032	139.53814	magokoro			restaurant							local;japanese
+35.31108	139.53594	鎌倉長谷食堂			restaurant							japanese
+35.30787	139.53350	Good Mellows			fast_food							burger
+35.31030	139.53340	鎌倉てぬぐいカフェ 一花屋			cafe
+35.30998	139.53392	Kapua			cafe
+35.31395	139.53708	足達盛長邸址								memorial
+35.31408	139.53688	石和先生								memorial
+35.31407	139.53700	鎮魂								memorial
+35.31031	139.53807	Daisy's Cafe			cafe
+35.31035	139.53824	CoComo			restaurant
+35.31036	139.53833	Ocean Beauty			restaurant
+35.31040	139.53847	和らく			restaurant
+35.31316	139.53835	手紙舎			cafe	variety_store							"11:00-18:00;Tu,We off"
+35.31322	139.53883	枡枡			bar
+35.31319	139.53768	OKASHI 0467			cafe							cake
+35.31320	139.53776	鎌倉するがや				confectionery
+35.31307	139.53787	矢沢商店				variety_store
+35.31321	139.53785	皿のうえ			restaurant							japanese
+35.31309	139.53799	鎌倉清雅堂				variety_store
+35.31312	139.53816	OLTREVINO			restaurant							italian
+35.31300	139.53734	マンジャーレ			restaurant							italian
+35.31282	139.53593	Bergfeld 長谷店			cafe							cake	Mo-Su 11:00-17:00
+35.31284	139.53611	koyagi-ya delicatessen & co.			cafe
+35.31284	139.53606	ヨツカド				variety_store							11:00-16:00
+35.31287	139.53631	長谷 紫			restaurant							japanese
+35.31287	139.53642	KAGOYA IMPORT SELECT SHOP				variety_store
+35.31289	139.53651	萬屋本店			restaurant							japanese	"11:00-15:00,17:30-22:00;Tu off"
+35.31308	139.53665	とと鎌 長谷店			restaurant							japanese;seafood
+35.31299	139.53716	woof curry			restaurant							curry	11:00-21:00;We off
+35.31298	139.53726	大一貿易				variety_store
+35.31300	139.53611	Hanahiro				clothes
+35.31300	139.53608	Shop TABI-JI				clothes
+35.31304	139.53590	くらしの道具店				variety_store							12:00-18:00
+35.31300	139.53592	vori			cafe								12:00-18:30
+35.31297	139.53572	GREENROOM GALLERY KAMAKURA				variety_store
+35.31295	139.53563	CASA. KAMAKURA ESPRESSO PUB&BED			cafe		guest_house
+35.31300	139.53539	鎌倉甚平			restaurant							japanese
+35.31294	139.53558	あい健薬局			pharmacy								"09:00-18:00;Sa,Su off"
+35.31303	139.53625	Ciliegia				jewelry							11:00-18:00;Mo off
+35.31127	139.53507	Watabe			restaurant							french
+35.31121	139.53570	早川薬局			pharmacy
+35.31000	139.53390	POERAVA				sports
+35.31015	139.53394	shironeko				variety_store
+35.31278	139.53553	Toboru coffee			cafe							coffee_shop
+35.31384	139.53500	Buoy			restaurant
+35.31155	139.53578	Chaya bowl			restaurant
+35.31330	139.53509	鎌倉ジェラート			ice_cream
+35.31083	139.53599	ルナバーガー			fast_food							burger
+35.31202	139.53312	海光庵			restaurant
+35.31152	139.53604	Tempo Kitchen & Gallery			cafe
+35.31164	139.53379	鎌倉権五郎神社								memorial
+35.31276	139.53448	鎌倉オルゴール堂					museum
+35.31233	139.53373	高山樗牛ここに住む								memorial
+35.31271	139.53301	永代有縁墓								monument
+35.31129	139.53587	長谷		長谷 (神奈川縣)					station
+35.31212	139.53290	大野万木句碑								monument
+35.31136	139.53594	タリーズコーヒー			cafe							coffee_shop	Mo-Su 09:00-18:00	鎌倉市		長谷二丁目	14	10
+35.31364	139.53546	guesthouse SHIBAFU					hotel
+35.31007	139.53691	シナモンアンドモア			cafe
+35.31027	139.53406	鎌倉楽庵					guest_house
+35.31001	139.53423	ブーランジェリーアンサンブル				bakery
+35.31018	139.53416	鎌倉楽庵ハナレ			restaurant							japanese
+35.31369	139.53559	Natudeco			restaurant
+35.31301	139.53620	TEMPLE cafe&bakery			cafe
+35.31078	139.53600	Basic			cafe
+35.31270	139.53500	Sometaro			restaurant
+35.31310	139.53497	Akatsuki			restaurant
+35.31133	139.53584	TullY's Coffee			cafe								"Mo-Su,PH 09:00-18:00"
+35.30915	139.53360	鎌倉しらす 喜楽丸			restaurant
+35.30908	139.53410	Hi.Surf				sports
+35.30920	139.53333	ピコCafe			cafe
+35.30945	139.53381	paso			cafe
+35.30791	139.53282	鎌倉ZEN-JI					guest_house
+35.31021	139.53608	fruits de mer				clothes
+35.30967	139.53522	しらす直売 三郎丸				deli
+35.31041	139.53585	坂ノ下アジアンカフェ ICE KICHEN			cafe
+35.31027	139.53567	CARO			restaurant
+35.31625	139.51852	棟方板画美術館					museum
+35.32052	139.51688	夫婦池公園						park
+35.31713	139.51879	マウンテン			cafe
+35.31532	139.52322	鎌倉山神社			place_of_worship
+35.31925	139.52581	子守神社			place_of_worship
+35.32492	139.51405	普賢光明寺			place_of_worship
+35.32345	139.52515	ちんや食堂(chinya shokudou)			restaurant
+35.32310	139.51990	三嶋神社			place_of_worship
+35.32593	139.52432	ローソン				convenience
+35.31433	139.52784	一升枡遺跡								memorial
+35.31982	139.52823	ドミノ・ピザ			fast_food							pizza
+35.32025	139.53782	浅間神社			place_of_worship
+35.31506	139.53521	樹			cafe
+35.31417	139.53703	北条時宗公産湯の井　二条公爵愛用の井								memorial
+35.31426	139.53693	五所神社			place_of_worship
+35.31438	139.53714	屋根修復記念碑								memorial
+35.31449	139.53729	秋葉神社			place_of_worship
+35.31582	139.53501	春海			restaurant							japanese
+35.31682	139.53834	毘沙門			restaurant							japanese
+35.31419	139.53495	土手長			restaurant
+35.32030	139.53780	浅間神社								memorial
+35.32026	139.53786	小御岳石尊大権現								memorial
+35.32004	139.53790	天保九如								memorial
+35.31538	139.53916	吉井勇歌碑								memorial
+35.31495	139.53903	種蒔く人記念碑								memorial
+35.31496	139.53914	高浜虚子歌碑								memorial
+35.31733	139.53575	与謝野晶子歌碑								memorial
+35.31644	139.53523	飯室謙斉句碑								memorial
+35.31693	139.53541	ジャヤワルデネ前スリランカ大統領顕彰碑								memorial
+35.31656	139.53516	金子薫園歌碑								memorial
+35.31569	139.53534	鎌倉大仏坂記								monument
+35.31731	139.53554	大佛道								monument
+35.31619	139.53560	南無阿弥陀仏								monument
+35.31501	139.53520	Bee's SUNDAY.			cafe
+35.31557	139.53505	十割そば古賀			restaurant							japanese
+35.31564	139.53505	豊島屋				pastry							10:00-17:00
+35.32229	139.52770	圓久寺			place_of_worship
+35.32335	139.52800	円久寺裏　やぐら前									cave_entrance
+35.32266	139.52817	円久寺裏　入口広場									cave_entrance
+35.32309	139.52818	円久寺裏　やぐら入口									cave_entrance
+35.32406	139.52707	常磐富士見台					viewpoint
+35.32489	139.53046	峯山									peak
+35.32103	139.53607	樹			restaurant							coffee_shop
+35.32493	139.53659	桔梗山									peak
+35.32314	139.53302	矢倉								memorial
+35.32623	139.53337	野村総合研究所 創業の地								memorial
+35.30735	139.55223	Guest house Kamejikan					hostel
+35.30725	139.55222	Kamejikan guesthouse					guest_house
+35.31101	139.54382	KKR鎌倉わかみや					hotel
+35.30913	139.54517	さくら貝の歌								memorial
+35.30949	139.54531	祈 交通安全								memorial
+35.31405	139.54447	鎌倉海鮮びより			restaurant								"Mo-Su 11:30-15:00,17:00-21:00"	鎌倉市		由比ヶ浜	3-3	25
+35.31377	139.54047	主馬盛久之頸座								memorial
+35.31377	139.54049	庚申塚								memorial
+35.31377	139.54052	盛久頸座								memorial
+35.31374	139.54317	ローソン				convenience							Mo-Su 00:00+
+35.31144	139.54101	松原庵			restaurant							japanese		鎌倉市		由比ガ浜四丁目	10	3
+35.31068	139.54564	でくのぼう碑								memorial
+35.31070	139.54565	不戦の塔								memorial
+35.31192	139.54159	かいひん荘 鎌倉					hotel
+35.31037	139.54270	ここに 鎌倉海濱院 鎌倉海濱ホテル ありき								memorial
+35.31256	139.54150	鎌倉 勝沼亭			cafe
+35.31255	139.54154	ski&tennis house MIDO's kamakura				clothes
+35.31314	139.53932	深屋太郎大夫時定邸址								memorial
+35.30958	139.54241	愛されて百年海水浴場								memorial
+35.30997	139.54115	魚〇			cafe
+35.31289	139.54205	Cafe Cay Thong			cafe							asian	11:00-21:00
+35.31249	139.54152	PIMONIHO				variety_store
+35.31245	139.54153	鞄屋With				bag
+35.31292	139.54580	PENSION green grass					hotel
+35.31257	139.54130	JEAN NASSAUS RETAIL STORE KAMAKURA				clothes
+35.31272	139.54130	豊龍			restaurant							chinese
+35.31270	139.54149	魚源			restaurant							japanese
+35.31310	139.53942	CLOVER LEAF				pastry							"10:00-17:30;Mo,Su[1,3] off"
+35.31371	139.54550	和田塚		和田塚					station					鎌倉市	由比ガ浜	３丁目	4
+35.31277	139.54136	由比ヶ浜		由比濱					station
+35.30932	139.54380	マイルストーン「家族とビーチ」								memorial
+35.30981	139.54314	インクルーシブ広場						park
+35.31407	139.54453	わらびもち				confectionery
+35.31350	139.53999	B&B Yuigahama					hostel							鎌倉市		由比ヶ浜	3-12	29
+35.31343	139.53980	Lilac			cafe
+35.31127	139.54164	バードホテル					hotel
+35.31254	139.55180	富士和教会			place_of_worship
+35.31345	139.54881	日米海底通信の史跡								memorial
+35.31330	139.54831	畠山重保墓								memorial
+35.31157	139.54718	スリーエフ				convenience
+35.30985	139.54591	COLOCOLO BURGER			fast_food							burger
+35.30989	139.54595	Cisual beach shorts				clothes
+35.31088	139.54681	Kua Aina			restaurant
+35.30992	139.54594	cafe ANANA			cafe
+35.31117	139.54700	お菓子工房　MOANA			cafe
+35.31310	139.54818	畠山重保邸址								memorial
+35.31365	139.54687	心地				variety_store
+35.31137	139.54713	Woodberry Coffee			cafe								Mo-Su 08:30-19:00
+35.31088	139.55066	勝田宰州句碑								memorial
+35.31233	139.54777	Umi			cafe							coffee_shop
+35.30337	139.55453	光明寺			place_of_worship
+35.30159	139.55291	和賀江嶋								memorial
+35.30190	139.55313	ZaiAN			pub
+35.30465	139.55501	秋葉山三尺坊大権現			place_of_worship
+35.30420	139.55384	千手院			place_of_worship
+35.30341	139.55365	蓮乗院			place_of_worship
+35.30592	139.55275	補陀洛寺			place_of_worship
+35.30386	139.55425	鎌倉アカデミア								memorial
+35.30176	139.55361	隧道工事殉職者慰霊碑								memorial
+35.30164	139.55365	小坪隧道災害復旧工事								memorial
+35.30405	139.55385	松尾芭蕉句碑								memorial
+35.30218	139.55946	スタジオ・オーク					gallery							逗子市		小坪二丁目	22	14
+35.31121	139.55260	清水湯			public_bath
+35.31067	139.55282	啓運寺			place_of_worship
+35.30979	139.55289	乱橋								memorial
+35.30837	139.55381	実相寺			place_of_worship
+35.31285	139.55320	辻薬師堂			place_of_worship
+35.30996	139.55786	長勝寺			place_of_worship
+35.31391	139.55367	逆川橋								memorial
+35.31353	139.55618	ローソン				convenience							24/7	鎌倉市		大町三丁目	1	14
+35.31177	139.55726	B&B Kumakara					guest_house							鎌倉市		大町四丁目	1	40
+35.30854	139.55506	不動種子板碑								memorial
+35.31088	139.55497	馬頭観音			place_of_worship
+35.31371	139.55580	Yamatomichi factory shop				clothes
+35.31279	139.55400	本興寺			place_of_worship
+35.31274	139.55327	南無妙法蓮華経								memorial
+35.31287	139.55328	南無大師遍照金剛								memorial
+35.31286	139.55329	表門建立供養塔								memorial
+35.31387	139.55554	田代観音坂東								memorial
+35.31279	139.55884	汾陽昌子歌碑								memorial
+35.31173	139.55308	Boundary			cafe
+35.31131	139.55303	CALENDER Coffee			cafe
+35.31303	139.55668	Pide				bakery							Sa-Su 12:00-17:00
+35.30836	139.56391	名越切通								memorial
+35.30968	139.56029	日蓮の乞水								memorial
+35.30851	139.56401	無縁諸霊之碑								memorial
+35.30967	139.55917	銚子の井								memorial
+35.31273	139.55958	星野立子歌碑								memorial
+35.31819	139.54502	鎌倉大谷記念美術館(休館)					museum
+35.31435	139.54076	伝統こけしとマトリョーシカの専門店 コケーシカ				toys
+35.31482	139.53954	長樂寺跡								memorial
+35.32034	139.54364	甘味処こまめ			restaurant							japanese
+35.32038	139.54331	蓮華寺阯								memorial
+35.31550	139.53936	松尾芭蕉句碑								memorial
+35.31484	139.53930	久米正雄歌碑								memorial
+35.31543	139.53942	正岡子規歌碑								memorial
+35.31497	139.53948	万葉集歌碑								memorial
+35.31576	139.53933	夏目漱石歌碑								memorial
+35.31509	139.53948	源実朝歌碑								memorial
+35.32025	139.54377	麹Style			restaurant
+35.32049	139.54306	ブンブン紅茶店			cafe
+35.32044	139.54246	ミ・カサ			restaurant							spanish
+35.31715	139.55121	鎌倉市農協連即売所			marketplace
+35.31710	139.55107	鎌倉中央食品市場			marketplace
+35.31662	139.55029	mimiLotus tea shop			cafe
+35.31627	139.55016	ちよだ鮨			fast_food							sushi
+35.31587	139.54962	ソニア調剤薬局			pharmacy
+35.31510	139.54939	やまかストアー (Yamaka Store)				supermarket							Mo-Su 09:00-22:00
+35.31918	139.55043	鎌倉		镰仓					station
+35.31985	139.55231	食事甘味山里			restaurant							japanese
+35.31988	139.55232	焼肉韓国館			restaurant
+35.31876	139.55074	NewDays				convenience
+35.31983	139.55157	海鮮 三崎港			fast_food							すし
+35.31942	139.55119	不二家			restaurant	confectionery
+35.31943	139.55103	川古江屋			restaurant							noodle
+35.31941	139.55113	マクドナルド			fast_food							burger		鎌倉市		小町一丁目	6	19
+35.32026	139.55178	せいた				clothes
+35.31990	139.55143	玉屋				gift
+35.32010	139.55168	りきゅう			restaurant							curry
+35.32018	139.55160	峰本			restaurant
+35.31469	139.54930	浜の大鳥居跡								memorial
+35.31567	139.55017	下馬								memorial
+35.31537	139.54652	六地蔵								memorial
+35.31738	139.54751	裁許橋								memorial
+35.31788	139.54799	問注所跡								memorial
+35.31536	139.55003	琵琶橋								memorial
+35.31980	139.54981	ホテル ニュー カマクラ					hotel
+35.31771	139.55085	ファミリーマート				convenience							07:00-23:00	鎌倉市		小町一丁目	2	16
+35.31690	139.55104	ローソン				convenience							24/7	鎌倉市		小町一丁目	14	15
+35.31846	139.55101	スターバックス			cafe							coffee_shop
+35.31873	139.54987	ファミリーマート				convenience							24/7	鎌倉市		御成町	11	5
+35.31972	139.54764	スターバックス			cafe							coffee_shop	Mo-Su 08:00-21:00
+35.31891	139.54857	ファミリーマート				convenience							24/7	鎌倉市		御成町	9	28
+35.31826	139.55090	東急ストア				supermarket								鎌倉市		小町一丁目	2	11
+35.31963	139.55215	もとまちユニオン鎌倉店				supermarket
+35.31838	139.55130	エクセルシオール カフェ			cafe							coffee_shop
+35.31827	139.55130	味の食堂 あさくさ			restaurant							regional
+35.31997	139.55165	峰本			restaurant							japanese	Mo-Su 11:00-20:30
+35.31705	139.55104	焼き鳥 秀吉			restaurant							chicken	Mo-Su 11:00-22:00; Tu off
+35.31640	139.55014	鎌万水産				supermarket
+35.31950	139.55103	ルノアール			cafe							coffee_shop		鎌倉市				小町1-6-19 アラビル2Ｆ
+35.31942	139.55101	鳩サブレー				confectionery
+35.31926	139.55191	Hotel 鎌倉 Mori					hotel
+35.31476	139.54929	フレッシュネスバーガー			fast_food							burger
+35.31878	139.55136	御代川			restaurant							japanese
+35.31908	139.54967	たらば書房				books
+35.31936	139.55197	ハックドラッグ			pharmacy									鎌倉市		小町一丁目	5	21
+35.31790	139.54960	Outlet rali rari				clothes
+35.31771	139.55104	JS Burger Cafe			fast_food							burger		鎌倉市		小町一丁目	2	16
+35.32047	139.55024	Les anges			cafe							cake
+35.31956	139.55096	豊島屋扉店			cafe
+35.31878	139.55220	島森書店				books
+35.31978	139.54800	ガーデンハウス			restaurant							international		鎌倉市		御成町
+35.31867	139.55012	銀座アスター			restaurant							chinese
+35.31776	139.55112	CoCoch				bag
+35.31721	139.55070	ILE du CHOCOLAT				confectionery
+35.31744	139.55089	floresta			fast_food							donut
+35.31670	139.55042	krone hus				gift
+35.31785	139.55116	あしなや			restaurant							ramen;curry;japanese;friture	"Mo-Tu,Th-Fr 11:00-15:30,17:30-21:00; Sa 12:00-21:00; Su 12:00-20:00"	鎌倉市		小町一丁目	4	18
+35.31749	139.55087	おかしのまちおか				confectionery
+35.31667	139.55039	御成薬局			pharmacy
+35.31728	139.55080	湘南薬品 カマクラ薬局			pharmacy
+35.31685	139.55040	肉の石川			restaurant
+35.31943	139.55139	イワタ Coffee			restaurant									鎌倉市		小町一丁目	5	7
+35.31954	139.55115	秋本			restaurant
+35.31806	139.55122	ケンタッキーフライドチキン			fast_food							chicken		鎌倉市		小町一丁目	4	26
+35.32061	139.55031	Sông Bé Cafe			cafe
+35.31946	139.55123	サーティワンアイスクリーム			ice_cream							ice_cream		鎌倉市		小町一丁目	6	17
+35.32025	139.55229	豊島屋菓寮			cafe								Th-Tu 11:00-17:00
+35.32045	139.55189	鎌倉源吉兆庵		鎌倉 源 吉兆庵	restaurant							dessert	Mo-Su 09:30-19:00	鎌倉市		小町二丁目	9	1
+35.31948	139.55125	Rooftops Burger			restaurant							burger
+35.31925	139.55011	鎌倉茶近			cafe
+35.31492	139.54619	The BANK		THE BANK	bar
+35.31997	139.55021	Osteria Gioia			restaurant
+35.32000	139.55016	AIX			bar
+35.32009	139.55024	鎌倉 六弥太			restaurant								"Mo,We-Su 11:00-15:00,17:00-21:00; Tu off"	鎌倉市		御成町	13	38
+35.32003	139.55022	MONT LIVRE KAMAKURA				clothes
+35.31590	139.54816	橘			restaurant
+35.31592	139.54851	MISAKI DONUTS				confectionery
+35.31587	139.54971	麺好み			restaurant
+35.31834	139.55125	松林堂書店				books
+35.31819	139.55092	文教堂				books								鎌倉市		小町一丁目	2	11
+35.31813	139.55091	ダイソー				variety_store
+35.31830	139.55096	サイゼリヤ			restaurant							italian	10:00-23:00	鎌倉市	小町	1	2	12
+35.31867	139.55205	日本の桜名所100 若宮大路								memorial
+35.31864	139.55197	日本の道100選 若宮大路								memorial
+35.31905	139.55181	鎌倉帽子屋				clothes
+35.31855	139.55013	セブン-イレブン				convenience
+35.31685	139.55100	ローソン				convenience
+35.31826	139.54961	The Good Goodies			cafe
+35.31648	139.54914	Kibiya ベーカリー				bakery							Th-Tu 10:00-18:00	鎌倉市	小町		5	34
+35.31977	139.55164	喫茶モア			cafe							coffee_shop;cake;curry;grill;tea;breakfast;friture;japanese	Mo-Su 11:00-22:00
+35.31701	139.55105	大新			restaurant							ramen	"Fr-We 11:00-15:30,17:00-04:00"
+35.31504	139.55195	登華園			restaurant							chinese;ramen	"Mo,We-Su 11:30-15:00,17:00-20:30; Tu off"	鎌倉市		大町二丁目	1	10
+35.31821	139.55132	あさくさ食堂			restaurant							friture;japanese;noodles;ramen;curry	We-Mo 06:00-20:00	鎌倉市		小町一丁目	4	13
+35.31818	139.54885	静雨庵			restaurant							ramen	Mo-Sa 11:00-14:30	鎌倉市		御成町	10	17
+35.31983	139.55139	ひら乃			restaurant							ramen	"Mo,We-Su 11:00-20:00; Tu off"	鎌倉市		小町一丁目	6	13
+35.31767	139.54953	太陽堂			restaurant							ramen	"Mo-Tu,Th-Su 11:30-20:00; We off"	鎌倉市		御成町	10	8
+35.31614	139.54899	ひなとり処 鳥一			fast_food							friture;chicken	"Mo,We-Su 09:00-18:00; Tu off"	鎌倉市		御成町	5	29
+35.31749	139.55080	丸武惣菜店			fast_food							friture;japanese	"Mo-Tu,Th-Sa 11:00-17:00; We off"	鎌倉市		小町一丁目	3	4
+35.31922	139.55192	清山堂				confectionery
+35.31901	139.55168	香寿庵				deli
+35.31931	139.55185	鎌倉山下飯店			restaurant
+35.31824	139.55122	あさくさ食堂			restaurant							chinese;curry;friture;japanese;ramen	We-Mo 06:00-20:00	鎌倉市		小町一丁目	4	13
+35.31881	139.54975	畔家			restaurant							regional;noodles	"We-Mo 11:30-14:30, 17:30-22:00"	鎌倉市		御成町	11	3
+35.31763	139.54959	Bistrot Orange			restaurant
+35.31577	139.54882	江ノ電　大町停留所跡								memorial
+35.31846	139.54979	Chocolate Bank			cafe
+35.31952	139.55122	わん			pub
+35.31952	139.55116	ミライザカ			pub
+35.31949	139.55117	タパス＆タパス			restaurant
+35.31963	139.55129	鎌倉屋				confectionery
+35.31964	139.55122	仕立屋			pub
+35.31977	139.55096	カフェ　ラ　ミル			cafe
+35.31976	139.55139	santore				clothes
+35.31984	139.55141	とんかつ　小満ち			restaurant
+35.31987	139.55143	天ぷら　ひろみ			restaurant
+35.32001	139.55151	おもちゃのちょっぺ～				toys
+35.32006	139.55153	江戸屋				gift
+35.32020	139.55161	月影茶房				confectionery
+35.32043	139.55173	杉養蜂園				confectionery
+35.32040	139.55172	鎌倉蒟蒻しゃぼん				cosmetics
+35.32039	139.55171	ろばた焼　卯月			restaurant
+35.32035	139.55170	大里書店				books
+35.32030	139.55166	江戸屋				shoes
+35.32051	139.55177	源氏庵				confectionery
+35.32061	139.55180	comcrepe				confectionery
+35.31859	139.54962	お好焼 津久井			restaurant								"Mo-Fr 17:00-22:00; Sa, Su 11:30-22:00"
+35.31886	139.55070	日影茶屋				confectionery
+35.31877	139.55062	鎌倉 まめや				confectionery
+35.31886	139.55064	Délifrance				bakery
+35.31882	139.55069	鎌倉いとこ				confectionery
+35.31882	139.55064	風凛			restaurant
+35.31886	139.55075	源吉兆庵				confectionery
+35.31878	139.55069	こ寿々				confectionery
+35.31889	139.55069	彩り小町				confectionery
+35.31880	139.55075	鎌倉五郎本店				confectionery
+35.31891	139.55063	CAFE LEXCEL			cafe
+35.31883	139.55075	鎌倉小川軒				confectionery
+35.31932	139.55004	時計台の由来								memorial
+35.31935	139.54996	文化は戦争に優先する								memorial
+35.31838	139.54944	ジェラートショツプcollina			ice_cream								"Mo, Tu, Th-Su 11:00-17:00"
+35.31946	139.54996	VASARA				clothes
+35.31927	139.55075	5CROSSTIES COFFEE			cafe
+35.31946	139.55014	DANDELION CHOCOLATE			cafe								08:00-20:00
+35.31425	139.54581	さくら薬局			pharmacy
+35.31963	139.54803	HAPPY DELI			restaurant							japanese	10:00-18:00
+35.31427	139.54602	餃子工房			restaurant							chinese
+35.31633	139.54904	豊岡鞄				bag
+35.31907	139.55132	Kamakura Caster			cafe
+35.31900	139.55133	銀のすず			cafe
+35.31906	139.54966	ちらしや			cafe
+35.31774	139.55005	ホワイトホテル					hotel
+35.31891	139.54972	TRATTORIA INOUE			restaurant
+35.31881	139.54979	珈琲 ヲガタ			cafe
+35.31881	139.54981	勝牛			restaurant							friture
+35.31886	139.54977	ヤノヤ				clothes
+35.31625	139.54892	そば処 志幸			restaurant							noodle
+35.31612	139.54886	くろぬま				confectionery
+35.31649	139.54907	yui Japanese public house			pub
+35.31670	139.54899	くすりの生和				chemist
+35.31745	139.54962	新倉さんちの手づくりジャム				confectionery
+35.31773	139.54954	鎌倉くらん				confectionery
+35.31802	139.54964	Purushana				clothes
+35.31585	139.54758	公文堂書店				books
+35.31572	139.54841	ジャック＆豆の木			cafe
+35.31572	139.54863	AWkitchenGARDEN			restaurant							italian	"Mo-Fr 11:00-sunset; Sa,Su 11:00-22:00"
+35.31590	139.54867	Yawata				clothes							11:00-17:00
+35.31483	139.54615	そうすけ				variety_store							Tu-Su 11:00-18:00; Mo off
+35.31506	139.54612	ICHIKANJIN			restaurant							noodle
+35.31479	139.54626	Arashida			restaurant							spanish
+35.31544	139.54639	千草			cafe
+35.31528	139.54675	共創未来　由比ヶ浜薬局			pharmacy
+35.31567	139.54783	鎌倉やき芋本店				confectionery
+35.31566	139.54783	Life In Kamakura English Cafe			cafe
+35.31571	139.54785	4Rule				outdoor
+35.31571	139.54791	Macel				clothes							"Mo-Sa 10:30-18:00, Su off"
+35.31572	139.54803	MAR				variety_store							11:00-18:00
+35.31571	139.54823	MIYUKI PAN				bakery
+35.31547	139.54699	あおぞら亭			restaurant							noodle	"11:30-14:00,17:30-20:30"
+35.31550	139.54704	岡埜榮泉				confectionery
+35.31548	139.54722	Hostel YUIGAHAMA					guest_house
+35.31550	139.54719	ふくや			restaurant							japanese
+35.31558	139.54722	Andy's Store				variety_store							"Mo-Sa 12:00-19:00;Su,PH 12:00-18:00"
+35.31565	139.54741	Bonne Nouvelle				clothes							11:00-19:00;We off
+35.31569	139.54770	Pont de Chalons				clothes
+35.31501	139.54635	誠信堂			pharmacy
+35.31506	139.54638	かまくら　ふじい			restaurant							japanese
+35.31516	139.54655	ARUKAMAK				clothes
+35.31535	139.54681	JAMES & CO. Standard Life Store			bicycle_rental	clothes							12:00-18:00;We off
+35.31507	139.54608	Calvary Chapel Kamakura			place_of_worship
+35.31488	139.54584	花ごころ			cafe
+35.31832	139.54976	アルカヤ靴店				shoes
+35.31823	139.54972	靴専科				shoes
+35.31813	139.54966	もみじ茶屋			cafe
+35.31781	139.54956	コクリコのクレープ			fast_food
+35.31778	139.54954	RIMINI				clothes
+35.31764	139.54950	cashmere cashmere				clothes
+35.31761	139.54950	鎌倉コーヒー豆				confectionery
+35.31773	139.54967	鎌倉堂				stationery
+35.31782	139.54972	西洋菓子♡喫茶　chimoto				confectionery
+35.31789	139.54973	AYA				clothes
+35.31808	139.54981	neco salo				bag
+35.31849	139.54998	cafe RONDINO			cafe
+35.31610	139.54898	アンの部屋				clothes
+35.31620	139.54900	DEEP BLUE FICTION				clothes
+35.31641	139.54910	HOTEL いずみ					hotel
+35.31683	139.54919	BOTAN				clothes
+35.31688	139.54922	Cafe Primavera			cafe
+35.31692	139.54925	鎌倉靴 KOMAYA				shoes
+35.31697	139.54929	鎌倉靴 KOMAYA				shoes
+35.31702	139.54931	LIEN				clothes
+35.31721	139.54942	310CAFE			cafe
+35.31743	139.54940	鎌倉小川軒				confectionery
+35.31733	139.54934	marisa				clothes
+35.31727	139.54931	Jewelry Island				jewelry
+35.31720	139.54927	JENTECO				clothes
+35.31713	139.54923	marisa blue				clothes
+35.31686	139.54907	Ambigram			restaurant
+35.31646	139.54895	Good Lucks KAMAKURA				clothes
+35.31634	139.54893	UNIVIBE			cafe
+35.31631	139.54892	COCOCH				clothes
+35.31620	139.54889	鎌倉彫金工房　御成町				jewelry
+35.31553	139.54678	一平			restaurant							japanese
+35.31546	139.54667	ALEXWAN				variety_store							11:00-17:00
+35.31520	139.54629	WABIAN				variety_store
+35.31517	139.54623	土屋鞄製造所				bag							10:00-18:00;Tu off
+35.31512	139.54617	banromsai				clothes							11:00-18:00;We off
+35.31556	139.54682	VERT21				clothes
+35.31573	139.54715	marisa				clothes
+35.31573	139.54711	COSMOKITCHEN			restaurant							international
+35.31577	139.54718	grid＆amasia				cosmetics
+35.31578	139.54721	映画館			cafe
+35.31576	139.54725	Anatole Cafe			cafe
+35.31597	139.54850	piccolo bar 117			restaurant							italian
+35.31589	139.54858	Grandir Ensemble				pastry
+35.31594	139.54859	Brasserie Chez Aki			restaurant							french
+35.31586	139.54790	100％ a hundred percent				clothes
+35.31587	139.54796	James Lock HATTERS				clothes
+35.31590	139.54776	かまくら むすび茶屋			restaurant							japanese	"11:00-17:00;Th,Fr off"
+35.31583	139.54750	ワクワクの芽			cafe
+35.31452	139.54661	茶房 空花			cafe
+35.31761	139.54959	Bistrot Orange			restaurant
+35.31772	139.54944	Vicolo			bar							italian	Tu-Su 10:00-17:30	鎌倉市		御成町	10	7
+35.32055	139.55192	鎌倉五郎本店				confectionery
+35.32063	139.55194	鎌倉くるり				bag
+35.32061	139.55198	鉄砲串			restaurant
+35.32017	139.55176	居酒屋 あじたろう			pub
+35.32013	139.55173	川茂			restaurant
+35.32024	139.55178	㐂欠寿司			restaurant
+35.32027	139.55179	鎌倉コロッケ			fast_food
+35.32034	139.55183	みにこむ 珈琲郷			cafe
+35.31779	139.55109	JS Steak			restaurant							steak_house
+35.31648	139.54895	Kitchi				clothes
+35.31667	139.55132	Copepe cafe			cafe							Curry	11:30-16:00
+35.31663	139.55103	RASCAL			restaurant
+35.31987	139.55226	焼肉かまくら本店			restaurant							焼肉
+35.31991	139.55224	お料理とみやま			restaurant
+35.31839	139.55009	鎌倉		镰仓					station					鎌倉市	御成町		1	15
+35.31748	139.55131	COBAKABA			restaurant
+35.31905	139.55134	鎌倉ニュージャーマン				pastry
+35.31797	139.55121	食遊記			restaurant							chinese
+35.31793	139.55109	かまくら駅前蔵書室			cafe
+35.31966	139.55205	香月珈琲店			cafe
+35.31847	139.55097	仕立屋			pub							seafood
+35.31941	139.55136	Ghibli				gift
+35.31864	139.55005	ことのいち鎌倉				gift								鎌倉市	御成町		1	12
+35.32055	139.55179	ジラッファ				bakery						curry_bread	Mo-Su 10:00-18:00
+35.31613	139.54844	Bergfeld 御成通り店				bakery
+35.31989	139.55159	峰本 小町通り店			restaurant
+35.31961	139.54795	リトルマーメイド				bakery							09:00-18:00
+35.31755	139.54958	The Bliss Burger			fast_food							burger
+35.31840	139.54966	CHA BAKKA TEA PARKS			cafe
+35.32018	139.55208	Jazz Club Daphne			bar
+35.32008	139.55172	フェニックスバーガー 鎌倉			restaurant							burger	Th-Tu 11:00-18:00; We 11:00-16:00	鎌倉市		小町二丁目	10	1
+35.31499	139.55207	コトリ				stationery
+35.32031	139.55194	銀座かがり			restaurant
+35.31690	139.54722	鎌倉珈琲香房			cafe							coffee_shop
+35.31933	139.54983	鎌倉精肉店			restaurant
+35.31947	139.54999	浅草もんじゃ しらいわ			restaurant
+35.31949	139.55002	伝統工芸かつら				clothes
+35.31569	139.54667	BITTER SWEET			restaurant
+35.32583	139.54248	下之水神宮			place_of_worship
+35.32581	139.54202	奥宮			place_of_worship
+35.32618	139.54505	假粧坂								memorial
+35.32568	139.54503	源頼朝公銅像								memorial
+35.32574	139.54208	神前石燈籠								memorial
+35.32077	139.54124	フェアリーテイル			cafe								Th-Fr off
+35.32511	139.54984	英勝寺			place_of_worship								Fr-We 09:00-16:00	鎌倉市		扇ガ谷一丁目	6	13
+35.32432	139.55011	寿福寺			place_of_worship								24/7	鎌倉市		扇ガ谷一丁目	17	7
+35.32643	139.55118	浄光明寺			place_of_worship
+35.32409	139.55145	岩船不動尊			place_of_worship
+35.32717	139.54914	岩船地蔵堂			place_of_worship
+35.32286	139.55035	正宗稲荷社			place_of_worship
+35.32646	139.55049	相馬次郎師常之墓								memorial
+35.32213	139.54705	無量寺谷遺跡								memorial
+35.32537	139.55065	扇谷上杉管領屋敷遺迹								memorial
+35.32480	139.55017	太田道灌邸旧蹟								memorial
+35.32199	139.54871	古我邸			restaurant
+35.32456	139.54627	源氏山									peak
+35.32193	139.54659	茶房 雲母			cafe								Mo-Su 11:00-16:00
+35.32252	139.55175	Rojiura Curry SAMURAI.			restaurant							カレー
+35.32083	139.55189	コメダ珈琲店			cafe							coffee_shop		鎌倉市		小町二丁目	2	18
+35.32193	139.55224	鎌倉 雪の下				confectionery
+35.32098	139.54998	Match point			restaurant								Mo-Su 11:30-00:00
+35.32113	139.55146	ミルクホール			cafe							japanese;friture;ice_cream;coffee_shop;cake	Mo-Fr 11:00-20:30; Sa-Su 11:00-21:30
+35.32402	139.55155	不動茶屋			cafe							coffee_shop;cake;curry;ramen;japanese	Th-Tu 11:00-17:00	鎌倉市		雪ノ下二丁目	2	21
+35.32718	139.54690	水鑑景清文居士								memorial
+35.32375	139.55018	記念碑								memorial
+35.32376	139.55002	元神興之碑								memorial
+35.32421	139.55022	源實朝をしのぶ								memorial
+35.32403	139.55041	市指定有形民俗文化財　庚申塔								memorial
+35.32402	139.55036	源氏山								memorial
+35.32198	139.55032	猿田彦大神								memorial
+35.32092	139.55195	MOTHER'S OF KAMAKURA			restaurant
+35.32091	139.55194	三代目　茂蔵　豆富				deli
+35.32082	139.55192	伊織				clothes
+35.32079	139.55191	NICE CREAM			ice_cream
+35.32072	139.55182	きたの屋				clothes							We-Mo 11:00-17:30
+35.32170	139.55229	cafe de fleur			cafe
+35.32148	139.55224	新荘園			restaurant
+35.32149	139.55221	LONCAFE			cafe
+35.32134	139.55218	さくらの雪見屋			cafe								Sa-Su 10:00-18:00; Mo-Fr 10:00-17:30
+35.32136	139.55210	惚太郎			restaurant
+35.32129	139.55204	舞里菜				clothes
+35.32127	139.55213	かりんころん				confectionery
+35.32125	139.55212	鎌倉びーどろ				gift
+35.32112	139.55205	壱番屋				confectionery
+35.32104	139.55201	竹よし			cafe
+35.32098	139.55198	帯ときもの　のはら				clothes
+35.32106	139.55216	味くら				deli
+35.32111	139.55218	鎌倉angel　5号館				clothes
+35.32123	139.55225	鎌倉亀善				deli
+35.32129	139.55227	いも吉館				confectionery
+35.32136	139.55230	白帆鎌倉				bag
+35.32140	139.55232	Kamakura Burger			fast_food
+35.32143	139.55234	でいどーん				jewelry
+35.32145	139.55235	舵屋			restaurant
+35.32069	139.55198	かまくら画廊					gallery
+35.32080	139.55204	鎌倉いとこ				confectionery
+35.32081	139.55208	VILLAGE CAFE			cafe
+35.32092	139.55210	Light House Gallery				clothes
+35.32094	139.55210	はんなりいなり			fast_food
+35.32097	139.55213	cacao			cafe
+35.32094	139.55214	はんなりいなり			restaurant
+35.32374	139.54793	星野立子歌碑								memorial
+35.32417	139.54771	海上寿子歌碑								memorial
+35.32027	139.55247	お稲荷さん			place_of_worship
+35.32026	139.55389	宇都宮稲荷			place_of_worship
+35.31476	139.55542	祇園山見晴台					viewpoint
+35.31953	139.55440	日蓮上人辻説法跡								memorial
+35.31713	139.55350	夷堂橋								memorial
+35.32062	139.55338	カトリック雪ノ下教会			place_of_worship
+35.32025	139.55382	宇津宮辻幕府舊蹟								memorial
+35.31505	139.55481	三峰神社　御嶽神社			place_of_worship
+35.31988	139.55259	段葛								memorial
+35.31474	139.55292	東京亭			restaurant							soba;japanese;friture	Th-Tu 11:00-19:00					大町2-2-6
+35.31722	139.55322	夷堂橋								memorial
+35.32062	139.55263	鎌倉キネマ堂			restaurant
+35.31428	139.55321	阯屋町								memorial
+35.31714	139.55443	比企能員邸址								memorial
+35.31489	139.55742	佐竹屋敷跡								memorial
+35.31705	139.55716	田辺松坡詩碑								memorial
+35.31718	139.55723	妙本寺			place_of_worship									鎌倉市		大町一丁目	15	1
+35.31793	139.55359	POIGER			cafe
+35.31993	139.55236	MARUKO				pastry							10:00-18:00
+35.31919	139.55325	BREAD IT BE				bakery							Fr-Tu 08:00-17:00
+35.32029	139.55982	東勝寺跡								memorial
+35.32046	139.55986	高時腹切りやぐら								memorial
+35.31757	139.56458	釈迦堂口切通								memorial
+35.32399	139.55477	風の杜			cafe								Mo-Su 09:00-17:00
+35.32528	139.55690	菅裸馬句碑								memorial
+35.32236	139.55268	鎌倉まめや				confectionery								鎌倉市		雪ノ下一丁目	5	38
+35.32265	139.55312	染めの安坊				clothes
+35.32487	139.55631	鶴岡八幡宮宝物殿					museum
+35.32427	139.55379	鐵井								memorial
+35.32540	139.55385	志一稲荷社			place_of_worship
+35.32654	139.55238	泉の井								memorial
+35.32366	139.55877	ファミリーマート				convenience
+35.32226	139.55581	若宮大路幕府跡								memorial
+35.32069	139.55494	妙隆寺			place_of_worship									鎌倉市		小町二丁目	17	20
+35.32317	139.55491	ホテルあじさい					hotel							鎌倉市		雪ノ下一丁目	12	4
+35.32291	139.55684	Maker's Shirt 鎌倉				clothes
+35.32356	139.55824	筋替橋								memorial
+35.32359	139.55808	旭屋本店				confectionery							Tu-Su 09:30-18:30	鎌倉市		雪ノ下三丁目	3	21
+35.32395	139.55368	Kokuge				clothes
+35.32420	139.55729	畠山重忠邸址								memorial
+35.32246	139.55323	sandwicheria piggies			restaurant								Tu-Fr 11:00-18:00; Sa-Su 11:00-20:00	鎌倉市		雪ノ下一丁目	6	28
+35.32067	139.55244	Kamameshi Kama kama			restaurant							japanese
+35.32277	139.55258	グラム		gram		jewelry							Mo-Su 11:00-18:00	鎌倉市		雪ノ下一丁目	5	38
+35.32427	139.55247	川喜多映画記念館					museum						Tu-Su 09:00-17:00	鎌倉市		雪ノ下二丁目	2	12
+35.32511	139.55632	柳原休憩所			cafe
+35.32374	139.55476	陽雅堂				gift							Mo-Fr 09:00-17:30; Sa-Su 09:00-18:00	鎌倉市		雪ノ下一丁目	8	30
+35.32188	139.55338	カレーハウス キャラウェイ			restaurant								Tu-Su 11:30-20:00
+35.32235	139.55392	湯浅物産館				gift
+35.32332	139.55451	ごはんやさん石渡			restaurant
+35.32121	139.55366	鎌倉調剤薬局			pharmacy
+35.32080	139.55251	楽縁			restaurant							japanese	Mo-Su 11:00-23:00
+35.32348	139.55451	天金 本店			restaurant							friture;japanese;fish	"Mo-Tu, Th-Fr 11:00-15:00; Sa-Su 11:00-16:00"
+35.32217	139.55306	ヨシザキ食堂			restaurant							japanese;local	"We-Mo 11:30-15:00, 17:30-21:00"
+35.32390	139.55602	政子石								memorial
+35.32438	139.55648	さざれ石								memorial
+35.32514	139.55679	鶴亀石								memorial
+35.32518	139.55666	柳原								memorial
+35.32580	139.55664	明治天皇閲兵之處								memorial
+35.32234	139.55699	土佐坊昌俊邸跡								memorial
+35.32116	139.55774	青砥藤綱旧跡								memorial
+35.32326	139.55645	稲荷社			place_of_worship
+35.32576	139.55669	明治天皇鎌倉御野立所								memorial
+35.32291	139.55470	広瀬電機				electronics
+35.32338	139.55498	そばや 繁茂			restaurant
+35.32236	139.55435	Verve			cafe							coffee_shop
+35.32207	139.55253	ギャラリー彩				bag
+35.32203	139.55250	杉養蜂園				confectionery
+35.32198	139.55248	幸せのパンケーキ			cafe
+35.32196	139.55248	アスラン				clothes
+35.32187	139.55236	八倉			restaurant
+35.32185	139.55242	茶江			cafe
+35.32183	139.55241	鎌倉アイス工房			ice_cream
+35.32179	139.55239	アトリエ　マユミ				bag
+35.32176	139.55238	鎌倉の山下				clothes
+35.32302	139.55304	NOBU COLLECTION				clothes
+35.32299	139.55302	鎌倉てづくり屋				gift
+35.32296	139.55301	江戸職				clothes
+35.32292	139.55299	チャッズコレクション				clothes
+35.32288	139.55296	鎌倉小町通りプリン				confectionery
+35.32279	139.55293	Dolce for niente			cafe
+35.32278	139.55291	ふいる				gift
+35.32278	139.55262	鎌倉みよし			restaurant
+35.32276	139.55268	curry and treats			restaurant
+35.32273	139.55267	みやげや　こほろ				gift
+35.32267	139.55272	露西亜亭			restaurant
+35.32260	139.55282	鎌倉帽子屋				clothes
+35.32257	139.55279	松の飴総本舗				confectionery
+35.32368	139.55330	もみじ茶屋			cafe
+35.32364	139.55330	roomlax cafe			cafe
+35.32349	139.55327	Gallery YU				toys
+35.32321	139.55310	cafe ethica			cafe
+35.32249	139.55275	Genie magic				confectionery
+35.32246	139.55274	大和館				gift
+35.32242	139.55272	くるみ			cafe
+35.32354	139.55342	趣味の店　まどか				gift
+35.32359	139.55347	笹りんどう				clothes
+35.32365	139.55348	piccolo				clothes
+35.32369	139.55350	鎌倉点心			fast_food
+35.32372	139.55351	imbiss				deli
+35.32384	139.55357	和食処　ふくろう			restaurant
+35.32238	139.55283	Souvenir Gallery				gift
+35.32232	139.55279	岩座				gift
+35.32249	139.55289	豆柴カフェ			cafe
+35.32253	139.55291	HACHI				confectionery
+35.32257	139.55293	コクリコのクレープ			cafe
+35.32254	139.55308	鎌倉きもの				clothes
+35.32271	139.55299	ICHIBANYA			fast_food
+35.32276	139.55303	ともや				confectionery
+35.32282	139.55306	鎌倉茶々				confectionery
+35.32291	139.55309	佃煮　丸仁				deli
+35.32295	139.55312	鎌倉angel				clothes
+35.32301	139.55316	STELLA				shoes
+35.32320	139.55326	とら丸				gift
+35.32333	139.55333	good beehive waffle				confectionery
+35.32158	139.55243	PORTLAND				clothes
+35.32160	139.55244	VASARA				clothes
+35.32167	139.55246	モンシェ				jewelry
+35.32193	139.55260	みつは志			restaurant
+35.32200	139.55262	鎌倉angel				clothes
+35.32203	139.55264	mitsubako				confectionery
+35.32208	139.55266	ごま福堂				deli
+35.32116	139.55774	東勝寺								memorial
+35.32252	139.55744	北条執権邸旧跡								memorial
+35.32269	139.55255	The Factory Burgers & Shakes			restaurant							burger
+35.32248	139.55286	Toc Tooc			ice_cream								Mo-Su 09:00-17:00
+35.32192	139.55246	鎌倉茶屋 たばねのし				confectionery								鎌倉市	小町	2丁目	7	26
+35.32605	139.55639	鶴岡八幡宮					attraction			building
+35.32210	139.55289	鎌倉和鮮			restaurant							fish;japanese;seafood	"Mo-Tu, Th-Sa 11:00-21:00; Su, We 11:00-19:00"
+35.32162	139.55351	甲賀米粉たい焼き 鎌倉店			restaurant							dessert	Mo-Su 10:00-18:00	鎌倉市	小町	2丁目	12‐27
+35.32673	139.55743	大臣山									peak
+35.32309	139.55438	Banyan Tree Coffee House			cafe
+35.32219	139.55368	いなほ食堂			restaurant								"Mo-We,Sa-Su 11:30-14:30,18:00-20:00; Th-Fr off"
+35.32218	139.55379	WAVE			restaurant							ramen
+35.32128	139.55954	レデンプトリスチン修道院			place_of_worship
+35.32555	139.55997	西御門								memorial
+35.32543	139.56293	東御門								memorial
+35.32286	139.56260	文覚上人屋敷跡								memorial
+35.32151	139.56206	勝長寿院旧跡								memorial
+35.32343	139.56249	関取場跡								memorial
+35.32125	139.56006	太神宮			place_of_worship
+35.32459	139.56131	大蔵幕府跡								memorial
+35.32338	139.56161	Mon Peche Mignon ビゴの店				bakery							07:00-19:00	鎌倉市		4	3	17
+35.32585	139.56116	法華堂跡								memorial
+35.32552	139.56416	菅公一千年祭記念碑								memorial
+35.32506	139.56401	荏柄天神								memorial
+35.32332	139.56277	Fonte			restaurant							italian
+35.32340	139.56071	鎌倉ハンバーグ 雪の茶屋			restaurant
+35.32108	139.56526	そばや			restaurant
+35.32098	139.56533	れのかまくら				bakery
+35.32585	139.56120	源頼朝公顕彰碑								memorial
+35.32596	139.56091	忠魂碑								memorial
+35.32595	139.56115	源頼朝公法華堂之旧跡								memorial
+35.32611	139.56121	法華堂跡								memorial
+35.32615	139.56173	法華堂跡								memorial
+35.32607	139.56192	村田清風句碑								memorial
+35.32578	139.56415	かっぱ筆塚								memorial
+35.32583	139.56407	絵筆塚								memorial
+35.32586	139.56409	絵筆塚								memorial
+35.32460	139.56371	おりぜ			restaurant
+35.32342	139.56143	八重寿し			restaurant
+35.32364	139.56104	ベルグフェルド雪ノ下本店				bakery							We-Su 10:00-17:30
+35.32468	139.56383	龍山				jewelry
+35.32602	139.56119	源 頼朝の墓			place_of_worship
+35.33288	139.51887	湘南深沢							station
+35.32968	139.51893	相鉄ローゼン				supermarket							Mo-Su 08:00-22:00
+35.33256	139.51874	セブンイレブン				convenience
+35.33208	139.51828	湘南薬品深沢店			pharmacy
+35.33285	139.51900	浅野屋			restaurant							noodle
+35.33294	139.51913	ほしの珈琲豆や			cafe
+35.33135	139.51769	ぶたとら			restaurant							ramen
+35.33049	139.51420	たまや鎌倉手広店				supermarket
+35.33288	139.52151	大慶寺			place_of_worship
+35.33220	139.52203	東光寺			place_of_worship
+35.33322	139.52286	駒形神社			place_of_worship
+35.33139	139.52131	御霊神社			place_of_worship
+35.33249	139.52006	等覚寺			place_of_worship
+35.33672	139.51519	天満宮			place_of_worship
+35.33800	139.51532	泉光院			place_of_worship
+35.33527	139.51895	泣き塔								memorial
+35.33608	139.51789	陣出温泉跡								memorial
+35.33508	139.52105	洲崎古戦場碑								memorial
+35.33856	139.52434	狐坂								memorial
+35.33708	139.52375	富士塚								memorial
+35.33791	139.52268	湘南町屋							station
+35.33796	139.52707	昌清院			place_of_worship
+35.33795	139.53253	魯山人其中山房								memorial
+35.33687	139.53006	みずき								monument
+35.33954	139.52756	十王堂跡								memorial
+35.33586	139.52951	庭園植物園						garden
+35.33994	139.53423	神明神社			place_of_worship
+35.32886	139.54526	海蔵寺			place_of_worship								Mo-Su 09:30-16:00	鎌倉市		扇ガ谷四丁目	18	8
+35.32817	139.54295	史蹟 日野俊基墓								memorial
+35.32809	139.54297	俊基朝臣墓所								memorial
+35.32901	139.54268	宮下翠舟句碑								memorial
+35.32891	139.54248	俊基卿終焉之地								memorial
+35.32879	139.54300	女石								memorial
+35.32881	139.54300	男石								memorial
+35.32880	139.54299	縁結び石								memorial
+35.32866	139.54307	魔去ル石								memorial
+35.32861	139.54312	藤原仲能之墓								memorial
+35.33045	139.54095	風ねこ食堂			restaurant
+35.32928	139.54177	富士山					viewpoint
+35.33135	139.55134	第六天社			place_of_worship
+35.33342	139.54969	そば うどん みつは志			restaurant							noodle
+35.33297	139.55024	去来庵			cafe
+35.33180	139.55104	鎌倉 さくら			cafe							coffee_shop
+35.33169	139.55120	和菓子司 三日月堂 花仙			cafe
+35.33123	139.55225	鎌倉てとら			cafe
+35.32886	139.55048	田中智学師子王文庫跡								memorial
+35.33231	139.55043	Ever Green			cafe
+35.33343	139.54994	Isayah			restaurant							italian;japanese;pizza	Fr-We 11:30-17:00
+35.33685	139.54368	山中稲荷社			place_of_worship
+35.33873	139.54070	光照寺			place_of_worship
+35.33791	139.54372	十王堂橋								memorial
+35.33698	139.54509	やま本きそば			restaurant							soba		鎌倉市		山ノ内	501
+35.33725	139.54461	侘助			cafe							coffee_shop;curry;pasta	"Th-Tu 09:00-24:00; Jan,Feb,Mar Sa-Su 16:00-24:00"	鎌倉市		山ノ内	1341
+35.33721	139.54507	光泉			fast_food								We-Mo 10:00-15:00	鎌倉市		山ノ内	501
+35.33717	139.54471	大陸			restaurant							chinese	"Mo-Th,Sa-Su 11:30-21:00; Fr off"	鎌倉市		山ノ内	1343
+35.33740	139.54516	北鎌倉							station					鎌倉市		山ノ内	501
+35.33423	139.54487	用堂尼の墓					attraction
+35.33711	139.54529	こまき				confectionery
+35.33709	139.54525	円			restaurant
+35.33713	139.54492	豊島屋				confectionery
+35.33717	139.54499	LIDO			cafe
+35.33702	139.54514	やまと			restaurant
+35.33706	139.54521	門			cafe
+35.33740	139.54436	松花堂				confectionery
+35.33841	139.54330	鎌倉鳩の巣珈琲			cafe
+35.33767	139.54408	北鎌倉薬局			pharmacy
+35.33751	139.54428	Boon Bakery Kitakamakura				bakery
+35.33800	139.54363	Caston			cafe
+35.33768	139.54435	ローソン・スリーエフ				convenience
+35.33732	139.54470	マヤノカヌレ				confectionery
+35.33822	139.54330	いろは寿司			restaurant
+35.33395	139.54525	十三重石塔								memorial
+35.33384	139.54874	烏森稲荷社			place_of_worship
+35.33529	139.54916	葉祥明美術館					museum
+35.33599	139.54610	Mamiana Cafe			cafe
+35.33515	139.54703	"Bukkho, Buddha Art & Stature Shop"					gallery						"09:00-12:00, 16:00-19:00"	Kamakura-shi	Yamanouchi			375
+35.33526	139.54693	新とみ			restaurant							sushi;japanese;fish	Th-Tu 10:30-17:00	鎌倉市		山ノ内	376
+35.33945	139.54895	開山塔								monument
+35.33794	139.54610	富陽庵								monument
+35.33583	139.55099	北条時頼公墓所								memorial
+35.33524	139.55180	やぐら								monument
+35.33542	139.54611	夏目漱石参禅百年記念碑								memorial
+35.33462	139.54724	Verve Coffee Roasters			cafe
+35.33717	139.54634	御朱印所					attraction
+35.33263	139.55554	神雷戦士の碑								memorial
+35.33150	139.55415	震災供養塔								monument
+35.32758	139.55641	二十五坊跡								memorial
+35.32721	139.55645	鶴岡文庫					museum						Tu-Su 09:00-17:00
+35.32826	139.55760	新宮神社			place_of_worship
+35.32846	139.55680	二十五坊跡								memorial
+35.32752	139.55451	史蹟 巨福呂坂								memorial
+35.32809	139.55748	今宮			place_of_worship
+35.33184	139.55483	花塚								memorial
+35.33185	139.55485	石塚友二句碑								memorial
+35.33182	139.55480	茶盌塚								memorial
+35.33215	139.55498	圓通大應國師塔所　天源院								memorial
+35.33231	139.55518	杉之谷瓣才尊天碑								memorial
+35.33183	139.55482	茶筅塚								memorial
+35.33130	139.55388	巨福稲荷大明神			place_of_worship
+35.33156	139.55447	比田井天来先生碑								memorial
+35.33276	139.55686	半僧坊大権現								memorial
+35.33108	139.55450	重修碑								memorial
+35.33273	139.55662	河村瑞賢遺跡登り口								memorial
+35.33190	139.55480	奥院勝上巚地蔵尊道								memorial
+35.33243	139.55551	半僧坊道								memorial
+35.33282	139.55699	奉納　金貳百圓1								memorial
+35.33284	139.55699	玉垣寄附連名								memorial
+35.33009	139.55798	右卿記念館					museum						Sa-Su 10:00-17:00
+35.33114	139.56411	覚園寺			place_of_worship								Mo-Su 10:00-15:00	鎌倉市		二階堂	421
+35.32791	139.56504	鎌倉 武士			restaurant
+35.32819	139.56067	大平寺跡								memorial
+35.32815	139.56065	来迎寺								memorial
+35.32828	139.56065	庚申塔								memorial
+35.33453	139.55845	富士見台					viewpoint
+35.33619	139.55441	Isayah			restaurant
+35.33505	139.56132	かながわの景勝50選 鎌倉十王岩の展望								memorial
+35.33774	139.56156	富士山ビューポイント					viewpoint
+35.33880	139.56180	富士山ビューポイント					viewpoint
+35.30032	139.57329	OVEN's				bakery							08:00-18:00	逗子市		3	11	2
+35.30734	139.56771	法性寺			place_of_worship
+35.30306	139.56967	セブン-イレブン				convenience
+35.30595	139.56855	日蓮大成人焼打御避難之霊跡								memorial
+35.30583	139.56866	轢死者供養塔								memorial
+35.30584	139.56864	馬頭観世音								memorial
+35.30463	139.57235	岩殿寺			place_of_worship
+35.31100	139.56744	パノラマ台					viewpoint
+35.31300	139.56852	景観百選(富士山)					viewpoint
+35.30878	139.56670	大切岸								memorial
+35.30907	139.56591	石造建造物石廟二基								memorial
+35.30782	139.56678	記念碑								memorial
+35.30821	139.56681	山王権現			place_of_worship
+35.30949	139.56987	奉納百八十八番								memorial
+35.31026	139.57457	西友ハイランド店				supermarket
+35.31021	139.57398	白十字薬局			pharmacy
+35.32058	139.56640	上杉朝宗及氏憲邸址								memorial
+35.31561	139.56683	衣張山									peak
+35.31734	139.57142	庚申塔								memorial
+35.31772	139.57129	庚申塔								memorial
+35.31768	139.57129	庚申塔								memorial
+35.31931	139.57020	庚申塔								memorial
+35.31901	139.57042	庚申塔								memorial
+35.31895	139.57048	庚申塔								memorial
+35.31865	139.57067	庚申塔								memorial
+35.31874	139.57088	奉納百八十番								memorial
+35.31866	139.57078	庚申塔								memorial
+35.31859	139.57081	庚申塔								memorial
+35.31838	139.57102	庚申塔								memorial
+35.31826	139.57110	庚申塔								memorial
+35.31804	139.57101	庚申塔								memorial
+35.31788	139.57129	庚申塔								memorial
+35.31651	139.57156	奉納百八十番								memorial
+35.32036	139.57138	一条恵観山荘					museum						Fr-Su 10:00-16:00
+35.31861	139.57387	鎌倉泉水教会			place_of_worship
+35.31909	139.57438	Casa Kamakura					hostel
+35.32620	139.57006	護良親王の首塚								memorial
+35.32263	139.56744	杉本寺			place_of_worship								Mo-Su 08:00-16:15	鎌倉市		二階堂	903
+35.32597	139.56601	弘法大師八十八箇所道								memorial
+35.32611	139.56687	撫で身代わり								memorial
+35.32699	139.56872	永福寺跡								memorial
+35.32697	139.56566	蒲原有明旧居跡(川端康成仮寓跡)								memorial
+35.32363	139.57087	石窯ガーデンテラス			restaurant
+35.32615	139.56687	村上社			place_of_worship
+35.32588	139.56915	理智光寺跡								memorial
+35.32131	139.57054	ちば薬局			pharmacy
+35.32122	139.56947	庚申塔供養塔								memorial
+35.32260	139.57103	花塚								memorial
+35.32252	139.56759	五輪塔群								monument
+35.32247	139.56751	尾崎迷堂句碑								memorial
+35.32611	139.56744	御講廟								memorial
+35.32603	139.56718	献茶塔								memorial
+35.32596	139.56710	教育勅語碑								memorial
+35.32609	139.56730	多宝塔								monument
+35.32533	139.56577	わらしべちょー茶			restaurant
+35.32549	139.56565	かえで			restaurant
+35.32632	139.56675	内山雅善歌碑								memorial
+35.32800	139.56793	永福寺跡								memorial
+35.33753	139.57234	大平山									peak
+35.30098	139.48237	湘南海鮮 座々丸			restaurant
+35.30065	139.48099	児玉神社			place_of_worship
+35.30050	139.48015	瑞心門					attraction
+35.30049	139.47957	江島神社 辺津宮			place_of_worship
+35.30016	139.47976	江島神社奉安殿					museum
+35.29975	139.47927	江の島サムエル・コッキング苑						garden					Mo-Su 09:00-20:00	藤沢市		江の島二丁目	3	28
+35.30004	139.48199	きむら			restaurant								Mo-Su 11:50-20:00	藤沢市		江の島一丁目
+35.29997	139.48230	聖天島公園						park
+35.29986	139.48066	中津宮広場						garden
+35.30490	139.54897	材木座海岸									beach
+35.31153	139.47468	片瀬西浜・鵠沼海水浴場						swimming_area			beach
+35.31223	139.47494	湘南海岸公園						park
+35.30194	139.48083	しらす問屋 とびっちょ			restaurant							seafood	Mo-Su 11:00-20:00	藤沢市		江の島二丁目	1	9
+35.30108	139.48233	ハワイアンカフェ Moke's Hawaii Enoshima			restaurant
+35.30130	139.48225	しらす問屋 とびっちょ本店			restaurant							seafood	Mo-Su 11:00-20:00	藤沢市		江の島一丁目	6	7
+35.30129	139.48212	カフェーマル			cafe
+35.30181	139.48184	魚華			restaurant							seafood
+35.30689	139.48769	片瀬東浜						swimming_area			beach
+35.30893	139.48057	クラゲ広場						park
+35.31008	139.47946	新江ノ島水族館					aquarium						"09:00-20:00; ""08:00-20:00 at Some Holiday"""	藤沢市		片瀬海岸二丁目	19	1
+35.31410	139.47512	湘南海岸公園						park
+35.31111	139.47949	ホテル・ピエール			love_hotel		motel
+35.31048	139.47918	なぎさの体験学習館					aquarium
+35.31082	139.47880	イルカショースタジアム					aquarium
+35.30979	139.48074	デニーズ			restaurant							western;japanese	Mo-Su 10:00-23:00	藤沢市	片瀬海岸	2丁目	18	14
+35.31271	139.48394	西浜公園						park						藤沢市		片瀬海岸三丁目	1	10
+35.30994	139.48593	洲鼻公園						park
+35.31309	139.48605	ローソン				convenience								藤沢市	片瀬海岸	1丁目	2	6
+35.31492	139.47489	モスバーガー			fast_food							burger
+35.31678	139.47920	下藤が谷南公園						park
+35.31865	139.48138	まちかど公園						park
+35.31487	139.48643	片瀬3丁目まちかど公園						park
+35.31855	139.48445	上西原公園						park
+35.31840	139.48501	西原北公園						park
+35.31925	139.48194	緑の広場						park
+35.31891	139.48033	下藤ヶ谷公園						park						藤沢市	鵠沼松が岡	1丁目	6	7
+35.31612	139.48056	西方公園						park
+35.32162	139.47678	松が丘公園						park
+35.32236	139.48510	藤が谷公園						park
+35.32176	139.48232	賀来神社			place_of_worship									藤沢市	鵠沼藤が谷	3丁目	10	19
+35.30582	139.50273	七里ヶ浜						swimming_area			beach
+35.30658	139.49343	小動神社			place_of_worship
+35.30873	139.48693	ファミリーマート				convenience							24/7	藤沢市		片瀬海岸一丁目	11	9
+35.30862	139.49102	腰越ちどり公園						park
+35.31088	139.49067	腰越くじら公園						park
+35.30859	139.49061	一風堂		一風堂	restaurant							noodle
+35.30833	139.49290	KINO WINE SHOP ＆ CAFE DINING			restaurant									鎌倉市	腰越	腰越二丁目	13-2
+35.31189	139.48864	龍口仏舎利塔			place_of_worship
+35.30871	139.49929	腰越ひまわり公園						park
+35.30789	139.49923	腰越ふぐ公園						park
+35.30969	139.49955	腰越かに公園						park
+35.30925	139.49824	腰越さる公園						park
+35.30969	139.49954	腰越かに公園						park
+35.30676	139.50190	腰越ラッコ公園						park
+35.30688	139.51243	七里ガ浜東さざえ公園						park
+35.30691	139.51147	田辺公園						park
+35.30550	139.51109	セブン-イレブン				convenience							24/7	鎌倉市		七里ガ浜東二丁目	2	5
+35.30398	139.51718	七里ヶ浜						swimming_area			beach
+35.31061	139.51315	田辺広町公園						park
+35.31271	139.50926	鎌倉広町緑地						park
+35.31011	139.50060	日坂あかね公園						park
+35.30905	139.50156	日坂はぎ公園						park
+35.30792	139.50513	七里ガ浜二丁目公園						park
+35.30879	139.50099	腰越かつお公園						park
+35.31319	139.50269	丹後ガ谷いなご公園						park
+35.31168	139.50488	丹後ガ谷くるみ公園						park
+35.31215	139.50371	丹後ガ谷公園						park
+35.31361	139.50497	丹後ガ谷ちゃぼ公園						park
+35.31384	139.50495	丹後ガ谷こおろぎ公園						park
+35.31131	139.50396	丹後ガ谷せみ公園						park
+35.30898	139.51051	七里ガ浜あさり公園						park
+35.31027	139.51080	七里ガ浜あしか公園						park
+35.30806	139.50696	七里ガ浜かめ公園						park
+35.30823	139.50957	七里ガ浜かもめ公園						park
+35.31699	139.48726	下諏訪公園						park
+35.31711	139.48922	片瀬通公園						park
+35.31933	139.48961	片瀬山南公園						park
+35.31773	139.48881	諏訪神社(上社)			place_of_worship
+35.31765	139.49959	津西一丁目公園						park
+35.31965	139.49901	西鎌倉三丁目公園						park
+35.31732	139.49689	西鎌倉すずめ公園						park
+35.31599	139.49635	諏訪ガ谷青少年広場・諏訪ガ谷児童遊園						park
+35.32636	139.49181	海南公園						park						藤沢市	片瀬山	1丁目		649-56
+35.32172	139.49232	片瀬山西公園						park
+35.32257	139.49022	岩谷不動			place_of_worship
+35.32543	139.48738	北藤が谷公園						park
+35.32589	139.49529	片瀬山北公園						park
+35.32175	139.49647	片瀬山東公園						park
+35.32347	139.49425	やまか				supermarket
+35.32364	139.49423	湘南薬品			pharmacy									藤沢市		2	7	1
+35.31547	139.50464	御所五郎丸公園						park
+35.31481	139.50542	御所たぬき公園						park
+35.31751	139.50554	がんだがやふじ公園						park
+35.31466	139.50319	丹後ガ谷やまばと公園						park
+35.31878	139.50178	津西まつむし公園						park
+35.31481	139.50766	広町緑地入口広場						park
+35.31539	139.50781	広町パンダ公園						park
+35.31701	139.50743	がんだがや南公園						park
+35.31867	139.51080	西鎌倉山南公園						park
+35.32674	139.50671	片岡公園						park
+35.31549	139.50639	腰越山王下公園						park
+35.32532	139.50640	西ガ谷ひょうたん公園						park
+35.32652	139.50388	西ガ谷ろば公園						park
+35.32499	139.50358	西鎌倉二丁目公園						park
+35.32680	139.50483	西ガ谷あやめ公園						park
+35.32162	139.50682	ロイヤルホスト			restaurant							japanese;italian;french
+35.32288	139.50699	鎌倉山西公園						park
+35.32328	139.50821	鎌倉山西すみれ公園						park
+35.32084	139.50750	がんだがや北公園						park
+35.32098	139.50872	西鎌倉山うぐいす公園						park
+35.32153	139.51172	西鎌倉山北公園						park
+35.32221	139.50942	西鎌倉山ひばり公園						park
+35.32685	139.51165	谷際ゆり公園						park
+35.32833	139.47797	上岡公園						park
+35.33285	139.48453	橘公園						park
+35.33246	139.48001	秩父公園						park
+35.33004	139.48681	大源太公園						park
+35.33788	139.47607	クリエイトSD			pharmacy								10:00-22:00
+35.33872	139.48596	NewDays				convenience							"Mo-Su,PH 07:00-20:00"
+35.33959	139.48652	元祖油堂 藤沢店			restaurant							noodle
+35.33216	139.48767	高砂公園						park
+35.33290	139.48905	旧近藤邸								building
+35.33260	139.49769	川名御霊神社			place_of_worship
+35.33035	139.49726	神光寺			place_of_worship									藤沢市	川名		584
+35.33030	139.49789	緑の広場						park
+35.33382	139.49103	奥田公園						park
+35.33030	139.49288	新林公園						park
+35.32998	139.50021	川名仲丸公園						park						藤沢市	川名	字仲丸	855	15
+35.33491	139.48782	砥上公園						park
+35.33753	139.48762	ODAKYU湘南GATE				mall								藤沢市		南藤沢	21	1
+35.33651	139.48730	藤沢カトリック教会			place_of_worship
+35.33627	139.49312	藤沢ホテル					hotel
+35.33686	139.49211	東奥田公園						park
+35.33691	139.49111	湘南クリスタルホテル					hotel
+35.33555	139.49086	三角公園						park
+35.33705	139.49128	湘南クリスタルホテル					hotel
+35.33813	139.49087	オーケーストア				supermarket
+35.33858	139.48793	リエール藤沢				mall								藤沢市	南藤沢		1	2
+35.32782	139.50416	西ガ谷わらび公園						park
+35.32860	139.50595	西ガ谷れんげ公園						park
+35.32759	139.50756	片岡どじょう公園						park
+35.33101	139.50774	手広児童遊園						park
+35.33021	139.51094	手広なのはな公園						park
+35.33309	139.50682	笛田1丁目公園						park
+35.34007	139.50044	ケーズデンキ				electronics
+35.33653	139.50203	弥勒寺			place_of_worship
+35.33868	139.50566	十二天公園						park
+35.33739	139.50839	宮前御霊神社			place_of_worship
+35.30598	139.51570	鎌倉プリンスホテル					hotel
+35.30318	139.52444	稲村ヶ崎温泉			public_bath
+35.30238	139.52495	稲村ガ崎公園						park
+35.31422	139.51748	七里ガ浜東つつじ公園						park
+35.31254	139.51395	七里ガ浜東あざらし公園						park
+35.31034	139.51693	七里ガ浜東いるか公園						park
+35.31090	139.51337	七里ガ浜東五丁目公園						park
+35.31168	139.51870	七里ガ浜東三丁目公園						park
+35.30912	139.51385	七里ガ浜東二丁目公園						park
+35.31341	139.51706	七里ガ浜東四丁目公園						park
+35.30992	139.51664	西友七里ヶ浜店				supermarket
+35.30959	139.51647	ココカラファイン			pharmacy
+35.30849	139.52124	稲村ガ崎びわ公園						park
+35.31300	139.52270	正福寺公園						park
+35.30721	139.53290	坂ノ下はまなす公園						park
+35.30912	139.53986	由比ヶ浜									beach
+35.31411	139.53716	あまなわ神明社子どもの遊び場						park
+35.30798	139.53379	鎌倉海浜公園 坂ノ下地区						park
+35.31111	139.53280	御霊神社			place_of_worship								24/7	鎌倉市		坂ノ下三丁目	17
+35.31402	139.53759	長谷つくし公園						park
+35.31321	139.53218	光則寺			place_of_worship									鎌倉市		長谷三丁目	9	7
+35.31234	139.53325	長谷寺			place_of_worship								Mo-Su 08:00-17:00	鎌倉市		長谷三丁目	11	2
+35.31362	139.53919	ファミリーマート				convenience							24/7	鎌倉市		長谷一丁目	8	5
+35.31431	139.53711	甘縄神明神社			place_of_worship								24/7	鎌倉市		長谷一丁目	12	1
+35.31182	139.52638	月影地蔵堂			place_of_worship
+35.31113	139.53099	熊野神社			place_of_worship
+35.30907	139.53181	成就院			place_of_worship								Mo-Su 08:00-17:00				1-1	5
+35.31012	139.52880	極楽寺			place_of_worship								Mo-Su 09:00-16:30	鎌倉市		極楽寺三丁目	6	7
+35.31244	139.53549	石渡源三郎商店				mall
+35.31130	139.53862	長谷うみねこ						park
+35.31332	139.53890	はま善			restaurant							japanese
+35.31195	139.53529	収玄寺			place_of_worship
+35.31332	139.53901	味楽			restaurant							chinese	"Mo-We 11:00-15:00,17:00-21:30; Fr-Su 11:00-15:00,17:00-21:30"	鎌倉市		由比ヶ浜３丁目	12	20
+35.31647	139.51521	檑亭			restaurant							ソバ
+35.31936	139.51935	若松たんぽぽ公園						park
+35.31465	139.51837	七里ガ浜東うずら公園						park
+35.31922	139.51396	鎌倉山かりん公園						park
+35.31791	139.51651	鎌倉山もも公園						park
+35.31986	139.52413	びわだ南公園						park
+35.31564	139.52081	七里ガ浜東かば公園						park
+35.31509	139.52039	七里ガ浜東五丁目北公園						park
+35.31841	139.51980	鎌倉山子どもの遊び場						park
+35.32714	139.52402	グルメシティ鎌倉店				mall
+35.32071	139.51749	笛田さざんか公園						park
+35.32736	139.52266	上関きりん公園						park
+35.32296	139.52088	笛田公園						park
+35.32268	139.51820	笛田ぎんなん公園						park
+35.32622	139.51362	峯公園						park
+35.32297	139.51676	萩郷公園						park
+35.32470	139.51982	佛行寺			place_of_worship
+35.32134	139.52505	びわだ北公園						park
+35.32621	139.52147	笛田子どもの広場						park
+35.32443	139.52374	笛田トマト公園						park
+35.32573	139.52157	上関公園						park
+35.32463	139.52364	上関もぐら公園						park
+35.32413	139.52552	大丸公園						park
+35.32594	139.52431	ローソン				convenience
+35.32526	139.52440	うなぎ大黒屋			restaurant
+35.31983	139.52823	ドミノ・ピザ			fast_food							pizza
+35.31962	139.53359	一向堂公園						park
+35.31537	139.53651	長谷なでしこ公園						park
+35.31651	139.53582	高徳院		高德院	place_of_worship								Apr-Sep Mo-Su 08:00-17:30; Oct-Mar Mo-Su 08:00-17:00	鎌倉市		長谷四丁目	2	28
+35.31489	139.53885	バラ園						garden
+35.31596	139.53528	折笠商店みやげ物売店				gift
+35.31529	139.53900	鎌倉文学館					museum										1-5	3
+35.32437	139.53942	佐助稲荷神社			place_of_worship								24/7	鎌倉市		佐助二丁目	22	10
+35.32148	139.53115	仲ノ坂こうま公園						park
+35.32228	139.52731	八雲神社			place_of_worship
+35.32109	139.53588	樹ガーデン			restaurant
+35.32205	139.53299	Trattoria Cacciucco トラットリア カチュッコ			restaurant							italian
+35.30762	139.54789	材木座テラス				mall
+35.30726	139.55163	九品寺			place_of_worship								Mo-Su 09:00-16:00	鎌倉市		材木座五丁目	13	14
+35.30939	139.55239	向福寺			place_of_worship
+35.30974	139.54540	ラーメン町田商店			fast_food
+35.31337	139.53976	鎌倉別邸ソサエティ					hotel							鎌倉市		由比ヶ浜３丁目	12	25
+35.31320	139.54250	由比ガ浜はぜ公園						park
+35.31026	139.54029	由比ガ浜ひらめ公園						park
+35.31031	139.53964	由比ガ浜えび公園						park
+35.31138	139.54011	長谷まつ公園						park
+35.31297	139.54036	由比ガ浜たい公園						park
+35.31097	139.54490	由比ガ浜ぼら公園						park
+35.30996	139.54146	Restaurant Seedless Bar			restaurant							american	Mo-Fr 11:00-23:00; Sa-Su 10:00-23:00
+35.31018	139.54559	Mother's Cafe			restaurant
+35.31359	139.54046	テル薬局			pharmacy
+35.31155	139.54508	鎌倉芙蓉荘					hotel
+35.31309	139.54071	Nissan 鎌倉倶楽部					hotel
+35.31372	139.54318	ローソン				convenience							Mo-Su 00:00+
+35.31261	139.54843	若宮大路公園						park
+35.31249	139.55014	由比ガ浜あわび公園						park
+35.31324	139.54852	一の鳥居					attraction
+35.31205	139.54796	由比ガ浜とびうお公園						park
+35.30958	139.55005	材木座ひるがお公園						park
+35.31178	139.54722	御代川			restaurant							しゃぶしゃぶ;japanese
+35.30894	139.54627	AMANDAN BLUE 鎌倉			restaurant
+35.30666	139.55363	材木座たぶのき公園						park
+35.30327	139.55473	大殿（本堂）			place_of_worship
+35.30309	139.55463	三尊五祖の石庭						garden
+35.30366	139.55482	記主庭園						garden
+35.31407	139.55542	安養院			place_of_worship								"Mo-Su 08:00-12:00, 13:00-16:30"
+35.30448	139.56540	亀ヶ岡公園						park						逗子市		小坪一丁目	1396	69
+35.31134	139.55859	安国論寺			place_of_worship								Tu-Su 09:00-16:30	鎌倉市		大町四丁目	4	18
+35.31280	139.55932	妙法寺			place_of_worship
+35.31385	139.55482	上行寺			place_of_worship
+35.31345	139.55573	大町みかん公園						park
+35.30864	139.55512	五所神社			place_of_worship
+35.31271	139.55256	由比若宮(元八幡)			place_of_worship
+35.31014	139.55363	妙長寺			place_of_worship
+35.31112	139.55296	Lure's			restaurant
+35.30933	139.55495	来迎寺			place_of_worship
+35.31017	139.56143	大町ほおじろ公園						park
+35.31139	139.56050	大町めじろ公園						park
+35.31990	139.54404	鎌倉恩寵教会			place_of_worship
+35.31601	139.55175	こめまち児童遊園						park
+35.31965	139.55163	納言志るこ店			cafe
+35.31941	139.55139	イワタコーヒー店			cafe
+35.32038	139.55204	鎌倉吉兆庵美術館					museum
+35.31545	139.54897	日本基督教団鎌倉教会			place_of_worship
+35.31531	139.55071	延命寺			place_of_worship
+35.31882	139.55069	シァル鎌倉				mall
+35.31434	139.54668	Garden くるくる						garden
+35.31614	139.54984	Copen Local base Kamakura			restaurant
+35.31990	139.54642	諏訪神社			place_of_worship
+35.31935	139.55000	時計台			clock					memorial
+35.31728	139.55259	本覚寺			place_of_worship									鎌倉市		小町一丁目	12	12
+35.32228	139.55241	鎌倉聖ミカエル教会聖堂			place_of_worship					yes
+35.32298	139.55233	鏑木清方記念美術館					museum							鎌倉市		雪ノ下一丁目	5	25
+35.32637	139.54472	源氏山公園						park
+35.32079	139.55195	小町通り					attraction
+35.31581	139.55248	教恩寺			place_of_worship
+35.32735	139.55227	妙傳寺			place_of_worship
+35.31909	139.55260	Hotel Metropolitan Kamakura JR-EAST					hotel
+35.32571	139.54218	銭洗弁天 宇賀福神社		錢洗弁財天宇賀福神社	place_of_worship								Mo-Su 08:00-16:30	鎌倉市		佐助二丁目	25	16
+35.32074	139.54353	福来鳥			restaurant							regional;japanese	"Mo-Su,PH 11:00-15:00,17:00-21:00; Th off"
+35.32122	139.55190	二楽荘			restaurant
+35.32346	139.55148	雪ノ下きつつき公園						park
+35.32241	139.54752	鎌倉歴史文化交流館					museum						Mo-Sa 10:00-16:00
+35.32205	139.55037	巽神社			place_of_worship
+35.32383	139.55023	八坂大神社			place_of_worship
+35.32491	139.55103	護国寺			place_of_worship
+35.32082	139.55191	セブン-イレブン				convenience
+35.32043	139.55257	豊島屋				confectionery								鎌倉市		小町二丁目	11	19
+35.31940	139.55295	鎌倉雪之下教会			place_of_worship
+35.31439	139.55497	別願寺			place_of_worship
+35.31516	139.55451	八雲神社			place_of_worship
+35.31582	139.55434	常栄寺(ぼたもち寺)			place_of_worship
+35.31850	139.55277	大巧寺			place_of_worship									鎌倉市		小町一丁目	9	28
+35.31872	139.55426	蛭子神社			place_of_worship
+35.31943	139.55277	ファミリーマート				convenience
+35.31532	139.55729	大寶寺			place_of_worship
+35.31919	139.55377	セブン-イレブン				convenience								鎌倉市		小町二丁目	16	27
+35.31922	139.56381	釈迦堂みみずく公園						park
+35.32063	139.55277	蒲焼 茅木屋			restaurant							japanese
+35.32176	139.55354	そば天ぷら　さくらや			restaurant							japanese
+35.32548	139.55604	舞殿			place_of_worship									鎌倉市
+35.32517	139.55594	鶴岡八幡宮		鶴岡八幡宮	place_of_worship								Mo-Su 06:00-20:00	鎌倉市	雪ノ下	2丁目	1	31
+35.32550	139.55639	若宮			place_of_worship
+35.32418	139.55689	齋館			place_of_worship
+35.32467	139.55702	市立鎌倉国宝館					museum						Tu-Su 09:00-16:30	鎌倉市		雪ノ下二丁目	1	1
+35.32373	139.55618	神宛ぼたん園						garden
+35.32166	139.55326	鶴ヶ岡会館					hotel							鎌倉市		小町二丁目	12	27
+35.32627	139.55550	自動車祈祷所			place_of_worship
+35.32212	139.55819	宝戒寺			place_of_worship									鎌倉市		小町三丁目	5	22
+35.32099	139.55785	東勝寺橋ひぐらし公園						park
+35.32390	139.55597	旗上弁財天社			place_of_worship
+35.32545	139.55712	白旗神社			place_of_worship
+35.32612	139.55644	本殿			place_of_worship
+35.32576	139.55551	祖霊社			place_of_worship
+35.32222	139.55310	ヨシザキ食堂			restaurant
+35.32266	139.55455	BAM					museum
+35.32156	139.55389	こ寿々			restaurant							そば	Tu-Su 11:30-18:30	鎌倉市		小町二丁目	13	4
+35.32420	139.55370	小町通り					attraction
+35.32515	139.55675	由比若宮遙拝所			place_of_worship
+35.32316	139.55316	小町通り					attraction
+35.32568	139.56106	よりとも児童遊園						park
+35.32410	139.56292	二階堂すいせん公園						park
+35.32210	139.56123	大倉稲荷社			place_of_worship
+35.32572	139.56424	荏柄天神社			place_of_worship
+35.32592	139.56102	白旗神社			place_of_worship
+35.33148	139.51746	ヤマカ				supermarket
+35.33217	139.51437	梶原やまめ公園						park
+35.32814	139.51932	笛田くま公園						park
+35.33312	139.51885	深沢駅前広場						park
+35.32822	139.51359	谷際さくら公園						park
+35.33161	139.51602	常盤かわせみ公園						park
+35.33150	139.51646	常盤やまぶき公園						park
+35.33075	139.51839	下耕地うぐい公園						park
+35.33031	139.51863	丸源ラーメン			restaurant							ramen
+35.33055	139.51834	コメダ珈琲店			cafe							coffee_shop
+35.33106	139.51721	常盤うなぎ公園						park
+35.32837	139.52307	鎌倉ゲストハウスの敷地						garden
+35.32894	139.52409	梶原こぶし公園						park
+35.32820	139.51993	笛田コアラ公園						park
+35.33135	139.52410	寺分こまどり公園						park
+35.33147	139.52357	寺分とんぼ公園						park
+35.32898	139.52244	常盤かるがも公園						park
+35.32820	139.52324	常盤さつき公園						park
+35.32777	139.52386	べーぐるもへある				bakery
+35.32956	139.52117	ケンタッキーフライドチキン			fast_food							chicken
+35.33059	139.51965	ネパール・インド料理 スンガバ			restaurant							indian
+35.32937	139.52162	セブン-イレブン				convenience
+35.33339	139.52596	大平山公園						park
+35.33918	139.51629	長島ふな公園						park
+35.33560	139.51908	寺分かまきり公園						park
+35.33571	139.52044	上町屋公園						park
+35.33558	139.52269	寺分せきれい公園						park
+35.33398	139.52503	池ノ坂いちょう公園						park
+35.33792	139.52468	富士塚公園						park
+35.33541	139.52142	寺分児童遊園						park
+35.32850	139.52762	梶原きんもくせい公園						park
+35.33097	139.53204	梶原すずむし公園						park
+35.32936	139.53182	梶原すずらん公園						park
+35.32772	139.52847	梶原ひなげし公園						park
+35.32814	139.52823	梶原やまぼうし公園						park
+35.33139	139.53535	日当公園						park
+35.32747	139.53706	ききょうやま公園						park
+35.32921	139.53901	梶原六本松公園						park
+35.33462	139.53189	鎌倉中央公園						park
+35.33478	139.53566	山崎台峯緑地						park
+35.33487	139.52997	湿生花園						garden
+35.33679	139.52845	清水塚きつね公園						park
+35.33903	139.53348	台ぐみ公園						park
+35.33687	139.53835	稲荷神社			place_of_worship
+35.33948	139.53414	さくら青少年広場						park
+35.32884	139.54281	葛原岡神社			place_of_worship								Mo-Su 08:30-16:30
+35.33152	139.55031	長寿寺			place_of_worship
+35.32837	139.54929	薬王寺			place_of_worship
+35.33357	139.54658	茶室			cafe							teahouse
+35.33795	139.54828	円覚寺			place_of_worship								Mar-Nov Mo-Su 08:30-16:30; Dec-Feb Mo-Su 08:30-16:00
+35.33492	139.55169	明月院			place_of_worship								Jul 01-May 31 Mo-Su 09:00-16:00; Jun 01-Jun 30 08:30-17:00	鎌倉市		山ノ内	189
+35.33042	139.55219	禅居院			place_of_worship
+35.33348	139.54633	浄智寺			place_of_worship								Mo-Su 09:00-16:30	鎌倉市	山ノ内		1402
+35.33446	139.54560	東慶寺			place_of_worship									鎌倉市		山ノ内	1367
+35.33978	139.54150	山ノ内ハクモクレン公園						park
+35.33693	139.54345	東瓜ケ谷子どもの遊び場						park
+35.33850	139.54512	伝宗庵			place_of_worship
+35.33895	139.54542	白雲庵			place_of_worship
+35.33887	139.54481	雲頂庵			place_of_worship
+35.33458	139.54533	菖蒲畑						garden
+35.33501	139.55142	枯山水庭園						garden
+35.33528	139.55134	中庭園						garden
+35.33744	139.54631	桂昌庵			place_of_worship
+35.33825	139.54629	富陽庵			place_of_worship
+35.33665	139.54809	弁天堂			place_of_worship
+35.33634	139.54677	北鎌倉古民家ミュージアム					museum
+35.33484	139.54760	鉢ノ木			restaurant							japanese
+35.33661	139.54637	臥龍庵			place_of_worship
+35.33752	139.54794	蔵六庵			place_of_worship
+35.33573	139.55100	月の広場						garden
+35.33426	139.55200	花菖蒲園						garden			wetland
+35.33566	139.55105	苔庭						garden
+35.33540	139.55124	タラヨウ広場						garden
+35.33513	139.55142	万作広場						garden
+35.32757	139.55576	神奈川県立近代美術館鎌倉別館			arts_centre		museum						Tu-Su 09:30-17:00
+35.33035	139.55312	鉢の木			restaurant							japanese
+35.32797	139.55571	Café Terrace - Valencia			restaurant							spanish
+35.32783	139.55439	青梅聖天社			place_of_worship
+35.32970	139.55295	円応寺			place_of_worship								Mo-Su 09:00-16:00	鎌倉市		山ノ内	1543
+35.33298	139.55677	虫塚						garden
+35.32789	139.56103	来迎寺			place_of_worship
+35.32833	139.56067	八雲神社			place_of_worship
+35.34026	139.55902	吉ガ沢かえで公園						park
+35.33243	139.55596	建長寺			place_of_worship								Mo-Su 08:30-16:30
+35.33866	139.55799	吉ガ沢公園						park
+35.33568	139.56425	今泉台６丁目公園						park
+35.33931	139.56441	滝ノ入北公園						park
+35.33601	139.56209	滝ノ入南公園						park
+35.31383	139.56929	浄明寺緑地						park
+35.31184	139.56877	浄明寺こなら公園						park
+35.31972	139.56875	竹の庭					attraction	garden
+35.31952	139.56869	報国寺			place_of_worship								Mo-Su 09:00-16:00	鎌倉市		浄明寺二丁目	7	4
+35.31811	139.56991	旧華頂宮邸						garden
+35.31997	139.56963	石庭						garden
+35.31598	139.57456	東泉水つばき公園						park
+35.31747	139.57325	松久寺			place_of_worship									鎌倉市	浄明寺	五丁目
+35.31849	139.57447	浄明寺五丁目広場						park
+35.32328	139.57132	浄妙寺			place_of_worship								Mo-Su 09:00-16:30	鎌倉市		浄明寺三丁目	8	31
+35.32254	139.57199	鎌足稲荷神社			place_of_worship
+35.32731	139.57468	瑞泉寺			place_of_worship								Mo-Su 09:00-17:00	鎌倉市		二階堂	710
+35.32589	139.56678	鎌倉宮			place_of_worship								Mo-Su 09:00-16:30
+35.32297	139.57089	喜泉庵			cafe							tea
+35.32364	139.57010	熊野神社			place_of_worship
+35.33135	139.56809	二階堂もみじ公園						park
+35.32972	139.56751	亀ヶ淵公園						park
+35.33923	139.56786	今泉台七丁目クローバー広場						park
+35.33967	139.56597	滝ノ入うさぎ公園						park
+35.22692	139.38304	相模湾	相模灣	相模灣							bay
+35.29991	139.47814	江島神社		江島神社	place_of_worship
+35.30998	139.54332	鎌倉海浜公園 由比ガ浜地区						park
+35.32472	139.55483	鎌倉文華館 鶴岡ミュージアム					museum						Tu-Su 09:30-17:00

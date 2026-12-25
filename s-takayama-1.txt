@@ -1,0 +1,266 @@
+36.12215	137.25400	飛騨・世界生活文化センター（ミュージアム温故知新）					museum
+36.13262	137.25448	ユニクロ				clothes							Mo-Fr 11:00-20:00; Sa-Su 10:00-20:00
+36.13780	137.25174	Le Midi			restaurant
+36.13820	137.25030	Tau Guesthouse					guest_house
+36.13821	137.25016	泰平閣			restaurant							chinese
+36.13938	137.25187	味藏天国			restaurant							japanese	"11:00-14:00,17:00-21:00"					4-147
+36.13902	137.25202	Mercure					hotel
+36.13858	137.25219	花見の足湯			public_bath								Mo-Su 09:00-18:00
+36.13875	137.25820	Coffee			restaurant
+36.13856	137.25450	Takayama Hostel Guesthouse Zenkoji Temple					hotel							Takayama
+36.13837	137.25685	ゆとぴぁ			public_bath								Mo-Su 10:00-22:30
+36.13785	137.25303	Pickin			restaurant
+36.13852	137.25312	Tomarotto Hotel					hostel						16:00-10:00
+36.13721	137.25288	Wat Hotel and Spa					hotel
+36.13907	137.25811	Guesthouse JINYA					guest_house
+36.13891	137.25573	Entaku			restaurant
+36.13966	137.25824	朝市			marketplace
+36.13821	137.25671	ゆうとぴあ稲荷湯			public_bath								We-Mo 14:30-22:30					岐阜県高山市八軒町2-4
+36.13376	137.25534	麵屋伊吹			restaurant
+36.13393	137.25581	ローソン				convenience
+36.13360	137.25580	AOKI				clothes
+36.13566	137.25518	ほっともっと			fast_food							japanese
+36.13474	137.25235	バロー				supermarket
+36.14113	137.25128	高山		高山					station
+36.14107	137.25154	站前軒			cafe
+36.14308	137.25194	Altezza			restaurant							italian
+36.14125	137.25150	Kiosk				deli
+36.14122	137.25150	金龜館			fast_food
+36.14022	137.25191	TOKYU STAY					hotel
+36.14260	137.25160	June Coffee Roastery			cafe
+36.14357	137.25118	hotel around TAKAYAMA					hotel
+36.14090	137.25229	ワシントンホテルプラザ					hotel
+36.14203	137.25307	Oyado koto no yume					hotel
+36.14345	137.25445	民宿 桑谷屋					hotel
+36.14412	137.25455	Matsuki Sushi			restaurant							japanese	11:00-14:00; 17:30-23:00
+36.14213	137.25779	山桜神社			place_of_worship
+36.14255	137.25793	スール (Soeur)			cafe								09:00-18:30	Takayama				2-35
+36.14469	137.25785	宮川朝市		宫川朝市	marketplace		attraction						Mo-Su 07:00-12:00
+36.14260	137.25431	Maruaki			restaurant							japanese	Mo-Su 11:00-21:00
+36.14147	137.25736	Yagura			restaurant							japanese
+36.14484	137.25315	Ryokan Asunaro					hotel
+36.14155	137.25448	Kotaro			restaurant							japanese	"Mo-Su 11:30-14:00,17:00-21:00; We off"					6-1 Tenmanmachi
+36.14268	137.25225	Chitose			restaurant							japanese	"We-Mo 11:00-14:50, 17:00-19:20"	Takayama				6-19
+36.14067	137.25772	Kitchen Hida			restaurant							regional	"11:30-15:30,17:00-20:30"	Takayama				1-66
+36.14521	137.25596	フォーシーズン					hotel
+36.14464	137.25482	ヒダやんさ			restaurant							japanese		高山市総和町
+36.14311	137.25738	ホテルアルファーワン高山					hotel
+36.14272	137.25610	デイリーヤマザキ				convenience							24/7	高山市	花川町		17
+36.14226	137.25640	Ryokan Seiryu					hotel							Takayama
+36.14273	137.25688	Menya Shirakawa (iK)			restaurant							ramen
+36.14331	137.25551	Rickshaw Inn					hotel
+36.14269	137.25252	shiranir2					hotel
+36.14257	137.25570	Suzuya			restaurant							japanese	"Mo-Su 11:00-15:00, 17:00-21:00"
+36.14237	137.25662	Butchers hida takayama			restaurant
+36.14350	137.25384	飛騨国分寺			place_of_worship					yes
+36.14318	137.25301	Ryokan					hostel
+36.14504	137.25233	Hida Plaza					hotel							Takayama				2-60
+36.14340	137.25729	てながあしなが本町通店			restaurant								Mo-Su 11:00-21:00
+36.14335	137.25850	Yasugawa			restaurant							grill
+36.14358	137.25732	てながあしなが			restaurant
+36.14379	137.25670	飛騨高山餃子総本山			bar								Mo-Su 18:00-02:00
+36.14162	137.25809	フレッシュフーズ駿河屋 本町店		駿河屋本町店		convenience
+36.14182	137.25216	カントリーホテル高山					hotel
+36.14250	137.25265	K's House Takayama Oasis					hotel
+36.14169	137.25278	Chinsun Grand Takayama					hotel
+36.14231	137.25269	Oyado Koto No Yume					hotel
+36.14003	137.25491	セブン-イレブン				convenience							24/7	高山市	名田町	4	31
+36.14376	137.25394	Guesthouse Kakurega					hostel
+36.14176	137.25208	ファミリーマート				convenience
+36.14146	137.25447	Mikoto sushi bar			restaurant								"00:00-01:00,12:00-14:00,17:00-24:00"
+36.14340	137.25317	穂高荘 山の庵					hotel
+36.14038	137.25445	スパホテルアルピナ飛騨高山					hotel
+36.13998	137.25281	Holy Grail			restaurant
+36.14173	137.25676	Ebihachi			restaurant
+36.14140	137.25374	飛驒琢磨		飛驒琢磨			hotel
+36.14257	137.25244	EVILTEX			restaurant							tex-mex;burger	"Mo,We-Sa 11:30-22:00; Tu off; Su,PH 11:00-21:00"					6-19
+36.14182	137.25817	Manpuku-Tei			restaurant
+36.14447	137.25416	㈲山武商店			restaurant							grill;japanese;regional	"11:00-14:00, 17:00-21:00; We off"					1 Chome- 7 0
+36.13992	137.25826	青雲								memorial
+36.14282	137.25553	みかど			restaurant
+36.14123	137.25847	Le Midi			restaurant
+36.14048	137.25347	和菜藏 樁屋			restaurant
+36.14043	137.25305	Santo sports				sports
+36.14195	137.25306	Harubaru			restaurant								off
+36.14284	137.25465	mieux			restaurant
+36.14156	137.25433	Jazz bar Sugar hill			bar
+36.14117	137.25269	おむすび			cafe
+36.14293	137.25771	花水木			restaurant
+36.14282	137.25536	Blue Leaf				gift
+36.14140	137.25343	Tsubaki			cafe
+36.14225	137.25555	Bandai			restaurant							japanese
+36.14263	137.25546	Traveller coffee house			cafe								09:00-18:00
+36.14154	137.25406	Natural Trip			restaurant
+36.14263	137.25395	Heinraku			restaurant							japanese;chinese
+36.14313	137.25769	Gohei-mochi & Mitarashi Dango Kiosk			fast_food							japanese
+36.14164	137.25561	JAPANESE SWEETS SHOP			cafe
+36.14129	137.25276	Salute			restaurant							pizza
+36.14204	137.25689	Tefukin (crêperie)			restaurant								Mo-Su 08:30-17:30
+36.14139	137.25281	eph Takayama					hotel
+36.14362	137.25732	Sushi-Dining Nob			restaurant
+36.14200	137.25741	Blue Penguin Bakers				bakery
+36.14207	137.25674	Airbnb Omotenashi Teru House					apartment
+36.14199	137.25671	Airbnb Omotenashi Teru House					apartment
+36.14290	137.25688	Brasserie Sotokara			restaurant
+36.14373	137.25726	Little Village Birth			bar
+36.14057	137.25495	KOMOREBI Hostel Takayama					hotel
+36.14271	137.25240	きくのや			fast_food							soba;japanese
+36.14498	137.25502	Yakiniku			restaurant
+36.14496	137.25505	Yakiniku			restaurant													4
+36.14290	137.25771	スギ薬局			pharmacy
+36.14275	137.25710	ファミリーストアさとう				supermarket
+36.14168	137.25213	たびのホテル飛騨高山					hotel
+36.14108	137.25219	GYU-SUKE			restaurant							barbecue
+36.14096	137.25219	千年の宴			pub
+36.14092	137.25219	日本海庄や			pub
+36.14071	137.25223	ダイコク			pharmacy
+36.14613	137.25812	福太郎			cafe
+36.14468	137.25343	Koko Hotel Hidatakayama					hotel
+36.14268	137.25375	飛騨の介			restaurant
+36.14331	137.25374	The Great Gingko of Hida Kokubun-ji					attraction
+36.14617	137.25703	Kimono Rental Icca				clothes
+36.14152	137.25391	こまやパン				bakery
+36.14060	137.25274	If Coffee Shop			cafe
+36.14188	137.25307	Guesthouse Tomaru					hostel
+36.14133	137.25748	Masago Soba			restaurant
+36.14338	137.25855	丸明 高山やすがわ店			fast_food
+36.14132	137.25275	飛騨高山店			cafe
+36.14523	137.25676	Backpackers Hida Takayama					hostel
+36.14759	137.25155	セブン-イレブン				convenience							24/7	高山市	花岡町	3	74	2
+36.14691	137.25158	飛騨高山ゲストハウス桜花					hostel
+36.14643	137.25846	日下部民藝館					museum						"PH,Mo-Su 09:30-15:30"
+36.14711	137.25552	飛騨高山春慶会館					museum
+36.14664	137.25843	吉島家住宅					attraction						We-Su 09:30-15:30
+36.14762	137.25741	Torii Gate for Sakurayama Hachiman-gu Shrine					attraction
+36.13970	137.26218	福来博士記念霊堂館					museum
+36.13950	137.25912	Jinyamae Morning Market			marketplace		attraction
+36.13976	137.25861	人馬問屋跡								memorial
+36.13511	137.27100	荏名神社			place_of_worship								24/7
+36.13703	137.27349	源十郎のお墓					viewpoint
+36.14187	137.26179	歴史民俗資料館・高山市郷土館					museum
+36.14328	137.26072	老田野鳥館					museum
+36.14281	137.25920	藤井美術民芸館					museum
+36.14220	137.25941	飛騨民族考古館					museum
+36.13998	137.26258	Hidatakayama Futarishizuka Hakuun					hotel							Takayama
+36.14626	137.25904	京や			restaurant							japanese	"We-Mo 11:00-14:00, 17:00-22:00"					１丁目77
+36.14106	137.26107	Center4 Hamburgers			restaurant								"Th-Tu 11:00-14:30, 18:00-21:30"
+36.14087	137.25966	"Takayama Old Town, Sanmachi Suji"					attraction
+36.14289	137.25897	脇茶屋			cafe								Mo-Su 10:00-16:00
+36.14249	137.25993	平田記念館					museum
+36.14363	137.25947	匠家安川店			restaurant
+36.14362	137.25950	肉の匠家 安川店			restaurant							steak_house
+36.14406	137.26002	高山昭和館					museum						Mo-Su 09:00-17:00					6
+36.14348	137.25873	セブン-イレブン				convenience							24/7
+36.14147	137.26062	ファミリーマート				convenience							24/7
+36.14185	137.25938	JAPANESE SWEES ARTIST SHINYA produced by福壽庵				confectionery							Mo-Su 10:00-16:00
+36.14044	137.26020	ブラスリー 陣屋			cafe
+36.14269	137.26024	Miyabi-an Soba			restaurant							japanese	"11:00-14:00, 18:00-21:00; Mo off"	Takayama
+36.14012	137.26051	飛騨高山 浮世絵館 画侖					attraction						Th-Tu 10:00-17:00					91
+36.14240	137.26103	町年寄 矢嶋氏宅跡								memorial
+36.14012	137.25978	早蕨 いわき				confectionery
+36.13991	137.25994	町会所跡								memorial
+36.13990	137.25898	高札場跡								memorial
+36.14126	137.25963	三町筋					attraction
+36.14311	137.25970	平田			bar
+36.14016	137.25895	Le Midi			restaurant
+36.14244	137.25909	三川屋本店				deli
+36.14311	137.25905	Café			cafe								10:00-17:00
+36.14331	137.25908	Asanoya				toys
+36.14159	137.25963	かつて			cafe
+36.14232	137.25934	San ai handmade				gift
+36.14358	137.25923	TOTAL FASHION モラタ				clothes
+36.14089	137.26072	Sukeharu			restaurant
+36.13999	137.25957	Nogawa Soba			restaurant
+36.14284	137.26001	Oyogukuma			cafe								"Mo, Tu, Th-Su 11:30-17:30"
+36.14164	137.26053	グルメの店			fast_food							japanese;steak_house
+36.14282	137.25908	さんまち					attraction
+36.14372	137.25982	hida takayama factory			cafe
+36.14149	137.25991	"Old Town, Sanmachi Suji"					attraction
+36.14067	137.26008	Shi no yohei			restaurant
+36.14378	137.25994	Mametengu honten			restaurant
+36.14177	137.25958	Sakaguchiya			restaurant
+36.14082	137.26035	Hotel Wood Takayama					hotel
+36.14199	137.25931	とうふ料理のぐちや			restaurant							japanese	Th-Tu 10:00-15:00	Takayama		Kamisannomachi		35
+36.14327	137.25963	手打ちそば恵比寿			restaurant							japanese	We-Mo 11:00-15:00	Takayama		Kamininomachi		46
+36.14066	137.25971	Sake Brewery				alcohol	attraction
+36.14289	137.26065	Falò Coffee Brewers			cafe							coffee_shop	Mo-Fr 08:00-17:00
+36.14492	137.26200	AOI SUITE TAKAYAMA					hostel							高山市鉄砲町		２８−３
+36.14541	137.25902	Ondo			cafe
+36.14569	137.25896	うさぎ茶屋			cafe
+36.14252	137.26441	Daikokuya			restaurant							japanese;ramen	"Mo-We,Fr-Su 10:00-20:00"
+36.14355	137.25990	swing HIDE TAKAYAMA				gift
+36.14363	137.26016	COFFE BOGA			cafe
+36.14367	137.25973	ツタヤ			cafe
+36.14257	137.26007	Bonds Brew Craft Beer			bar
+36.14162	137.26035	南車			restaurant
+36.14165	137.26050	貴くら			restaurant
+36.14134	137.25988	ミノワ薬店			pharmacy
+36.14132	137.25981	高山プリン亭				confectionery
+36.14147	137.25977	たぶら			restaurant
+36.14557	137.26097	暎芳寺			place_of_worship
+36.14050	137.25964	さんまち			restaurant							japanese	Mo-Su 10:00-14:00
+36.14258	137.26537	Oyado Yamakyu					hotel
+36.14133	137.26605	Casa Sola			cafe
+36.14118	137.26573	鷹の湯			public_bath								Th-Tu 14:30-22:00
+36.14745	137.25884	飛騨高山印籠美術館					museum
+36.14713	137.25875	Rakuda Café			cafe
+36.14812	137.26001	Takayama Warajiya			cafe
+36.15137	137.25967	Cafe ichii			cafe								"Mo,Tu,Th-Sa 11:00-20:00"
+36.14666	137.26009	夢工房飛騨				bakery
+36.15273	137.26143	ガスト			restaurant							western;japanese
+36.15225	137.26245	Shoebag				shoes
+36.15213	137.26259	Takada 39 Pharmacy			pharmacy
+36.15181	137.26316	さとう				supermarket
+36.15142	137.26343	カルビ大将			restaurant
+36.15065	137.26327	餃子の王将			restaurant							chinese;gyoza
+36.15123	137.26381	Genky				chemist
+36.15023	137.26529	ローソン				convenience
+36.15047	137.26838	ココス			restaurant							western;japanese
+36.15055	137.26912	V drug			pharmacy
+36.15110	137.27031	コスモス				chemist
+36.14745	137.27192	陽の芽			restaurant							japanese
+36.15125	137.27243	Every				mall
+36.15100	137.27227	キャンドゥ				variety_store
+36.12292	137.24995	ルートイングランティア飛騨高山					hotel
+36.12855	137.25135	ファミリーマート				convenience
+36.12796	137.25739	千島昭和公園						park
+36.13739	137.26251	城山公園						park
+36.13964	137.25764	高山陣屋					museum			yes			Apr 01-Oct 31 Mo-Su 08:45-17:00; Nov 01-Mar 31 Mo-Su 08:45-16:30; Dec 29-Jan 03 off
+36.13055	137.25194	花里児童公園						park
+36.12852	137.25199	レストラン四季			restaurant
+36.13859	137.25190	高山桜庵					hotel							高山市		花里町	4	313
+36.14231	137.25156	レジデンスホテル 高山駅前					hotel
+36.14382	137.25003	昭和児童公園(ポッポ公園)						park
+36.14040	137.25362	スーパーホテル飛騨・高山					hotel							高山市				名田町5-41
+36.14364	137.25581	市民広場						park
+36.15202	137.25908	北山公園 鮎崎城址公園						park
+36.15236	137.25150	"בית חב""ד טאקאימה, יפן - Chabad of Takayama, Japan"			place_of_worship									高山市	桐生町	3丁目		173
+36.15008	137.25611	宮川水辺ふれあい公園						park
+36.14747	137.25662	七日町広場						park
+36.15055	137.25829	児童公園						park
+36.14649	137.25379	ファミリーマート				convenience								高山市	総和町	2	60	1
+36.15447	137.25527	宮川緑地公園						park
+36.11977	137.26391	タイヤ公園						park
+36.13976	137.25879	中橋公園						park
+36.13478	137.26461	藤が丘遊園地						park
+36.14004	137.26332	城山公園　二の丸遊園地						park
+36.13290	137.26088	日枝神社			place_of_worship
+36.14412	137.26493	Gohōzan Dounin Temple			place_of_worship
+36.14471	137.26386	大雄寺広場						park
+36.14527	137.26156	東児童遊園						park
+36.14490	137.26195	AOI SUITE TAKAYAMA					apartment							高山市鉄砲町		２８−３
+36.14608	137.26529	東山白山神社			place_of_worship
+36.14146	137.26681	宗猷寺			place_of_worship
+36.14379	137.26539	素玄寺			place_of_worship
+36.14225	137.26641	善応寺			place_of_worship
+36.14113	137.26511	川上別邸史跡公園						park
+36.14745	137.26017	獅子会館					museum						Mo-Su 09:05-16:25
+36.14784	137.26015	桜山日光館					attraction						Mo-Su 09:00-16:30
+36.14842	137.26016	高山屋台会館					museum						Mar 01-Nov 30 Mo-Su 09:00-17:00; Dec 01-Feb 29 Mo-Su 09:00-16:30
+36.14754	137.26082	相應院			place_of_worship
+36.14827	137.26056	桜山八幡宮			place_of_worship								Mar 01-Nov 30 Mo-Su 09:00-17:00; Dec 01-Feb 29 Mo-Su 09:00-16:30
+36.15145	137.26617	Muhyokan					hotel
+36.14778	137.26966	くぬぎ公園						park
+36.14608	137.27396	日の出児童公園						park
+36.14496	137.27435	守ケ丘児童公園						park
+36.15474	137.27109	児童公園						park

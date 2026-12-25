@@ -1,0 +1,188 @@
+34.28143	132.31439	駒ヶ林									peak
+34.29154	132.31862	からす天狗								memorial
+34.29154	132.31837	庖丁塚								memorial
+34.29548	132.31565	宮島水族館					aquarium
+34.29467	132.31409	大元神社			place_of_worship
+34.29638	132.31642	清盛神社			place_of_worship
+34.29598	132.31676	まるかふぇ			cafe								Mo-Su 10:00-17:00
+34.29600	132.31687	大たに			restaurant								Mo-Su 11:00-16:00
+34.29587	132.31691	大和屋			restaurant
+34.29514	132.31482	ホテル					hotel
+34.29617	132.31696	神社及公園地								memorial
+34.29552	132.31582	宮島水族館					viewpoint
+34.29631	132.31603	Kiyomori Chaya			restaurant							japanese	Th-Tu 10:30-16:00
+34.29771	132.32170	旅荘かわぐち					hotel
+34.29491	132.31864	厳島神社宝物館					museum
+34.29532	132.31747	廿日市市宮島歴史民俗資料館					museum						"PH,Tu-Su 09:00-17:00"
+34.29311	132.31904	渡辺旅館					hotel
+34.29547	132.31823	大願寺			place_of_worship
+34.29695	132.32076	荒胡子神社			place_of_worship
+34.29469	132.32088	お茶処沖みつ			restaurant
+34.29642	132.32107	三翁神社			place_of_worship
+34.29512	132.31895	金刀比羅神社			place_of_worship
+34.29689	132.32111	Sarasvati			cafe							coffee_shop;pasta;seafood;cake	Mo-Su 08:30-19:00
+34.29743	132.32155	くま金				supermarket
+34.29732	132.32027	豊国神社			place_of_worship
+34.29797	132.32203	お好み焼き きしべ			restaurant							japanese		廿日市市		宮島町	483	2
+34.29523	132.32182	岩惣					hotel
+34.29453	132.32256	四宮神社			place_of_worship
+34.29795	132.32111	Miyajima Coffee			cafe								Mo-Su 09:00-18:00
+34.29508	132.32015	岩村もみじ屋				confectionery
+34.29425	132.31865	ふじたや			restaurant								Mo-Su 11:00-17:00
+34.29779	132.32065	スターバックス			cafe							coffee_shop	Mo-Su 10:00-17:00
+34.29751	132.32075	坂本菓子舗				bakery
+34.29403	132.32088	Hiramastu chaya			cafe
+34.29783	132.32074	Hiyajima Brewery			bar								10:30-17:00
+34.29532	132.31851	厳島 龍神								memorial
+34.29216	132.31870	潤ひて 産毛に満ちて 袋角								memorial
+34.29203	132.31876	盛乕観音								memorial
+34.29433	132.31804	勝山城跡								memorial
+34.29690	132.31981	千疊閣								memorial
+34.29533	132.32040	筋違橋								memorial
+34.29383	132.31961	上卿屋敷								memorial
+34.29268	132.31880	大本山 大聖院								memorial
+34.29344	132.31914	粟島神社			place_of_worship
+34.29790	132.32106	御食事処岩むら			restaurant
+34.29771	132.32079	もみじ堂本店				confectionery
+34.29789	132.32081	博多屋				confectionery
+34.29766	132.32062	きじま商店				gift
+34.29501	132.31743	北大路魯山人美術館					museum						"PH,Mo-Su 09:00-17:00"
+34.29492	132.32029	Zipang			restaurant							japanese
+34.29699	132.32119	世界の大杓子					attraction
+34.29455	132.32118	Miyajima Guest House 三國屋					guest_house
+34.29462	132.32132	Miyajima Guest House 三國屋					guest_house
+34.29511	132.31907	おみやげハウスさとう				gift
+34.29817	132.32119	勝谷菓子パン舗			fast_food							sandwich
+34.29781	132.32094	揚げもみじ発祥の紅葉堂 本店				gift
+34.29795	132.32092	三遊姫			restaurant
+34.29802	132.32099	木村ほてい堂				gift
+34.29790	132.32102	宮島醤油屋本店				deli
+34.29511	132.32019	Robot red bean machine					attraction
+34.29563	132.32161	素の間			restaurant							japanese	Mo-Sa 11:00-17:00
+34.29825	132.32149	鳥居屋食堂			restaurant							japanese;seafood	08:30-17:00	廿日市市				492
+34.29692	132.32094	おにぎり屋三兎			restaurant
+34.29667	132.32093	Itsuki Drops			ice_cream
+34.29675	132.32080	お食事処 とりい			restaurant
+34.29381	132.32504	紅葉谷公園						park					24/7
+34.29433	132.32443	Koi pond					attraction
+34.30040	132.32163	さくらや					hotel
+34.29874	132.32141	錦水館					hotel
+34.29856	132.32170	牡蠣屋			restaurant							seafood	Mo-Su 10:00-18:00
+34.29964	132.32190	くらわんか			restaurant							japanese	Mo-Su 11:00-17:00
+34.29839	132.32159	焼がきのはやし			restaurant							seafood	"Su-Tu, Th-Fr 10:30-17:00; Sa 10:30-17:30"	廿日市市		宮島町	505	1
+34.29930	132.32136	お食事処 よさこい			restaurant								Th-Tu 17:00-22:00	廿日市市	宮島町		590
+34.29835	132.32132	Mametanuki			restaurant							japanese	"Mo-Su 11:00-15:00, 17:00-23:00"
+34.29896	132.32174	バンビノ			cafe
+34.29935	132.32185	みやじま食堂			restaurant							japanese
+34.29941	132.32204	しま			cafe
+34.29883	132.32271	まちかど			cafe
+34.30021	132.32157	ホテルみや離宮					hotel
+34.30229	132.32358	b hotel 鹿庭荘					hotel
+34.30176	132.32298	珈琲館			cafe							coffee_shop
+34.29989	132.32195	やまだ屋				confectionery							Mo-Su 08:00-20:30
+34.29984	132.32183	木村屋				confectionery
+34.29943	132.32135	和奏 ぺったらぽったら本舗			fast_food								Mo-Su 10:00-17:30
+34.29905	132.32181	大杓文字					attraction
+34.30222	132.32231	セブン-イレブン				convenience
+34.30128	132.32256	ローソン				convenience							Mo-Su 07:30-21:30
+34.29974	132.32203	たち花			restaurant							japanese	Mo-Su 10:00-17:00
+34.29862	132.32101	有の浦								memorial
+34.30161	132.32161	平清盛								memorial
+34.30098	132.32146	特別史蹟及名勝 嚴島								memorial
+34.30102	132.32168	皇太子殿下行啓記念								memorial
+34.29904	132.32175	TOTOおもてなしトイレ					viewpoint
+34.29981	132.32164	お食事処梅山			restaurant
+34.29969	132.32203	お好み焼きももちゃん			restaurant
+34.29953	132.32204	かきふくまる			restaurant
+34.29936	132.32202	菓子処きむら				confectionery
+34.29923	132.32201	正木屋				gift
+34.29900	132.32194	みやじま華屋敷			restaurant
+34.29886	132.32168	津田清風堂				confectionery
+34.29852	132.32167	紅葉堂				confectionery
+34.29834	132.32156	宮島きらく			fast_food							japanese
+34.29886	132.32187	Miyajima Rilakkuma Sabo				gift
+34.30050	132.32229	要害山									peak
+34.30141	132.32162	日本三景碑								memorial
+34.29845	132.32162	いな忠			restaurant
+34.29846	132.32147	開運所 仁社				gift
+34.30104	132.32201	えびすや			cafe							coffee_shop
+34.30102	132.32194	かき料理 笑福			restaurant
+34.30051	132.32155	宮島咖喱麵麴研究所			restaurant
+34.30108	132.32228	月うさぎ					guest_house
+34.30314	132.32274	宮島参拝遊覧船					attraction
+34.30062	132.32155	フクヤ			restaurant
+34.30005	132.32285	Itsumoya					guest_house
+34.29930	132.32206	b hotel 宮島表参道					apartment
+34.30282	132.32490	長浜神社			place_of_worship
+34.29873	132.32385	Livemax Resort Akimiyajima					hotel
+34.30905	132.30157	ファミリーマート				convenience							24/7
+34.30732	132.30049	ガスト			restaurant
+34.31016	132.30363	宮島口ﾊﾞｽ駐車場					attraction
+34.31174	132.30299	セブン-イレブン				convenience
+34.31231	132.30294	宮島口							station
+34.31991	132.30109	マツモトキヨシ			pharmacy
+34.31085	132.30515	セブン-イレブン				convenience
+34.31105	132.30518	はつこいマーケット			marketplace
+34.31066	132.30470	茶屋わたや			restaurant
+34.31111	132.30436	おきな堂				confectionery
+34.31102	132.30430	海辺の手作りパン屋さん				bakery
+34.31108	132.30450	河苑			cafe
+34.31178	132.30492	広電宮島口							station
+34.31432	132.30494	宮島ボートレース場							station
+34.30440	132.33509	宮島シーサイドホテル					hotel
+34.29441	132.34701	包ヶ浦神社			place_of_worship
+34.31138	132.33276	聖崎									cape
+34.30516	132.33415	杉之浦神社			place_of_worship
+34.29174	132.31856	大聖院			place_of_worship								Mo-Su 08:00-17:00
+34.29487	132.31459	みやじま杜の宿					hotel
+34.29536	132.31623	旅館水羽荘					hotel
+34.29567	132.31820	山城屋				gift
+34.29227	132.31891	霊宝館					museum
+34.29427	132.32140	Kikunoya					hostel
+34.29454	132.32005	Café			cafe
+34.29254	132.31869	遊法苑			cafe								Mo-Sa 09:00-17:00
+34.29604	132.32195	宮島グランドホテル有もと					hotel
+34.29779	132.32180	ぎゃらりぃ宮郷					gallery
+34.29730	132.31813	大鳥居					attraction			yes
+34.29737	132.32178	道祖神社			place_of_worship
+34.29740	132.32164	金鳥居の辻					attraction
+34.29432	132.32471	もみぢ荘					hotel
+34.29820	132.32156	鳥居屋				gift							08:30-17:00	廿日市市				492
+34.30139	132.32274	山一別館					hotel
+34.30046	132.32281	存光寺			place_of_worship
+34.29962	132.32164	蔵宿いろは					hotel
+34.30065	132.32251	今伊勢神社			place_of_worship
+34.29948	132.32419	宮島ホテルまこと					hotel
+34.31058	132.30372	オーソレ・ミオ			restaurant
+34.31058	132.30386	アイケン宮島口薬局			pharmacy
+34.30923	132.30191	丸亀製麺		丸亀製麵	fast_food							noodle
+34.31038	132.30213	山根対厳堂ギャラリー耀					gallery
+34.30987	132.30079	高津堂				confectionery
+34.31170	132.30409	セブン-イレブン				convenience							24/7
+34.31150	132.30349	上野商店			restaurant
+34.31185	132.30374	おおの屋旅館					guest_house
+34.31201	132.30339	当川商店				gift
+34.31149	132.30369	岩村菓子舗				confectionery
+34.31151	132.30359	宮島堂書店				books
+34.31155	132.30337	竹正			restaurant
+34.31950	132.30356	柿ノ浦三号公園						park
+34.31910	132.30161	柿ノ浦五号公園						park
+34.31972	132.30088	ピュアークック				supermarket							24/7
+34.31023	132.30461	バックパッカーズ宮島					hostel
+34.31055	132.30465	宮島コーラルホテル					hotel
+34.31110	132.30447	岩むら				confectionery
+34.31110	132.30442	さくら庵 城山			restaurant
+34.31009	132.30495	宮島鮨まいもん			restaurant							sushi
+34.31162	132.30431	藤い屋				confectionery
+34.31839	132.30499	柿ノ浦二号公園						park
+34.32019	132.30597	フジタウン公園						park
+34.31879	132.30905	阿品西公園						park
+34.32058	132.31180	ふじタウン第3公園						park
+34.31820	132.31077	鼓ヶ浜公園						park
+34.29614	132.34166	包ヶ浦海岸									beach
+34.30459	132.33555	Suginoura beach									beach
+34.13406	132.37157	広島湾	廣島灣	廣島灣							bay
+34.29867	132.31595	有浦									bay
+34.29818	132.31840	三笠浜		三笠滨							beach
+34.30711	132.33561	杉之浦									bay
+34.29783	132.34388	包ヶ浦									bay

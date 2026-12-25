@@ -1,0 +1,624 @@
+26.40934	127.71627	オーシャンズピザ			restaurant							pizza
+26.40926	127.71656	Okinawa Art Shop ゆんたん				gift
+26.41373	127.71581	グローリー教会			place_of_worship
+26.40874	127.71653	金月そば Gala青い海店			restaurant							noodle
+26.40884	127.71655	NUKUMI KITCHEN			restaurant							mexican
+26.40888	127.71655	Pub Caprice			bar
+26.40908	127.71641	BANZAIバナナ 読谷店			fast_food							juice
+26.40908	127.71631	atabii's			fast_food							burger
+26.40983	127.71416	運道原貝塚展望台					viewpoint
+26.41991	127.71398	儀間ビーチ									beach
+26.41603	127.71444	クリスティア教会			place_of_worship
+26.41506	127.71416	恋人岬					viewpoint
+26.41799	127.71431	星のや沖縄					hotel							読谷村	字儀間	474
+26.41518	127.71476	Casual Buffet			restaurant
+26.44050	127.71192	残波岬					viewpoint				cape
+26.44032	127.71431	特牛節歌碑								memorial
+26.40045	127.72382	かねひで				supermarket												中頭郡読谷村波平２１６１−２
+26.40109	127.72435	華世			bar									読谷村	波平		1619	1
+26.40076	127.72432	麵屋あぐり			restaurant							ramen	"Tu-Fr 11:00-15:45; Sa-Su 11:00-14:30,18:00-20:30"	読谷村	波平		1817	5
+26.40002	127.72591	Sweet Produce			cafe								Th-Mo 11:00-18:00	読谷村	波平		1894	2
+26.40080	127.73197	Cafe Beija-flor			cafe								Th-Su 10:00-17:00	読谷村	波平		529	1
+26.40715	127.72032	泰期			restaurant							regional	Sa-Su 11:00-15:00	読谷村	高志保		1020	1
+26.40638	127.71802	トグールの湯			public_bath
+26.40737	127.72032	お土産店 読谷物産館				gift							Mo-Su 09:00-18:00	読谷村	高志保		1020	1
+26.40708	127.72135	ラジコンショップSIRO				toys							Tu-Su 11:00-20:00	読谷村	高志保		1020	1
+26.40644	127.72071	株式会社 ユンタンザ和菓子屋				pastry							Mo-Sa 09:00-17:00	読谷村	高志保		1046
+26.40605	127.72406	チビチリガマ									cave_entrance
+26.40395	127.72507	丸大 読谷波平店				supermarket							Mo-Su 08:00-24:00	読谷村	波平		1696
+26.40469	127.72615	読谷焼肉 縁			restaurant							barbecue
+26.40407	127.72600	Weku				bakery							"Tu, Fr 12:30-18:00"	読谷村	波平		1703	1
+26.40533	127.72363	イングェーガマ									cave_entrance
+26.40488	127.72622	カヨズバーkayo			bar								We-Mo 21:00-04:00	読谷村	波平		1070	11
+26.40468	127.72625	Sabroso			restaurant							tacos	Tu-Su 11:00-19:00	読谷村	波平		1070	1
+26.40476	127.72625	BAR 63 -OKINAWA-			bar								Mo-Sa 21:00-05:00	読谷村	波平		1070	1
+26.40477	127.72615	肉の居酒屋 肉バルNY			restaurant							grill	Mo-Sa 18:00-22:30	読谷村	波平		1070	1
+26.40519	127.72657	Hemavati Jewelry				jewelry							"We,Sa 11:00-18:00; Fr 14:30-18:00"	読谷村	波平		1065	2
+26.40565	127.72961	セブン-イレブン				convenience							24/7	読谷村	波平		845	2
+26.40322	127.72530	田舎者			bar								Mo-Sa 17:00-22:00	読谷村	波平		1736	1
+26.40139	127.72435	ミッシェル				pastry							Mo-Su 09:30-20:00	読谷村	波平		1622	3
+26.40481	127.72763	大笑			bar								Mo-Su 18:00-23:00	読谷村	波平		874	1
+26.41314	127.72846	Kokopelli Pizza			restaurant							pizza
+26.40820	127.72945	やきとり屋　宇宙人			restaurant
+26.40966	127.72547	「さとうきび畑」歌碑								memorial
+26.40879	127.72420	ちゅらむら第5農園						garden
+26.40691	127.73139	嬉酔			bar								We-Mo 16:00-23:00	読谷村	波平		945
+26.40589	127.73042	STAY KARATEL					apartment							読谷村	波平		259
+26.40538	127.73572	Teddy & Vern Donuts			fast_food							donut	Fr-Tu 11:00-18:00	読谷村	波平		3	3
+26.40534	127.73591	Castle Rock Diner			restaurant							american		読谷村	波平		5
+26.40247	127.73133	シムクガマ									cave_entrance
+26.40598	127.73443	T&K LABO				pastry							Fr-Mo 11:00-18:00	読谷村	波平		30	2
+26.40616	127.73368	神アサギ			place_of_worship
+26.40586	127.73376	獅子屋（シーシヤー）			place_of_worship
+26.40543	127.73513	東門（あがりじょー）			place_of_worship
+26.40556	127.73028	なみひら薬局			pharmacy								"Mo,Tu,Th 09:00-13:00,14:00-18:00; We,Fr,Sa 09:00-13:00"	読谷村	波平		260	1
+26.40468	127.73174	何我寺			place_of_worship									読谷村	波平		297
+26.40404	127.73232	石屋（イシヤー）			place_of_worship
+26.40416	127.73598	イオン薬局			pharmacy								Mo-Sa 09:00-18:00	読谷村	上地		176	2
+26.40698	127.74214	史跡 座喜味城跡								memorial
+26.40695	127.74202	世界遺産 琉球王国のグスク及び関連遺産群								memorial
+26.40623	127.74231	鶴亀堂ぜんざい			restaurant							sweets	Th-Mo 11:00-17:00	読谷村	座喜味		248	1
+26.40481	127.74193	パン屋 水円				bakery							Th-Su 10:30-17:30	読谷村	座喜味		367
+26.40587	127.73921	宮古そばソーキそば専門店 田舎 読谷店			restaurant							noodle	Tu-Su 11:30-15:00	読谷村	上地		359	3
+26.40622	127.74187	Coffee Friends			cafe								Fr-Su 09:00-17:00	読谷村	座喜味		251	3
+26.40622	127.74204	ゲストハウス優					guest_house							読谷村	座喜味		249
+26.40379	127.73913	上地（いーち）ウガン			place_of_worship
+26.40281	127.74176	ミーフーダー			place_of_worship
+26.40271	127.73985	Bloom coffee okinawa			cafe								Fr-We 08:00-17:00	読谷村	座喜味		577
+26.40332	127.74112	marumi Bagel				bakery							"We, Fr 11:30-16:00; Sa 08:00-13:00"	読谷村	座喜味		612	2
+26.40373	127.73750	日本キリスト教団読谷教会			place_of_worship									読谷村	上地		38
+26.40328	127.73744	神サギ			place_of_worship
+26.40252	127.73807	Juicy			restaurant									読谷村	上地	1	13	14
+26.40228	127.74005	座喜味家族壕跡之碑								memorial
+26.40937	127.73256	スーパー松田				supermarket							Mo-Su 10:00-19:00	読谷村	高志保		300
+26.41301	127.73248	Ofukuro			restaurant							italian	Tu-Sa 18:00-22:00	読谷村	長浜		1819	2
+26.41309	127.73215	Stay Gold			bar								Mo-Su 21:00-28:00	読谷村	長浜		1818	4
+26.41262	127.73211	ゆんたく			pub							japanese	We-Mo 17:00-23:00	読谷村	長浜		1841
+26.41340	127.73088	赤犬子					hotel							読谷村	長浜		1473	1
+26.41354	127.73220	琉花			restaurant							seafood	Mo-Sa 18:00-22:00	読谷村	長浜		1817	3
+26.41111	127.73008	龕屋（ガンヤー）跡石碑								memorial
+26.41064	127.73221	マカロニ			cafe							italian	Mo-Su 11:00-20:00	読谷村	高志保		54	1
+26.41078	127.73222	Freaky Hands				fashion_accessories							"Mo-Tu, Th-Sa 11:00-19:00"	読谷村	高志保		52
+26.41024	127.73216	RAINBOW				second_hand							Tu-Sa 12:30-18:00	読谷村	高志保		103	1
+26.40858	127.73214	やまびこ薬局			pharmacy									読谷村	高志保		1318
+26.41409	127.73258	mintama			restaurant							italian	Mo-Sa 18:00-22:00	読谷村	長浜		1787	5
+26.41269	127.73252	みさき薬品				chemist							Mo-Sa 10:00-19:00	読谷村	長浜		1842
+26.41248	127.73336	古民家ちゅら。					guest_house							読谷村	長浜		1836	4
+26.41160	127.73323	高志保の御嶽			place_of_worship
+26.41045	127.73411	根人玉城（ニッチュタマグシク）家の拝所			place_of_worship
+26.41033	127.73350	マジュン・リッカ			bar								We-Su 17:00-22:30	読谷村	高志保		122
+26.41031	127.73437	沖縄Tシャツ 琉球トライブス				clothes							Mo-Su 10:30-18:00	読谷村	高志保		198
+26.41002	127.73368	YOMITAN BASE KAZE			cafe								We-Su 11:00-17:00	読谷村	高志保		216
+26.40991	127.73375	喫茶＆バー en			cafe									読谷村	高志保		215	1
+26.40984	127.73368	護永之塔								memorial
+26.40899	127.73237	ふくろう			bar									読谷村	高志保		257
+26.40869	127.73241	bridal JOY okinawa				clothes							Mo-Su 10:00-18:00	読谷村	高志保		1330	5
+26.40868	127.73254	味処酒処 一心			bar								We-Mo 17:00-22:00	読谷村	高志保		1330	6
+26.40825	127.73250	KATARI			bar								Mo-Su 21:00-06:00	読谷村	高志保		1328	2
+26.40828	127.73246	ゆくり家			bar								Th-Tu 18:00-23:00	読谷村	高志保		1328	3
+26.40990	127.73402	モカグラフ				clothes								読谷村	高志保
+26.40791	127.73274	大城書店 読谷店				books							Mo-Fr 09:00-18:00	読谷村	高志保		1305
+26.41136	127.74118	座喜味城跡公園								memorial
+26.40871	127.74166	奉寄進								memorial
+26.40823	127.73694	シラシ御嶽			place_of_worship
+26.40024	127.74451	義烈空挺隊玉砕之地碑								memorial
+26.40046	127.75577	喜名観音堂			place_of_worship
+26.40047	127.75565	喜名土帝君			place_of_worship
+26.40466	127.74278	マーチョーグヮーチジヌヒヌカン（地頭火の神）			place_of_worship
+26.40482	127.74399	永和の塔								memorial
+26.40282	127.74365	神アサギ			place_of_worship
+26.40573	127.75538	琉球稲嶺泡ガラス					gallery							読谷村	座喜味		1352	1
+26.40740	127.75425	読谷山窯 金城公房 森の茶屋			cafe								Mo-Su 12:00-18:00	読谷村	座喜味		2653	1
+26.40686	127.75278	Clay Coffe & Gallery			cafe								"Mo-We,Fr 11:00-17:00; Sa 09:00-16:00"	読谷村	座喜味		2648	7
+26.40238	127.75447	おでん処 屋良屋			restaurant								Tu-Sa 18:00-24:00	読谷村	座喜味		2312
+26.40377	127.75079	笹			restaurant							japanese		読谷村	座喜味		2249
+26.40145	127.75435	まいにち食堂			restaurant							noodle;沖縄そば
+26.41381	127.74858	白い家フェローシップチャーチ			place_of_worship
+26.41380	127.74870	白い家カフェ			cafe								Fr-Sa 12:00-15:00	読谷村	座喜味		2753	127
+26.40854	127.75492	ギャラリー山田工房					gallery						Fr-We 10:00-17:00	読谷村	座喜味		2653	1
+26.40449	127.75883	想作和食 花浅葱			restaurant							japanese	"Tu-We, Fr 11:00-14:00,18:00-22:00; Mo,Th,Sa 18:00-22:00"	読谷村	喜名		458	3
+26.40638	127.75688	バルFull Cafe			restaurant							international	"Mo-Tu,Su 11:00-18:00; Fr-Sa 11:00-22:00"	読谷村	座喜味		2713	94
+26.40438	127.75881	mogmog				pastry							"Tu,Fr 12:00-15:00; Sa 12:00-14:00"	読谷村	喜名		458	3
+26.40430	127.75877	カルバリーチャペル読谷 Calvary Chapel Yomitan			place_of_worship									読谷村	喜名		458	3
+26.40188	127.75833	山吹の碑								memorial
+26.40188	127.75844	梯梧之塔								memorial
+26.40872	127.75922	レストランすっぽん館			restaurant
+26.40882	127.75898	おかし工房よみたん			restaurant							dessert	Mo-Sa 11:00-17:00	読谷村	座喜味		2822	3
+26.40795	127.75739	やちむんカフェ ぐんじょう			cafe								"Mo-Tu,Th-Fr 10:00-17:00; Sa-Su 10:00-17:30"	読谷村	座喜味		2898	21
+26.41463	127.71708	前ヌ寺（みんてぃら）			place_of_worship
+26.42065	127.72333	永魂之塔								memorial
+26.42076	127.72469	地頭の屋敷			place_of_worship
+26.41976	127.72585	マルクニスーパー				supermarket							Mo-Su 08:00-23:00	読谷村	渡慶次
+26.41916	127.72565	あぐー豚しゃぶしゃぶ 酒場 與那覇商店			restaurant								We-Mo 18:30-22:00	読谷村	渡慶次		106
+26.41916	127.72582	珈琲屋Zamami			cafe								Fr-Sa 12:00-17:30	読谷村	渡慶次		106
+26.42064	127.72724	アタトーヤー			place_of_worship
+26.42029	127.72706	地頭火之神			place_of_worship
+26.41940	127.72953	ちむどんどん～cafebar瀬名波～			cafe								"Mo-Tu, Fr-Sa 19:00-22:00"	読谷村	瀬名波		37
+26.41533	127.72754	つちなる			restaurant								"Mo, We-Sa 11:30-15:00"	読谷村	渡慶次		1183	1
+26.41482	127.72748	よみたんコンドホテルND					hotel							読谷村	渡慶次		1184	1
+26.42558	127.72228	ホテルサンセットZANPA					hotel							読谷村		宇座	17
+26.42733	127.72076	神アサギ			place_of_worship
+26.42720	127.72115	Malle Stella Zanpa					guest_house
+26.42736	127.72111	クニシー			place_of_worship
+26.42702	127.72182	スヌメー殿内			place_of_worship
+26.42709	127.71934	Fujiyama Terrace					guest_house							読谷村	宇座		170
+26.42695	127.72037	ゲストハウス武蔵					guest_house							読谷村	宇座		175
+26.42625	127.72007	宇座ホテル					hotel
+26.42598	127.72023	波るの屋 宇座 (HARUNOYA UZA)					apartment							読谷村	宇座		283	4
+26.42384	127.72196	Casa de NOA					apartment							読谷村	渡慶次		444
+26.42201	127.72642	HIZUKI (Glass Gallery)					gallery						Mo-Sa 10:00-17:00	読谷村	渡慶次		273
+26.42597	127.72867	カガンジ御嶽			place_of_worship
+26.42166	127.72537	渡慶次不動			place_of_worship
+26.42089	127.72475	シバナヘークの拝所			place_of_worship
+26.42167	127.72392	儀間不動			place_of_worship
+26.42103	127.72726	ボージヌメー			place_of_worship
+26.42097	127.72744	忠魂碑								memorial
+26.41586	127.73217	ファミリーマート				convenience							24/7	読谷村	長浜		1629	1
+26.41514	127.73574	Toki (Kitchen Dining)			restaurant								"Tu-We, Fr-Su 18:00-23:00"	読谷村	長浜		1720	1
+26.42022	127.73202	ぱん工房おとなりや				bakery							"Mo-We,Fr-Sa 08:00-18:30"	読谷村	瀬名波		633	2
+26.41939	127.73235	膳			restaurant							japanese	Th-Mo 17:00-22:00	読谷村	瀬名波		628
+26.41887	127.73120	根之碑								memorial
+26.41842	127.73170	グランディスタイル沖縄 読谷ホテル&リゾート					hotel							読谷村	瀬名波		571	1
+26.41712	127.73125	長浜調剤薬局			pharmacy								Mo-Sa 09:00-17:30	読谷村	長浜		1532	5
+26.41622	127.73088	サンセットチャーチ			place_of_worship									読谷村	長浜		1566	3
+26.41516	127.73196	宇座守の塔								memorial
+26.41471	127.73227	うらしま薬局			pharmacy								Mo-Sa 08:30-17:30	読谷村	長浜		1743	2
+26.41531	127.73229	まあいっ家			restaurant									読谷村	長浜		1674
+26.41798	127.73486	コーラルビューザンパ					hotel							読谷村	長浜		1189	3
+26.41811	127.73270	ローソン				convenience							24/7	読谷村	長浜	吹出原	1091	1
+26.41818	127.73336	カフェ カンピレー			cafe								"Th-Sa 11:30-15:00, 18:00-22:00; Su-Mo 11:30-15:00"	読谷村	長浜		1101	1
+26.41589	127.73251	まるつストア			restaurant							ramen	"Th-Tu 11:00-14:30, 18:00-20:30"	読谷村	長浜		1625
+26.41510	127.73569	麵屋シロサキ			restaurant							ramen	"Tu-We, Fr-Su 11:30-14:00, 18:00-21:00"	読谷村	長浜		1720	1
+26.41765	127.73813	Margiche Coffee×Bagel				bakery							Th-Tu 07:00-16:00	読谷村	長浜		815	03
+26.41489	127.73705	OKILIFE				gift							Mo-Sa 10:00-16:00	読谷村	長浜		2126
+26.42076	127.73826	BLUE STEAK WONDER NAGAHAMA					hotel							読谷村	長浜		109
+26.42019	127.73837	ンムウスーの碑								monument
+26.42078	127.73959	猫とワイン			restaurant								"Mo, Th-Sa 17:00-22:00"	読谷村	長浜		92
+26.42035	127.74067	ウフガマ									cave_entrance
+26.41998	127.73933	Bridal Salon Waym YOMITAN.				clothes							Mo-Su 11:00-19:00	読谷村	長浜		561
+26.41911	127.73834	コーラルガーデンセブンプールす					hotel							読谷村	長浜		718	3
+26.41897	127.73819	喜器			cafe								Fr-Su 11:00-16:00	読谷村	長浜		735	1
+26.41791	127.73866	YOMITAN魔女カレー惠庵			restaurant							curry	"We-Fr 11:00-15:00, Sa-Su 11:00-17:00"	読谷村	長浜		789
+26.41764	127.73849	"Ocean view cafe ""89 Coffee"""			cafe								Mo-Fr 08:00-14:00
+26.41730	127.73798	ゲストハウス桜					guest_house							読谷村	長浜		886
+26.41851	127.73899	Nagahama Anchored 長浜アンカード					hotel							読谷村	長浜		755	1
+26.41707	127.73892	麺神まるよし読谷店			restaurant							ramen	"Mo-Tu,Th-Fr 11:30-14:00"	読谷村	長浜		897
+26.41703	127.73911	Condominium T-Room					apartment							読谷村	長浜		897
+26.42451	127.73039	かりゆし薬局			pharmacy
+26.42276	127.73479	のりーちぇ			restaurant							italian	Fr-Tu 11:30-16:30; Fr-Su 18:00-21:00	読谷村	瀬名波		821
+26.42277	127.73475	酒処たくや			bar								We-Mo 18:30-26:00	読谷村	瀬名波		821
+26.42268	127.73492	Gallery Café			cafe
+26.42230	127.73050	HANAHOU			restaurant							seafood;chicken;caribbean;japanese;pizza;regional	"Th-Tu 11:30-15:00, 18:00-22:00"	読谷村	瀬名波		216
+26.42453	127.73162	読谷村カービラハウス					guest_house							読谷村	瀬名波		802	1
+26.42422	127.73223	屋良朝苗生誕之地碑						park
+26.42272	127.73054	BIRTHCAFE			cafe								Mo-Su 10:00-19:00	読谷村	瀬名波		224	17
+26.42274	127.73060	LOVE ORGANICS				supermarket							Mo-Su 10:00-19:00	読谷村	瀬名波		224	17
+26.42123	127.73044	瀬名波御拝所・ぬんどぅんち			place_of_worship
+26.42150	127.73087	神サギモー			place_of_worship
+26.42085	127.73143	永和之塔								memorial
+26.42347	127.73385	ブルーステーキワンダー 瀬名波 沖縄読谷					hotel							読谷村	瀬名波		816	1
+26.42275	127.73482	あぐー豚しゃぶしゃぶ専門店 オーシャンBOO! 読谷村本店			restaurant								"Sa-Su 12:00-15:00, 17:00-22:00; Mo-Fr 17:00-22:00"	読谷村	瀬名波		821
+26.42265	127.73556	真砂之塔								memorial
+26.42334	127.73128	石窯ピザ酒場まるき			restaurant							italian	"Mo, Tu-Sa 17:30-22:30"	読谷村			230
+26.42343	127.73339	沖縄読谷 デザイナーズコンドミニアムホテル					hotel							読谷村	瀬名波		763	3
+26.42337	127.73354	瀬名波ハウスB					hotel							読谷村	瀬名波		763	1
+26.42174	127.73227	gbreeze					apartment							読谷村	瀬名波		714	5
+26.42145	127.73165	空とスコーン				pastry							Th-Mo 10:00-18:00	読谷村	瀬名波		702	1
+26.42100	127.73309	ココソラおかし店				pastry							Th-Mo 11:00-19:00	読谷村	瀬名波		678	1
+26.42197	127.73138	不動（フルー）			place_of_worship
+26.42202	127.74009	Life is a Journey		人生是一場旅行民宿			hostel							読谷村	長浜		30
+26.42202	127.73812	Café NY			cafe							vietnamese	Th-Sa 11:30-21:00
+26.42201	127.74235	Luire			restaurant							italian;french
+26.42214	127.73685	海の家がんじゅう			restaurant							local	"Mo-Sa 11:30-14:00, 17:30-22:30"	読谷村	長浜		141
+26.42111	127.73629	スモークハウス225			restaurant								Tu-Su 18:00-23:00	読谷村	長浜		225	1
+26.42218	127.73983	Parlour 琉			restaurant								"Tu-Th, Sa-Su 11:00-18:00"	読谷村	長浜		5	1
+26.42220	127.73997	BLUE POINT FALAFEL&COFFEE			restaurant								Fr-Tu 11:00-17:00	読谷村	長浜		3	3
+26.42148	127.73895	ウグヮン			place_of_worship
+26.43282	127.71867	お菓子御殿				confectionery
+26.43359	127.71769	アクアグレース・チャペル		AQUAGRACE 艾葵雅教堂			attraction
+26.42804	127.71901	ヤーガーの碑								memorial
+26.42748	127.71971	SumiwaHouse					guest_house							読谷村	宇座		222
+26.42793	127.72049	鍋之甲（なーびなく）			place_of_worship
+26.43168	127.72795	Cafe Lunch ひさゆくい			cafe								Tu-Sa 11:30-14:30	読谷村	瀬名波
+26.42940	127.72931	残波牛苑			restaurant								Mo-Su 17:30-22:00	読谷村	瀬名波		933
+26.43072	127.72921	シナハウガン			place_of_worship
+26.42968	127.72958	うたごえペンションまーみなー					guest_house							読谷村	瀬名波		1036
+26.42826	127.72963	絵画造形教室 アトリエレゴット 中部読谷校					gallery							読谷村	瀬名波		1007	25
+26.42815	127.72962	エルネスト残波					guest_house							読谷村	瀬名波		1007	8
+26.43960	127.71866	旅人・ダビンチュ								memorial
+26.43984	127.71873	展望広場					viewpoint
+26.43973	127.71823	潮吹き穴の碑								memorial
+26.42880	127.72971	外食家くじら			restaurant							italian	Mo-Su 11:00-23:00	読谷村	瀬名波		949
+26.42772	127.72976	琉球千年豚			restaurant								"Tu 17:30-22:00; We-Su 11:00-15:00,17:30-22:00"	読谷村	瀬名波		950
+26.42398	127.74626	ポイントバケーション沖縄					guest_house
+26.42205	127.74320	金楚糕見習工廠				confectionery							Mo-Su 09:00-18:00
+26.42706	127.75148	Red Front Door			cafe
+26.42391	127.76695	真栄田一里塚								ruins
+26.43094	127.75542	Kafuu			cafe
+26.42769	127.75223	真栄田店			cafe
+26.42969	127.75423	さとざくら			cafe								Fr-We 08:00-15:00	恩納村	真栄田		2426	4
+26.43012	127.75588	キーペンケァル				bakery							Tu-Fr 12:00-18:00; Sa 10:00-15:00	恩納村				2379-1
+26.43187	127.75781	ベストウェスタン沖縄恩納ビーチ					hotel
+26.43120	127.75734	ペンション美留					guest_house
+26.43219	127.75699	塩屋龍宮神			place_of_worship
+26.43170	127.75708	塩屋龍神			place_of_worship
+26.43194	127.75846	ベストウェスタン沖縄恩納ビーチ レストラン			restaurant							regional	"Mo-Su 07:00-10:30,17:30-22:00"
+26.43571	127.76205	サンセット・ビーチハウス					guest_house
+26.43401	127.76057	Forest Adventure in Okinawa		森林冒險IN恩納			attraction											1525
+26.44035	127.76864	Pizzeria da ENZO			restaurant							pizza	"Mo-Su,PH 11:30-15:00,17:30-22:00 || ""不定休日あり"""	恩納村		真栄田塩焼原		715-3
+26.43732	127.76597	Maeda Breeze			cafe
+26.43851	127.76710	Maeda DIVE Resort Hotel					hotel							恩納村				188
+26.43118	127.78056	むらやー跡								memorial
+26.43158	127.78113	畑すば			restaurant
+26.43978	127.77649	Ocean BBQ			restaurant							barbecue	11:30-21:00	恩納村				357
+26.43971	127.77664	真栄田岬ダイバーズハウス					hostel							恩納村				357
+26.43071	127.78246	山田グスク								castle
+26.43504	127.78410	ココナツムーン			bar
+26.43461	127.78629	シーサイドコテージ					guest_house
+26.43506	127.78331	マリブハウス			restaurant							regional
+26.43459	127.78645	Sea Terrace			restaurant
+26.43635	127.79464	おんなの駅 なかゆくい市場				bakery							Mo-Su 10:00-19:00
+26.43610	127.79456	豚三郎			restaurant							noodle		恩納村		字仲泊	1656	9
+26.43610	127.79198	史跡　仲泊遺跡								memorial
+26.42168	127.79761	おもろ茶屋		Omero Tea House	cafe
+26.42167	127.79686	ビオスの丘		Bios之丘			theme_park
+26.42688	127.80781	ローソン				convenience
+26.41998	127.81391	幸					guest_house
+26.42038	127.81552	リサイクルJunior				second_hand
+26.42137	127.81704	伊波ヌンドゥンチ・神アシャギ			place_of_worship
+26.42164	127.81759	中森城嶽			place_of_worship
+26.42163	127.81787	三ツ森之嶽			place_of_worship
+26.43645	127.79827	シーキャプテン			bar
+26.43752	127.79995	仲泊海產物料理店			restaurant							regional
+26.43686	127.80149	カサラティダ			restaurant							regional
+26.43878	127.80140	又吉文具店				stationery
+26.43696	127.80011	仲泊の一里塚								ruins
+26.43686	127.80308	シーハーモニー			restaurant							regional
+26.43681	127.80320	サンセットヒル					hotel
+26.43746	127.80217	Ile de Re Okinawa			restaurant							french
+26.43889	127.80261	BAR Blue Sky			bar
+26.43333	127.80855	和食のぶ			restaurant							japanese;regional;seafood		うるま市		石川伊波	1515	32
+26.43430	127.81133	榮料理店			restaurant							regional
+26.43476	127.81151	Full Cafe 御殿			fast_food
+26.41375	127.82499	タウンプラザかねひで				supermarket												沖縄県うるま市石川東恩納601
+26.41370	127.82408	ダイソー東恩納店				variety_store
+26.41391	127.82438	ほっともっと石川東恩納店			fast_food
+26.41427	127.82540	Aimer okinawa				pastry							We-Sa 12:00-17:00	うるま市	東恩納		580	2
+26.41774	127.82560	Real Pool & Darts			pub
+26.41574	127.82185	ファミリーマート石川高校前店				convenience							24/7
+26.42081	127.82415	Jewel Cafe				jewelry
+26.41467	127.83439	ローソン				convenience							24/7
+26.42186	127.82524	うるま市立石川歴史民俗資料館					museum
+26.42528	127.82530	ローソン				convenience							24/7
+26.42733	127.82635	かねひで				supermarket								うるま市		石川二丁目	2	1
+26.42163	127.82506	業務スーパー				supermarket
+26.42431	127.82550	ファミリーマート				convenience
+26.42093	127.82402	サンエー				supermarket
+26.42137	127.82404	リトルマーメイド				bakery
+26.42194	127.82420	ミスタードーナツ			fast_food							donut
+26.42200	127.82371	ハンズビー				variety_store								うるま市	石川		2521	1
+26.42459	127.82456	石川教会			place_of_worship
+26.42136	127.82394	白バラ				confectionery
+26.42177	127.82367	宮脇書店				books
+26.42157	127.82362	キャンドゥ				variety_store
+26.42148	127.82375	ABCマート				shoes
+26.42123	127.82309	エディオン				electronics
+26.42181	127.82413	和風亭			restaurant							japanese
+26.42096	127.82335	マツモトキヨシ				chemist
+26.42162	127.82403	ケンタッキーフライドチキン			fast_food							chicken
+26.42329	127.82519	炙り屋			pub
+26.42856	127.82707	ファミリーマート				convenience							24/7
+26.43082	127.82363	東京靴流通センター				shoes
+26.43121	127.82502	牛角			restaurant							barbecue
+26.42946	127.82278	すき家			fast_food							beef_bowl
+26.42828	127.82770	ほっともっと			fast_food							japanese
+26.43293	127.82684	DRUGSTORE MORI				chemist
+26.42988	127.82280	石川 柿兵衛			pub
+26.42764	127.82694	照らす家			pub
+26.42823	127.82703	魚坊主			pub
+26.42799	127.82690	足立屋			pub
+26.42831	127.82708	Cheese Love Cheese			fast_food
+26.42934	127.82781	まるはち			restaurant							ramen
+26.42912	127.82768	マグロ丼 海猿			restaurant							seafood
+26.42936	127.82306	太陽			restaurant							asian
+26.42835	127.82771	杏屋			restaurant							asian
+26.42947	127.82789	珊瑚礁			pub
+26.42874	127.82730	シーザータコス			fast_food							mexican
+26.42818	127.82699	Darts BAR Septem			bar
+26.42861	127.82778	松屋		松屋	fast_food							beef_bowl
+26.43278	127.82737	Ishikawa Masjid			place_of_worship
+26.43186	127.82612	山崎さん57			restaurant							yakiniku	Mo-Su 17:30-23:00	うるま市		一丁目	38	21
+26.43153	127.82581	パティスリー ショウ				pastry							Mo-Su 09:30-19:00	うるま市		一丁目	38	11
+26.43142	127.82532	伊波和製葬京呉服専門店				clothes								うるま市		一丁目	38	5
+26.42946	127.82368	石川世栄津聖魂之塔・石川地区戦没者刻銘版								memorial
+26.43123	127.82418	ドミノ・ピザ			fast_food							pizza	Mo-Th 11:00-23:00; Fr 11:00-24:00; Sa-Su 10:30-24:00	うるま市		一丁目	15	30
+26.42874	127.82737	ウージーウータイ			restaurant
+26.43271	127.83168	赤崎			restaurant							soba
+26.43334	127.83007	ワークマン				clothes
+26.42934	127.82995	福天 さしみ			restaurant							japanese;seafood
+26.43310	127.83364	ななち食堂			restaurant
+26.42887	127.82809	セブン-イレブン				convenience
+26.43354	127.83293	Mr.Kinjo					hotel
+26.43162	127.83023	居酒屋 島壱			bar								Mo-Su 17:00-01:00	うるま市	白浜	一丁目	12	7
+26.43137	127.83037	ホテル 潮騒					hotel							うるま市	白浜	一丁目	11	15
+26.43096	127.83001	酒歌処 馬酔木			bar									うるま市	白浜	一丁目	11	1
+26.43122	127.82921	Lounge キャッツアイ			bar								"We, Fr-Sa 21:00-24:00"	うるま市		一丁目	52	4
+26.43132	127.82924	火の恋			pub									うるま市		一丁目	52	5
+26.43048	127.82904	藍			restaurant									うるま市	白浜	一丁目	8	1
+26.43053	127.82953	カラオケ居酒屋なごみ			bar								Mo-Su 23:30-06:00	うるま市	白浜	一丁目	9	28
+26.43054	127.82941	スナック鈴			bar									うるま市	白浜	一丁目	9	5
+26.43029	127.82931	クラブカルミア			restaurant									うるま市	白浜	一丁目	9	1
+26.43067	127.82995	パーラーひまわり			restaurant									うるま市	白浜	一丁目	10	11
+26.43022	127.82965	一丁目酒場ぐらっちぇ			bar								"Mo-We, Fr-Sa 17:00-24:00"	うるま市	白浜	一丁目	10	1
+26.43015	127.82963	Tabar			bar								We-Mo 17:00-01:00	うるま市	白浜	一丁目	10	1
+26.43056	127.82885	スナック優駿			bar									うるま市		一丁目	51	24
+26.43060	127.82867	ひかり			restaurant							oden	Tu-Su 00:00-05:00	うるま市		一丁目	51	2
+26.43076	127.82867	信ちゃん			bar									うるま市		一丁目	51	5
+26.43078	127.82903	ハイチョウ居酒屋			bar								Tu-Su 17:00-05:00	うるま市		一丁目	51	21
+26.43094	127.82901	パール			restaurant									うるま市		一丁目	51	20
+26.43101	127.82902	Third Place GATE			bar								Mo-Su 20:00-02:00	うるま市		一丁目	51	19
+26.43099	127.82882	BAR SIRIUS			bar								"Mo-Tu, Th-Sa 22:00-05:00"	うるま市		一丁目	51	8
+26.43108	127.82900	BAR BLUE SHEET version 2.0.0			bar								Mo-Su 22:15-06:00	うるま市		一丁目	51	18
+26.43111	127.82908	BAR Alarm			bar								We-Mo 22:00-05:00	うるま市		一丁目	51	18
+26.43115	127.82909	スナックず			bar								"Tu, Th 21:00-02:00; Fr-Sa 21:00-03:00"	うるま市		一丁目	51	23
+26.43121	127.82906	BAR ON THE ROAD			bar								"Mo-Tu, Th 21:00-02:00; Fr-Sa 21:00-04:00"	うるま市		一丁目	51	17
+26.43080	127.82832	たこやき＆カラオケ			restaurant									うるま市		一丁目	50	2
+26.43077	127.82830	BAR58			bar									うるま市		一丁目	50	2
+26.43076	127.82844	ジュエル			bar									うるま市		一丁目	50	2
+26.43068	127.82849	石川クラス			bar								Mo-Th 21:00-05:00; Fr-Sa 21:00-06:00; Su 21:00-24:00	うるま市		一丁目	50	2
+26.43076	127.82855	スナックB'z			bar									うるま市		一丁目	50	2
+26.43112	127.82875	春夏冬			restaurant									うるま市		一丁目	50	41
+26.43124	127.82888	BAR AMURO NIGHT			bar								Mo-Sa 22:00-05:00; Su 22:00-03:00	うるま市		一丁目	50	39
+26.43141	127.82902	コスモス・バンバン			restaurant								Fr-We 06:00-15:00	うるま市		一丁目	50	36
+26.43548	127.82736	ローソン				convenience
+26.43486	127.83438	ベーカリーパーラーサトウ				bakery							"Mo-Tu, Th-Sa 10:00-16:00"	うるま市	東山本町	二丁目	2	28
+26.43801	127.83193	メロリーノ				bakery
+26.43466	127.82797	HOLLY			restaurant
+26.43313	127.83458	ダイソー				variety_store
+26.43476	127.83813	ファミリーマート				convenience							24/7					うるま市石川東山1-22-11
+26.43510	127.83579	CoCo壱番屋			fast_food							japanese						うるま市石川東山本町2-4-1
+26.43408	127.83520	石川の駅			marketplace								"PH,Mo-Su 09:00-22:00"
+26.43479	127.83801	まるみつ食堂			restaurant
+26.44108	127.76719	Beach51					viewpoint
+26.44391	127.77205	真栄田岬					viewpoint
+26.44345	127.77198	海風			fast_food
+26.44106	127.77295	コテージ泊楽					guest_house							恩納村				501-1
+26.44277	127.77350	青の洞窟					attraction				cave_entrance
+26.44588	127.77143	真栄田岬									cape
+26.44344	127.77216	Blue Cave Stand			fast_food
+26.44329	127.77197	琉球海専				sports
+26.44585	127.80711	カフェ 土花土花			cafe								Mo-Sa 08:00-18:00
+26.44168	127.80407	ペンションまつむら					guest_house
+26.44146	127.80355	なかどまい			restaurant							soba
+26.44252	127.80346	シーサイドドライブイン			restaurant							regional	Mo-Su 09:00-21:00; We off	恩納村	仲泊	885
+26.44180	127.80366	海鮮料理店島			restaurant							regional
+26.44584	127.80439	我空			bar							local
+26.44693	127.80430	Ken民宿					guest_house
+26.44609	127.80748	ホテル コンドミニアム 土花土花					hotel
+26.44272	127.80623	HIYORI OCEAN RESORT OKINAWA					hotel
+26.44753	127.79985	前兼久漁港					viewpoint
+26.44954	127.80423	あぐーしゃぶしゃぶ我那覇牧場			restaurant
+26.45077	127.80429	沖縄料理			fast_food							regional
+26.45056	127.80480	ローソン				convenience							24/7
+26.45086	127.80535	ファミリーマート				convenience							24/7	恩納村	前兼久		860	1
+26.44749	127.80448	58バル			restaurant							pizza
+26.44836	127.80387	Chicken Heart			bar
+26.44720	127.80389	ピンクマーリンクラブ			bar		hotel
+26.45269	127.80648	ホテルプリンスプラジョ沖縄					hotel
+26.45250	127.80592	ステーキハウスjam			restaurant							steak_house;seafood
+26.44745	127.80373	くろとん屋			restaurant							regional
+26.45259	127.80625	あしびなー			restaurant							regional
+26.45344	127.80686	三線の花			pub							regional
+26.45206	127.80604	おんなまつり			restaurant							regional	"Fr-We,PH 17:00-01:00"
+26.45055	127.80522	ちぬまん			restaurant							regional
+26.44769	127.80439	Jewellary Grand Blue				jewelry
+26.44993	127.80488	Habu Box				clothes
+26.45065	127.80488	マンゴハウス				clothes
+26.45191	127.80559	琉球の牛			restaurant
+26.44989	127.80442	飲食屋がちまい			restaurant							regional
+26.45002	127.80455	しまぶた屋 沖縄とんかつ食堂		島豚屋 沖繩炸豬扒食堂	restaurant							japanese	"Mo-Su 11:30-16:00, 17:00-23:00"
+26.44824	127.80309	Blue Entrance Kitchen			restaurant
+26.45023	127.80464	ずけやま			restaurant							japanese;sushi
+26.45351	127.80674	やんばる屋			pub
+26.45362	127.80666	焼肉パナリ			restaurant							barbecue
+26.45319	127.80628	焼肉琉喰			restaurant							barbecue
+26.44714	127.80438	セブン-イレブン				convenience
+26.45150	127.80538	旅人酒場 煙			bar
+26.45173	127.80552	KIZUNA 流球料理			restaurant							japanese;local;regional
+26.44887	127.80424	ONNA PARLOR			restaurant							japanese;local;regional
+26.44750	127.80387	STEAK88HOUSE			restaurant							steak_house
+26.44994	127.80448	H&S			fast_food							burger
+26.45261	127.80643	ローソン				convenience							24/7
+26.45327	127.80669	エン万弁当			fast_food
+26.44746	127.80450	冒険島				outdoor
+26.45331	127.80744	Coral Place Onna					hotel
+26.45242	127.80786	Ocean Front					apartment
+26.45015	127.80460	ゆうな			restaurant
+26.45048	127.80519	なかや			restaurant							asian
+26.44745	127.81041	皿の上の自然 il Gastrò Sara					hotel
+26.44733	127.81027	trip cafe okinawa			cafe							western;brunch;pancake;coffee_shop	Mo-Su 08:00-19:30
+26.45276	127.80840	土と音の旅 チオンの家					guest_house
+26.45384	127.80681	恩納そば			restaurant							soba
+26.45367	127.80583	ホテルモントレ沖縄 スパリゾート					hotel							恩納村		冨着	1550	1
+26.45382	127.80676	やんばる屋			pub
+26.45374	127.80730	ROBATAYA DEIGO			restaurant							asian
+26.45431	127.80793	BLISSTIA					museum
+26.45409	127.80704	Jack In The Steak			restaurant
+26.45407	127.80720	More Blue			restaurant
+26.45669	127.81170	カフーリゾートフチャク コンド・ホテル					hotel
+26.45620	127.80983	島炉ばた冨士			restaurant							japanese;local;regional	Mo-Su 18:00-23:00
+26.45539	127.80836	SEA BASE ONNA					guest_house
+26.45554	127.81145	うむさんの庭			restaurant							regional
+26.45636	127.80995	シーハウス			cafe												133
+26.45586	127.81125	琉球BBQ Blue			restaurant							barbecue
+26.45619	127.80980	冨士					guest_house
+26.46183	127.81425	あぐの隠れ家			restaurant							japanese
+26.46047	127.81309	ファミリーマート				convenience							24/7
+26.46162	127.81381	しゃぶしゃぶ恩納			restaurant							japanese
+26.46106	127.81354	ちぬまん 沖縄料理			restaurant							japanese
+26.46166	127.81487	ファミリーマート				convenience							24/7
+26.46318	127.81837	琉球亭居酒屋	琉球亭居酒屋	琉球亭居酒屋	restaurant							regional
+26.46407	127.81939	ステーキハウス			restaurant							steak
+26.44954	127.83480	石川岳									peak
+26.46247	127.82325	平和大歓喜の像								memorial
+26.46218	127.82279	創価学会　沖縄研修道場			place_of_worship									恩納村	谷茶		1172
+26.46444	127.83014	AEON				convenience							Mo-Su 08:00-20:00
+26.46196	127.83102	Cezars Kitchen			restaurant								Mo-Fr 11:30-14:30	Kunigami-gun Onna-son
+26.46198	127.83093	Café Tancha			cafe							bakery	Mo-Fr 08:00-18:00
+26.44929	127.84970	ファミリーマート				convenience							24/7	金武町	字屋嘉		265
+26.45095	127.85255	屋嘉ビーチ					viewpoint
+26.45367	127.86002	Sanger-hama					viewpoint
+26.45913	127.87160	"伊芸S,A,物見台"					viewpoint
+26.46074	127.87053	Blue Seal			ice_cream
+26.46694	127.82363	谷茶前の碑								monument
+26.46731	127.82619	おむすび茶屋 BURUNO			cafe							japanese;coffee_shop
+26.48567	127.84624	麦焼屋				bakery						bakery;coffee_shop	We-Sa 11:30-19:30
+26.47994	127.84485	Kaiholo Cafe			restaurant							american;hawaiian;breakfast;coffee_shop
+26.49002	127.84632	元祖海ぶどう		元祖海葡萄丼飯	restaurant
+26.48783	127.84509	glacitta'				gift
+26.49135	127.84764	あぐーしゃぶしゃぶみるく		壽喜燒和日式火鍋餐廳	restaurant
+26.49113	127.84784	沖縄工芸村					attraction											国頭郡恩納村恩納６２０３−１
+26.45566	127.87998	伊芸ビーチ					viewpoint
+26.47941	127.87470	恩納岳									peak
+26.49845	127.84479	沖縄 電磁波 技術 センター 展示室					museum						10:00-17:00	恩納村				4484
+26.49923	127.84184	アポガマ									cave_entrance
+26.49918	127.84205	アポガマ									cave_entrance
+26.50211	127.84416	ウドゥイガマ									cave_entrance		24/7
+26.49841	127.85347	三天本舗				bakery
+26.49737	127.85125	まんざ食堂			restaurant							japanese	Mo-Su 18:00-22:00
+26.49858	127.85384	アダン			restaurant							japanese;traditional;okinawa	17:00-23:00
+26.49832	127.85327	琉球銘菓三矢本舗			fast_food							donut	10:00-18:00	恩納村	恩納		2572	2
+26.49922	127.85475	ゴマウォ			fast_food
+26.49917	127.85616	非核平和宣言村								memorial
+26.49787	127.86056	サーフサイド ベッド ア ンド ブレックファスト					guest_house											294-1
+26.50435	127.84788	トライアングルホール									cave_entrance
+26.50538	127.85035	万座毛		萬座毛海岸公園-大象鼻			viewpoint				cape
+26.50104	127.85339	古民家そば屋 ふくぎ			restaurant							noodle;regional	11:30-14:00
+26.50049	127.85320	Lulu Manza					guest_house
+26.50412	127.84765	万座大洞窟									cave_entrance
+26.50499	127.84976	像の鼻					viewpoint
+26.50529	127.85963	ビーチショップ				convenience
+26.50839	127.86729	Eagle			cafe
+26.50670	127.86542	なかむらそば			restaurant							noodle
+26.50891	127.87210	Hawaiian Pancake House			restaurant
+26.51107	127.87171	瀬良垣漁港					viewpoint
+26.50853	127.86759	Yakiniku Dre x Dre			restaurant
+26.50521	127.87936	なかゆくい					viewpoint
+26.50647	127.87858	美ら海カフェ			cafe
+26.50644	127.87880	Bbq Hamaashibi			restaurant							yakiniku
+26.50686	127.87558	"Warren and JJ place, YanaAmerica"			restaurant
+26.41487	127.71539	ホテル日航アリビラ					hotel
+26.41331	127.71472	ニライビーチ									beach
+26.40558	127.71651	むら咲村ビーチ									beach
+26.40887	127.71642	Gala青い海					theme_park
+26.40873	127.71555	さんご畑ⅠCoral Farm					theme_park
+26.41091	127.71415	運道原貝塚ビーチ									beach
+26.43254	127.71660	宇座海岸									beach
+26.43876	127.71501	残波の駅			restaurant
+26.43551	127.71567	残波ビーチ									beach
+26.43879	127.71461	ミニ動物園					zoo
+26.40688	127.71864	体験王国むら咲むら		體驗王國			theme_park						Mo-Su 09:00-22:00	読谷村	高志保		1020	1
+26.40625	127.71887	ホテルむら咲むら					hotel
+26.40395	127.72506	丸大読谷波平店				supermarket
+26.40967	127.72552	「さとうきび畑」歌碑公園						park						読谷村	高志保		496
+26.41136	127.72873	読谷西部公園						park
+26.40356	127.73593	マックスバリュ				supermarket							24/7	読谷村	上地		205	1
+26.40309	127.73228	井之原公園						park
+26.40267	127.74223	座喜味児童公園						park
+26.40327	127.73854	ファミリーマート				convenience							24/7	読谷村		座喜味	569
+26.40940	127.74135	座喜味城跡公園						park
+26.40676	127.74223	ユンタンザ博物館					museum						Th-Tu 09:00-18:00	読谷村	座喜味		708	6
+26.40846	127.74172	座喜味城		座喜味城						castle				読谷村	座喜味		708	6
+26.40031	127.75581	観音堂公園						park
+26.40507	127.74398	島まるみぬ瓦屋								building				読谷村	座喜味
+26.40463	127.75033	ファミリーマート				convenience							24/7		座喜味		2549
+26.40660	127.75258	ヘブンズチャーチ			place_of_worship									読谷村	座喜味		2648	3
+26.40694	127.75374	やちむんの里					attraction
+26.41165	127.75195	読谷村シーレイク座喜味大公園						park
+26.41260	127.74982	読谷村シーレイク座喜味公園						park
+26.40394	127.75734	横田公園						park
+26.41811	127.73271	ローソン				convenience
+26.41991	127.73647	長浜地区運動公園						park						読谷村	長浜		388
+26.42158	127.73891	長浜農村公園						park						読谷村	長浜		18
+26.42887	127.72081	宇座農村公園						park
+26.43499	127.71832	Royal Hotel 沖縄残波岬					hotel							読谷村	宇座		1575
+26.41657	127.74586	長浜ダム多目的広場						park
+26.42395	127.74509	宇加地近隣公園						park
+26.42878	127.75010	与久田ビーチ									beach
+26.43273	127.75835	真栄田ムーンビーチ									beach
+26.43197	127.75637	美留海岸									beach
+26.44052	127.76894	真栄田岬グランブルー					hotel							恩納村				712-2
+26.44002	127.76700	イチャ浜									beach
+26.41119	127.81408	クーガー						park
+26.41294	127.81792	ローソン				convenience							24/7
+26.42964	127.77531	琉球村					museum							恩納村 (Onna Village)				1130山田
+26.43923	127.77093	ガジマル			restaurant							chinese;ramen	Sa-Th 12:00-22:00	恩納村	真栄田	330		1
+26.43594	127.78851	ルネッサンスビーチ									beach
+26.43523	127.78271	アールイズ・スイート			place_of_worship
+26.43561	127.78796	ルネッサンスリゾートホテル					hotel
+26.43529	127.78364	マリブビーチ									beach
+26.43666	127.79055	リベーナチャーチ			place_of_worship
+26.43655	127.79336	恩納村博物館					museum							恩納村	仲泊		1656	8
+26.43621	127.79476	恩納の駅			marketplace
+26.43577	127.79226	浜の家海鮮料理			restaurant							seafood
+26.41834	127.81687	伊波公園						park
+26.43683	127.79765	仲泊海岸					viewpoint				beach
+26.43885	127.80034	Green Beach									beach
+26.43591	127.79784	ぎゅうとん合戦		牛豬對決	restaurant							japanese;kebab;grill	Mo-Su 18:00-23:30
+26.41071	127.82704	ファミリーマート				convenience							24/7	うるま市	石川東恩納		666	1
+26.41082	127.82599	サンエー				supermarket
+26.40271	127.83766	Dog Run						park
+26.41666	127.82762	長佐久公園						park
+26.42462	127.82857	石川公園						park
+26.42130	127.82359	Ishikawa City Mall				mall							Mo-Su 09:00-23:00	Ishikawa		2521-1
+26.42115	127.82536	セブン-イレブン				convenience
+26.41584	127.83552	石川浄水場多目的広場						park
+26.43152	127.82473	しまむら				clothes
+26.43232	127.82365	石川緑地広場						park
+26.43180	127.82663	親田原公園						park
+26.42939	127.82374	世栄津の森						park
+26.42892	127.82353	世栄津の森公園						park
+26.43231	127.82681	ダイレックス				variety_store							09:00-23:00			石川一丁目	44
+26.42998	127.82362	マクドナルド			fast_food							burger	24/7	うるま市	石川一丁目		13	8
+26.43068	127.82445	マックスバリュ				supermarket							24/7	うるま市	石川一丁目		16	1
+26.43323	127.83444	サンエー				supermarket							"PH,Mo-Su 09:00-22:00"	うるま市	石川赤碕	2	1	1
+26.43459	127.82626	セブン-イレブン				convenience
+26.43148	127.83833	赤崎第二公園						park
+26.43296	127.83626	赤崎公園						park
+26.43095	127.83686	赤崎グランド						park
+26.43829	127.83798	東山ふれあい公園						park
+26.43537	127.83535	ビッグワン				supermarket
+26.43956	127.84361	OVV EVENT PARK						park					24/7
+26.43989	127.84385	OVV DOG PARK						park
+26.43984	127.84357	OVV SIGN AND GARDEN						park
+26.44023	127.84501	WELCOME TO YAKA MEMORIAL						park
+26.43828	127.84261	ローソン屋嘉インター店				convenience							24/7	金武町	屋嘉		291
+26.44129	127.76776	ザネー浜 (Beach 51)									beach
+26.44222	127.76838	ハユゥ浜									beach
+26.44310	127.76878	裏真栄田ビーチ (ハユゥ浜)									beach
+26.45094	127.80250	ホテルムーンビーチ					hotel
+26.45097	127.80183	ムーンビーチ									beach
+26.44985	127.80115	ムーンビーチチャペル			place_of_worship
+26.44992	127.80562	恩納マリンビューパレス					hotel							恩納村				497-3
+26.45619	127.80807	富着ビーチ									beach
+26.46363	127.81614	りざんシーパークビーチ									beach
+26.46199	127.81151	サンマリナビーチ									beach
+26.46699	127.82254	谷茶浜									beach
+26.44430	127.83504	石川青少年の家						park
+26.44709	127.83244	石川市民の森						park
+26.46984	127.82829	谷茶浜									beach
+26.47175	127.84194	赤間総合運動公園						park
+26.49110	127.84854	燒肉			restaurant							yakiniku
+26.45567	127.88041	伊芸海浜公園						park
+26.49869	127.84245	アポガマビーチ									beach
+26.49849	127.85473	ローソン				convenience							24/7	恩納村	恩納		2581	1
+26.50630	127.85903	万座ビーチ									beach
+26.50282	127.85111	まんざ公園						park
+26.50151	127.85971	ココストア				convenience							24/7
+26.50326	127.85832	ナビービーチ									beach
+26.50826	127.85799	万座ビーチホテル					hotel
+26.51220	127.86888	Hyatt Regency Seragaki Island					hotel							恩納村				1108
+26.50780	127.87663	ダイヤモンドビーチ									beach
+26.44378	127.76951	ミコブ浜									beach
+26.50236	127.85818	恩納海浜公園ナビービーチ						park
+26.50411	127.85457	トベラ岩					attraction				rock

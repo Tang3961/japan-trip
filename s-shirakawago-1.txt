@@ -1,0 +1,75 @@
+36.25719	136.90235	Jin Homura					museum
+36.25735	136.90683	白川郷		白川乡			attraction			unesco_world_heritage
+36.25606	136.90572	惠びす屋				gift												89-2
+36.25530	136.90730	Tenryu shrine			place_of_worship
+36.25768	136.90775	民芸品店Neo				gift
+36.25764	136.90771	しあわせ屋 吉兵衛			cafe
+36.25742	136.90502	Hanamizuki			cafe
+36.25544	136.90541	白川八幡神社								memorial
+36.25547	136.90544	八幡神社								memorial
+36.25609	136.90633	白川郷ぷりんの家			cafe							deli;ice_cream	Th-Tu 11:00-16:30					702
+36.27049	136.90135	合掌村Restaurent			cafe
+36.26858	136.90034	てんから			restaurant
+36.26295	136.90796	荻町城跡展望台					viewpoint
+36.26294	136.90840	天守閣展望台					viewpoint
+36.26247	136.90614	珈琲屋·鄙			cafe													1178
+36.26322	136.90933	合掌村					attraction
+36.26063	136.90649	Aコープ 白川				convenience
+36.26299	136.90719	世界遺産 白川郷合掌造り集落								memorial
+36.27183	136.89945	Shirakawa-Go INN（白川郷イン）					guest_house
+36.27206	136.89949	Guest House AntHut（アントハット）					guest_house
+36.27656	136.90093	あらい			restaurant							noodle;soba
+36.27130	136.90103	富美や			restaurant
+36.25653	136.90458	おいしんぼ				gift
+36.25333	136.90153	合掌造り生活資料館					museum							白川村		荻町	3065
+36.25348	136.90327	基太の庄		基太的庄	restaurant							regional;soba;local
+36.25589	136.90291	合掌			restaurant
+36.25537	136.90235	信称寺本堂					attraction
+36.25539	136.90272	手打ちそば処			restaurant							noodle
+36.25586	136.90267	古太神				gift
+36.25662	136.90440	秋葉神社			place_of_worship
+36.25504	136.90113	荻町集落2					museum						Mo-Su 08:40-17:00
+36.25786	136.90604	美然ゆめろむ館					museum
+36.25780	136.90708	神田家 Kanda House					museum						Mo-Su 09:00-17:00
+36.25664	136.90492	今昔			restaurant							japanese
+36.25605	136.90661	明善寺郷土館					museum						Dec-Mar Mo-Su 09:00-17:00; Apr-Nov Mo-Su 08:30-17:00
+36.25657	136.90528	民宿 一茶					hotel
+36.25681	136.90726	いっぷく ちな			food_court
+36.25712	136.90728	おみやげ ぜん助				gift
+36.25748	136.90534	本覚寺			place_of_worship
+36.25526	136.90650	Hisamatsu farm					hotel
+36.25613	136.90596	文化喫茶 郷愁			cafe
+36.25655	136.90553	民宿 利兵衛			cafe		hotel
+36.25634	136.90522	民宿 幸エ門					hotel
+36.25734	136.90767	長瀬家					museum						Mo-Su 09:00-17:00; Jan 01 10:00-17:00
+36.25672	136.90689	合掌庵				gift						noodle
+36.25696	136.90695	手打ちそば処 乃むら			restaurant	gift						noodle
+36.25508	136.90584	どぶろく祭りの館					museum
+36.25486	136.90570	白川八幡神社			place_of_worship
+36.25658	136.90507	かたりべ				gift
+36.25609	136.90633	山峡の家				gift
+36.25592	136.90654	明善寺			place_of_worship								Dec-Mar Mo-Su 09:00-17:00; Apr-Nov Mo-Su 08:30-17:00
+36.26364	136.90322	さくら荘					hotel
+36.26549	136.90150	鳩谷八幡神社			place_of_worship
+36.26641	136.90145	WAY SHIRAKAWA GO					guest_house							Shirakawa	Hatotani		331	1
+36.26540	136.90231	デイリーヤマザキ				convenience							Mo-Su 06:00-21:00
+36.26537	136.90186	Koshiyama					guest_house
+36.25992	136.90763	和田家住宅					museum						Mo-Su 09:00-17:00
+36.26113	136.90631	白川郷の湯			public_bath								Mo-Su 07:00-21:00
+36.25977	136.90701	おみやげ こびきや				gift
+36.25834	136.90614	合掌の宿 源作					hotel
+36.25851	136.90633	豆菓子 豆吉本舗				deli
+36.25979	136.90668	ゆきんこ			food_court
+36.25813	136.90543	合掌乃宿 孫右ェ門					hotel
+36.26017	136.90669	あいす工房 与ぜ				confectionery
+36.25889	136.90669	ぜん			cafe
+36.26091	136.90693	いろり				gift
+36.26081	136.90701	お食事処 いろり			restaurant							japanese
+36.25828	136.90809	お食事処 たなか屋			restaurant							japanese
+36.26313	136.90855	天主閣				gift
+36.25960	136.90697	おみやげ処 めめんこ				gift
+36.25788	136.90766	みたらしだんご 五平餅			fast_food
+36.25841	136.90576	合掌の宿 よきち					hotel
+36.26013	136.90726	スイレン池					attraction				water
+36.26478	136.90752	柊			restaurant							japanese
+36.27726	136.90225	Onyado Yui no Sho					hotel

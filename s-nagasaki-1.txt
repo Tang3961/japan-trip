@@ -1,0 +1,562 @@
+32.72177	129.87578	星取山									peak
+32.72943	129.86889	鍋冠山									peak
+32.74354	129.85808	釛山恵美須神社			place_of_worship
+32.73986	129.86300	長崎港		長崎港							bay
+32.75077	129.86495	業務スーパー				supermarket							Mo-Su 09:00-21:00
+32.75578	129.86342	リンガーハット長崎稲佐橋店 (Ringer Hut)			restaurant
+32.75304	129.86028	稲佐悟真寺国際墓地 Русское кладбище ( захоронения русских моряков)					attraction
+32.75218	129.86200	悟真寺			place_of_worship
+32.75785	129.86520	スターバックス			cafe							coffee_shop
+32.76836	129.85220	Ｍｒ．ＭＡＸ				supermarket
+32.76700	129.85142	稲佐山温泉;ふくの湯			public_bath
+32.76256	129.86473	みらい長崎ココウォーク				mall							Mo-Su 10:00-21:00
+32.76198	129.86497	セブン-イレブン				convenience
+32.76391	129.86487	ローソン				convenience
+32.76309	129.86454	Matsumoto				chemist
+32.76249	129.86451	Tsutaya Bookstore				books
+32.75937	129.86002	セブン-イレブン				convenience
+32.75962	129.86447	THE STADIUM BREWS NAGASAKI			restaurant								11:30-15:00; 17:00-23:00
+32.76731	129.86607	ハムセンター長崎				toys
+32.77033	129.86524	Hotel Concierto Nagasaki					hotel
+32.76851	129.86607	浜口食彩館				supermarket
+32.77044	129.86439	ローソン				convenience
+32.76933	129.86561	Osakaya			restaurant
+32.76618	129.86497	Daily				supermarket
+32.76750	129.86530	Wako sports				sports
+32.76540	129.86332	浦上							station
+32.76536	129.86362	ファミリーマート				convenience
+32.77694	129.86396	平和祈念像								memorial
+32.77416	129.86224	ファミリーマート				convenience
+32.77560	129.86234	セブン-イレブン				convenience
+32.77194	129.86456	Goyomatsu					attraction
+32.77398	129.85996	Yana-hashi					attraction
+32.77318	129.86359	Children's Murals					attraction
+32.77375	129.86349	Urakami Cathedral's Pillar								monument
+32.77413	129.86375	Hotel Seagull					hotel
+32.77687	129.86287	長崎市原子爆弾無縁死没者追悼祈念堂								monument
+32.77645	129.86292	文明堂総本店				confectionery
+32.77332	129.86345	被爆当時の地層								monument
+32.77595	129.86328	諸国民友好の像								memorial
+32.77589	129.86326	人生の喜び								memorial
+32.77578	129.86331	生命の木: 平和の贈り物								memorial
+32.77584	129.86323	平和の像								memorial
+32.77509	129.86322	中国人原爆犧牲者追悼碑		原子弹爆炸中国遇难者纪念碑						memorial
+32.77548	129.86345	おお、私の鳥よ								memorial
+32.77585	129.86312	Aコール								memorial
+32.77557	129.86348	生命と平和との花								memorial
+32.77597	129.86300	戦災復興記念								memorial
+32.77391	129.86222	芋ぴっぴ。 平和公園店				pastry
+32.77206	129.86407	ホテルセントポール長崎					hotel
+32.77886	129.85349	長崎市科学館					museum
+32.77859	129.85626	長崎交通公園						park
+32.77890	129.86564	長崎市永井隆記念館					museum						Mo-Su 09:00-17:00; Dec 29-Jan 03 closed
+32.77893	129.86557	如己堂 Nyokodo					attraction						Mo-Su 09:00-17:00
+32.77999	129.86069	ファミリーマート				convenience
+32.77815	129.86474	聖フランシスコ・ザベリオ堂の碑								memorial
+32.73430	129.87055	グラバーヒル					viewpoint
+32.73522	129.86974	祈りの丘絵本美術館					museum						Tu-Su 10:00-17:30
+32.73548	129.87268	長崎孔子廟中国歴代博物館 Confucian Shrine					museum
+32.73761	129.87138	ちゅーりっぷ薬局			pharmacy
+32.73678	129.87260	すもも薬局			pharmacy
+32.73615	129.87126	セブン-イレブン				convenience
+32.73637	129.86971	ちゃんぽんミュージアム					museum
+32.73648	129.86976	四海楼			restaurant							chanpon	"Mo-Su 11:30-15:00, 17:00-20:00"
+32.73605	129.87038	タイム			cafe
+32.73609	129.87039	ファミリーマート				convenience							24/7
+32.73591	129.86952	BRICK CAFE			cafe
+32.73599	129.86923	長崎堂		長崎電鐵ㄧ日券		confectionery
+32.73540	129.87005	mominoki				confectionery
+32.73576	129.86989	トレビ			cafe
+32.73587	129.86989	パヴェ			restaurant
+32.73560	129.86978	ボウリング日本発祥の地								memorial
+32.73583	129.86989	ラ ベルヴュー			restaurant
+32.73553	129.86980	岩崎本舗				deli
+32.73580	129.86963	招福家				variety_store
+32.73549	129.86983	杉養蜂				deli
+32.73545	129.86985	清風堂				pastry
+32.73579	129.86989	潤慶			restaurant							chinese
+32.73584	129.86960	長崎ちゃんぽん本舗				deli
+32.73574	129.86966	長崎夢奉行				confectionery
+32.73509	129.87001	CAFE 1571			cafe
+32.73503	129.87003	DONAMI				variety_store
+32.73514	129.86995	WAZAKKA 1571				variety_store
+32.73506	129.87002	グラスロード1571					museum
+32.73512	129.87001	ベネチアングラスギャラリー1571				variety_store
+32.73492	129.87033	オランダ物産館				variety_store
+32.73486	129.86997	カトリック大浦教会			place_of_worship
+32.73470	129.87030	和泉屋				confectionery
+32.73319	129.87196	First floor							station
+32.73595	129.86955	ファミリーマート				convenience
+32.73325	129.87203	Glover Garden Elevator					attraction
+32.73283	129.87036	Glover Sky Road - Lift #2					attraction
+32.73283	129.87114	5階のりば							station
+32.73407	129.86857	グラバーガーデンショップ				gift
+32.73371	129.86854	長崎伝統芸能館					museum
+32.73849	129.87257	湊会所跡								memorial
+32.73483	129.86895	Crêpe de Sapin			fast_food							ice_cream;juice
+32.73444	129.86998	ミュージアムショップPADRE				gift
+32.73439	129.87034	クリスと信者発見百周年記念碑								monument
+32.73440	129.87025	記念碑文								memorial
+32.73287	129.87123	4階のりば							station
+32.73296	129.87143	３階のりば							station
+32.73304	129.87162	２階のりば							station
+32.73782	129.86999	軍艦島コンシェルジュ乗り場					viewpoint
+32.73777	129.86963	軍艦島コンシェルジュ乗り場					viewpoint
+32.73848	129.87422	鎮西学院発祥の地								memorial
+32.73843	129.87274	新観光百選の地								memorial
+32.73276	129.87795	どんの山									peak
+32.74379	129.87218	史跡「出島和蘭商館跡」					museum
+32.73853	129.87152	長崎市野口彌太郎記念美術館					museum						Tu-Su 09:00-17:00
+32.74173	129.87049	長崎県美術館					museum						Mo-Su 10:00-20:00
+32.74402	129.87064	長崎出島ワーフ			restaurant
+32.74476	129.87093	リンガーハット			restaurant							japanese
+32.74412	129.87195	史跡 出島和蘭商館跡								memorial
+32.74378	129.87062	Attic Coffee			cafe
+32.74459	129.87058	Kaisen Ichiba nagasakiko Dejima Wharf			restaurant
+32.74461	129.87060	kaisen Ichiba nagasakiko Dejima Wharf			restaurant
+32.73869	129.87228	大浦東山手居留地跡								memorial
+32.74327	129.87211	ローソン 長崎湊公園前店				convenience							24/7
+32.74171	129.87080	長崎県美術館カフェ			cafe
+32.74476	129.87098	濱勝			restaurant
+32.74187	129.87200	BOOKSライデン				books							Mo-Su 13:00-20:00					2-18-201
+32.73872	129.86944	シーマン商会					viewpoint
+32.74158	129.87588	ホテルJALシティ長崎					hotel
+32.74114	129.87777	ホテルマリンワールド					hotel
+32.74282	129.87627	イオン				supermarket
+32.74211	129.87673	カサブランカ					guest_house
+32.74217	129.87698	セブン-イレブン				convenience
+32.74221	129.87617	ドーミーイン長崎新地中華街					hotel
+32.74283	129.87868	志乃多			restaurant							sushi
+32.74313	129.87910	思案橋ラーメン			restaurant							noodle
+32.74209	129.87457	長崎バスターミナルホテル					hotel
+32.74167	129.87537	西湖			restaurant
+32.74183	129.87574	茶房 泰安洋行			restaurant
+32.74110	129.87599	茂木一○香本家新地店			restaurant
+32.74123	129.87561	王鶴			restaurant
+32.74085	129.87569	焼鳥・水炊き十兵衛			restaurant
+32.74196	129.87475	梅美津			restaurant
+32.74179	129.87539	桃華園			restaurant
+32.74185	129.87554	新民楼			restaurant							chinese	"Mo-Su 11:00-14:30,17:00-20:30"
+32.74136	129.87531	新和楼			restaurant
+32.74213	129.87466	庄屋			restaurant
+32.74123	129.87574	宝来軒			restaurant
+32.74136	129.87629	喜楽園			restaurant
+32.74093	129.87544	台湾料理 老李 中華街店			restaurant
+32.74115	129.87488	双葉屋			restaurant
+32.74196	129.87578	会楽園			restaurant							chinese
+32.74200	129.87561	京華園			restaurant							chinese
+32.74213	129.87488	中華菜館 福壽			restaurant
+32.74123	129.87522	中華菜館 春夏秋冬			restaurant
+32.74157	129.87524	中華菜館 出島亭			restaurant
+32.74140	129.87501	中華園			restaurant
+32.74123	129.87548	中国菜館 江山楼 中華街本店			restaurant							chinese
+32.74149	129.87604	中国料理 桃苑			restaurant
+32.74192	129.87556	三成號			restaurant
+32.74145	129.87642	ながさき牛まつ匠			restaurant
+32.74114	129.87508	ちゃんぽん・皿うどん 蘇州林			restaurant								Th-Tu 11:00-20:30					11-14
+32.74179	129.87595	かつら			restaurant
+32.74443	129.87498	BABAKE			restaurant							noodle	"Mo-Su 11:30-14:00, 18:00-00:00"
+32.74352	129.87319	バドミントン伝来之地								memorial
+32.74355	129.87326	出島共学顕彰薬園碑所在標								memorial
+32.74332	129.87400	フレンドシップメモリー								memorial
+32.74296	129.87416	長崎電話交換局之跡								memorial
+32.74340	129.87409	史跡 出島和蘭商館跡								memorial
+32.74317	129.87659	カフェ・ベローチェ			cafe							coffee_shop	Mo-Su 07:15-23:00
+32.74390	129.87790	ホテルフォルツァ長崎					hotel						24/7
+32.74243	129.87484	セブン-イレブン				convenience
+32.74261	129.87451	ファミリーマート				convenience							24/7
+32.74339	129.87697	ビクトリアイン長崎					hotel
+32.74154	129.87410	イオン				supermarket
+32.74128	129.87920	Ｋビル					hotel
+32.74450	129.87879	吉宗		吉宗茶碗蒸	restaurant
+32.74489	129.87519	導楽			restaurant							ramen
+32.74461	129.87576	異人堂				confectionery
+32.74087	129.87532	異人館			restaurant
+32.74333	129.87766	トマトラメン・柊			restaurant							ramen
+32.74438	129.87677	モスバーガー			fast_food							burger	Mo-Su 07:00-00:00
+32.74227	129.87272	Dejima Island					attraction
+32.74280	129.87415	Branch Otto			cafe								10:30-22:00
+32.74352	129.87798	"Coco Ichiban ,Curry Rice"			restaurant
+32.74391	129.87740	だしぼんず			restaurant							japanese;noodles	Mo-Su 11:30-22:00
+32.74233	129.87508	本間宝石				jewelry
+32.74224	129.87611	ファミリーマート				convenience							24/7
+32.74234	129.87594	岩崎本舗				deli
+32.74181	129.87548	翠獅庭			restaurant
+32.74192	129.87574	泰安洋行			fast_food
+32.74188	129.87569	中国貿易公司				gift
+32.74171	129.87557	DRUG RELAX			pharmacy
+32.74165	129.87551	三栄製麺				deli
+32.74160	129.87549	スナック　喫茶　どん底			bar
+32.74161	129.87547	十軒蔵				confectionery
+32.74163	129.87531	老上海飯店			restaurant
+32.74158	129.87544	江山楼				deli
+32.74152	129.87528	新地蔵跡								memorial
+32.73930	129.87530	ピエル・ロチ寓居の地								memorial
+32.73854	129.87427	CMウィリアムズ宣教師館跡								memorial
+32.74069	129.87537	廣馬場								memorial
+32.74126	129.87582	江山楼 長崎中華街新館			restaurant							chinese	Mo-Su 11:00-21:00					13-13
+32.74202	129.87663	岩崎本舗			restaurant							local;chinese	Mo-Su 09:30-21:00
+32.74127	129.87881	đồ nướng			restaurant
+32.74273	129.87611	カンデオホテルズ長崎新地中華街					hotel
+32.74384	129.87914	石丸文行堂 本店				stationery							"PH,Mo-Su 10:30-19:00; closed ""元日のみ"""	長崎市		浜町	8	32
+32.74318	129.87636	Taichi sushi			restaurant								Mo-Sa 17:00-23:00; Su off
+32.74423	129.87557	ローソン				convenience
+32.74293	129.87803	カプセルホテル長崎					hotel
+32.73602	129.88725	セブン-イレブン				convenience								長崎市	上小島	2		3-20
+32.74144	129.88411	清水寺			place_of_worship
+32.74164	129.87968	セブン-イレブン				convenience
+32.74182	129.88406	ハ坂神社			place_of_worship
+32.74430	129.88238	大音寺			place_of_worship
+32.74249	129.88339	崇福寺			place_of_worship								Mo-Su 08:00-17:00
+32.74496	129.88044	ホテルアークイン てんねん					hotel											6-31
+32.74281	129.87948	宝雲亭			restaurant							dumpling
+32.74160	129.87939	福砂屋		福砂屋		confectionery
+32.74419	129.88031	麺やおルウアイズ			restaurant							ramen
+32.74257	129.88023	八洲			restaurant
+32.74343	129.88012	CAFFE VELOCE			cafe
+32.74335	129.88027	takuho				jewelry
+32.74357	129.87977	JOY CRAFT				jewelry
+32.74343	129.88278	大光寺			place_of_worship
+32.73981	129.88023	中の茶屋・清水崑展示館					museum
+32.74317	129.88070	ツル茶ん			cafe
+32.74318	129.88066	ツル茶ん VINLAND			restaurant
+32.74312	129.88068	孫文先生故縁之地	孫文先生親臨造訪的東方日出新聞社舊址							memorial
+32.74065	129.88181	正覚寺			place_of_worship
+32.74443	129.88070	アンドバリシエ			cafe							cake;coffee_shop	Mo-Su 09:00-18:00
+32.74355	129.88086	椿			pub							italian
+32.74423	129.88316	大音寺のイチョウ					attraction
+32.74142	129.87968	Lawson				convenience
+32.74177	129.88732	矢太樓					hotel
+32.74151	129.88756	矢太樓南館					hotel
+32.73869	129.89064	愛宕神社			place_of_worship
+32.74623	129.86945	リンガーハット			restaurant							japanese
+32.74711	129.87250	Milan			restaurant							indian
+32.75124	129.87099	西友				supermarket
+32.74873	129.87211	Casa Noda Hostel (Nagasaki)					hostel							長崎市		6	1	3
+32.75052	129.87124	朝日屋（屋台）			restaurant													長崎県長崎市尾上町2番2号2
+32.74963	129.87195	ファミリーマート				convenience							24/7
+32.74616	129.87196	ローソン				convenience
+32.74583	129.87127	Blueprint			cafe
+32.74714	129.87216	Yamaya			restaurant
+32.74716	129.87158	APA Nagasaki-Ekiminami					hotel
+32.74537	129.87132	Ohato Tokaen			restaurant							noodle	"Mo-Sa 11:00-14:00, 17:00-22:00"
+32.74751	129.87224	一口餃子専門店 トラの門			fast_food								Tu-Fr 14:00-00:00; Sa 12:00-00:00; Su 12:00-22:00
+32.74855	129.87220	居酒屋ばんざい			bar								Mo-Su 17:30-00:00
+32.75119	129.87182	福砂屋				bakery							Mo-Su 08:30-20:00					14-5
+32.74755	129.87142	Gorm's			restaurant							european
+32.74638	129.86939	紀伊國屋書店				books
+32.75022	129.87268	"Kitchen Masa,Deep Fried"			restaurant
+32.74802	129.87145	Bizport Bake				bakery
+32.74556	129.87230	文明堂 総本店				confectionery							Mo-Su 08:30-19:30					1-1
+32.74543	129.87261	長崎ちゃんぽん　江戸びし			restaurant							chinese
+32.74565	129.86814	長崎土産 おみや				gift
+32.74911	129.87191	ATTIC COFFEE MOTOFUNA			cafe
+32.74580	129.87316	コンフォートホテル					hotel
+32.74858	129.87274	東横イン長崎駅前					hotel
+32.74920	129.87819	出雲大社長崎分院			place_of_worship													長崎市桜町8-5
+32.75037	129.87424	Yakitori Torimasa Ebisu やきとり鳥政			restaurant								Mo-Su 17:30-23:30
+32.75025	129.87281	Kitchen Masa. Deep Fried.			restaurant
+32.74679	129.87649	坂上天満宮			place_of_worship
+32.74509	129.87797	June Coffee 浜の町店			cafe								"Mo-Su 10:30-18:30; closed ""年末年始"""	長崎市		浜町	2
+32.74518	129.87895	Bake				bakery
+32.74883	129.87370	bread A espresso				bakery							"Mo, Fr-Su 06:30-10:30"
+32.75066	129.87472	Hamburg Nakamu			restaurant							japanese
+32.74708	129.87288	KARIOMONS COFFEE			cafe							coffee_shop
+32.74981	129.87381	長崎I･Kホテル					hotel
+32.74882	129.87336	ビジネス観光ホテルいけだ					hotel
+32.75171	129.87063	Mall Eateries			restaurant
+32.75446	129.87209	日本二十六聖人記念館			place_of_worship								Mo-Su 09:00-17:00
+32.75205	129.87059	福砂屋				bakery							Mo-Su 07:30-20:00
+32.75339	129.87153	APA Hotel Nagasaki Eki-mae					hotel
+32.75204	129.87080	JR九州ホテル長崎					hotel
+32.75175	129.87152	ファミリーマート				convenience							24/7
+32.75773	129.86849	ファミリーマート				convenience							24/7
+32.75253	129.87215	ローソン				convenience							24/7		大黒町		7	7
+32.75451	129.87163	Twenty-Six Martyrs Museum					museum						09:00-17:00
+32.75203	129.87119	スターバックス			cafe							coffee_shop	Mo-Su 07:30-22:00
+32.75765	129.86824	GLOBAL VIEW 長崎					hotel
+32.75217	129.86888	長崎							station
+32.75277	129.87259	ボンボヤージ - Bon Voyage			restaurant							japanese	Mo-Sa 19:00-24:00
+32.75360	129.87123	NGS Coffee			cafe								Mo-Su 08:00-20:00	長崎市		大黒町	2	5
+32.75194	129.87080	ハンズ				variety_store								長崎市	尾上町	1	1
+32.75333	129.86913	松翁軒				confectionery							"Mo-Su,PH 08:30-20:00"
+32.75326	129.86895	長崎お土産すみや				gift							"Mo-Su,PH 08:30-20:00"
+32.75310	129.86916	BABAKE			restaurant							ramen
+32.75219	129.87463	ビジネスロイヤルホテル					hotel
+32.75249	129.87509	公立学校共済組合 ホテルセントヒル長崎					hotel											4-10
+32.75214	129.87622	Hotel Ikoma					hotel
+32.75261	129.87271	凛々丸			restaurant							japanese;sushi;regional	17:00-23:00	長崎市	大黒町		8	13
+32.75363	129.87299	コルサントホテル 長崎駅Ⅲ					hotel
+32.74898	129.88275	Nagasaki International Hostel Akari					hostel
+32.74891	129.88486	三宝寺			place_of_worship
+32.74854	129.88421	浄安寺			place_of_worship
+32.74939	129.88505	深祟寺			place_of_worship
+32.74787	129.88390	興福寺			place_of_worship								Mo-Su 08:00-17:00
+32.74702	129.88363	延命寺			place_of_worship
+32.74645	129.88298	長照寺			place_of_worship
+32.75157	129.88444	伊勢宮			place_of_worship
+32.75062	129.88536	宮地嶽八幡神社			place_of_worship													長崎市八幡町8-
+32.74765	129.88318	長崎南蛮屋				variety_store
+32.74729	129.87999	眼鏡橋								monument
+32.75054	129.87949	ローソン				convenience							24/7
+32.74743	129.87989	長崎菓寮 匠寛堂		長崎蛋糕 匠寬堂		confectionery							Tu-Su 09:00-18:00; Jan 01 off
+32.74513	129.88215	Heifuri Slope 幣振坂 (ヘイフリ坂）					attraction						24/7
+32.74579	129.88002	"Tonkatsu Bunjiro Asahimachi, Nagasaki"			restaurant
+32.74577	129.88565	松姫稲荷			place_of_worship
+32.74648	129.88057	ニューヨーク堂			ice_cream
+32.74646	129.88071	Cafe Logic			cafe
+32.74552	129.87941	勝鹿			restaurant
+32.74547	129.87935	The Stand Hill			restaurant
+32.74574	129.87984	季寄料理 赫々			restaurant							japanese
+32.74663	129.87960	Namiya			restaurant
+32.74731	129.87981	異人堂カステラ めがね橋店				confectionery							Mo-Su 09:00-18:00
+32.74908	129.88766	亀山社中資料館					museum
+32.74581	129.88589	坂本龍馬像								monument
+32.74912	129.88796	若松稲荷神社			place_of_worship
+32.74891	129.88675	坂本龍馬のぶーつ像								monument
+32.74647	129.88598	風頭公園						park
+32.74805	129.88720	龍馬通り石碑					attraction
+32.74577	129.88596	風頭山									peak
+32.74875	129.88681	Kameyama Shachu Memorial Museum					museum
+32.75466	129.88414	松森天満宮			place_of_worship
+32.75352	129.88288	まよひ子志らせ石								memorial
+32.75782	129.88206	ファミリーマート				convenience
+32.75586	129.89223	シーボルト記念館					museum						Tu-Su 09:00-17:00
+32.75677	129.89076	唐渡山									peak
+32.74099	129.89429	まるたか生鮮市場				supermarket
+32.75150	129.89710	禅林寺			place_of_worship
+32.75151	129.89389	ファミリーマート				convenience
+32.75122	129.89679	かゞみや					hostel
+32.75259	129.89325	中川八幡神社			place_of_worship													長崎市中川2-9-21
+32.75303	129.89550	成田不動尊			place_of_worship
+32.75381	129.89331	織部灯籠								monument
+32.76401	129.86874	長崎市歴史民俗資料館					museum
+32.76734	129.86843	山王神社（被爆クスノキの在る神社）			place_of_worship													長崎市坂本町2-6-56
+32.76746	129.86736	山王神社ニ之鳥居（片足鳥居）								monument
+32.76922	129.86627	Alpha Inn					hotel
+32.76814	129.86667	New Top					hotel
+32.76740	129.86854	Sanno Shrine			place_of_worship
+32.76855	129.87499	穴弘法奥之院霊泉寺			place_of_worship
+32.76526	129.87698	288M									peak
+32.75843	129.88641	セブン-イレブン				convenience
+32.76012	129.88969	深広寺			place_of_worship
+32.76565	129.88248	金比羅神社			place_of_worship													長崎市西山1丁目
+32.76519	129.88300	285M									peak
+32.77618	129.86797	Jan Paweł II								memorial
+32.77590	129.86615	aeon				supermarket
+32.77762	129.87124	ローソン				convenience
+32.77197	129.88395	金比羅公園					viewpoint
+32.77182	129.88379	金比羅山									peak
+32.77468	129.88266	天狗山									peak
+32.77700	129.88718	258M									peak
+32.77935	129.88645	サテンドール			restaurant							regional;トルコライス
+32.76201	129.89458	八氣山									peak
+32.76106	129.89560	瑠璃姫 獅子狛明神			place_of_worship
+32.75844	129.89350	長崎大水害慰霊碑								memorial
+32.76358	129.89961	妙光寺			place_of_worship
+32.76627	129.89792	健山									peak
+32.77660	129.89593	264M									peak
+32.72520	129.86594	小菅の丘公園						park
+32.72461	129.86301	小菅公園						park
+32.72801	129.86780	鍋冠山公園						park
+32.71870	129.88855	唐八景公園						park
+32.73336	129.86925	グラバー園		哥拉巴園				garden					Mo-Su 08:00-18:00
+32.72570	129.86953	戸町2丁目公園						park
+32.72896	129.87456	出雲近隣公園						park
+32.73203	129.88667	上小島公園						park
+32.72733	129.88713	祝捷山公園						park
+32.73092	129.88797	上小島清水公園						park
+32.72826	129.89703	三景台第1公園						park
+32.72706	129.89542	三景台第5公園						park
+32.72738	129.89836	三景台第2公園						park
+32.72645	129.89665	三景台第3公園						park
+32.73586	129.85123	立神公園						park
+32.74180	129.85279	飽の浦公園						park
+32.73820	129.85710	長崎造船所 占勝閣								building
+32.74595	129.85855	水の浦公園						park
+32.74636	129.85381	鉄板焼きダイニング　竹彩			restaurant
+32.74846	129.86308	エレナ 稲佐店				supermarket
+32.74879	129.86256	丸尾公園						park
+32.74992	129.85962	鳥岩神社			place_of_worship
+32.75264	129.85934	稲佐公園						park
+32.75229	129.85459	ルークプラザホテル					hotel
+32.75235	129.85719	稲佐山温泉ホテルアマンディ					hotel
+32.75370	129.85557	稲佐山観光ホテル					hotel
+32.75346	129.85622	スカイラウンジ ギヤマン					hotel
+32.75565	129.85909	カトリック稲佐教会			place_of_worship
+32.75600	129.86399	セブン-イレブン				convenience
+32.75580	129.86352	リンガーハット			restaurant							japanese
+32.75501	129.86106	Marutaka				supermarket
+32.75448	129.86001	稲佐弁財天			place_of_worship
+32.75569	129.86178	佐児童公園						park
+32.75340	129.86112	ローソン				convenience
+32.76811	129.85180	MrMax				convenience
+32.76713	129.85126	稲佐山温泉;ふくの湯			public_bath
+32.76826	129.85072	岩見ケ丘公園						park
+32.77028	129.85135	立岩公園						park
+32.76033	129.86562	宝町公園						park
+32.76152	129.86054	創価学会　長崎平和会館			place_of_worship
+32.75934	129.86552	スタジアムシティホテル長崎					hotel
+32.75931	129.86550	Food Hall			food_court
+32.77126	129.85650	あたみ寿司			restaurant							sushi
+32.76862	129.85873	セブンイレブン 長崎宝栄町店				convenience
+32.76925	129.85768	生長の家長崎教化部			place_of_worship
+32.77047	129.85734	デイリーヤマザキ 長崎城山町店				convenience
+32.76882	129.85782	岩見公園						park
+32.77004	129.86360	プラットモール長崎				mall
+32.76699	129.86344	川口公園						park
+32.76721	129.86545	山王公園						park
+32.77067	129.86532	平野町公園						park
+32.77250	129.85017	かめ焼公園						park
+32.77503	129.85581	ジョイフルサン				supermarket
+32.77711	129.85555	長崎縣護國神社			place_of_worship
+32.77136	129.85643	フジミ薬局			pharmacy
+32.77388	129.85516	ママのセンター 城山店				supermarket
+32.77342	129.85651	城山公園						park
+32.77746	129.85903	城栄公園						park
+32.77280	129.86503	長崎市歴史民俗資料館					museum
+32.77221	129.86505	長崎原爆死没者追悼平和祈念館								memorial			Mo-Su 08:30-17:30
+32.77376	129.86324	爆心地碑		原爆點						monument
+32.77329	129.86316	原爆落下中心地公園		原爆落下中心地公園			attraction	park
+32.77593	129.86364	長崎市平和公園		長崎市和平公園				park		memorial_site
+32.77211	129.86373	寳來軒	寳來軒		cafe							tea
+32.77275	129.86447	長崎原爆資料館					museum						Mo-Su 08:30-17:00				7	8
+32.77355	129.85980	そば幸　本店			restaurant
+32.77375	129.86325	原爆落下中心碑		長崎原爆落下中心地碑						memorial
+32.77144	129.85982	ローソン				convenience
+32.77838	129.85961	ヤマダ電機				electronics
+32.77357	129.85951	ジョイフル長崎城山店			restaurant
+32.77791	129.85941	リンガーハット			restaurant							japanese
+32.77856	129.86049	ガスト			restaurant							western;japanese
+32.77869	129.86043	じゅうじゅうカルビ			restaurant							barbecue	Mo-Su 11:00-24:00
+32.73787	129.87145	ホテルモントレ					hotel
+32.73558	129.87011	ANAクラウンプラザホテル長崎グラバーヒル					hotel
+32.73604	129.86914	軍艦島デジタルミュージアム					museum
+32.73511	129.87001	Glass Road 1571				mall							09:30-18:30
+32.73415	129.87014	大浦天主堂			place_of_worship					church			08:00-18:00	長崎市	南山手町		5	3
+32.73443	129.86991	大浦天主堂キリシタン博物館					museum
+32.73637	129.86919	旧上海銀行長崎支店記念館					museum
+32.73406	129.86908	旧グラバー住宅								building
+32.73624	129.86814	ナガサキピースミュージアム					museum						10:00-17:30
+32.73823	129.87312	オランダ坂					attraction
+32.73265	129.87758	どんの山公園						park
+32.73808	129.87674	天后堂	天后堂 媽祖與關帝與布袋的祠廟		place_of_worship
+32.73813	129.87322	東山手甲13番館					attraction
+32.73843	129.87772	観音堂	觀世音菩薩與關帝的祀廟		place_of_worship
+32.73826	129.87786	唐人屋敷　遺構広場	唐人屋敷　遺構廣場					park
+32.73561	129.87248	孔子廟			place_of_worship								08:30-17:30
+32.74363	129.87300	出島和蘭商館跡		出島荷蘭商館跡			attraction			archaeological_site
+32.74428	129.87301	出島表門橋公園						park
+32.74489	129.87280	江戸町公園						park
+32.73901	129.87204	Hotel New Tanda					hotel
+32.74063	129.86894	長崎水辺の森公園					attraction	park
+32.74369	129.87854	長崎浜屋				department_store
+32.74084	129.87459	湊公園						park
+32.74007	129.87432	セブン-イレブン				convenience							24/7
+32.73913	129.87658	土神堂	土神堂 福德正神之祀廟		place_of_worship
+32.74015	129.87481	ローソン 長崎湊公園前店				convenience							24/7
+32.74155	129.87537	長崎新地中華街		長崎新地中華街			attraction							長崎市	新地町		10	13
+32.73906	129.87726	福建会舘	福建會館　媽祖廟		place_of_worship
+32.74082	129.87794	大徳寺公園						park
+32.74062	129.87832	大徳寺			place_of_worship
+32.73888	129.87662	蔵の資料館	倉庫式展示的歷史資料館				museum
+32.73253	129.88955	白糸公園						park
+32.73520	129.88995	愛宕中央公園						park
+32.74562	129.88625	風頭公園						park
+32.74417	129.88253	大音寺			place_of_worship
+32.74256	129.88352	崇福寺			place_of_worship
+32.74335	129.88293	大光寺			place_of_worship
+32.74105	129.88410	清水寺			place_of_worship
+32.74128	129.88420	大師堂			place_of_worship
+32.74100	129.87949	丸山公園						park
+32.74630	129.87002	ゆめタウン夢彩都				mall							Mo-Su 09:00-21:00
+32.74539	129.87237	ホテルベルビュー長崎出島					hotel
+32.74561	129.87100	ビジネスホテル					hotel
+32.74942	129.86897	おのうえの丘			events_venue			park
+32.75026	129.87315	ドーミーインPREMIUM長崎駅前					hotel							長崎市		五島町	2	29
+32.74582	129.87488	真如苑 長崎支部			place_of_worship
+32.74705	129.87705	長崎中央公園						park
+32.75098	129.87782	桜町公園						park
+32.74974	129.87324	五島町公園						park
+32.75020	129.87553	瓊の浦公園						park
+32.75141	129.87169	ホテルニュー長崎					hotel
+32.75170	129.87108	アミュプラザ長崎　本館		Amu Plaza長崎		mall							Mo-Su 10:00-21:00	長崎市	尾上町		1	1
+32.75208	129.87266	吉野家	吉野家	吉野家	fast_food							beef_bowl
+32.75149	129.87559	中町公園						park
+32.75294	129.87947	長崎歴史文化博物館					museum						Mo-Su 08:30-19:00
+32.75238	129.87236	ホテルクオーレ長崎駅前					hotel								大黒町		7	3
+32.75308	129.87261	コルサントホテル 長崎駅Ⅱ					hotel
+32.75226	129.87237	コルサントホテル 長崎駅Ⅰ					hotel
+32.75621	129.87046	天理教　長崎分教会			place_of_worship
+32.75657	129.86750	フーズ・ホットライン長崎店				supermarket
+32.75346	129.86769	Hilton Nagasaki					hotel							Nagasaki				4-2
+32.75434	129.87165	西坂公園						park
+32.75624	129.86677	幸町公園						park
+32.75325	129.87493	福済寺			place_of_worship
+32.75222	129.87300	ホテルウィングポート長崎					hotel
+32.75286	129.87651	観善寺			place_of_worship
+32.75604	129.87314	五社公園						park
+32.75126	129.88038	ローソン				convenience
+32.74952	129.88219	光永寺			place_of_worship
+32.74938	129.88507	深崇寺			place_of_worship
+32.74856	129.88424	浄安寺			place_of_worship
+32.74985	129.88552	禅林寺			place_of_worship
+32.74548	129.88288	晧臺寺			place_of_worship
+32.74636	129.88302	長照寺			place_of_worship
+32.74694	129.88360	延命寺			place_of_worship
+32.74890	129.88077	魚の町公園						park
+32.75048	129.88279	宮の下公園						park
+32.75030	129.88658	光源寺			place_of_worship
+32.75254	129.87980	長崎奉行所								building
+32.75420	129.88192	諏訪神社		鎮西大社 諏訪神社	place_of_worship
+32.75228	129.88379	光雲寺			place_of_worship
+32.75690	129.88278	西山神社			place_of_worship
+32.75608	129.88122	立山児童公園						park
+32.75430	129.88104	長崎公園						park
+32.75639	129.88368	上西山公園						park
+32.75196	129.88628	中島天満宮神社			place_of_worship
+32.75476	129.88731	西明寺			place_of_worship
+32.75350	129.88775	桜馬場天満神社			place_of_worship
+32.75486	129.88917	春徳寺			place_of_worship
+32.75155	129.89390	ファミリーマート蛍茶屋店				convenience
+32.75156	129.89767	松嶋稲荷神社			place_of_worship
+32.75002	129.89750	本河内公園						park
+32.75117	129.89911	カトリック本河内教会			place_of_worship
+32.75252	129.89771	水神神社			place_of_worship
+32.75251	129.89328	中川八幡神社			place_of_worship
+32.75556	129.89412	鳶髙大明神			place_of_worship
+32.75333	129.89449	高林寺			place_of_worship
+32.75800	129.89267	月玉神社			place_of_worship
+32.75582	129.89546	飛鳥大明神			place_of_worship
+32.75841	129.86865	ドミノ			fast_food							pizza
+32.75957	129.86738	ジョイフルサン　宝町店				supermarket
+32.75985	129.86639	セブン-イレブン				convenience
+32.76005	129.86948	銅座天満神社			place_of_worship
+32.76099	129.87667	岩杉神社			place_of_worship
+32.76003	129.87992	立山公園						park
+32.76793	129.87974	金比羅公園						park
+32.76407	129.88313	長崎金星観測碑・観測台								monument
+32.75828	129.88540	左近稲荷神社			place_of_worship
+32.75973	129.88770	旧長崎高商倉庫								building
+32.75916	129.88662	たこ焼き太郎			restaurant
+32.76133	129.88792	パティスリールディック				confectionery
+32.76012	129.88970	深広寺			place_of_worship
+32.77119	129.88956	室生寺			place_of_worship
+32.76916	129.89184	西山ダム下流公園						park
+32.76718	129.89042	よけ場公園						park
+32.77616	129.86839	浦上天主堂		浦上天主堂	place_of_worship									長崎市	本尾町		1	79
+32.77727	129.86794	長崎カトリックセンター		長崎天主教中心			hostel							長崎市	上野町		10
+32.77229	129.86743	稚桜神社			place_of_worship
+32.77556	129.87172	本尾ふれあい広場						park
+32.77647	129.86713	天主公園						park
+32.77235	129.87175	江平公園						park
+32.77627	129.87425	高尾北平公園						park
+32.77836	129.87707	三原台自然林公園						park
+32.77875	129.87811	三原台南公園						park
+32.77384	129.89138	西山４丁目公園広場						park
+32.77355	129.89081	西山四丁目公園						park
+32.78003	129.88893	西山台南公園						park
+32.76361	129.89963	妙光寺			place_of_worship
+32.73472	129.85914	長崎港		長崎港							bay
+32.74711	129.88000	中島川公園						park
+32.74883	129.88485	三宝寺			place_of_worship

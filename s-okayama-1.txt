@@ -1,0 +1,1888 @@
+34.64543	133.90279	ぼっこう			restaurant							noodle
+34.64529	133.90281	オカベ				jewelry
+34.64175	133.90314	お多福			restaurant							savory_pancakes
+34.64196	133.90260	ベクトル				second_hand
+34.64164	133.90263	人形のもりや				toys
+34.64060	133.90208	しまむら		思夢樂		clothes
+34.64289	133.90239	とんかつ・牛かつ ふく徳			restaurant							friture
+34.64140	133.90258	お好み焼き ふるはうす			restaurant							savory_pancakes	11:00-21:00
+34.64118	133.90232	カフェレストラン カサブランカ			cafe								08:00-20:00
+34.64102	133.90044	スーパーフリークス				toys
+34.64018	133.90282	焼肉食堂まんぷく			restaurant							barbecue
+34.64375	133.90229	木曽路			restaurant							japanese
+34.64431	133.90285	ふりか by 浦志満本舗				confectionery
+34.64959	133.90264	ホンキートンク			cafe
+34.64845	133.90209	KABAN-YA 106				bag
+34.64778	133.90297	はるやま				clothes
+34.64779	133.90270	セブン-イレブン				convenience
+34.64789	133.90209	フリュティエ				confectionery
+34.64841	133.90292	食材の達人 フレッシュワン				supermarket
+34.64696	133.90280	ザグザグ				chemist							09:00-22:00
+34.64616	133.90288	bevros womens				clothes
+34.64745	133.90309	阿国			pub
+34.65068	133.90261	麺屋 はやたろう			restaurant							ramen
+34.64789	133.90216	資さんうどん			restaurant							udon
+34.64564	133.90289	寿司･しゃぶしゃぶ ゆず庵			restaurant
+34.64883	133.90300	岡山夢菓匠敷島堂				confectionery
+34.65057	133.90058	菓子工房 る ぷらんたん				pastry
+34.65005	133.90082	A-プライス				supermarket
+34.65458	133.90095	うどん およべ			restaurant							noodle;udon
+34.65434	133.90001	セブン-イレブン				convenience
+34.65390	133.90033	ふたば薬局			pharmacy
+34.66192	133.90052	ケンタッキーフライドチキン			fast_food							chicken
+34.66210	133.90151	マルナカ				supermarket
+34.66198	133.90115	とんかつ 神楽坂 さくら			restaurant
+34.66781	133.90033	備前三門							station
+34.66791	133.90161	CREPERIE AMANDE				pastry
+34.67983	133.90258	LOVE			pharmacy
+34.67975	133.90199	しーじゃっく			fast_food							sushi
+34.67987	133.90175	モスバーガー			fast_food							burger
+34.67980	133.90223	丸亀製麺		丸亀製麵	fast_food							noodle
+34.67984	133.90139	セブン-イレブン				convenience
+34.64077	133.90344	スーパードラッグひまわり			pharmacy	chemist
+34.64127	133.90337	サンマルク			restaurant
+34.64558	133.90566	ダルマヤ靴店				shoes
+34.64243	133.90961	レオパレス UNO					hostel
+34.64148	133.90881	T-clip				pastry
+34.64152	133.90459	海都			restaurant							sushi
+34.64085	133.90502	ファミリーマート				convenience
+34.64253	133.90503	中華そば 伴			restaurant							ramen
+34.64287	133.90438	セブン-イレブン				convenience
+34.64368	133.90459	中華料理 大福園			restaurant							chinese
+34.64394	133.90523	焼肉どんどん亭			restaurant							barbecue
+34.64408	133.90496	SELEPIE				clothes
+34.64476	133.90540	ザグザグ				chemist
+34.64496	133.90471	中田時計店				watches
+34.64526	133.90431	モナコ			fast_food
+34.64364	133.90492	らんらん亭				supermarket
+34.64381	133.90462	はかた家			restaurant
+34.64162	133.91052	Shape				clothes
+34.64208	133.91306	ワークハウス				clothes							07:00-20:00; Sa off; Su 10:00-19:00
+34.64272	133.91296	はんこ屋さん21				stationery							10:00-18:40; Sa[2] off; Sa[4] off; Su off
+34.64316	133.91327	炉ばた焼　一銭			pub
+34.64310	133.91327	ドウゼン薬品			pharmacy								09:00-21:00
+34.64326	133.91326	MAMA SHOP				cosmetics
+34.64317	133.91277	ブックオフ				books							10:00-22:00
+34.64131	133.91274	アジア雑貨MAI-MAI				variety_store							11:00-20:00
+34.64030	133.91301	あかり薬局			pharmacy								09:00-18:30; Th 09:00-13:00; Sa 09:00-13:00; Su off
+34.64289	133.91287	うどん宥紀屋			restaurant							noodle
+34.64421	133.91330	赤兵衛			restaurant							savory_pancakes
+34.64558	133.91050	natural sweets nature				pastry
+34.64233	133.90992	いらない物活用センター				second_hand
+34.64556	133.91312	マツモトキヨシ			pharmacy
+34.64105	133.92124	ザ・ビッグ				supermarket							08:00-22:00
+34.64174	133.92074	くすりのラブ			pharmacy								09:00-22:00
+34.64550	133.92097	中国家庭料理 大蓮香			restaurant							chinese
+34.64538	133.92094	炭火焼鳥　ゆ鳥			pub								17:00-00:30
+34.64498	133.92043	ほっかほっか亭			fast_food							japanese
+34.64446	133.92019	ファミリーマート				convenience							24/7
+34.64445	133.92155	小松原薬局			pharmacy
+34.64504	133.92048	らーめん食楽			restaurant							ramen
+34.64533	133.92092	焼肉 千祥。			restaurant							barbecue
+34.64294	133.92463	ガスト			restaurant							western;japanese	07:00-02:00
+34.64091	133.92576	ダイソー				variety_store							Mo-Su 10:00-20:00
+34.64260	133.92534	ファミリーマート				convenience							24/7
+34.64146	133.92482	博多ラーメン琥家			restaurant							noodle	11:00-24:00
+34.64049	133.92619	トイザらス				toys							10:00-20:30; Fr-Sa 10:00-21:00
+34.64093	133.92559	ベクトルPLUS				second_hand							10:00-20:00
+34.64511	133.92919	八角園舎					attraction
+34.64036	133.92571	CoCo壱番屋			restaurant							curry;japanese	11:00-23:00
+34.64259	133.92476	そば処吉野家			fast_food							beef_bowl;noodle	24/7
+34.64347	133.92571	リサイクル買館				second_hand							10:00-19:00
+34.64537	133.92529	うどんおよべ			restaurant							noodle;udon	"11:00-15:00,17:30-21:30"
+34.64555	133.92480	岡山珈琲館			cafe								06:30-24:00; Fr-Sa 06:30-01:00
+34.64491	133.92530	いろり茶屋 萬久			restaurant							japanese
+34.64293	133.92473	しゃぶ葉			restaurant							buffet
+34.64257	133.92480	ラーメン山岡家			restaurant							ramen
+34.64297	133.92518	喫茶 ノア			cafe
+34.64160	133.93061	春日神社			place_of_worship
+34.64452	133.93047	カフェ 麻			cafe
+34.64338	133.93686	帆干山									peak
+34.64288	133.94330	ヤマザキショップ				convenience
+34.64258	133.94310	カフェテリア			cafe
+34.65195	133.90488	ファミリーマート				convenience
+34.64732	133.90567	焼肉元気一			restaurant							barbecue
+34.64703	133.90492	東風			restaurant							barbecue
+34.64720	133.90457	エムエム薬局			pharmacy
+34.64760	133.90458	手打ちうどん藤善			restaurant							noodle;udon
+34.65102	133.90871	ザグザグ			pharmacy
+34.65093	133.90816	もち吉				confectionery
+34.65090	133.90519	岡山大元食堂			restaurant
+34.64789	133.90411	ハローズ				supermarket
+34.64777	133.90361	しまむら				clothes
+34.65028	133.90822	L/Bloomer			fast_food								"Mo off; Tu-Sa 11:00-17:00,19:00-24:00; Su 11:00-18:00"				12	20
+34.64786	133.90764	もりのくまさん				pastry
+34.64790	133.90355	ダイソー				variety_store
+34.64673	133.90439	らぁめん くう屋			restaurant							ramen
+34.64673	133.90447	和兵衛			restaurant							udon
+34.64672	133.90433	kitchen 結			restaurant
+34.64672	133.90428	みふね			pub
+34.64690	133.90524	中華料理 香徳園			restaurant							chinese
+34.64657	133.90533	さかな処 和			restaurant
+34.64656	133.90501	八剣伝			pub
+34.64859	133.90489	寿司・和食 富久屋			restaurant							japanese;sushi
+34.65200	133.91214	ローソン				convenience
+34.64730	133.91307	インドダイニングカフェ アサ			restaurant							indian
+34.64573	133.91219	リサイクルソーコ				second_hand							10:00-20:00
+34.64605	133.91219	酔虎伝			pub
+34.64741	133.91077	大元							station
+34.65115	133.91104	セブン-イレブン				convenience
+34.64566	133.91252	ステーキのあさくま			restaurant							steak_house	11:00-23:00
+34.64563	133.91315	くすりのラブ			pharmacy								09:00-22:00
+34.64609	133.91254	南風			restaurant							savory_pancakes
+34.64732	133.91268	中華そば広松			restaurant							noodle;ramen
+34.64880	133.91306	THE GOLD				second_hand
+34.64959	133.91247	純生食パン工房HARE/PAN				bakery
+34.64939	133.91188	ビジネスホテルなかみ					hotel
+34.64923	133.91168	ビジネスホテルなかみ					hotel
+34.64842	133.91176	やきとり大吉			pub
+34.64764	133.90986	ローソン				convenience							24/7
+34.64611	133.91262	お好み 鉄板 どろ 大元店			restaurant
+34.65051	133.91436	くすりのレデイ			pharmacy
+34.64896	133.91615	たぬき屋			restaurant							udon
+34.64914	133.91305	セブン-イレブン				convenience
+34.64650	133.91255	トーチカ			cafe
+34.65059	133.91062	patisserie R				pastry
+34.65634	133.90869	ファミリーマート				convenience							24/7
+34.65622	133.90629	函館市場			restaurant							sushi
+34.65578	133.90491	レチターレ・グレ			restaurant								"11:00-14:00,18:00-21:30"
+34.65589	133.90526	フェリーチェ			restaurant							italian
+34.65624	133.90837	船越薬局			pharmacy
+34.65253	133.90549	大供西部土地区画整理竣工記念碑								memorial
+34.65325	133.90473	町の焼きたてパン屋さん Ciel				bakery
+34.65345	133.90478	博多家			restaurant
+34.65227	133.90445	ら・む～マート				supermarket
+34.65697	133.90604	やきやき亭			fast_food
+34.65838	133.90939	JR貨物食堂			restaurant
+34.65812	133.90849	由利			restaurant
+34.65442	133.91157	profoods				supermarket
+34.65437	133.91212	スシロー		壽司郎	fast_food							sushi
+34.65651	133.91511	ローソン				convenience
+34.65776	133.91188	CircleK				convenience
+34.65312	133.91219	天下一品			restaurant							ramen
+34.65354	133.91218	来来亭		来来亭	restaurant							ramen
+34.65590	133.91182	すし丸			restaurant							sushi
+34.65399	133.91085	新鮮市場きむら				supermarket
+34.65694	133.91254	松のや			restaurant							fried_food	24/7	岡山市		厚生町2-12-15
+34.65643	133.91076	キムラヤのパン				bakery							24/7	岡山市	厚生町	3-1-20
+34.65638	133.91369	Qualia			restaurant
+34.65638	133.91290	はんこ広場				stationery
+34.65250	133.91609	RADIANCE				clothes
+34.65233	133.91533	石門別神社			place_of_worship
+34.65388	133.91256	らぁ麺さくら田			restaurant							ramen
+34.65729	133.91260	ウエルシア薬局			pharmacy	chemist
+34.65685	133.91198	焼肉家 うろこ			restaurant							barbecue
+34.65590	133.91301	Bon Pizza			restaurant							pizza	"Mo,We-Su 11:30-20:00; Tu off"				14	23
+34.65362	133.91194	THE COFFEE HOUSE			cafe							coffee_shop	Mo-Su 08:00-22:00
+34.65395	133.91079	Фреш магазин Кимура				convenience
+34.65723	133.91561	焼きもん横丁 はれ街			restaurant
+34.65730	133.91561	味のやよい			restaurant
+34.65724	133.91562	真知			restaurant
+34.65231	133.91226	牛骨ラーメンまこと屋			restaurant							ramen
+34.65573	133.91247	YOSHI			restaurant							udon
+34.65593	133.91389	ステーキ工房 桜			restaurant							steak_house		岡山市		厚生町２丁目	3	16
+34.64679	133.92091	まりんちゃん			pub
+34.64665	133.92082	とんかつの信幸			restaurant							friture
+34.64761	133.91916	有機食良品館				bakery
+34.65196	133.92074	ローソン				convenience
+34.65177	133.92069	アイン薬局			pharmacy
+34.65190	133.92072	阪神調剤薬局			pharmacy
+34.64721	133.92160	天満屋ハピーズ				supermarket
+34.64603	133.91676	マルナカ				supermarket							10:00-22:00
+34.65117	133.92256	ひがしもん薬局			pharmacy
+34.64910	133.92159	セブン-イレブン				convenience
+34.64885	133.92149	焼肉 亀家			restaurant							barbecue
+34.65080	133.92224	カフェフレンド			fast_food
+34.64738	133.92555	マクドナルド			fast_food							burger	24/7
+34.64709	133.92353	ちゅらSUN			pub
+34.64708	133.92356	大判屋				second_hand							10:00-19:00; We off
+34.64582	133.92480	ザ・めしや			restaurant							japanese	11:00-01:00
+34.64628	133.92479	味の民芸			restaurant							japanese	11:00-24:00
+34.64640	133.92435	サンキ商会 瀬戸乃屋				gift
+34.64681	133.92556	セブン-イレブン				convenience							24/7
+34.64698	133.92294	ファミリーマート				convenience							24/7
+34.64897	133.92489	熟成焼肉いちばん			restaurant							barbecue	11:00-01:00
+34.65215	133.92426	岡山正宗骨里香				supermarket
+34.65124	133.92663	日々のごはん ハナレ			restaurant
+34.65106	133.92528	95 麻辣燙			restaurant							chinese
+34.64738	133.92431	F&Y One Coin Shop				variety_store
+34.64744	133.92350	居酒屋 まこ			pub
+34.65653	133.91889	STEP!				deli
+34.65833	133.92019	とうま			pub
+34.65829	133.92019	蔦福			restaurant
+34.65831	133.92033	マルサ食堂			restaurant
+34.65832	133.92039	おむや			restaurant
+34.65605	133.92238	カードショップワカイン				games
+34.65859	133.92110	笑顔			pub
+34.65857	133.92077	カプセルイン岡山					hotel
+34.65646	133.91883	CRAZY ICE-CREAM			ice_cream
+34.65313	133.91805	ごはんや　円～えん～			pub
+34.65312	133.91811	麺匠 蔵			restaurant							ramen
+34.65307	133.91828	ひよりベーカリー				bakery
+34.65650	133.92255	海の料理らいでん			restaurant							fish
+34.65606	133.91989	焼肉ひだや			restaurant
+34.65849	133.92268	中華そば横神			restaurant							ramen
+34.65782	133.92267	串倉			restaurant
+34.65773	133.92268	胡椒亭			restaurant							steak_house
+34.65855	133.92250	ぶち			pub							barbecue
+34.65660	133.92273	たこ吉			restaurant
+34.65602	133.92261	アビスイン岡山					hotel
+34.65605	133.92224	エイコースポーツ				sports
+34.65586	133.92220	エイコースポーツ				sports
+34.65664	133.92042	くれたけイン岡山					hotel
+34.65355	133.91727	焼肉きんぐ			restaurant							japanese
+34.65272	133.91642	くいしん坊			restaurant							japanese
+34.65589	133.91961	希望								memorial
+34.65728	133.91639	CBD GREEN			restaurant								"Mo, Fr-Su 12:00-20:00; Tu-Th off"
+34.65810	133.91777	杜の街グレース				mall
+34.65813	133.91840	400℃ PIZZA			restaurant							pizza
+34.65814	133.91817	マツモトキヨシ			pharmacy
+34.65418	133.92147	創味 昇福門			restaurant							chinese
+34.65390	133.92150	焼鳥亭 とり屋			restaurant							chicken
+34.65396	133.92127	ANNEX CAFE'			cafe
+34.65299	133.92116	フレッシュ マルシェ				supermarket
+34.65249	133.92106	ほっともっと			fast_food							japanese
+34.65242	133.92131	ココカラファイン			pharmacy
+34.65234	133.92157	本家かまどや			fast_food							japanese
+34.65240	133.92138	日本調剤			pharmacy
+34.65232	133.92166	ロバ			fast_food							burger
+34.65263	133.91834	セブン-イレブン				convenience
+34.65578	133.92270	諭吉			pub
+34.65387	133.91860	焼きあご塩らー麺 おおさわ			restaurant							ramen
+34.65402	133.91905	焼きそば はらだ			restaurant
+34.65390	133.92169	食堂くるり			restaurant
+34.65282	133.92138	和膳 玄多			restaurant							japanese
+34.65294	133.92212	サンローズ			cafe
+34.65850	133.92211	魚々市			restaurant							sushi
+34.65832	133.92211	秀			restaurant							barbecue
+34.65613	133.91991	KITCHEN Comodo				bakery
+34.65489	133.92331	ファミリーマート				convenience
+34.65662	133.92318	ファミリーマート				convenience
+34.65836	133.92610	ローソン				convenience
+34.65460	133.92646	セブン-イレブン				convenience							24/7
+34.65590	133.92453	岡山ユニバーサルイン					hotel
+34.65681	133.92346	蔭涼寺			place_of_worship
+34.65652	133.92550	ラーメン大統領			restaurant							ramen
+34.65608	133.92356	ONE2ONE ビリヤード＆ダーツBAR			bar
+34.65676	133.92552	ラーメン 日生港			restaurant							ramen
+34.65669	133.92553	雲南料理 傣香			restaurant							chinese
+34.65655	133.92555	Bar Wotti			bar
+34.65658	133.92550	たいせい			restaurant							japanese
+34.65682	133.92724	Plant-Based Cafe PEACH			fast_food
+34.65680	133.92749	焼肉 きぃむらや			restaurant							barbecue
+34.65852	133.92730	自然食品さしすせそ				supermarket
+34.65653	133.92890	木下大サーカス記念館					museum
+34.65807	133.92832	成田屋			pub
+34.65832	133.92796	廣珍軒			restaurant							chinese
+34.65852	133.92348	ダルマ焼肉			restaurant							barbecue
+34.65853	133.92333	ひげ			pub
+34.65856	133.92418	四季旬彩 ありき			pub
+34.65853	133.92453	山冨士			restaurant							ramen
+34.65611	133.92805	ファミリーマート				convenience
+34.65610	133.92828	ほっかほっか亭			fast_food							japanese
+34.65834	133.92486	お好み焼き だぼ			restaurant
+34.65836	133.92466	ぎょうざ家			restaurant
+34.65854	133.92464	高田じゅんじ似の店			pub
+34.65834	133.92446	ぼくでん			restaurant
+34.65854	133.92443	トリトタコ			bar
+34.65774	133.92439	和風ダイニング すし舟			restaurant							sushi
+34.65747	133.92525	源八			restaurant							ramen
+34.65748	133.92534	竜ホルモン			restaurant							barbecue
+34.65727	133.92495	焼肉屋 大牧場			restaurant							barbecue
+34.65737	133.92493	ホットドッグ			fast_food							hot_dog
+34.65736	133.92475	魚正 山本淳			restaurant							sushi
+34.65737	133.92392	鉄板かや乃			restaurant							steak_house
+34.65832	133.92376	銀河			restaurant							barbecue
+34.65507	133.92415	PÂTISSERIE COMORU				pastry
+34.65516	133.92444	大阪お好み焼き千船			restaurant
+34.65439	133.92410	Butter room			fast_food
+34.65380	133.92445	中華家庭料理 浩源			restaurant							chinese
+34.65370	133.92423	ハートライフ薬局			pharmacy
+34.65286	133.92461	味処 一富			pub
+34.65250	133.92591	串千			restaurant
+34.65254	133.92592	家庭料理の店 だんだん			restaurant
+34.65231	133.92426	焼肉 食道園			restaurant							barbecue
+34.65234	133.92426	小小面食屋			restaurant							chinese
+34.65238	133.92426	カラオケ 泥ん娘			bar
+34.65861	133.92611	炉端焼きGorillA（ろばたやきゴリラ）			restaurant									岡山市		田町２丁目	10	13
+34.65814	133.92869	豚松			restaurant							ramen
+34.65676	133.92895	Poppinsch				clothes
+34.65749	133.92829	太陽の時代			restaurant
+34.65754	133.92828	焼肉 食道園			restaurant							barbecue;korean
+34.65787	133.92829	星乃家			restaurant							chicken
+34.65792	133.92833	焼肉ホルモンおぐさん			restaurant							barbecue
+34.65793	133.92829	銀次郎			restaurant							korean
+34.65795	133.92806	cafe Maison			fast_food
+34.65826	133.92729	岡山わいわい酒場			pub
+34.65795	133.92757	おおにし			restaurant
+34.66225	133.90346	ダイソー				variety_store
+34.66297	133.90506	喜怒哀楽			restaurant							sushi
+34.66136	133.91552	アパホテル岡山駅前					hotel							岡山市			下石井1-3-12
+34.65974	133.91605	岡山シティホテル 桑田町					hotel							岡山市	桑田町		3-30
+34.66432	133.91172	セブン-イレブン				convenience
+34.66474	133.91170	ほっともっと			fast_food							japanese
+34.66496	133.91550	Magic				clothes
+34.66481	133.91507	奈々伊			restaurant									岡山市		駅元町	8	7
+34.66026	133.91510	スーパーホテル岡山駅東口					hotel							岡山市	桑田町	17-10
+34.66475	133.91118	ら・む〜マート				supermarket
+34.66477	133.91111	ファミリーマート				convenience
+34.66177	133.91550	アパホテル岡山駅東口新館					hotel							岡山市			下石井1-3-12
+34.66089	133.91398	田吾作			pub
+34.65991	133.91260	ほっかほっか亭			fast_food							japanese
+34.65905	133.91243	くすりのおかだ				chemist
+34.65900	133.91566	田辺の薬局			pharmacy
+34.65922	133.91449	善			pub
+34.65907	133.91431	焼き菓子工房apricot				pastry
+34.65920	133.91316	三流酒場 粋や			pub
+34.65920	133.91299	萬楽			restaurant							chinese
+34.65939	133.91337	ローソン				convenience
+34.66086	133.91318	SARTORIA LUCOLT				clothes
+34.65968	133.91212	とく			restaurant							barbecue
+34.66085	133.91203	UCHIDA COFFEE			fast_food							coffee_shop
+34.66092	133.91202	岡山 いっちく			fast_food							chicken
+34.66122	133.91556	アクセアカフェ/モーニングファーム			cafe
+34.66047	133.91570	合歓			cafe
+34.66758	133.90653	光明山 光善寺		光明山 光善寺	place_of_worship
+34.66963	133.90326	國神社			place_of_worship
+34.66817	133.90736	焼肉・ホルモンギョーザの 牛すけ			restaurant							barbecue
+34.66660	133.91593	ANAクラウンプラザホテル岡山					hotel							岡山市北区	駅元町		15-1
+34.66631	133.91582	岡山シティミュージアム					museum						10:00-18:00
+34.67106	133.91210	コスモス薬局			pharmacy
+34.67070	133.91308	ポプラ				convenience
+34.67112	133.91445	さざなみ			restaurant							noodle
+34.67103	133.91125	はんこ市場				stationery
+34.67113	133.91495	石原印判店				stationery
+34.66883	133.91402	KAMP					hostel						Mo-Su 11:00-23:00					1-35
+34.66891	133.91514	もなみ				clothes
+34.66918	133.91575	倅 B食			restaurant
+34.66910	133.91575	グリル Ｂ食			restaurant
+34.66912	133.91556	Marui				clothes
+34.66911	133.91527	オンサヤ			cafe
+34.66845	133.91584	1518珈琲			cafe
+34.66694	133.91392	ポーラ化粧品				cosmetics
+34.66658	133.91419	岡山ハレルヤ福音教会			place_of_worship
+34.66652	133.91422	楓淋			restaurant							chinese
+34.66708	133.91622	虹いろ薬局			pharmacy
+34.66893	133.91614	Nico Nico Do				bakery
+34.66889	133.91560	楽天食堂家			pub
+34.66892	133.91566	安井菓子店				confectionery
+34.66891	133.91581	エダ				clothes
+34.66886	133.91495	かっきー's BAR			bar
+34.66896	133.91495	たこ福たこやき			fast_food							takoyaki
+34.66891	133.91501	ARMADILLO			pub
+34.66894	133.91546	いなか家			pub
+34.66912	133.91542	BABYLON				clothes
+34.66908	133.91442	DRIVE				clothes
+34.66910	133.91452	モト時計店				watches
+34.66908	133.91462	Selltulo				clothes
+34.66909	133.91428	イタリア惣菜屋 tomiya				deli
+34.66911	133.91519	このゆびとまれ			cafe
+34.66860	133.91428	HIMAWARI			bar
+34.66892	133.91351	糸島洋品店				clothes
+34.66906	133.91308	パン工房 愛				bakery
+34.66906	133.91314	西田祥印堂				stationery
+34.66712	133.91502	ヤマザキショップ				convenience
+34.66762	133.91532	萩原卓球用具店				sports
+34.66716	133.91552	まつのき亭			restaurant
+34.66830	133.91431	じゃんぼ			restaurant
+34.66816	133.91434	ひとみ			cafe
+34.66932	133.91411	うみの				clothes
+34.66956	133.91425	J's苑			restaurant
+34.66872	133.91576	Ryoutei 奉還町本店			restaurant							japanese	Mo-Su 11:30-23:30	岡山市	奉還町	2-5-23
+34.66672	133.91618	和食ダイニング　クリヤセン			restaurant							japanese	11:30-21:30	岡山市北区	駅元町		15-1
+34.66676	133.91620	カジュアルダイニング　ウルバーノ			restaurant							french	11:30-21:30	岡山市北区	駅元町		15-1
+34.66924	133.91583	こどもや本店				toys
+34.66685	133.90979	MEETS 岡山					guest_house						Mo-Su 09:00-23:00
+34.66851	133.91584	中華そば 浅月			restaurant							ramen
+34.66853	133.91598	冨士屋			restaurant							ramen		岡山市		奉還町２丁目	3	8
+34.66865	133.91597	Buena Vista			fast_food
+34.66848	133.91599	讃岐の男うどん 能勢			restaurant							udon
+34.66837	133.91611	韓国料理 張園			restaurant							korean
+34.66831	133.91598	お食事処 まつや			pub
+34.66824	133.91600	廣華楼			restaurant							chinese
+34.66788	133.91584	成田家			pub
+34.66775	133.91583	らーめん はなふさ			restaurant							ramen
+34.66543	133.91536	おかざき			restaurant
+34.66858	133.91424	Sala			restaurant
+34.67102	133.91232	烏城			restaurant							ramen
+34.67076	133.91308	ローソン・ポプラ				convenience
+34.66857	133.91482	生活彩家				convenience
+34.67017	133.91127	味の民芸			restaurant							udon;japanese		岡山市		奉還町４丁目	20	19
+34.66838	133.91127	大漁寿し			restaurant							sushi
+34.66797	133.91493	ドチェチェ			restaurant
+34.66897	133.91420	ハジマリニ				confectionery
+34.66700	133.91187	真瑠			restaurant							japanese
+34.67000	133.91019	ウエルシア薬局				chemist
+34.66994	133.90995	二代目鳥よし			restaurant							chicken
+34.67057	133.91109	ATH collector's shop				games
+34.66524	133.92028	ローソン				convenience
+34.66526	133.92169	松屋		松屋	fast_food							beef_bowl	24/7	岡山市北区
+34.66526	133.92158	ミナトヤ			cafe							coffee_shop
+34.66231	133.92082	Grigliata			restaurant							italian		岡山市北区幸町				2-19
+34.66044	133.91633	ホテル メルパルク岡山					hotel							岡山市	桑田町		1-13
+34.66054	133.91830	アークホテル岡山					hotel							岡山市	下石井		2-6-1
+34.66448	133.92154	みずゑ				confectionery
+34.66450	133.92178	レガロホテル					hotel
+34.66504	133.91960	CoCo壱番屋		coco壹番屋	restaurant							curry;japanese
+34.66243	133.91663	ユニクロ				clothes							Mo-Su 10:00-21:00
+34.66064	133.92025	庄や			pub
+34.66063	133.91997	鳥造			pub
+34.66135	133.92019	ローソン				convenience
+34.66331	133.92015	サンマルクカフェ			cafe							coffee_shop
+34.66518	133.92013	魚萬			pub
+34.66526	133.92012	ら・むーマート				supermarket
+34.66408	133.92016	Step SPORTS				sports
+34.66357	133.92015	ファミリーマート				convenience
+34.66340	133.92016	やきとりの扇屋			pub
+34.66524	133.91964	魚民			pub
+34.66528	133.91964	笑笑			pub
+34.66228	133.91837	3COINS				variety_store							Mo-Su 10:00-21:00
+34.66504	133.92035	小豆島ラーメンHISHIO			restaurant
+34.66144	133.92017	とらのあな				books							12:30-20:00	岡山市		幸町7	20
+34.66417	133.91935	アニメイト				anime							10:00-20:00	岡山市		本町6	30
+34.66412	133.91935	アニメイトカフェ			cafe								11:00-19:00	岡山市		本町6	30
+34.66335	133.91931	セブン-イレブン				convenience
+34.66249	133.91851	無印良品				variety_store
+34.66175	133.91717	H&M				clothes
+34.66490	133.91938	高島屋				department_store							Mo-Su 11:00-20:00
+34.66162	133.91717	ハンズ				variety_store								岡山市	下石井	1丁目	2	1
+34.66142	133.91815	イオンスタイル				supermarket								岡山市	下石井	1	2	1
+34.66526	133.92216	ローソン				convenience							24/7	岡山市		本町	3	6
+34.65874	133.91954	ローソン				convenience							24/7
+34.66065	133.91887	sorella-sorella				clothes							10:00-18:30; Su off; PH off
+34.66026	133.91893	セブン-イレブン				convenience							24/7
+34.66209	133.91941	HOTEL AreaOne 岡山					hotel
+34.66087	133.91950	HABA				cosmetics
+34.66520	133.91964	ぐりぐり家			restaurant							barbecue
+34.66503	133.91953	西龍軒			restaurant							chinese
+34.66504	133.91964	Boo Boo Monster			restaurant							noodle
+34.66508	133.91964	両国さかなや道場			restaurant
+34.66504	133.91968	Mugen			restaurant
+34.66509	133.91995	form			bar
+34.66505	133.91995	近藤傳八商店			pub
+34.66506	133.92015	BALSA BALSA			restaurant
+34.66509	133.92015	ヒトヨシロクメ堂			restaurant
+34.66510	133.92135	BAKU			pub
+34.66506	133.92135	NOWA			restaurant
+34.66505	133.92126	ウエノ薬局			pharmacy
+34.66505	133.92121	楽蔵			pub
+34.66505	133.92115	がってん八兵衛			pub
+34.66511	133.92109	ALTIMA			bar
+34.66505	133.92110	壱厘酒蔵			pub
+34.66505	133.92103	本町ココバル55酒場			pub
+34.66504	133.92039	ラ・シェリ			bar
+34.66504	133.92043	隠岐の島ラーメン			restaurant							noodle
+34.66504	133.92047	花門S			restaurant							okonomiyaki	Tu-Su 11:30-23:00	岡山市		本町	2	22
+34.66507	133.92053	串どり			pub
+34.66513	133.92199	岡山ワシントンホテルプラザ					hotel							岡山市		本町	3	6-201
+34.66522	133.92225	明り家			restaurant
+34.66517	133.92225	柚柚			pub
+34.66511	133.92225	岡山藩			pub
+34.66527	133.92225	火蔵			pub
+34.66506	133.92225	MARUCONI			pub
+34.66517	133.92156	一之蔵			pub
+34.66514	133.92156	蔵			pub
+34.66510	133.92156	ミライザカ			pub
+34.66507	133.92156	ウメ子の家			pub
+34.66527	133.92243	キリン堂洋装店				clothes
+34.66396	133.91935	ドン・キホーテ				variety_store							24/7
+34.66420	133.92015	胡白			pub
+34.66432	133.92005	又来軒			restaurant
+34.66488	133.91957	Coach				bag
+34.66474	133.91944	ケーニヒスクローネ				confectionery
+34.66480	133.91944	御座候				confectionery
+34.66445	133.91946	好日山荘				outdoor
+34.66473	133.92039	やまかわ薬局			pharmacy
+34.66470	133.92120	cheri			bar
+34.66468	133.92127	焼肉 ひだや			restaurant
+34.66472	133.92131	代々木ミルクホール			pub
+34.66470	133.92131	薄利多賣半兵ヱ			pub
+34.66468	133.92135	中華そば 山富士			restaurant							ramen
+34.66474	133.92136	てっぱん家 青山			restaurant
+34.66477	133.92136	おいち			pub
+34.66480	133.92136	いちぜん			pub
+34.66483	133.92136	あじ彩			restaurant
+34.66486	133.92126	HACHIYA			restaurant							barbecue
+34.66488	133.92136	4GATS			restaurant
+34.66492	133.92124	Luida			bar
+34.66492	133.92129	ご馳走屋			pub
+34.66492	133.92133	290BAR			bar
+34.66492	133.92137	大幸			restaurant
+34.66487	133.92120	樽げん			pub
+34.66487	133.92112	鳥好			pub
+34.66487	133.92085	びすとろ家			restaurant
+34.66482	133.92085	庄や			pub
+34.66493	133.92074	手品家			bar
+34.66489	133.92074	鳥放題			pub
+34.66485	133.92074	そそう			pub
+34.66481	133.92074	餃子の王将			restaurant							chinese;gyoza
+34.66481	133.92036	ごろ兵衛			pub
+34.66489	133.92036	鳥放題			pub
+34.66493	133.92036	NOB			bar
+34.66482	133.92030	ボストンステーキ			restaurant
+34.66449	133.92129	ILMARE			pub
+34.66452	133.92129	魚均			pub
+34.66454	133.92129	弁慶			pub
+34.66457	133.92129	CONI			restaurant
+34.66459	133.92129	餃子屋			pub
+34.66444	133.92131	たき火			pub
+34.66430	133.92130	どどど			pub
+34.66470	133.92226	炫家			pub
+34.66474	133.92226	福わうち			pub
+34.66478	133.92226	旬味 樋口			restaurant
+34.66474	133.92210	たん屋びぜん			pub
+34.66478	133.92210	Trois bar			bar
+34.66485	133.92210	PINBALL CAFE			bar
+34.66489	133.92210	POWER HOUSE				variety_store
+34.66481	133.92210	本町ぐるバル酒場			pub
+34.66474	133.92153	三枚目 貝柱海老蔵			pub
+34.66469	133.92153	とり地蔵			pub
+34.66491	133.92190	BENEFIT CAFE			cafe
+34.66482	133.92188	ベネフィットホテル					hotel
+34.66490	133.92177	活力商店			pub
+34.66483	133.92177	ともぞう			pub
+34.66354	133.92004	坐			pub
+34.66340	133.92005	ビジネスホテル新子					hotel
+34.66355	133.91930	麺屋たくみ			restaurant							ramen
+34.66362	133.91928	Max Mara				clothes
+34.66394	133.92097	RUSH			bar
+34.66394	133.92104	風風ラーメン			restaurant
+34.66401	133.92079	目利きの銀次			pub
+34.66410	133.92079	丹波黒どり農場			pub
+34.66398	133.92091	次元			pub
+34.66394	133.92061	ASICS				shoes
+34.66394	133.92054	cafe moni			cafe
+34.66393	133.92043	明神丸			pub
+34.66415	133.92035	in			cafe
+34.66422	133.92035	VESTI			bar
+34.66419	133.92035	アンティーク			bar
+34.66413	133.92035	お肉とワイン			restaurant
+34.66408	133.92035	鳥メロ			pub
+34.66401	133.92035	アシスポ				sports
+34.66272	133.91993	牛角			restaurant							barbecue
+34.66274	133.92007	Juicy			restaurant
+34.66267	133.92007	とろ鮪			pub
+34.66244	133.92019	又兵衛			pub
+34.66249	133.92014	ボードウォーク				games
+34.66246	133.92057	宮脇印判店				stationery
+34.66243	133.92128	STORY				variety_store
+34.66225	133.92037	倉敷串カツ			pub
+34.66237	133.92037	CREPE DE GIRAFE				confectionery
+34.66153	133.92047	高田屋			restaurant
+34.66043	133.92027	ポセイドン			cafe
+34.65926	133.92030	いし松			pub
+34.65951	133.92028	With			bar
+34.65946	133.92028	スモール			bar
+34.65944	133.92028	ロッキード			bar
+34.65949	133.92028	くろねことまと			bar
+34.65941	133.92028	焼肉 千祥。			restaurant							barbecue
+34.65966	133.92027	若大将			pub
+34.65985	133.92025	頌			pub
+34.65997	133.92025	HOME			bar
+34.66007	133.92000	TABLOID			bar
+34.66029	133.92009	SORANONA			restaurant
+34.66456	133.92249	THE EURO			restaurant
+34.66437	133.92249	華菜家			restaurant
+34.66437	133.92238	Cucina			restaurant
+34.66428	133.92249	相席屋			pub
+34.66451	133.92224	肉とレモン			pub
+34.66457	133.92155	丸屋			pub
+34.66405	133.92191	火と粋			pub
+34.66394	133.92238	くすりのフジワラ 長生堂			pharmacy
+34.66395	133.92244	Hideout			bar
+34.66391	133.92249	いちぎん			bar
+34.66398	133.92254	嘴			restaurant
+34.66405	133.92248	レオン			restaurant
+34.66399	133.92224	アネックス					hotel
+34.66416	133.92191	ぼんくら			pub
+34.66371	133.92256	Funtazist			bar
+34.66371	133.92250	みつば			pub
+34.66378	133.92249	CANDIES			bar
+34.66376	133.92236	あきづ			restaurant
+34.66374	133.92191	Duomo			restaurant
+34.66374	133.92183	glance			restaurant
+34.66374	133.92176	日正堂				books
+34.66380	133.92168	BUGSY			bar
+34.66373	133.92168	よろずや			pub
+34.66367	133.92168	咲咲			pub
+34.66368	133.92159	HALET			bar
+34.66368	133.92152	BUNNIES			bar
+34.66380	133.92157	ダルマ本舗			pub
+34.66373	133.92160	とり鉄			pub
+34.66373	133.92153	どさん子			restaurant
+34.66277	133.92161	ファミリーマート				convenience
+34.66271	133.92176	円円			pub
+34.66273	133.92187	かいばら			pub
+34.66273	133.92198	A-ROD			bar
+34.66272	133.92248	マイラ					hotel
+34.66285	133.92249	一楽			restaurant
+34.66309	133.92249	Il Bruschetta			restaurant
+34.66333	133.92244	HOTEL LIVEMAX					hotel
+34.66246	133.92172	K STREET			bar
+34.66240	133.92186	さき			pub
+34.66237	133.92193	ALDIES				clothes
+34.66238	133.92200	ヤマブ薬局			pharmacy
+34.66240	133.92219	andee			bar
+34.66241	133.92227	豆金魚			pub
+34.66240	133.92246	FOREST HILLS				sports
+34.66241	133.92256	ポプラ				convenience
+34.66138	133.92257	TAPAS			restaurant
+34.66179	133.92228	サカエ薬局			pharmacy
+34.66204	133.92246	琉球御殿			pub
+34.66014	133.92124	や台ずし			pub
+34.66015	133.92149	おかいち			pub
+34.65876	133.92052	磯			pub
+34.65958	133.92049	ファミリーマート				convenience
+34.65967	133.92048	だんだん亭			pub
+34.65974	133.92048	貫太のすし			restaurant
+34.66007	133.92046	温羅家			pub
+34.66008	133.92101	ふうか			pub
+34.66522	133.92230	焼肉酒場たけちゃん			pub							barbecue
+34.66527	133.92230	岡山餃子製作所			restaurant							chinese
+34.66204	133.92256	瀬戸内バル西川テラス			pub
+34.65943	133.92266	勘八			pub
+34.66345	133.91737	三井ガーデンホテル岡山					hotel
+34.66403	133.91753	ホテルグランヴィア岡山					hotel							岡山市		駅元町	1	5
+34.66524	133.92043	聚楽の園			restaurant							barbecue
+34.66522	133.91974	なんぼや				jewelry
+34.66452	133.91725	マツモトキヨシ			pharmacy	chemist
+34.66439	133.91712	キャンドゥ				variety_store
+34.66516	133.91780	マクドナルド			fast_food							burger
+34.66480	133.91751	ユアーズ				supermarket
+34.65907	133.91704	ぼっけゑラーメン			restaurant							ramen
+34.66477	133.91944	モロゾフ				confectionery
+34.66467	133.91978	明治屋ストアー				supermarket
+34.66462	133.91937	カステラ銀装				confectionery
+34.66471	133.91964	たこ八			fast_food
+34.66485	133.91982	THE COFFEE PARLOUR-喫茶室‐			cafe
+34.66486	133.91976	四陸（フォールー）			restaurant							chinese
+34.66484	133.91943	フルーツ アンシャンテ				confectionery
+34.66481	133.91977	ボンシャペリー				confectionery
+34.66487	133.91946	オリーブマノン				cosmetics
+34.66505	133.92033	隠岐の島ラーメン			restaurant							ramen
+34.66492	133.92047	オリエンタルラウンジ			bar
+34.66481	133.91958	Louis Vuitton				clothes
+34.66485	133.91957	Chanel				clothes
+34.66477	133.91958	LOEWE				fashion_accessories
+34.66477	133.91982	Dior				clothes
+34.66469	133.92002	Givenchy				clothes
+34.66468	133.91997	Jill Stuart				fashion_accessories
+34.66460	133.92003	Shiseido				cosmetics
+34.66467	133.92002	クレ・ド・ポー ボーテ				cosmetics
+34.66476	133.92002	Salvatore Ferragamo				shoes
+34.66472	133.92002	Tod's				shoes
+34.66472	133.91996	フルラ				fashion_accessories
+34.66476	133.92010	GHERARDINI				bag
+34.66473	133.91982	23区				fashion_accessories
+34.66470	133.91982	LANVIN				fashion_accessories
+34.66470	133.91988	ブランベール				clothes
+34.66480	133.91998	スペッチオ				clothes
+34.66474	133.91988	ビースリー				clothes
+34.66463	133.92002	Triumph				clothes
+34.66470	133.91936	レリアン				clothes
+34.66479	133.91937	ミキハウス				clothes
+34.66167	133.91841	倉式珈琲店			cafe
+34.66263	133.91753	イング				clothes
+34.66240	133.91744	Gap				clothes
+34.66240	133.91728	Zara				clothes
+34.66206	133.91727	タリーズコーヒー			cafe							coffee_shop
+34.66200	133.91710	Honeys				clothes
+34.66183	133.91710	ムラサキスポーツ				sports
+34.66217	133.91767	ライトオン				clothes
+34.66223	133.91709	靴下屋				clothes
+34.66223	133.91987	岡山ビブレ				mall
+34.66089	133.91729	ピュアリティまきび					hotel
+34.66334	133.91857	カンコーショップ				clothes
+34.66245	133.91708	BRICK HOUSE by Tokyo Shirts				clothes
+34.66240	133.91709	スヌーピータウンショップ				toys
+34.66234	133.91709	ヴィレッジヴァンガード				books
+34.66225	133.91742	マルゴデリ			fast_food
+34.66246	133.91761	未来屋書店				books
+34.66214	133.91857	しゃぶしゃぶ美山			restaurant
+34.66223	133.91856	猫カフェMOCHA			cafe
+34.66260	133.91809	ラーメン東大			restaurant							ramen
+34.66253	133.91809	ホビーゾーン				toys
+34.66252	133.91800	GiGOコラボカフェスタンド岡山				toys
+34.66433	133.92249	尾道らーめん燈			restaurant							ramen
+34.66442	133.92249	CRAZY STEAK～クレイジーステーキ～			restaurant							steak_house
+34.66434	133.92243	本気のだいちゃん			pub
+34.66441	133.92243	いとう			restaurant							seafood
+34.66259	133.91848	ガシャポン				toys
+34.66342	133.92013	ミライザカ			pub
+34.66307	133.92011	焼酎と地鶏と魚の店 あべべ			pub
+34.66308	133.92019	エレガンスみやけ				clothes
+34.66296	133.92019	和麺ぐり虎			restaurant							ramen
+34.66505	133.92005	ING			bar
+34.66504	133.92216	明り家			pub
+34.66506	133.92009	ファイブ			pub
+34.66487	133.92031	BOSTON STEAK			restaurant
+34.66491	133.92069	しんぱち			restaurant							chicken
+34.66487	133.92233	マルキ			pub
+34.66505	133.92209	しゅはり			pub
+34.66506	133.92170	岡山そだち			restaurant
+34.66451	133.92203	どすこい			pub
+34.66491	133.92102	村瀬			restaurant
+34.66484	133.92099	鳥貴族			pub
+34.66472	133.91944	京菓匠 鶴屋𠮷信				confectionery
+34.66462	133.91944	三喜屋珈琲			cafe							coffee_shop
+34.66474	133.91958	Bobbi Brown				cosmetics
+34.66472	133.91958	ロエベ				clothes
+34.66470	133.91958	Swarovski				jewelry
+34.66191	133.91841	フレッシュネスバーガー			fast_food							burger
+34.66469	133.91944	西洋菓子 鹿鳴館				confectionery
+34.66131	133.91943	岡山・吉兆庵美術館					museum						Mo-Su 10:00-17:00
+34.66138	133.91946	源吉兆庵				confectionery							Mo-Su 09:30-19:00
+34.66135	133.91947	西洋菓子 鹿鳴館				confectionery
+34.66131	133.92040	翠玉園			restaurant							japanese
+34.66132	133.92043	ジャンガラ			restaurant							korean
+34.66012	133.92011	柳町自転車商会			restaurant
+34.66011	133.92017	京もつ鍋ホルモン朱々			restaurant							barbecue
+34.65932	133.92030	ラーメン巳;居酒屋巳太郎			restaurant
+34.66252	133.91708	Sanrio				gift
+34.66472	133.92153	本町酒場 じゃじゃ馬			pub
+34.66357	133.91781	鈴乃屋				clothes
+34.66377	133.91820	ローソン				convenience								岡山市		下石井１丁目	1	17
+34.66372	133.91825	ホテルトレンド					hotel							岡山市		下石井１丁目	1	17
+34.66422	133.91743	セブン-イレブン				convenience
+34.66417	133.91739	中華そば 冨士屋			restaurant							ramen
+34.66394	133.91723	アビステホテルブティック				fashion_accessories
+34.66389	133.91720	日本料理 吉備膳			restaurant							japanese
+34.66396	133.92034	トリキチ商店			pub
+34.66372	133.92118	旬や 岩手川			restaurant							fish
+34.66381	133.92118	錦町たん屋びぜん			restaurant							steak_house
+34.66381	133.92113	CRISPY CHICKEN n' TOMATO			restaurant							korean;chicken
+34.66396	133.92218	ホテルマイステイズ岡山					hotel
+34.66438	133.92221	台灣屋台101			restaurant
+34.66413	133.92191	PACO			pub
+34.66182	133.92159	そば処水谷			restaurant							japanese	"Mo,Th-Su 11:00-17:00; Tu 11:00-15:00; We off"
+34.66379	133.91871	コア薬局			pharmacy									岡山市			1	1
+34.66207	133.91857	明神丸			restaurant							fish;seafood
+34.66164	133.91752	スターバックス			cafe							coffee_shop
+34.66176	133.91751	未来屋書店				books
+34.66187	133.91798	メガスポーツ				sports
+34.66218	133.91710	WEGO				clothes
+34.66216	133.91743	サーティワンアイスクリーム			ice_cream
+34.66230	133.91726	BLUE jewelry				jewelry
+34.66210	133.91744	ふりそでMODE				clothes
+34.66203	133.91746	INGNI				clothes
+34.66259	133.91753	LEPSIM				clothes
+34.66242	133.91754	LUPIS				fashion_accessories
+34.65907	133.91722	うどん 蕾			restaurant							udon
+34.65919	133.91780	足高薬局			pharmacy
+34.65906	133.91755	三方らーめん おお田			restaurant							ramen
+34.65907	133.91749	大吉			restaurant							ramen
+34.65906	133.91733	スパゲッツ ダンディ			restaurant
+34.65906	133.91848	らーめん 加藤商店			restaurant							ramen
+34.65904	133.91808	成田家			pub
+34.65905	133.91816	チコ			bar
+34.66007	133.91824	つくね			pub
+34.66008	133.91818	海幸			restaurant							regional;japanese
+34.65904	133.91727	どん者加藤商店			restaurant
+34.65999	133.91663	岡山シティホテル桑田町					hotel
+34.66002	133.91668	木村屋				bakery
+34.66513	133.92216	一蔵&オンディーヌ				clothes
+34.66227	133.92745	The Suit Company				clothes
+34.66520	133.92373	味司 野村			restaurant							japanese	Mo-Su 11:00-21:00	岡山		平和町	1	10
+34.66455	133.92547	平醫山 金剛寺		金剛寺	place_of_worship
+34.66516	133.92530	平医山 円覚寺 藥師院		藥師院	place_of_worship
+34.66437	133.92739	出雲大社岡山分院		出雲大社岡山分院	place_of_worship
+34.66515	133.92926	晴れの国おかやま館				gift
+34.66376	133.92646	なか卯			fast_food							udon
+34.65886	133.92930	ライブハウスバード 岡山			bar									岡山市	表町	3		6-3 福原ビル2F
+34.66486	133.92443	柴岡山 光珍寺			place_of_worship
+34.66484	133.92320	後楽ホテル					hotel
+34.66464	133.92649	餃子酒場 ヒトヨシロクメ堂			pub
+34.66459	133.92651	金八ラーメン			restaurant							noodle
+34.66303	133.92595	ローソン				convenience
+34.66136	133.92893	ロフト				variety_store
+34.66147	133.92934	無印良品				variety_store
+34.66279	133.92657	紀伊國屋書店				books
+34.66263	133.92668	The North Face				clothes
+34.66264	133.92691	Columbia				clothes
+34.66260	133.92596	ONLY				clothes
+34.66503	133.92436	れいこ			pub
+34.66503	133.92445	ゆめ家			pub
+34.66510	133.92483	HOTEL SUNSHINE					hotel
+34.66527	133.92435	ベクトル				second_hand
+34.66528	133.92442	常磐木				confectionery
+34.66517	133.92576	PINE & SONS			bar
+34.66403	133.92306	のどのばし			pub
+34.66415	133.92307	餃子屋とよじ			pub
+34.66435	133.92300	モック			pub
+34.66447	133.92306	とりえもん			pub
+34.66489	133.92303	マツモトキヨシ			pharmacy
+34.66490	133.92381	フリーク			pub
+34.66490	133.92370	ゴッち			pub
+34.66490	133.92358	岡山農業高校レストラン			pub
+34.66415	133.92333	らしさ			pub
+34.66455	133.92434	もりもと			pub
+34.66490	133.92403	Bacco			restaurant
+34.66401	133.92359	一直			restaurant
+34.66421	133.92375	LAGER			pub
+34.66445	133.92358	盃花羅亭			restaurant
+34.66499	133.92924	ALIDELI				deli
+34.66519	133.92927	a*shu				clothes
+34.66502	133.92753	かわかみ			pub
+34.66362	133.92673	おきちゃん			restaurant
+34.66374	133.92674	度々			pub
+34.66393	133.92800	SWINDLE				clothes
+34.66389	133.92792	キャッスル			cafe
+34.66392	133.92720	Chirori			restaurant
+34.66394	133.92708	MERHABA			restaurant
+34.66375	133.92666	鳥造			pub
+34.66375	133.92657	鳥兄弟			pub
+34.66485	133.92689	サカエ薬局			pharmacy
+34.66476	133.92653	赤木電機				electronics
+34.66372	133.92590	Wasuke			pub
+34.66371	133.92350	魚や大将			restaurant
+34.66371	133.92382	山村薬品			pharmacy
+34.66377	133.92436	コニ式			pub
+34.66363	133.92412	DECADE				clothes
+34.66356	133.92436	たてなが屋			pub
+34.66355	133.92409	one day				clothes
+34.66349	133.92434	THE CARNE			pub
+34.66327	133.92413	作東			pub
+34.66306	133.92417	平和			cafe
+34.66306	133.92408	BAR SEVEN			bar
+34.66240	133.92282	緑と花　光と水								memorial
+34.66012	133.92310	たまち堂薬品			pharmacy
+34.66297	133.92921	備万				clothes
+34.66307	133.92921	MASAYA				cosmetics
+34.66311	133.92921	Gems Palette				second_hand
+34.66320	133.92922	TAKAKI				clothes
+34.66323	133.92922	万京				clothes
+34.66331	133.92922	KATAYAMA				clothes
+34.66336	133.92923	Galet				clothes
+34.66339	133.92923	BROOK LUNE				clothes
+34.66342	133.92923	大吉				second_hand
+34.66345	133.92923	tonica			pub
+34.66356	133.92924	SPACE 55				clothes
+34.66370	133.92924	Pros・y				clothes
+34.66290	133.92920	ダイコクドラッグ			pharmacy	chemist
+34.66302	133.92921	COCO				variety_store
+34.66316	133.92921	ヒカリ				clothes
+34.66327	133.92922	POLA				cosmetics
+34.66375	133.92925	しまや				shoes
+34.66282	133.92920	栄太楼				confectionery
+34.66277	133.92920	KAIZU				clothes
+34.66268	133.92920	ルーク神戸				clothes
+34.66263	133.92920	かんさい				clothes
+34.66090	133.92540	ラム肉バル結			restaurant
+34.66276	133.92648	うのまち珈琲店			cafe
+34.66086	133.92556	HaRuKa			restaurant							french;italian
+34.66179	133.92933	中山靴店				shoes
+34.66253	133.92874	Rolex				watches
+34.66253	133.92885	Cartier				jewelry
+34.66247	133.92903	銀座ダイヤモンドシライシ				jewelry
+34.66223	133.92836	Tiffany & Company				jewelry
+34.65996	133.92446	田町温泉			public_bath
+34.66154	133.92880	ユーハイム				confectionery
+34.66201	133.92909	Saint Laurent				clothes
+34.66210	133.92911	タケオキクチ				clothes
+34.66168	133.92876	dunhill				clothes
+34.66191	133.92905	Paul Smith				clothes
+34.66190	133.92877	レセント				clothes
+34.66180	133.92916	ブラックレーベル・クレストブリッジ				clothes
+34.66170	133.92903	マッキントッシュ ロンドン				clothes
+34.66164	133.92902	Max Mara				clothes
+34.66147	133.92884	コンプレックス ビズ				fashion_accessories
+34.66174	133.92908	カネボウ				cosmetics
+34.66183	133.92899	アガット				jewelry
+34.66212	133.92882	RMK				cosmetics
+34.66209	133.92883	SK-Ⅱ				cosmetics
+34.66204	133.92895	Dior				clothes
+34.66213	133.92894	Tiffany & Company				jewelry
+34.66195	133.92896	L'Occitane				cosmetics
+34.66189	133.92895	カバーマーク				cosmetics
+34.66192	133.92896	ESTEE LAUDER				cosmetics
+34.66197	133.92877	Polo Ralph Lauren				clothes
+34.66204	133.92888	4℃				jewelry
+34.66208	133.92877	シビラ				clothes
+34.66204	133.92877	Lacoste				clothes
+34.66200	133.92895	モガ				clothes
+34.66194	133.92877	エポカ				clothes
+34.66182	133.92879	紀ノ国屋				supermarket
+34.66158	133.92902	Swarovski				jewelry
+34.66171	133.92876	Emporio Armani				clothes
+34.66174	133.92876	TRUNK				clothes
+34.66200	133.92936	サンマルクカフェ			cafe							coffee_shop
+34.66227	133.92935	築地銀だこ			fast_food							takoyaki
+34.66212	133.92837	fitfit				shoes
+34.66205	133.92842	SASAYAIORI+			cafe
+34.66224	133.92844	ふくみ家			restaurant							ramen
+34.66229	133.92805	スターバックス			cafe							coffee_shop		岡山市		中山下２丁目	3	4
+34.66125	133.92834	プチアンジュ			restaurant
+34.66149	133.92841	イビサ				bag
+34.66146	133.92892	MASTER BUNNY EDITION				fashion_accessories
+34.65971	133.92768	デイリーヤマザキ				convenience
+34.65966	133.92768	dining garden			restaurant
+34.66297	133.92797	ダイソー				variety_store
+34.66320	133.92796	日本キリスト教団			place_of_worship
+34.66265	133.92660	ビームス				clothes
+34.66260	133.92689	The North Face				clothes
+34.66283	133.92679	THE STYLE			restaurant
+34.66283	133.92686	Restaurant SORA			restaurant
+34.66275	133.92875	蝶鮫屋				deli
+34.66275	133.92877	蝶鮫屋			restaurant
+34.66259	133.92874	天満屋ウォッチギャラリー				watches
+34.66260	133.92881	天満屋 ジュエリーショップ				jewelry
+34.66256	133.92877	Jaeger-LeCoultre				watches
+34.66257	133.92881	Longines				watches
+34.66272	133.92874	I-PRIMO				jewelry
+34.66124	133.92934	ドトールコーヒーショップ			cafe							coffee_shop
+34.66201	133.92877	アダバット				clothes
+34.66392	133.92832	わたなべ生鮮館 柳川いちば				supermarket								岡山市		中山下1丁目	4	113
+34.66414	133.92865	成田家			pub
+34.66060	133.92935	神戸 iride				clothes
+34.66062	133.92807	ReSeT 岡山本店				fashion_accessories
+34.66174	133.92871	本髙砂屋				confectionery
+34.66187	133.92916	Shiseido				cosmetics								岡山市		表町２丁目	1	1
+34.66167	133.92895	Bobbi Brown				cosmetics
+34.66198	133.92917	ロペ				clothes
+34.66192	133.92917	Triumph				clothes
+34.66195	133.92917	Wacoal				clothes
+34.66183	133.92917	ダックス				clothes
+34.66153	133.92911	志満秀				confectionery
+34.66148	133.92910	坂角総本舗				confectionery
+34.66200	133.92889	鹿鳴館				pastry
+34.66068	133.92588	セブン-イレブン				convenience							24/7
+34.66063	133.92591	ドミノ・ピザ			fast_food							pizza
+34.66094	133.92528	Italian Cafe Ramo			restaurant							italian
+34.66094	133.92534	Cafe/510			fast_food
+34.66095	133.92522	sobabar 水谷			restaurant							soba
+34.66094	133.92493	桃の花			restaurant							seafood;japanese
+34.66095	133.92509	久美			pub
+34.66091	133.92534	炭火焼肉 葫蘆			restaurant							barbecue
+34.66090	133.92473	Bar Liberta			bar
+34.65982	133.92435	尾道らーめん 燈			restaurant							ramen	"Tu-Su 11:00-14:00,18:00-00:30"	岡山市		田町２丁目	6	26
+34.65880	133.92904	Cultural Maison KOTYAE			fast_food
+34.65885	133.92904	そばらや				stationery
+34.65935	133.92925	GALLERY & CAFE ARIGATOU FARM			fast_food
+34.65940	133.92905	カタヤマ店				bag
+34.66224	133.92935	ビアンコ			fast_food
+34.66206	133.92936	うどん およべ			restaurant							udon
+34.66244	133.92935	ノラネコ食堂			restaurant
+34.66434	133.92297	焼肉ホルモン まんぷく			restaurant							barbecue
+34.66428	133.92299	炭火焼鳥 京			restaurant							chicken
+34.66158	133.92875	岡山贔屓				gift
+34.66424	133.92714	麺酒一照庵			restaurant							ramen
+34.66464	133.92646	天鶏			restaurant							chicken
+34.66188	133.92909	福砂屋				confectionery
+34.66197	133.92909	J.PRESS				clothes
+34.66195	133.92909	夜寿司			restaurant							sushi
+34.66163	133.92899	LANVIN				clothes
+34.66151	133.92876	ミキモト				jewelry
+34.66163	133.92910	アンリ・シャルパンティエ				confectionery
+34.66161	133.92910	文明堂				confectionery
+34.66159	133.92909	御座候				confectionery
+34.66392	133.92475	ラコスバーガー			fast_food							burger
+34.66378	133.92476	本格焼肉 炭火庵 犇き堂			restaurant							barbecue
+34.66412	133.92459	ローソン				convenience
+34.66392	133.92505	あぁ それなのに おかやまっこ			pub
+34.66394	133.92541	黒ひげ			pub
+34.66394	133.92532	とん平			restaurant
+34.66403	133.92521	道ら喰酒場あき			pub
+34.65885	133.92531	夜寿司			restaurant							sushi
+34.66237	133.92534	保護猫カフェ　ルアナ			cafe
+34.66239	133.92465	酒菜屋 古粋			pub
+34.66242	133.92408	マルゴデリ			fast_food							juice
+34.66243	133.92341	日本料理 ます田			restaurant							japanese
+34.66239	133.92316	玉山名史刀					gallery
+34.66205	133.92348	きりん屋			restaurant
+34.66144	133.92306	VINES			restaurant							french
+34.66139	133.92306	Figo			restaurant							italian
+34.66200	133.92439	Ryoutei			restaurant
+34.66228	133.92433	BAR GROWING			bar
+34.66242	133.92355	daidai			fast_food
+34.66043	133.92321	食楽日和 ほのか			restaurant							japanese
+34.66012	133.92337	めだか			restaurant
+34.66279	133.92440	Allday Stand			cafe							cake;hot_dog;dessert	"Mo off; Tu-Th,Su 11:00-20:00; Fr-Sa 11:00-24:00"				9-30	1F
+34.66386	133.92918	Stand Bar Retrie			bar
+34.66387	133.92913	irise				clothes
+34.66375	133.92903	おかべ			restaurant
+34.66389	133.92890	成ると			pub
+34.66375	133.92866	スンダルマハール			restaurant							indian
+34.66375	133.92874	二階のフレン家			restaurant							french
+34.66376	133.92869	せんべろ			restaurant
+34.66376	133.92843	麺と定食 じゃんがら亭			restaurant							ramen
+34.66376	133.92849	ひなや			pub
+34.66403	133.92902	甘から屋 春秋菴			restaurant
+34.66415	133.92901	トライアーノ			restaurant							italian
+34.66432	133.92902	鳥こば			restaurant							chicken
+34.66435	133.92902	結 yui			restaurant
+34.66469	133.92899	岡山ラーメン 麺屋楽長。			restaurant							ramen
+34.66459	133.92900	ギャラリーかしく					gallery
+34.66390	133.92885	伊澤			restaurant							seafood
+34.66400	133.92866	Boundary 243				clothes
+34.66465	133.92843	松寿司			restaurant							sushi
+34.66442	133.92819	株式会社辻利園				confectionery
+34.66461	133.92820	古美術千成堂					gallery
+34.66471	133.92821	天理教			place_of_worship
+34.66502	133.92761	BAR SIX			bar
+34.66511	133.92651	Select Shop Roots				clothes
+34.66390	133.92861	鳥人幸吉の奉公した紙屋跡								memorial
+34.66407	133.92778	いまむら			restaurant
+34.66357	133.92885	茶屋 はな			fast_food
+34.66356	133.92904	天婦羅 ふたば			restaurant
+34.66375	133.92927	MONSTER YELLOW			fast_food							donut
+34.66375	133.92921	CHACHA				clothes
+34.66376	133.92910	豆腐処 おかべ				deli
+34.66342	133.92903	COFFEE STAND 887			cafe							coffee_shop
+34.66351	133.92885	聖家族			bar
+34.66351	133.92881	酒亭 間			pub
+34.66377	133.92887	CAFÉ & DINING DINDI			fast_food
+34.66249	133.92907	喫茶&お食事 山陽			fast_food
+34.66042	133.92879	成田家			pub
+34.66063	133.92723	多酒和彩 とっと			pub
+34.66068	133.92723	阿野			restaurant
+34.66073	133.92723	うまいもん あるもに			restaurant
+34.66077	133.92723	料理屋 箸			restaurant							japanese
+34.66081	133.92723	つけ麺 大将			restaurant							ramen
+34.66323	133.92306	やきとり一番			restaurant							chicken
+34.66319	133.92306	bar BARISA			restaurant
+34.66316	133.92304	鳥都屋			restaurant							chicken
+34.66316	133.92312	HIRATA			restaurant							ramen
+34.66306	133.92305	酒膳たいら			pub
+34.66354	133.92303	鉄板酒場 炉久			pub
+34.66312	133.92391	かざみどり			pub
+34.66305	133.92391	ガジュマル 旬ノ食ト酒			pub
+34.66192	133.92889	Tumi				bag
+34.66216	133.92877	Myun COFFRET			fast_food									岡山市		表町２丁目	1	1
+34.66173	133.92895	風乃菓 籠もよ				confectionery
+34.66252	133.92797	ドラッグセガミ				chemist								岡山市		中山下１丁目	10	30
+34.66293	133.92739	ひなた薬局			pharmacy									岡山市		中山下１丁目	9	50
+34.66740	133.91685	松屋		松屋	fast_food							beef_bowl	24/7
+34.66675	133.91827	岡山							station
+34.66582	133.92058	ファミリーマート				convenience							24/7
+34.66776	133.91701	CoCo壱番屋		coco壹番屋	restaurant							curry;japanese
+34.66894	133.91670	呉服かもや				clothes
+34.66597	133.91999	ダイワロイネットホテル					hotel
+34.66687	133.92161	中華そば こびき			restaurant
+34.66960	133.91743	La Saison de Francaise				confectionery
+34.66748	133.91665	東横INN 岡山駅西口広場		東橫INN 岡山站西口廣場			hotel
+34.66844	133.92095	サンピーチ岡山					hotel
+34.66597	133.91979	ソフマップ				electronics							10:00-21:00	岡山市		前町1	1	1
+34.66597	133.91954	ビックカメラ				electronics							Mo-Su 10:00-21:00	岡山市		駅前町1	1	1
+34.66859	133.91989	万町山陽道跡								monument
+34.66582	133.92033	サイゼリヤ			restaurant							italian	Mo-Su 11:00-23:00	岡山市	駅前町	1	1	21
+34.66610	133.92189	ホテルアベストグランデ岡山 なごみの湯					hotel
+34.66610	133.92167	やきとり家すみれ			pub
+34.66626	133.92169	～American Dining～MOBY			restaurant							american
+34.66624	133.92184	Ha Noi Mart				supermarket
+34.66625	133.92187	ラーメン・小料理 ちょうや			restaurant							noodle;ramen
+34.66633	133.92198	焼鳥　和坊			pub
+34.66653	133.92084	岡山駅前町産直市場			pub
+34.66624	133.92080	串カツ イチ竺			pub
+34.66580	133.92042	マツモトキヨシ			pharmacy	chemist							07:30-23:00
+34.66529	133.92134	立ち呑み　たまりば琥太郎			pub
+34.66530	133.92058	パブリックスタンド			bar
+34.66621	133.91945	のんき坊			pub
+34.66624	133.91950	カフェバー＆ビューイング フォーラム			bar
+34.66622	133.91950	駅前バール			restaurant							italian
+34.66611	133.92020	磯家			pub
+34.66611	133.92027	和洋食堂 ことぶき			restaurant
+34.66607	133.92036	尾道ラーメン みおか			restaurant							noodle
+34.66611	133.92052	としちゃん			restaurant
+34.66611	133.92065	海都			fast_food							sushi	11:00-21:00
+34.66765	133.91693	正福			restaurant							barbecue
+34.66784	133.91698	飛鳥			restaurant							japanese
+34.66796	133.91701	セブン-イレブン				convenience
+34.66744	133.91688	庄や			pub
+34.66734	133.91680	SEIWA				electronics
+34.66928	133.92212	ファミリーマート				convenience
+34.66924	133.92062	Kura Kura			restaurant							spanish
+34.66926	133.92049	廣華楼			restaurant							chinese
+34.66820	133.92000	あまいからい			restaurant							ramen
+34.66862	133.92014	魚炉八			pub
+34.66853	133.92010	丈			restaurant							noodle
+34.66908	133.92157	ダントツラーメン			restaurant							noodle
+34.66908	133.92151	116			restaurant							noodle
+34.66906	133.92096	ほそだ			restaurant
+34.66804	133.92245	一番館			restaurant							barbecue
+34.66802	133.92222	ベネフィットホテル					hotel
+34.66736	133.92211	遊林			pub
+34.66757	133.92241	大日亭			restaurant							barbecue
+34.66726	133.92221	たつ屋			pub
+34.66755	133.92195	お好み焼 仙			restaurant
+34.66740	133.92196	末広			restaurant							barbecue
+34.66726	133.92130	みはる			pub
+34.66781	133.92196	SACHAN QUAN				supermarket
+34.66804	133.92150	純福音岡山教会			place_of_worship
+34.66800	133.92124	岡山グリーンホテル					hotel
+34.66633	133.91950	小豆柴の郷			cafe
+34.66636	133.91951	Melon de melon				bakery
+34.66681	133.92194	韓国食品販売　江本屋				supermarket
+34.66656	133.92194	南大門			restaurant
+34.66602	133.92131	Muscat Factory			fast_food
+34.66611	133.92138	はかたんめん			restaurant							ramen
+34.66598	133.92172	Greenberry’s			restaurant							italian
+34.66671	133.92196	とりの里			pub
+34.66609	133.92125	博多豚骨ラーメン　新風			restaurant							ramen
+34.66608	133.92138	麺屋ひぐま商店　札幌らーめん			restaurant							ramen
+34.66603	133.92172	かつぞう			restaurant
+34.66612	133.92109	大阪MANMARU			pub
+34.66611	133.92127	ぐり虎			restaurant							ramen
+34.66602	133.92122	ぎんくら			fast_food
+34.66601	133.92107	Sabar			pub
+34.66992	133.92078	ビジネスイン セントラル					hotel
+34.66594	133.91832	キムラヤのパン				bakery
+34.66610	133.91837	セブン-イレブン				convenience
+34.66633	133.91853	リトルマーメイド				bakery
+34.66653	133.91859	マツモトキヨシ			pharmacy
+34.66605	133.91754	セブン-イレブン				convenience
+34.66607	133.91750	Manneken				confectionery
+34.66606	133.92027	カードキングダム				games
+34.66622	133.91956	ツボイ			pharmacy
+34.66611	133.91955	MA~なべや			restaurant
+34.66597	133.92147	イコニコラーメンパーク			food_court
+34.66598	133.92189	TSUTAYA				books
+34.66606	133.92189	天満屋ハピーズ				supermarket
+34.66629	133.92139	TIGER BLACK SUGAR			fast_food
+34.66630	133.92135	くにとみ				bag
+34.66627	133.92184	Ha Noi Restaurant			restaurant							vietnamese
+34.66707	133.92197	みゆき			bar
+34.66711	133.92164	ほおずき			restaurant
+34.66685	133.92087	ビジネスホテル 桃太郎					hotel
+34.66712	133.92245	大関			restaurant
+34.66647	133.92214	男うどん			restaurant
+34.66628	133.92225	焼鳥 とりや			restaurant
+34.66610	133.92230	七輪バーベキューガーデン			restaurant
+34.66573	133.91770	ヴィ・ド・フランス				bakery
+34.66879	133.91819	まいぺん			pub
+34.66876	133.91799	未完成			cafe
+34.66862	133.91766	だんだん畑			restaurant
+34.66816	133.91748	富永薬局			pharmacy
+34.66903	133.91822	DESIGN&COFFEE			cafe
+34.66920	133.91772	ヒラオ				clothes
+34.66900	133.91861	モンルポ			cafe
+34.66814	133.91712	ファーマシィ薬局			pharmacy
+34.66843	133.91713	LECKER			fast_food
+34.66899	133.91717	モリモト				clothes
+34.66917	133.91710	よしだ				clothes
+34.66904	133.91733	うちだ				convenience
+34.66894	133.91653	giorgio			restaurant
+34.66951	133.91737	福寿司			restaurant
+34.66997	133.91752	はちのす			cafe
+34.67006	133.91753	お竹まんじゅう				confectionery
+34.67023	133.91706	ケイアイ堂薬局			pharmacy
+34.66989	133.91802	トマト薬局			pharmacy
+34.66968	133.91786	もり			restaurant
+34.66951	133.91786	シモンズ			pub
+34.66951	133.91778	すし幸			restaurant							sushi
+34.66931	133.91781	ろばたん			pub
+34.66778	133.91757	本家かまどや			fast_food							japanese	09:00-21:00
+34.66752	133.92195	荒豊大明神 一丸大明神			place_of_worship
+34.66903	133.91793	ハットリベーグル				bakery
+34.66931	133.91734	ビッグアメリカンショップ（株）				clothes
+34.66920	133.91700	へいたいや				clothes
+34.66901	133.91814	今ちゃん食堂			restaurant
+34.66904	133.91771	ラステン アイカ			cafe
+34.66899	133.91693	キムラヤのパン				bakery
+34.66890	133.91693	益田屋呉服店				clothes
+34.66895	133.91645	本の森セルバ				books
+34.66893	133.91800	ジジ			restaurant
+34.66580	133.91760	スターバックス			cafe							coffee_shop
+34.66921	133.91941	Empire Coffee Stand			cafe
+34.66541	133.91782	岡山							station
+34.66981	133.91738	ペリカンパスタ			restaurant							italian		岡山市		奉還町２丁目	19	2
+34.66797	133.91691	インド料理 タージナマステ			restaurant							indian
+34.66895	133.91730	A Che Che			restaurant							thai
+34.66530	133.91989	サカエ薬局			pharmacy								"Mo-Tu,Th-Su 09:00-19:00; We 09:00-20:30"
+34.66584	133.91723	博多ラーメン二代目一幸舎			restaurant							ramen
+34.66587	133.91716	成城石井				supermarket
+34.66606	133.91681	GU				clothes							10:00-20:00	岡山市	駅元町	1		2
+34.66542	133.91772	さんすて岡山 南館1F				mall
+34.66536	133.91795	牛カツ京都勝牛			restaurant
+34.66597	133.91731	博多もつ鍋おおやま			restaurant
+34.66578	133.91769	神戸サンド屋			fast_food							sandwich
+34.66578	133.91722	宗家源吉兆案				confectionery
+34.66568	133.91763	L'Occitane				cosmetics
+34.66572	133.91756	とんかつ新宿さぼてん			restaurant
+34.66691	133.91874	さんすて岡山 北館				mall
+34.66686	133.91870	タリーズコーヒー			cafe							coffee_shop
+34.66698	133.91879	ゴンチャ			cafe
+34.66696	133.91878	丸善				books
+34.66697	133.91881	無印良品				variety_store
+34.66529	133.92127	吉野家	吉野家	吉野家	fast_food							beef_bowl
+34.66585	133.91704	廣榮堂武田				confectionery
+34.66591	133.92117	カードボックス				games
+34.66585	133.92111	ミスタードーナツ			fast_food							donut
+34.66586	133.92155	Momotaro Jeans				clothes
+34.66668	133.91797	おみやげ街道				gift
+34.66655	133.91850	倉敷うどん ぶっかけ ふるいち			restaurant							udon
+34.66569	133.91765	シャトレーゼ				confectionery
+34.66608	133.92088	Hotel Abest Grande Okayama					hotel							岡山市
+34.66536	133.91789	からふね屋CAFE			fast_food							dessert
+34.66601	133.91840	貢茶		貢茶	cafe							bubble_tea
+34.66543	133.91799	焼肉ライク			restaurant							barbecue
+34.66552	133.91804	花いちご			fast_food							juice
+34.66533	133.91792	京樽			restaurant	deli						sushi
+34.66566	133.91752	吾妻寿司			restaurant							sushi
+34.66584	133.91721	ステーキの店 吉備			restaurant							steak_house
+34.66588	133.91724	米屋のにぎりめし山田村			fast_food							regional
+34.66583	133.91709	廣榮堂本店				confectionery
+34.66582	133.91712	山脇山月堂				confectionery
+34.66580	133.91719	中山昇陽堂				confectionery
+34.66579	133.91720	橘香堂				confectionery
+34.66578	133.91719	宮下酒造 角打ち			pub
+34.66601	133.91719	ORBIS				cosmetics
+34.66585	133.91715	麺屋 匠			restaurant							ramen
+34.66563	133.91758	gashacoco Branche				toys
+34.66591	133.91739	おみやげ街道				gift							Mo-Su 07:00-23:00
+34.66593	133.91714	築地食堂 源ちゃん			restaurant							seafood
+34.66592	133.91716	さち福や			restaurant
+34.66952	133.91782	らあめん 鬼ぼし			restaurant							ramen
+34.66918	133.91780	四代目 鳥匠			restaurant							chicken
+34.66919	133.91786	まぜるアイスとスコーン Hachiko Ice Bake			ice_cream
+34.66850	133.91654	京もつ鍋 焼肉ホルモン 朱々			restaurant							barbecue
+34.66851	133.91659	晴夜空			pub
+34.66583	133.91723	little岡山			cafe							coffee_shop
+34.66942	133.91823	観音山フルーツパーラーOKAYAMA			restaurant							dessert
+34.66944	133.91833	焼肉ホルモン 温羅（うら）			restaurant							barbecue
+34.66952	133.91835	COTAN				supermarket
+34.66943	133.91853	近藤電気商会				electronics
+34.66798	133.91682	Osteria aon			restaurant							italian
+34.66798	133.91674	焼き鳥 ぶぶか			pub
+34.66797	133.91668	丸福			restaurant							barbecue
+34.66799	133.91679	神楽町			restaurant							chinese;barbecue
+34.66797	133.91652	とりでい			pub
+34.66580	133.91716	晴れの路				confectionery							Mo-Su 08:00-21:00
+34.66580	133.91711	HARE MASU OKAYAMA				confectionery							Mo-Su 08:00-21:00
+34.66581	133.91708	岡山夢菓匠　敷島堂				confectionery
+34.66591	133.91712	ソバキチ			restaurant							soba
+34.66578	133.91716	立町カヌレ　OKJ				confectionery
+34.66600	133.91718	リサマリ				clothes
+34.66595	133.91733	梅梅			restaurant							chinese
+34.67053	133.91805	このみ屋			fast_food
+34.67047	133.91830	蕎麦茶房 壷中			restaurant							soba
+34.67000	133.91755	SMOOTHIE STAND MARE			fast_food
+34.66917	133.91736	スローサンライフベース			fast_food
+34.66576	133.91721	聖和堂なごみスイーツさんすて店				confectionery							Mo-Su 09:00-20:30
+34.66591	133.92137	肉のサトウ商店			restaurant							barbecue
+34.66586	133.92119	HOME'S PASTA			restaurant							pasta
+34.66529	133.92132	WILLcha			cafe
+34.66585	133.92033	わん			pub
+34.66584	133.92129	ビストロかぶら			restaurant
+34.66749	133.91682	政宗			pub
+34.66595	133.91729	みのるダイニング			restaurant
+34.66823	133.92221	サイゴンオカ			restaurant							vietnamese
+34.66627	133.92171	ビアレストラン MOBY			restaurant
+34.66714	133.92194	鉄板 燈心			restaurant							steak_house
+34.66725	133.92221	ど29麺			restaurant							ramen
+34.66685	133.92130	ハイボール酒場 駅前町 銀杏 -いちょう-			pub
+34.66669	133.92188	大阪屋				deli
+34.66642	133.92197	大衆鉄板 田田			restaurant
+34.66646	133.92214	くし処 串輪家			restaurant
+34.66638	133.92214	まんてんの星			pub
+34.66625	133.92199	立呑みひろし			pub
+34.66577	133.91726	西洋菓子 鹿鳴館				confectionery
+34.66868	133.91723	餃子酒場チャオズ			restaurant							chinese
+34.66899	133.91728	ＯＫＡＹＡＭＡ鉄板はなはな			restaurant
+34.66880	133.91776	フォー&シンガポールチキンライス コメコ食堂			restaurant
+34.66680	133.92199	Grand Base Okayama Ekimae					hotel
+34.66675	133.92209	Grand Base Okayama Ekimae					hotel
+34.66582	133.91738	さんすて				mall
+34.66603	133.91679	さんすて岡山 西館				mall
+34.66737	133.91647	balloom				deli
+34.66631	133.91949	印章の店 小峠				stationery
+34.66608	133.92019	串吉			restaurant
+34.66879	133.92063	三代目 鳥匠			restaurant							chicken
+34.66890	133.92026	道通神社			place_of_worship
+34.66927	133.92054	WAKURIAN					hostel
+34.66924	133.92093	はらペコ屋 たま商店			restaurant
+34.66865	133.92245	スポーツ岡山				sports
+34.66605	133.91842	Cafe bar Muscat			cafe
+34.66791	133.91740	Rushout				clothes
+34.67035	133.91767	岡山済生会発祥の地								memorial
+34.66639	133.91891	ダイコクドラッグ				chemist								岡山市		駅前町1丁目	1
+34.66861	133.92823	カトリック岡山教会			place_of_worship
+34.66647	133.92573	九眼橋			restaurant
+34.66911	133.92677	山下商店			restaurant							noodle
+34.66595	133.92547	4℃ BRIDAL				jewelry
+34.66622	133.92588	柳川はむら			restaurant							japanese	"11:30-14:00,17:00-22:00; Sa-Su 11:30-15:00,17:00-22:00;PH 11:30-15:00,17:00-22:00; We off"
+34.66683	133.92737	岡山市北区蕃山町7-31			restaurant													7-31
+34.67077	133.92424	中藤時計商店				watches
+34.66635	133.92294	魚松			pub
+34.66583	133.92336	セブン-イレブン				convenience
+34.66712	133.92292	キムラヤのパン				bakery
+34.66625	133.92434	ホケンドー				watches
+34.66625	133.92425	灯			pub
+34.66625	133.92410	SANLUCAR			bar
+34.66627	133.92386	鳥好			pub
+34.66606	133.92383	パウゼ			cafe
+34.66628	133.92508	梅や			pub
+34.66630	133.92484	藤ひろ			restaurant
+34.66633	133.92477	SoL			pub
+34.66626	133.92477	金柑			pub
+34.66909	133.92647	ベクトル				second_hand
+34.66866	133.92661	TAKARA				clothes
+34.66932	133.92484	河原書店				books
+34.66929	133.92412	富田町ほるもん			pub
+34.66929	133.92401	加藤商店			restaurant
+34.66933	133.92328	徳橋ラジオ電機商会				electronics
+34.66711	133.92466	AVANTY			cafe
+34.66668	133.92567	たけこっこ			pub
+34.66660	133.92566	かどや			restaurant
+34.66663	133.92583	胡蝶庵			restaurant
+34.66713	133.92596	板崎結納のし店				stationery
+34.66906	133.92481	スエヒロ			restaurant
+34.66909	133.92455	太田洋服総合病院				clothes
+34.66745	133.92508	フジ洋服				clothes
+34.66532	133.92475	コペン			restaurant
+34.66533	133.92411	乃が美			cafe	bakery
+34.66533	133.92393	つるの玉子本舗				confectionery
+34.66534	133.92547	一風堂		一風堂	restaurant							ramen
+34.66537	133.92559	INTERNATIONAL RELATION				clothes
+34.66536	133.92856	備州					gallery
+34.66536	133.92867	甲玉堂				stationery
+34.66531	133.92798	乃が美				bakery
+34.66536	133.92790	K♡Beauty				cosmetics
+34.66531	133.92782	人形の中沢				toys
+34.66540	133.92762	Charlie			pub
+34.66535	133.92690	サカエ薬局			pharmacy
+34.66822	133.92469	パーフェクトリバティー教団			place_of_worship
+34.66766	133.92328	メナード化粧品				cosmetics
+34.66694	133.92306	岡ビル				supermarket
+34.66925	133.92603	ローソン				convenience
+34.66946	133.92660	銀座に志かわ				bakery
+34.66671	133.92343	麺屋 咲			restaurant							ramen
+34.66714	133.92309	らぁ麺 はんにゃ			restaurant							ramen
+34.66668	133.92296	ミレンガ			restaurant							indian	"Mo-Sa 11:30-21:00; Su,PH 11:30-18:00"
+34.66625	133.92318	ラーメンきずな			restaurant							ramen
+34.66626	133.92817	しゃぶしゃぶ すき焼き ひとり鍋 恵			restaurant
+34.66610	133.92934	Charcoal grilled Yakitori Johnna-san			restaurant							chicken
+34.66795	133.92357	CRAFT Rainbow			bar
+34.66805	133.92342	TRATTORIA DA TAIJI			restaurant							italian
+34.66586	133.92430	EGOZARU			restaurant							italian
+34.66585	133.92434	ともぞう			pub
+34.66644	133.92294	呑兵衛			pub								"Su-Mo, We-Th 18:00-22:00; Fr-Sa, PH 16:00-24:00; Tu off"
+34.66585	133.92464	Cottage Restaurant LIN			restaurant
+34.66586	133.92457	Kitchen ekubo			restaurant							french
+34.66592	133.92439	活種 鮮寿			restaurant							fish;seafood;sushi
+34.66626	133.92484	いけ一			restaurant
+34.66632	133.92519	らーめん熊五郎			restaurant							ramen
+34.66633	133.92534	すし晴			restaurant							sushi
+34.66637	133.92540	よしこ			restaurant
+34.66666	133.92567	てんぷら 千の種			restaurant
+34.66674	133.92600	コーザ・ボーレ			restaurant							italian
+34.66670	133.92600	L'Café OKAYAMA			fast_food
+34.66696	133.92516	西文明堂				stationery
+34.66590	133.92927	天神そば			restaurant							chinese
+34.66908	133.92598	やき肉 とうえん 桃苑			restaurant							barbecue
+34.66895	133.92599	讃岐の男うどん 本店			restaurant							udon
+34.66905	133.92697	お好み焼 フレンド			restaurant
+34.66932	133.92603	宇高印判店				stationery
+34.66944	133.92584	食卓 note			restaurant
+34.66950	133.92568	花食お食事GARDEN			restaurant
+34.66980	133.92600	はんこ屋さん21				stationery
+34.67099	133.92334	吉野家	吉野家	吉野家	fast_food							beef_bowl	05:00-03:00
+34.64930	133.93551	ローソン				convenience
+34.65065	133.93699	ザグザグ			pharmacy
+34.64582	133.93821	岡山市埋蔵文化財センター					museum
+34.64985	133.93596	コーヒー園			cafe
+34.65472	133.93582	源照寺			place_of_worship
+34.65342	133.92975	ファミリーマート				convenience
+34.65842	133.92998	珈琲館			cafe							coffee_shop
+34.65842	133.92944	ハートライフ薬局			pharmacy
+34.65837	133.93141	フッセン				pastry
+34.65797	133.93069	G.E.T			restaurant
+34.65819	133.93034	ら・む～マート				supermarket
+34.65825	133.93010	カフェテリア３０６			fast_food
+34.65839	133.93035	喫茶壱番館			cafe							coffee_shop
+34.65844	133.93036	お酒とお食事おばんざい れんげ			restaurant
+34.65851	133.93072	へのへのもへじ			pub
+34.65846	133.93079	かに道楽			restaurant							seafood
+34.65528	133.93559	ガテマラ屋.おかやま			cafe
+34.65459	133.93485	岡山博愛会教会			place_of_worship
+34.65855	133.93072	baqueratta			restaurant							italian
+34.65658	133.94006	三友寺			place_of_worship
+34.65688	133.93840	ローソン				convenience
+34.65794	133.93930	雄華			restaurant							chinese
+34.65732	133.93785	カジュアルダイニング オークス			restaurant
+34.65753	133.93809	お食事処 ふたみや			restaurant
+34.65750	133.93820	ハヤシライスと3時のおやつ Kocco			restaurant
+34.65491	133.93845	cafe CON PANNA			fast_food
+34.65484	133.93844	門田薬局			pharmacy
+34.65436	133.93830	ぷちるぽ			restaurant
+34.65431	133.93829	Kitchen-cafe 優			fast_food
+34.65319	133.93753	片山電業				electronics
+34.65413	133.93825	お好み焼 岩野			restaurant
+34.65474	133.93753	お好み焼 えみ			restaurant
+34.65433	133.93787	お好み焼 童			restaurant
+34.65607	133.93923	アカマツ薬局			pharmacy
+34.65608	133.94247	文林堂				books								岡山市		東山２丁目	2	1
+34.65717	133.93678	あさひ			fast_food
+34.65846	133.93911	ストアー ミヤケ				supermarket
+34.65005	133.94846	Okayama International Hotel					hotel							岡山市	門田本町	４一１一１６
+34.65605	133.94317	おかでんミュージアム					museum
+34.65654	133.94275	デイリーヤマザキ				convenience
+34.65532	133.94545	正一位玉満稲荷神社			place_of_worship									岡山市	東山	1丁目		3-81
+34.65510	133.94572	倉稲魂社			place_of_worship									岡山市	東山	1丁目		3-81
+34.65493	133.94570	山川神社			place_of_worship									岡山市	東山	1丁目		3-81
+34.65588	133.94558	天満宮			place_of_worship									岡山市	東山	1丁目		3-81
+34.65678	133.94564	白龍神社			place_of_worship									岡山市	東山	1丁目		3-81
+34.65668	133.94587	金龍神社			place_of_worship									岡山市	東山	1丁目		3-81
+34.66526	133.93084	ザ・ワンファイブ岡山					hotel
+34.66522	133.92961	丸善				books
+34.66208	133.93385	キムラヤのパン				bakery
+34.66376	133.93507	烏城公園								memorial
+34.66343	133.93503	岡山城内堀								memorial
+34.66357	133.93426	後楽園風致地区								memorial
+34.66335	133.93491	烏城みち								memorial
+34.66245	133.92991	たぬき			restaurant							noodle
+34.66295	133.93028	とりそば太田			restaurant							japanese;soba	Mo-Su 11:00-20:00
+34.66352	133.92960	やまと			restaurant
+34.66408	133.93381	いがらし				clothes
+34.66413	133.93346	岡山映像ライブラリーセンター					gallery
+34.66276	133.93278	じゅん平			pub
+34.66259	133.93282	ダナエ			cafe
+34.66238	133.93278	倉敷ぎょうざ				deli
+34.66237	133.93305	広東菜館 山珍				deli							Tu-Su 10:00-19:00					北区丸の内２丁目１２−２２
+34.66206	133.93371	ふさやベーカリー				bakery
+34.66444	133.93577	岡山中学の址								memorial
+34.66396	133.93150	吉晶			restaurant
+34.66243	133.93178	麺や 心楽			restaurant
+34.66243	133.93165	小野珈琲店			cafe
+34.66351	133.92944	O・TO・YA			cafe
+34.66315	133.92942	UMINO				clothes
+34.66318	133.92942	岡山ラジオ電気商社				electronics
+34.66322	133.92942	キモノものがたり				clothes
+34.66310	133.92941	ONSAYA COFFEE			cafe
+34.66303	133.92941	なかのちょうきゅうけいしょ			restaurant
+34.66296	133.92941	BOX				bag
+34.66272	133.92941	和			pub
+34.66289	133.92940	DES PRES				clothes
+34.66267	133.92941	パルファン				clothes
+34.66326	133.92942	q.b.c				clothes
+34.66357	133.92944	松井時計				watches
+34.66366	133.92944	Romarin				confectionery
+34.66370	133.92944	ちりめん さえ				clothes
+34.66473	133.92972	広東料理 海華楼			restaurant							chinese	"11:00-14:30, 17:00-21:00"
+34.66511	133.93061	Le livre 街の灯				books
+34.66509	133.93062	LAVIE EN CAFE			cafe								07:30-18:00
+34.66245	133.93386	SALT			restaurant
+34.66242	133.93386	新茶の紅茶			cafe								"We-Su 12:00-17:00; Mo, Tu off"
+34.66389	133.92942	木村屋のパン				bakery
+34.66195	133.92937	トミヤ				jewelry
+34.66389	133.92961	ポテチーノ				clothes
+34.66396	133.92942	ハピネス				second_hand
+34.66424	133.92943	服部時計店				watches
+34.66251	133.93027	紀久屋				clothes
+34.66244	133.93020	あんぱん堂				bakery
+34.66290	133.93023	GIAMB				clothes
+34.66353	133.93025	志ほや				gift
+34.66069	133.93030	宮二郎			restaurant							ramen
+34.66062	133.93008	宝来軒			restaurant							chinese
+34.66042	133.92976	ファミリーマート				convenience
+34.66063	133.92975	麺屋 いわ田			restaurant							ramen
+34.66068	133.92975	だて			restaurant							ramen
+34.66071	133.92975	SHION			cafe
+34.66071	133.92960	宝島			restaurant							ramen
+34.66076	133.92957	中屋			restaurant							udon
+34.66226	133.92954	岡山ラーメン油そば 魂の一品			restaurant							ramen
+34.66226	133.92960	RIVER			pub
+34.66227	133.92949	something like that コーヒー			cafe
+34.66244	133.92963	ありがとう 焼うどん			restaurant							udon
+34.66244	133.92978	Pizza Patio			restaurant							pizza
+34.66267	133.92960	ハンバーグ bf109			restaurant
+34.66288	133.92957	TOMORROW LAND				clothes
+34.66289	133.92980	UNSTABLE				clothes
+34.66299	133.92962	凛空			cafe
+34.66303	133.92978	MODE COCO				clothes
+34.66295	133.92978	やきにく未完			restaurant							barbecue
+34.66312	133.92963	一休庵			pub
+34.66344	133.92993	四季菜膳 娑羅			restaurant							japanese
+34.66374	133.92983	雅芳			restaurant
+34.66388	133.93002	HODEN			restaurant							steak_house
+34.65890	133.93185	リンデン			bar
+34.65883	133.93189	La halte			pub
+34.66281	133.93208	銅屋			pub
+34.66394	133.93238	SIENA			restaurant							italian
+34.66400	133.93239	珈琲と食事のお店 KiKi			fast_food
+34.66212	133.93221	HÜTTE FIORE			restaurant							italian		岡山市		内山下1丁目	3	3
+34.65970	133.92974	ジャズ喫茶 JORDAN			bar
+34.66369	133.92941	Gowdy				confectionery
+34.66375	133.92962	CUCINA omotemachi			restaurant
+34.66244	133.92943	RACCOS BAR OKYM			restaurant
+34.66208	133.92958	サンマルクカフェ			cafe							coffee_shop
+34.66076	133.92976	B			fast_food
+34.66087	133.92978	ラーメン西本			restaurant							ramen
+34.66089	133.92957	sunami				bag
+34.65934	133.93009	ちぃちゃん			restaurant							ramen
+34.65934	133.92999	この葉			restaurant
+34.65920	133.92989	なお家			pub
+34.65942	133.92979	つよし商店				supermarket
+34.65945	133.93009	志乃			restaurant							japanese
+34.65957	133.93010	アヒージョバル カナリオ			restaurant							spanish
+34.65901	133.93008	はるる			restaurant
+34.65887	133.92987	割烹 ままかり			restaurant							japanese
+34.65887	133.92980	すなっく ともえ 与枝			bar
+34.65884	133.92980	サント・ロペ			restaurant
+34.65878	133.92980	K-POP LOUNGEBAR BANG BANG BANG			bar
+34.65905	133.92980	居酒屋・カラオケ まーちゃん			pub
+34.65900	133.92965	charlotte cafe			fast_food
+34.65904	133.92965	Codyのいす					zoo
+34.65898	133.92965	BE CRAZY			bar
+34.66362	133.92976	よつば文庫				books							11:00-20:00	Okayama	表町	表町1丁目	8	67
+34.66298	133.93403	岡山市立丸之内中学校跡地								memorial
+34.66201	133.93385	とよ香			restaurant							noodle
+34.66344	133.93841	水辺のももくん								memorial
+34.66480	133.93627	岡山城								memorial
+34.66434	133.93626	高松宮妃殿下御手植								memorial
+34.66181	133.93653	岡山県立商業学校跡								memorial
+34.66122	133.94065	ココス			restaurant							western;japanese
+34.66114	133.93872	SANKO-SO					hostel
+34.65878	133.93939	あおい			restaurant							japanese
+34.66184	133.94245	ハート薬局			pharmacy
+34.66189	133.93999	赤松薬局			pharmacy
+34.66519	133.93595	金烏城商店				gift
+34.67071	133.93464	夢二郷土美術館本館					museum						Tu-Su 09:00-17:00
+34.66637	133.93015	岡山市立オリエント美術館					museum						Tu-Su 09:00-17:00; Mo off	岡山市
+34.66767	133.92981	岡山県立美術館					museum
+34.66957	133.93062	セブン-イレブン				convenience
+34.66880	133.93008	三宅玩具				toys
+34.66536	133.93522	國寶 岡山城月見櫓								memorial
+34.67068	133.93086	榎本神社			place_of_worship
+34.66669	133.93501	碧水園			cafe
+34.66534	133.92961	ローソン				convenience							24/7
+34.66928	133.92964	天野薬品			pharmacy
+34.66543	133.93090	CoMA			cafe
+34.66560	133.93090	丸の内画廊					gallery
+34.66597	133.93145	深夜宮殿			pub
+34.66540	133.93580	開祖宇喜多氏顕彰之碑								memorial
+34.66540	133.93575	笠井信一先生								memorial
+34.66593	133.93018	城下公会堂			cafe
+34.66723	133.93076	コーヒー夢			cafe
+34.66603	133.93035	一			cafe
+34.66591	133.93096	shiroshita burger			fast_food
+34.67142	133.93029	やきとり大吉			pub
+34.66598	133.92938	串揚 山留			restaurant
+34.66625	133.92954	書画用品 桂林堂				stationery
+34.66633	133.92981	甚九郎稲荷神社と天神社			place_of_worship
+34.66609	133.93074	TABLE HARADA			restaurant
+34.66607	133.93074	PAGANINI			bar
+34.66628	133.93170	CCCSCD			fast_food
+34.66596	133.93145	Acerra Pizza			restaurant							pizza
+34.66597	133.93149	Acena			restaurant
+34.66595	133.93123	リストランテ ステリーナ			restaurant							italian
+34.66594	133.93103	烏城珈琲店			cafe							coffee_shop
+34.66557	133.93184	ヒップス			bar
+34.66555	133.93186	黄金宮殿			restaurant							barbecue
+34.66592	133.93086	烏城珈琲店			cafe
+34.66594	133.93106	SHIROSHITA BURGER			fast_food							burger
+34.66931	133.93124	COZZIS BURGER			restaurant							burger	Mo-Su 10:30-17:00
+34.66576	133.93188	鳥城みち								memorial
+34.66725	133.93617	唯心山					viewpoint
+34.67072	133.93618	岡山プラザホテル					hotel
+34.67104	133.93713	ファミリーマート				convenience
+34.67017	133.94009	ローソン				convenience
+34.67062	133.94172	スーパードラッグひまわり			pharmacy
+34.67131	133.93997	もち吉				confectionery
+34.67100	133.93965	あずまや			restaurant							japanese
+34.66347	133.94383	あき			cafe
+34.66159	133.94930	瓶井山									peak
+34.67179	133.94726	天満屋ハピータウン				supermarket								岡山市		原尾島1丁目	6	20
+34.67016	133.94790	セブン-イレブン				convenience
+34.67123	133.94437	ファミリーマート				convenience
+34.67156	133.94773	マツモトキヨシ			pharmacy	chemist
+34.66947	133.94318	白十字				pastry
+34.66913	133.94280	ウエルシア薬局			pharmacy
+34.67167	133.94744	ミスタードーナツ			fast_food							donut
+34.67175	133.94698	ドムドムハンバーガー			fast_food							burger
+34.67171	133.94723	セリア				variety_store
+34.67167	133.94763	宮脇書店				books
+34.67094	133.94692	セブン-イレブン				convenience
+34.67158	133.94753	サーティワンアイスクリーム			ice_cream
+34.67159	133.94742	三好野レストラン			restaurant
+34.67174	133.94710	ホルン				bakery
+34.67154	133.94763	Honeys				clothes
+34.67176	133.94757	珈琲館			cafe							coffee_shop
+34.67176	133.94770	里麻				clothes
+34.67032	133.94712	ジョリーパスタ			restaurant							pasta
+34.67013	133.94791	ほっともっと			fast_food							japanese
+34.67179	133.94392	オーダースーツのガルディ				clothes
+34.67085	133.94389	畠瀬本店			fast_food
+34.67482	133.90624	池田動物園					zoo
+34.67669	133.90563	スカイガーデン跡地					theme_park
+34.67478	133.90858	尾針神社			place_of_worship
+34.67655	133.90577	京山									peak
+34.67229	133.91127	長崎ちゃんめん			restaurant							noodle
+34.67318	133.91128	ファミリーマート				convenience
+34.67424	133.91127	HAKUJUJI				confectionery
+34.67476	133.91204	ら･む〜マート				supermarket
+34.67487	133.91350	PARKS				supermarket
+34.67821	133.91265	J.sweets Harmony				confectionery
+34.67996	133.90340	ラーメン大統領			restaurant							ramen
+34.67996	133.90370	牛角			restaurant							barbecue	17:00-24:00
+34.67996	133.90378	しゃぶしゃぶ温野菜			restaurant							japanese
+34.67999	133.90342	かつ丼城下町			fast_food							fried_food
+34.67991	133.91234	スポーツデポ				sports							10:00-21:00
+34.67853	133.91262	さとう薬局			pharmacy
+34.67743	133.92129	China Market 夢				variety_store
+34.67748	133.92128	なでしこ			restaurant							savory_pancakes
+34.67653	133.92136	キムラヤ				bakery
+34.67831	133.92129	ファミリーマート				convenience
+34.67656	133.92087	ビッグボーイ			restaurant							western;japanese
+34.67522	133.92080	吉野家	吉野家	吉野家	fast_food							beef_bowl
+34.67243	133.91855	ファジスクエア				sports
+34.67544	133.92101	セブン-イレブン				convenience
+34.67527	133.92027	倉敷うどん ぶっかけふるいち			restaurant							udon
+34.67533	133.92034	SteP SPORTS				sports
+34.67746	133.92130	やきや			restaurant
+34.67741	133.92134	ラーメンは飲み物じゃ｡			restaurant							ramen
+34.67737	133.92142	Cafe&Bar ぱ〜ぱす			fast_food
+34.67502	133.91742	鮨竹			restaurant							sushi
+34.67413	133.92009	"HAND in hand Co,.Ltd"				clothes
+34.67796	133.92126	まねきエコ				supermarket
+34.67767	133.91860	キューティパイカフェ			cafe
+34.67307	133.91875	パール薬局			pharmacy
+34.67520	133.92388	吉備路文学館					museum
+34.67304	133.92652	ファミリーマート				convenience
+34.67383	133.92668	ローソン				convenience
+34.67350	133.92610	新鮮なさかなとやさいのお店				supermarket
+34.67527	133.92651	古道具 キミドリ				second_hand
+34.67465	133.92927	伊勢神社		伊勢神社	place_of_worship
+34.67507	133.92672	ひなた薬局			pharmacy
+34.67573	133.92848	わ ダイニング こよし			restaurant							japanese	Mo-Sa 11:30-14:30	岡山市		広瀬町	10	9
+34.67284	133.92608	コープ				supermarket
+34.67498	133.92876	千年世てんぷら店			restaurant
+34.67306	133.92506	南方カフェ mamipanstore			fast_food
+34.67786	133.92730	長泉寺			place_of_worship
+34.67690	133.92808	日本福音ルーテル教会			place_of_worship
+34.67857	133.92137	ら・む〜マート				convenience
+34.67886	133.92125	ロイヤルホスト			restaurant							japanese;italian;french
+34.67926	133.92143	Recent Culture Hotel					hotel
+34.67919	133.92130	ゾーナイタリア岡山			restaurant							italian
+34.67882	133.92842	ナリヒロ薬局			pharmacy
+34.67965	133.92869	天満屋ハピータウン				supermarket								岡山市		中井町２丁目	2	7
+34.67936	133.92867	SHOO・LA・RUE				clothes
+34.67950	133.92880	無印良品				variety_store
+34.67947	133.92862	できたておむすび米米			fast_food
+34.67942	133.92895	マクドナルド			fast_food							burger
+34.67956	133.92884	宮脇書店				books
+34.67946	133.92882	パリクロアッサン 岡北				bakery
+34.67268	133.93038	アートスペース油亀		油龜			gallery
+34.67303	133.93013	Live Stage Ark			bar									Okayama City
+34.67316	133.94047	百周年記念館食堂			restaurant
+34.67247	133.94072	70周年記念館								monument
+34.67274	133.93962	和して流れず								memorial
+34.67999	133.92959	ラフィーネ				clothes
+34.67891	133.93758	西川原							station
+34.67838	133.94380	ジョイフル			restaurant							western
+34.67694	133.94495	コープ				supermarket							09:30-10:00	岡山市		東川原	188	1
+34.67659	133.94448	キムラヤのパン				bakery							07:00-20:00
+34.67730	133.94496	ベストヘルシー			pharmacy
+34.67653	133.94390	ほっかほっか亭			fast_food
+34.67684	133.94472	ヘルメス				bakery							07:00-20:00
+34.67687	133.94387	ミスター・バーク			restaurant							steak_house	"Mo-Fr 11:30-14:00,17:00-22:00; Sa,Su,PH 11:30-22:00"
+34.67542	133.94494	エディオン				electronics							Mo-Su 10:00-20:00	岡山市		東川原	215	1
+34.67481	133.94375	サンマルクカフェ			cafe							coffee_shop
+34.67529	133.94387	丸亀製麺		丸亀製麵	fast_food							noodle
+34.67406	133.94372	マツモトキヨシ				chemist								岡山市
+34.67383	133.94371	海都			restaurant							sushi
+34.67265	133.94354	CoCo壱番屋			restaurant							curry;japanese
+34.67241	133.94354	キャナリィ ロウ			restaurant							italian
+34.67282	133.94357	つばさ薬局			pharmacy
+34.67361	133.94368	Streamer Coffee Company			cafe							coffee_shop
+34.67647	133.94448	岡山味噌ラーメン ひなた食堂			restaurant							ramen
+34.67624	133.94450	御菓子処 華宵庵				confectionery
+34.67954	133.94351	ピアットロッソ			restaurant							italian
+34.67889	133.94410	モスバーガー			fast_food							burger
+34.67913	133.94404	麺屋 べんてん			restaurant							noodle
+34.67955	133.94265	天下一品			restaurant							ramen
+34.64548	133.90179	宗忠神社			place_of_worship
+34.64327	133.90215	宗善山 正福寺			place_of_worship
+34.64071	133.90262	ローソン				convenience
+34.63987	133.90062	下中野本町公園						park
+34.64805	133.90107	大元中央公園						park
+34.64596	133.90088	上中野１丁目公園						park
+34.65344	133.90297	野田公園						park
+34.65375	133.90260	野田八幡宮本殿			place_of_worship
+34.65707	133.90047	野田最上位経王			place_of_worship
+34.66307	133.90206	セブン-イレブン				convenience
+34.66182	133.90017	ほっかほっか亭			fast_food							japanese
+34.66257	133.90131	韓丼			restaurant							asian	11:00-23:30
+34.66898	133.90015	三門公園						park
+34.64071	133.91107	下中野木村中央公園						park						岡山市	下中野		1405番地	1
+34.64256	133.91364	ファミリーマート				convenience							24/7
+34.64217	133.91556	東古松キリスト教教会			place_of_worship
+34.64492	133.91393	セブン-イレブン				convenience							24/7
+34.64504	133.91347	ザ・大黒天				supermarket							08:00-21:00
+34.64117	133.91962	株式会社安田電化センター				electronics
+34.64014	133.91975	あまくさ			pub
+34.63999	133.91973	岡八			restaurant
+34.64180	133.91955	セリア				variety_store							10:00-20:00
+34.64320	133.92009	妹尾薬局			pharmacy
+34.64285	133.92054	セブン-イレブン				convenience							24/7
+34.64169	133.91918	ザグザグ				chemist
+34.64389	133.92212	マツモトキヨシ				chemist
+34.64078	133.92407	後楽温泉 ほのかの湯			public_bath								Su-Th 10:00-24:00; Fr-Sa 10:00-01:00
+34.64364	133.92470	ピザハット			fast_food							pizza	11:00-22:00
+34.64195	133.92857	タカギベーカリーチャイルド				bakery
+34.64523	133.92980	二日市公園						park
+34.64082	133.93746	ラー麺ずんどう屋			restaurant							ramen
+34.64968	133.90813	西古松東公園						park
+34.64624	133.90353	上中野東公園						park
+34.64782	133.90401	ハローズ西古松モール				mall
+34.64673	133.90503	お好み焼一銭			restaurant
+34.64826	133.91072	高架下ホルモン			restaurant							barbecue
+34.64778	133.91076	大漁寿し			restaurant							sushi	09:00-20:00; Mo off
+34.64671	133.91048	マルナカ				supermarket							07:00-24:00
+34.64851	133.91591	中華料理 珉来			restaurant							chinese
+34.65175	133.91593	周			pub
+34.64912	133.91300	セブン-イレブン				convenience							24/7
+34.65548	133.90501	札幌ラーメン どさん子			restaurant							noodle	11:00-21:00
+34.65606	133.90586	はんぶん食堂			restaurant
+34.65645	133.91093	岡山シティホテル厚生町					hotel
+34.65523	133.91361	大供第２公園						park
+34.65562	133.91253	お好み焼 おぞの			restaurant							savory_pancakes
+34.65588	133.91030	アイン薬局			pharmacy
+34.65656	133.91403	セブン-イレブン				convenience							24/7
+34.64678	133.91775	ファミリーマート				convenience							24/7
+34.65162	133.91699	ファミリーマート				convenience
+34.65191	133.92556	学生 Cafe & Bar APOLLON			bar								"We 20:00-00:30, Fr-Sa 20:00-00:30"
+34.65114	133.92517	福神トシモリ薬局			pharmacy								09:00-19:00; Su off; PH off
+34.65410	133.92282	枝川緑道公園						park
+34.65214	133.92559	妙福寺			place_of_worship
+34.65222	133.92453	ファミリーマート				convenience
+34.65583	133.91870	Tea Room ロータリー			cafe
+34.65519	133.91829	こやま薬局			pharmacy
+34.65535	133.91842	岡山淳風会タニタ食堂			restaurant
+34.65242	133.92571	光清寺			place_of_worship
+34.65678	133.92667	ホテルレポーゼ岡山					hotel
+34.65716	133.92692	法澤山大雲寺			place_of_worship
+34.65670	133.92587	人情屋台 大雲寺 まんぷく村			pub
+34.65748	133.92665	岡山ユニバーサルホテル第二別館					hotel
+34.65730	133.92664	岡山ユニバーサルホテル別館					hotel
+34.65760	133.92599	岡山ユニバーサルホテル本館					hotel
+34.65660	133.92324	ファミリーマート				convenience
+34.65743	133.92317	なる屋			pub
+34.65867	133.92313	まさるやん			restaurant							chicken
+34.66408	133.91245	天満屋ハピーズ				supermarket
+34.66207	133.91735	イオンモール岡山				mall							Mo-Su 10:00-21:00	岡山市	下石井	1	2	1
+34.66841	133.90676	セブン-イレブン				convenience
+34.66893	133.91623	江陽				confectionery
+34.66891	133.91521	かもや				clothes
+34.66891	133.91509	みっちゃん			restaurant
+34.66891	133.91505	フレンド			cafe
+34.66895	133.91472	サテライト					gallery
+34.66891	133.91459	ザグザグ				chemist
+34.66893	133.91437	トゥクトゥク カフェ			cafe
+34.66893	133.91430	イシイハット				clothes
+34.66893	133.91404	きゃ楽&SORD				books
+34.66913	133.91604	渡辺製靴店				shoes
+34.66911	133.91503	HAHU 本と手しごと。				books
+34.66911	133.91493	SWASTIKA				clothes
+34.66909	133.91448	旭軒			restaurant
+34.66910	133.91472	山本とうふ				deli
+34.66915	133.91310	珈琲館白			cafe
+34.66890	133.91045	奉還町４丁目ラウンジ・カド			cafe
+34.66533	133.91316	（有）友愛薬局			pharmacy
+34.66781	133.91611	ホテルリブマックス					hotel
+34.66475	133.91975	髙島屋		高島屋		department_store							10:00-19:30; Fr-Sa 10:00-20:00
+34.66079	133.92210	下石井公園						park
+34.66088	133.92019	岡山駅前ユニバーサルホテル					hotel
+34.66224	133.91811	ハレマチガーデン						park
+34.66056	133.91889	空中庭園						garden
+34.66486	133.92160	かに道楽			restaurant							seafood	11:00-23:00
+34.65968	133.92260	割烹やまね			restaurant							japanese
+34.66300	133.92165	ドーミーイン岡山					hotel
+34.66176	133.92894	天満屋 本館				department_store							10:00-19:30	岡山市		表町２丁目	1	1
+34.66277	133.92680	クレド岡山				mall							10:00-20:00	岡山市		中山下１丁目	8	45
+34.66266	133.92880	天満屋 ザ・コートヤード表町				department_store								岡山市	表町	1丁目	11	28
+34.66181	133.92494	佛住山蓮昌寺			place_of_worship
+34.66464	133.92489	金光山 岡山寺			place_of_worship
+34.66361	133.92649	中華そば つぼ屋			restaurant							noodle
+34.65954	133.92604	岡山スクエアホテル					hotel
+34.65879	133.92607	ふぐ政			restaurant							fish
+34.66059	133.92311	セントラルホテル岡山					hotel							岡山市		田町１丁目	10	28
+34.66225	133.92801	天満屋 県庁通り館				department_store								岡山市		中山下２丁目	3	4
+34.66226	133.92593	セブン-イレブン				convenience
+34.65887	133.92480	正覚寺			place_of_worship
+34.66144	133.92306	NISHIGAWA TERRACE				mall
+34.66525	133.92117	吉野家	吉野家	吉野家	fast_food							beef_bowl	24/7
+34.66862	133.92942	弓之町公園						park
+34.66536	133.91835	岡山一番街				mall
+34.66596	133.92138	イコットニコット				mall								岡山市	駅前町	1丁目	8	18
+34.66582	133.92049	徳島ラーメン麺王			restaurant							noodle	11:00-24:00
+34.66648	133.92095	東横INN					hotel
+34.66605	133.91690	ヴィアイン岡山					hotel							岡山市		駅元町	1	25
+34.66629	133.92103	COSMETICS NAVI				cosmetics							10:00-20:00
+34.66630	133.92117	イケダ時計店				watches
+34.66629	133.92151	鉄板鍋タナタナ			restaurant							korean	18:00-24:00
+34.66630	133.92144	NEW WAVE HOTEL					hotel
+34.66630	133.92131	岡山駅前銘酒センター			bar
+34.66642	133.92193	とりハウス			pub
+34.66890	133.91729	ＡＣＨＥＣＨＥ			restaurant							thai
+34.66900	133.91724	岡文具店				stationery
+34.66895	133.91657	スローカフェタンポポ			cafe
+34.66639	133.92221	いざ酔いの月			pub
+34.66628	133.92249	酒場タイム☆トリップ			pub								17:00-24:00; Mo off
+34.66628	133.92241	寿司居酒屋 や台ずし			pub							sushi
+34.66628	133.92232	とみや呉服店				clothes
+34.66609	133.92213	立ち呑み ハッピー酒場			pub
+34.66609	133.92221	串揚げ・海鮮酒場 龍馬			pub
+34.66609	133.92238	べんがら酒場			pub
+34.66609	133.92250	平平平平			pub								16:00-23:00
+34.66641	133.92214	地酒専門店 さかばやし			pub
+34.66711	133.91670	宮本むなし			restaurant							japanese	11:00-23:00
+34.66929	133.91906	東横イン					hotel							岡山市	奉還町	1	12	4
+34.66857	133.91855	ローソン				convenience							24/7	岡山市	奉還町	1	14	1
+34.66626	133.91913	Pesca Okayama				mall
+34.66741	133.92722	旧岡山藩藩学					attraction			yes
+34.66598	133.92496	ら・むーマート				convenience							07:00-23:00
+34.66586	133.92296	STAND1-1			cafe								08:00-19:00
+34.66679	133.92483	子守神社		子守神社	place_of_worship
+34.65156	133.93790	虹いろ薬局			pharmacy
+34.65268	133.93815	セブン-イレブン				convenience
+34.65764	133.93788	廣榮堂 中納言本店				confectionery							Mo-Su 09:00-18:00	岡山市		中納言町	7	32
+34.65684	133.93679	国清寺			place_of_worship
+34.65353	133.93948	フレスタ				supermarket
+34.64608	133.94724	桜ヶ丘公園						park
+34.65637	133.94571	玉井宮東照宮拝殿			place_of_worship									岡山市	東山	1丁目		3-82
+34.65660	133.94572	玉井宮東照宮本殿			place_of_worship									岡山市	東山	1丁目		3-82
+34.65580	133.94284	パークス				supermarket
+34.66362	133.93335	林原美術館					museum
+34.66038	133.93076	セブン-イレブン				convenience
+34.66053	133.93934	御成川河川公園						park
+34.66328	133.94163	ローソン				convenience								岡山市		森下町	2	39
+34.66357	133.94229	金光教			place_of_worship									岡山市		森下町	2	31
+34.66633	133.93614	後楽園						park					Mar 20-Sep 30 Mo-Su 07:30-18:00; Oct 01 - Mar 19 Mo-Su 08:00-17:00
+34.66432	133.93572	烏城公園						park
+34.66520	133.93605	岡山城								castle			Mo-Su 09:00-17:30; Dec 29-Dec 31 off
+34.66600	133.93088	ホテルエクセル岡山					hotel
+34.66848	133.93381	岡山県立博物館					museum
+34.66857	133.93445	観射亭				gift
+34.66682	133.93533	城見茶屋			restaurant
+34.66827	133.93180	石関緑地						park
+34.66768	133.93133	岡山神社		岡山神社	place_of_worship
+34.66835	133.93628	慈眼堂			place_of_worship
+34.66839	133.93648	由加神社			place_of_worship
+34.67069	133.93747	うさぎや				stationery								岡山市	浜	2丁目	4	17
+34.67090	133.93860	セブン-イレブン				convenience								岡山市	浜	2丁目	10	8
+34.67102	133.93809	長崎ちゃんめん			restaurant							ramen	Tu-Su 11:00-22:00	岡山市	浜	2丁目	10	3
+34.66696	133.94657	味の民芸			restaurant							noodle;japanese
+34.66678	133.94622	ファミリーマート				convenience
+34.67062	133.94721	すき家			fast_food							beef_bowl
+34.67696	133.90449	F-104					attraction			aircraft
+34.67821	133.91266	J.sweets Harmony				confectionery
+34.67862	133.91696	岡山県総合グラウンド						park						岡山市	いずみ町	2-2-1
+34.68000	133.91604	竪穴式住居								building
+34.67562	133.91964	岡山ロイヤルホテル					hotel
+34.67214	133.92219	天理教　岡山教務支庁			place_of_worship
+34.67200	133.91980	国体町遊園地						park
+34.67344	133.92142	ファミールタワープラザ公開緑地						park
+34.67768	133.91861	キューティパイ倶楽部								building
+34.67339	133.91897	ローソン				convenience
+34.67280	133.92422	南方上公園						park
+34.67557	133.92819	神の国キリスト教会			place_of_worship
+34.67781	133.93519	ファミリーマート				convenience
+34.67656	133.93454	薬用植物園						garden
+34.67626	133.92976	恵美須宮			place_of_worship
+34.67225	133.94163	浜第2遊園地						park
+34.68003	133.93834	岡山珈琲館			cafe									岡山市		西川原	62	1
+34.67318	133.94429	セブン-イレブン				convenience
+34.67297	133.94410	ケンタッキーフライドチキン			fast_food							chicken
+34.67897	133.94575	百間川緑地						park
+34.20942	132.96072	山陽新幹線		山阳新干线					station
+34.66529	133.92273	西川緑道公園						park

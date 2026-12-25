@@ -1,0 +1,2217 @@
+34.38292	132.45329	Coco!				convenience
+34.38149	132.45281	セブン-イレブン				convenience
+34.38131	132.45274	モスバーガー			fast_food							burger	Mo-Su 07:00-23:00
+34.38336	132.45001	カトリック広島教区			place_of_worship
+34.38325	132.45455	周月			restaurant							ramen
+34.38290	132.45411	ぱんだ薬局			pharmacy
+34.38298	132.45404	文明堂総本店				pastry
+34.38320	132.45481	カラオケ勝ちゃん			bar
+34.38276	132.45719	アーバス東千田				supermarket
+34.38264	132.45573	セブン-イレブン				convenience
+34.38299	132.45701	丸亀製麺		丸亀製麵	fast_food							noodle
+34.38253	132.45722	しまむら				clothes							Mo-Su 10:00-19:00					1丁目1番108号
+34.38041	132.45520	ロイヤルホスト			restaurant
+34.38223	132.45727	アルク				supermarket
+34.38293	132.45700	電光石火			restaurant							japanese;okonomiyaki	11:00-23:00	広島市	東千田町	1	1	108
+34.38301	132.45704	旨い焼肉			restaurant							barbecue;korean
+34.38112	132.45780	ローソン				convenience
+34.38168	132.45574	としのや			fast_food							savory_pancakes
+34.38176	132.45496	コスモス薬局			pharmacy
+34.38148	132.45516	あおぞら薬局			pharmacy
+34.38154	132.45510	ZAo			cafe
+34.38158	132.45507	北京亭			restaurant							chinese
+34.38167	132.45497	いづみ書店				books
+34.38168	132.45500	買取大吉				second_hand
+34.38319	132.45486	山辰			restaurant							savory_pancakes
+34.38287	132.46509	Dari Hat Shop				fashion_accessories							Mo-Fr 13:00-19:00
+34.38175	132.46745	まんしゅう			restaurant							ramen
+34.38066	132.46695	福々			restaurant							fish
+34.38305	132.47315	比治山									peak
+34.38282	132.46854	村本文具				stationery
+34.38281	132.46853	麻雀用具アップル				toys
+34.38236	132.46815	花子カフェ			cafe
+34.38275	132.46848	ルクセス比治山					apartment
+34.38269	132.47593	杉姫稲荷本社			place_of_worship
+34.38313	132.47772	ポプラ				convenience
+34.38303	132.47518	慰霊碑								memorial
+34.38284	132.48520	ウォンツ				chemist							09:00-21:00
+34.38281	132.48463	ファミリーマート				convenience
+34.38441	132.45350	フレスタおかず工房				supermarket
+34.38966	132.45415	HOTEL MYSTAYS					hotel						24/7
+34.38731	132.45126	万代橋親柱								memorial
+34.38780	132.45156	日本発送電株式会社中国支店 原爆殉職者慰霊碑								memorial
+34.38646	132.45075	興南寮跡								memorial
+34.39001	132.45065	ローソン				convenience
+34.38711	132.45279	骨々亭			restaurant							ramen
+34.38989	132.45239	旧天神町南組慰霊碑								memorial
+34.38948	132.45428	おっくん堂（大手町本店）			restaurant							noodle	11:00-23:00	広島市	大手町	3	3	3
+34.38982	132.45002	Hostel Mallika					hostel
+34.38875	132.45355	デリカ セロリ			restaurant
+34.38996	132.45010	Backen Mozart Cafe			cafe
+34.38380	132.45405	たかの橋薬局			pharmacy
+34.38958	132.45924	三井ガーデンホテル広島					hotel						24/7			中町	9	12
+34.38952	132.45882	ファミリーマート				convenience							24/7
+34.38770	132.45533	ファミリーマート				convenience
+34.38371	132.45709	セブン-イレブン 広島国泰寺町店				convenience
+34.38650	132.45991	セブン-イレブン 広島じぞう通り店				convenience
+34.38764	132.45544	ダイワロイネットホテル広島					hotel
+34.38572	132.45933	ポプラ 国泰寺店				convenience
+34.38849	132.45506	なか卯			fast_food
+34.38863	132.45511	ラーメンしれとこ			fast_food
+34.38898	132.45521	陽気 中華そば			fast_food								Mo-Sa 11:00-22:00; Su off
+34.38762	132.45527	やよい軒			restaurant							japanese
+34.38891	132.45520	クックハン			restaurant
+34.38826	132.45498	ローソン				convenience								広島市	大手町	3丁目	7	2
+34.38832	132.45876	浄土宗 妙慶院 清岸寺			place_of_worship
+34.38418	132.45741	ガスト			restaurant
+34.38975	132.45923	珈琲館			cafe
+34.38770	132.46037	Hassei			restaurant							japanese
+34.38395	132.45908	おうちホテル竹屋					hotel
+34.38729	132.45603	麺屋 会心の一振り			restaurant							ramen	"Mo-Su 11:30-14:30, 18:00-21:00"
+34.38918	132.45583	セブン-イレブン				convenience							24/7	広島市		小町	3	19
+34.38845	132.45882	ウォンツ				chemist							09:00-21:00	広島市		小町	2	1
+34.38991	132.45942	AoBaBa			restaurant							vietnamese
+34.38941	132.45521	THE KNOT					hotel
+34.38890	132.45611	ホテルエスプル					hotel						24/7
+34.38837	132.45712	蔵屋			restaurant							regional	"Mo-Fr 11:30-14:00,17:00-24:00; Sa 17:00-24:00; PH off"
+34.38961	132.46062	Sand Bar			bar								Mo-Sa 17:00-01:00	広島市		中町	2	8
+34.38947	132.45601	月丘夢路 生誕100年記念碑								memorial
+34.38956	132.45990	お好み焼き鉄板焼き・次郎吉			restaurant							savory_pancakes	Tu-Su 17:30-22:00
+34.38761	132.46098	和牛あみ焼会席 シズラー			restaurant							barbecue
+34.38760	132.46102	てっぱん料理 味味亭			restaurant							barbecue
+34.38759	132.46106	ひろしま八雲			restaurant							japanese;regional
+34.38980	132.45973	セブン-イレブン				convenience							24/7
+34.38961	132.46027	and BAKE				bakery							Tu-Su 07:00-18:00
+34.38929	132.45860	原爆犠牲者 追憶之碑 廣島第一縣女								memorial
+34.38933	132.45844	三上義夫博士顯彰碑								memorial
+34.38733	132.45531	浜焼太郎			pub
+34.38985	132.45778	ローソン・ポプラ				convenience							24/7
+34.38995	132.45925	UMAMI			restaurant							italian;pasta
+34.38993	132.45935	桂愛			restaurant							chinese	Mo-Su 11:30-22:00
+34.38947	132.45498	巴里食堂			restaurant							french
+34.38889	132.45729	神戸風月堂				confectionery							Mo-Sa 09:30-18:00; Su off
+34.38897	132.45703	讃岐屋			restaurant							udon;noodle
+34.38984	132.45720	広島控訴院跡								memorial
+34.38995	132.45731	ウォンツ			pharmacy								09:00-21:00
+34.38930	132.45858	広島県立広島第一高等女学校門柱								memorial
+34.38892	132.45844	広島市医師会原爆殉職碑								memorial
+34.38867	132.45828	浄土宗 大黒山護念院戒善寺 縁起								memorial
+34.38998	132.45896	Brasserie Wakano			restaurant							french	"Mo,Th-Su 11:30-22:00"
+34.38997	132.45901	くろべん			fast_food							japanese
+34.38994	132.45929	めん処 栄家			restaurant							noodle
+34.38990	132.45947	ごん太			pub
+34.38955	132.45990	Embark				clothes
+34.38957	132.45991	くろ			pub
+34.38956	132.45996	PUNT			bar
+34.38957	132.45996	G.O.D			bar							savory_pancakes;oyster
+34.38955	132.46002	串カツ田中			pub
+34.38960	132.45974	ふれねる			pub
+34.38961	132.45974	焼肉酒場Sowaka			restaurant							barbecue
+34.38986	132.45957	PIESSA				clothes
+34.38887	132.46016	移動演劇さくら隊原爆殉難碑								memorial
+34.38929	132.46086	膳坊			restaurant							chinese
+34.38930	132.46084	天冨良 かねみつ			restaurant							friture;japanese
+34.38930	132.46082	旬彩鮪家 KaiRyu			pub
+34.38934	132.46081	Basque cheese				pastry
+34.38924	132.46088	吟結 はなもり			pub
+34.38926	132.46079	入魂			pub
+34.38895	132.46098	GLIMPSE AND cc			cafe
+34.38897	132.46100	いちりん			pub
+34.38895	132.46099	LOS				clothes
+34.38899	132.46091	PLACE			cafe
+34.38901	132.46091	くつろぎ中華ダイニング 家座冨			restaurant							chinese
+34.38816	132.45735	b hotel 鯉城通り					apartment
+34.38785	132.45772	b hotel 小町					apartment
+34.39090	132.45444	毛髪碑								memorial
+34.39406	132.45421	カフェ ポンテ			cafe							italian	Mo-Fr 10:00-22:00; Sa-Su 08:00-22:00
+34.39297	132.45257	原爆死没者慰霊碑		原爆死歿者慰靈碑						memorial
+34.39414	132.45183	韓国人原爆犠牲者慰霊碑								memorial
+34.39381	132.45166	平和乃観音像								memorial
+34.39105	132.45027	友愛碑								memorial
+34.39012	132.45270	広島市立高女原爆慰霊碑								memorial
+34.39072	132.45306	マルセル・ジュノー博士記念碑								memorial
+34.39092	132.45302	ノーマン・カズンズ氏記念碑								memorial
+34.39196	132.45014	造船工業学校慰霊碑								memorial
+34.39244	132.45037	広島二中原爆慰霊碑								memorial
+34.39273	132.45056	義勇隊の碑								memorial
+34.39327	132.45245	平和祈念像								memorial
+34.39334	132.45234	菩提樹の碑								memorial
+34.39320	132.45297	祈りの像								memorial
+34.39235	132.45307	材木町跡碑								memorial
+34.39260	132.45357	旧天神町北組慰霊碑								memorial
+34.39229	132.45332	峠三吉詩碑								memorial
+34.39214	132.45362	全損保の碑								memorial
+34.39438	132.45279	平和の石塚								memorial
+34.39481	132.45201	遭難横死者慰霊供養塔								memorial
+34.39593	132.45323	鈴木三重吉文学碑								memorial
+34.39583	132.45323	旧相生橋碑								memorial
+34.39573	132.45337	中国四国土木出張所職員殉職碑								memorial
+34.39567	132.45396	広島県地方木材統制株式会社 慰霊碑								memorial
+34.39514	132.45406	原民喜詩碑								memorial
+34.39441	132.45460	セブン-イレブン				convenience							24/7
+34.39542	132.45446	広島の宿 相生					hotel
+34.39279	132.45481	広島瓦斯株式会社 原爆犠牲者追憶之碑								memorial
+34.39381	132.45438	原爆犠牲建設労働者・職人之碑								memorial
+34.39336	132.45445	かき船 かなわ			restaurant							japanese	"Mo-Su 11:00-15:00, 17:00-22:00"
+34.39285	132.45194	SGI世界平和の樹								memorial
+34.39292	132.45199	記念樹								memorial
+34.39405	132.45184	被爆した墓石								memorial
+34.39028	132.45211	Ristorante Mario			restaurant							italian
+34.39431	132.45395	廣島市道路元標								memorial
+34.39637	132.45436	衣笠祥雄 連続試合出場記録記念碑								memorial
+34.39634	132.45441	セントラルリーグ優勝記念碑								memorial
+34.39632	132.45444	日本選手権シリーズ優勝記念碑								memorial
+34.39415	132.45475	星乃珈琲店		星乃珈琲店	cafe							coffee_shop
+34.39648	132.45465	miss hoa Mario			restaurant							vietnamese
+34.39644	132.45480	Shimint Hiroshima Incubation Base					gallery
+34.39643	132.45463	てっ平			restaurant							savory_pancakes
+34.39653	132.45467	Noodle Mafia			restaurant							ramen
+34.39640	132.45478	Curry Base Gente			restaurant							curry
+34.39584	132.45374	世界遺産原爆ドーム								memorial
+34.39586	132.45367	原爆ドーム保存工事								memorial
+34.39212	132.45126	Backen Mozart Café			cafe								09:30-19:00
+34.39044	132.45041	広島お好み焼き　みっちゃん			restaurant
+34.39629	132.45075	本川地区原爆慰霊碑								memorial
+34.39632	132.45074	史跡 広島原爆遺跡 旧本川国民学校校舎								memorial
+34.39622	132.45086	本川小学校平和資料館					museum
+34.39651	132.45132	はんこ直売センター				stationery
+34.39388	132.45338	史跡 広島原爆遣跡 旧燃料会館								memorial
+34.39408	132.45476	湊商店			restaurant							savory_pancakes
+34.39409	132.45477	undo			restaurant							savory_pancakes
+34.39410	132.45477	府中焼き としのや			restaurant							savory_pancakes
+34.39412	132.45478	鉄ぱん屋 弁兵衛			restaurant							savory_pancakes
+34.39413	132.45478	みっちゃん総本店			restaurant							savory_pancakes
+34.39414	132.45478	広島お好み横丁/5			food_court							savory_pancakes
+34.39422	132.45450	長田屋			restaurant							savory_pancakes
+34.39417	132.45467	旨飯酒場 えこ贔屓			restaurant
+34.39149	132.45026	教師と子どもの碑								memorial
+34.39345	132.45274	平和の灯		和平之燈						memorial
+34.39541	132.45237	平和の時計塔					attraction
+34.39420	132.45459	広島乃風			restaurant
+34.39433	132.45468	トルコライス専門店 kitchen メルババ			restaurant												5	18
+34.39567	132.45448	お好み焼きみっちゃん 総本店			restaurant								Mo-Su 11:00-21:00
+34.39170	132.45311	喫茶アオギリ			cafe
+34.39169	132.45471	廣島縣農業會原爆物故者 慰靈碑								memorial
+34.39658	132.45064	三田尾ビル					apartment
+34.39018	132.45684	ANA Crowne Plaza Hiroshima					hotel
+34.39197	132.45680	ファミリーマート				convenience							24/7
+34.39498	132.46009	ファミリーマート				convenience
+34.39562	132.45528	セブン-イレブン				convenience							24/7
+34.39044	132.45749	ホテル法華クラブ					hotel
+34.39334	132.45670	ローソン				convenience							24/7
+34.39117	132.45653	セブン-イレブン				convenience							24/7	広島市		中町	7	41
+34.39419	132.46111	すき家			fast_food							beef_bowl	04:00-03:00
+34.39217	132.45685	カフェ・ベローチェ			cafe								Mo-Sa 07:00-21:00; Su 07:00-20:00
+34.39362	132.45736	セブン-イレブン				convenience							24/7
+34.39229	132.45624	UCC Cafe Plaza			cafe
+34.39040	132.45625	白神社の岩礁					attraction			yes	rock
+34.39168	132.45611	デイリーヤマザキ				convenience							24/7
+34.39171	132.45612	Cafe primo			cafe
+34.39423	132.45702	ケンタッキーフライドチキン			fast_food							chicken	Mo-Su 10:00-22:00	広島市	紙屋町	2	2	7
+34.39295	132.45656	カメラのサエダ				electronics
+34.39505	132.45615	讃岐屋			restaurant							udon
+34.39217	132.45623	ブックオフ				books							Mo-Su 10:00-22:00	広島市		大手町二丁目	7	6
+34.39197	132.45622	鉄ぱん屋 弁兵衛			restaurant
+34.39240	132.45639	CoCo壱番屋			fast_food							japanese
+34.39448	132.45615	廣島咖麵麭研究所			fast_food	bakery						hot_dog;sandwich	06:00-20:00	広島市		紙屋町二丁目	2	28
+34.39227	132.45561	パークサイドホテル広島平和公園前					hotel
+34.39213	132.45538	心屋			pub
+34.39487	132.45627	ドトールコーヒーショップ			cafe							coffee_shop
+34.39055	132.45486	仁多屋			restaurant
+34.39218	132.45538	Tenten			restaurant
+34.39381	132.45594	ローソン				convenience							24/7
+34.39149	132.45515	Kemby's Cafe			bar							american	Su-Th 17:00-00:30; Fr-Sa 17:00-01:00
+34.39046	132.45548	スターバックス			cafe							coffee_shop	"Mo-Fr 07:30-21:00; Sa-Su,PH 08:30-20:00"
+34.39331	132.45859	タリーズコーヒー			cafe							coffee_shop	Mo-Su 07:30-22:00
+34.39548	132.45809	つるやゴルフ				sports
+34.39471	132.45599	松屋		松屋	fast_food							japanese	24/7
+34.39406	132.45579	サンマルクカフェ			cafe							coffee_shop	"Mo-Su,PH 07:00-22:00"	広島市		大手町一丁目	5	2
+34.39481	132.45608	ゲートイン			cafe
+34.39036	132.45935	Santiago Guesthouse Hiroshima					hostel									中町	4	18
+34.39138	132.45673	旧日本銀行広島支店資料室					museum
+34.39155	132.45825	袋町小学校 平和資料館					museum
+34.39437	132.45863	Organic cafe & kitchen 喫茶さえき			restaurant								Mo-Sa 08:00-20:00			紙屋町一丁目	4	25
+34.39411	132.45499	Art Elk Café			cafe							cake;japanese;coffee_shop;breakfast
+34.39353	132.45764	マクドナルド			fast_food							burger	24/7			中区本通	6	8
+34.39261	132.45768	Obscura Café			cafe
+34.39110	132.45778	ローソン				convenience							24/7
+34.39315	132.46115	釜飯酔心本店			restaurant							japanese;regional
+34.39384	132.45902	我馬			restaurant							ramen
+34.39271	132.46078	倉式珈琲店			cafe
+34.39401	132.45995	酒菜竹のした			pub
+34.39324	132.45879	ゼッテリア			fast_food							burger	07:00-22:00	広島市	本通		4	13
+34.39401	132.45966	永斗麵			restaurant							ramen
+34.39245	132.45964	キング軒			restaurant							noodle
+34.39349	132.45793	大戸屋		大戶屋	restaurant							japanese
+34.39376	132.46092	はなまるうどん			restaurant								10:00-23:00
+34.39372	132.46114	ファミリーマート				convenience							24/7
+34.39286	132.45581	Kanak Indian Cuisine			restaurant							indian		Hiroshima		2 Chome−2−10
+34.39337	132.45973	GARIBER Curry & Bar			restaurant							japanese
+34.39141	132.45599	Horoshima Hop's			pub
+34.39335	132.45552	メロンブックス				books							11:00-20:00	広島市		大手町二丁目	3	1
+34.39420	132.45520	Yellow Submarine				toys							Mo-Th 11:00-20:00; Fr 11:00-21:00; Sa-Su 11:00-20:00	広島市		大手町一丁目	5	14
+34.39093	132.46102	羊料理専門店【ラムダイニングEITO】			restaurant								"11:00-15:00 , 17:00-22:00"	広島県広島市	袋町	9	4	1F
+34.39364	132.45676	サイゼリヤ			restaurant							italian	Mo-Su 10:00-22:00	広島市	紙屋町	2	3	26
+34.39250	132.46083	サイゼリヤ			restaurant							italian	10:00-02:00	広島市		本通	9	30
+34.39620	132.45740	紀伊國屋書店				books
+34.39298	132.45520	冷めん家			restaurant							noodle
+34.39446	132.45731	スターバックス			cafe							coffee_shop
+34.39370	132.45646	一蘭		一蘭拉麵廣島本通店	restaurant
+34.39258	132.45826	ユアーズ				supermarket							"Mo-Fr 09:00-22:30; Sa,Su 09:00-22:00"	広島市	袋町		3	1
+34.39225	132.45996	ローソン				convenience							24/7	広島市		袋町	1	22
+34.39429	132.45609	松のや			fast_food							tonkatsu
+34.39491	132.45795	モンベル				outdoor							10:00-20:00	広島市	紙屋町	1丁目	2	22
+34.39273	132.46075	ローソン				convenience							24/7	広島市		本通	2	11
+34.39357	132.45947	ローソン				convenience							24/7	広島市	紙屋町	1	6	1
+34.39386	132.45652	ミスタードーナツ			cafe								"Mo-Su,PH 09:00-21:00"
+34.39338	132.45824	ドトールコーヒーショップ			cafe							coffee_shop
+34.39335	132.45837	ココカラファイン			pharmacy								09:30-21:30
+34.39317	132.45899	サンドラッグ			pharmacy								10:00-21:15
+34.39297	132.45912	ウォンツ				chemist							09:00-22:00
+34.39287	132.45949	赤松薬局			pharmacy								09:40-19:30; We 09:40-18:00
+34.39292	132.45930	市町村情報センター ひろしま夢ぷらざ				gift	information						10:00-19:00	広島市		本通	8	28
+34.39307	132.45888	元広島東洋カープ黒田博樹投手メモリアルプレート								memorial
+34.39316	132.45698	本通							station
+34.39057	132.45852	太閤うどん			restaurant							japanese
+34.39574	132.45706	バスマチフードホール			food_court
+34.39392	132.45529	月あかり			restaurant							fish
+34.39587	132.45709	そごう				department_store								広島市		基町6	27
+34.39275	132.45994	吉野家	吉野家	吉野家	fast_food							beef_bowl
+34.39281	132.46034	MARION CEREPES			fast_food							crepe
+34.39285	132.46026	BEPPINTEN				boutique
+34.39286	132.46019	NIWAKA				jewelry
+34.39289	132.46009	ビームス				clothes
+34.39406	132.45644	ユニクロ				clothes							10:30-20:00	広島市		紙屋町二丁目	2	18
+34.39414	132.45648	ダイソー				variety_store
+34.39596	132.45609	ホテルメルパルク広島					hotel							広島市	基町		6	36
+34.39413	132.45553	広島筆センター				stationery								広島市	大手町	1丁目	5	11
+34.39293	132.45866	多山文具				stationery							Mo-Su 10:00-20:00
+34.39396	132.45617	寺田屋				mall
+34.39426	132.45529	ハイブリッド			pub								12:00-24:00
+34.39648	132.45481	SHIMAUMA BURGER			restaurant							burger
+34.39631	132.45513	good spoon			restaurant							italian
+34.39641	132.45512	うのまち珈琲店			cafe
+34.39643	132.45507	LUCKY BAKERY				bakery
+34.39642	132.45542	Cat Cafe MOFF			cafe
+34.39637	132.45543	Motherhouse				clothes
+34.39646	132.45541	RIDERS				sports
+34.39633	132.45506	ローソン				convenience							07:30-21:00
+34.39305	132.46070	OBSCURA Coffee Roasters			cafe	coffee						coffee_shop
+34.39158	132.45518	ローソン・ポプラ				convenience
+34.39222	132.45921	とみや			restaurant							barbecue;beef
+34.39130	132.45483	HOTEL LiVEMAX					hotel
+34.39397	132.45609	さかな市場			pub
+34.39430	132.45684	わたしの食卓			restaurant
+34.39439	132.45647	蓬莱			restaurant							chinese
+34.39440	132.45642	喜一郎			restaurant							ramen
+34.39472	132.45605	のん太			restaurant							sushi
+34.39475	132.45606	三田製麺所			restaurant							ramen
+34.39439	132.45588	New York OTEMACHI			cafe
+34.39420	132.45645	ゆめマート				supermarket
+34.39433	132.45583	チー坊パーラー			cafe
+34.39432	132.45586	瀬戸内TRIP				gift
+34.39408	132.45568	広島ミライザカ			pub
+34.39371	132.45893	麻里布珈琲			cafe
+34.39018	132.45871	楽笑酒場 goji-goji			pub
+34.39012	132.45860	菜づけ百屋			pub
+34.39246	132.45849	LEMON STAND HIROSHIMA			bar								"Mo-Sa 14:00-24:00, Su 12:00-22:00"
+34.39046	132.46079	Koba Izakaya			pub							japanese	"Mo, Tu, Th-Su 18:00-02:00"
+34.39236	132.45998	Shappo				clothes							Mo-Su 11:00-20:00
+34.39521	132.45691	Flava Hat Shop				fashion_accessories							Mo-Su 10:00-20:00
+34.39520	132.45563	鉄板串焼き やまだ			restaurant
+34.39524	132.45543	MOMIJI			pub							japanese
+34.39393	132.45642	GU				clothes
+34.39391	132.45635	サンドラッグ			pharmacy
+34.39379	132.45676	洋服の青山				clothes
+34.39424	132.45610	コスモス薬局			pharmacy
+34.39410	132.45581	生麺専門 鎌倉パスタ			restaurant
+34.39219	132.45870	浜けん			pub
+34.39257	132.45857	大漁酒場 魚樽			pub
+34.39254	132.46004	nerine				clothes							10:30-19:00
+34.39359	132.46116	山城屋					hotel
+34.39254	132.46005	MORE OR LESS			restaurant								Tu-Su 11:00-17:00; Mo off
+34.39249	132.46003	Cafe Clasic			cafe
+34.39144	132.45818	ジュノー博士								memorial
+34.39112	132.45804	紙屋町 立町 尾道町 新川場町								memorial
+34.39118	132.45803	中町								memorial
+34.39119	132.45803	平田屋町								memorial
+34.39122	132.45804	播磨屋町								memorial
+34.39124	132.45805	西魚屋町								memorial
+34.39139	132.45810	革屋町								memorial
+34.39140	132.45810	雑魚場町								memorial
+34.39142	132.45811	大手町								memorial
+34.39143	132.45812	東魚屋町								memorial
+34.39171	132.45822	塩屋町								memorial
+34.39172	132.45823	細工町								memorial
+34.39176	132.45823	横町								memorial
+34.39177	132.45823	広極								memorial
+34.39180	132.45826	猿楽町								memorial
+34.39181	132.45827	下中町								memorial
+34.39193	132.45830	袋町								memorial
+34.39195	132.45831	研屋町								memorial
+34.39197	132.45830	鉄砲屋町								memorial
+34.39199	132.45830	国泰寺町								memorial
+34.39201	132.45833	鳥屋町								memorial
+34.39202	132.45833	小町								memorial
+34.39164	132.45826	被爆した旧元安橋の欄干								memorial
+34.39144	132.45816	マルセル・ジュノー広場								memorial
+34.39014	132.45748	みやまえ			restaurant
+34.39411	132.45561	はればれ			pub
+34.39250	132.45642	JoGeSaYu			restaurant
+34.39467	132.45899	ローソン				convenience							24/7
+34.39446	132.45981	晴れる屋				games
+34.39452	132.45980	餃子家 龍			restaurant							gyoza
+34.39318	132.45827	ABCマート				shoes
+34.39323	132.45813	tutuanna				clothes
+34.39319	132.45798	SUIT SELECT				clothes
+34.39335	132.45750	豊丸水産			pub
+34.39330	132.45763	高橋呉服店				clothes
+34.39336	132.45763	珈琲館			cafe							coffee_shop
+34.39316	132.45767	サロン・ド・テ モーツァルト			cafe
+34.39367	132.45781	本通り 然然			restaurant							japanese
+34.39356	132.45774	すし亭			restaurant							sushi
+34.39351	132.45773	INGNI				clothes
+34.39356	132.45756	長崎屋				gift
+34.39362	132.45759	ぶあいそ博多			restaurant							japanese
+34.39294	132.45876	ガスト			restaurant							western;japanese
+34.39332	132.45853	Tia primary				clothes
+34.39332	132.45847	Sanrio				gift
+34.39345	132.45841	ワッツ				variety_store
+34.39343	132.45805	和光				jewelry
+34.39372	132.45859	コオリヤ ユキボウシ			cafe
+34.39222	132.45976	一風堂		一風堂	restaurant							ramen	Mo-Su 11:00-23:00
+34.39630	132.45849	Merci life organics				bakery
+34.39621	132.45869	OMNIBUS ROASTERS			cafe
+34.39622	132.45883	ローソン・ポプラ				convenience
+34.39586	132.45722	ローソン				convenience							07:00-22:00
+34.39569	132.45651	一丁目口御門跡								memorial
+34.39531	132.45607	エディオン				electronics
+34.39519	132.45657	エディオン				electronics
+34.39598	132.46071	臨時帝国議会仮議事堂跡								memorial
+34.39499	132.46038	ねぎ庵			restaurant							savory_pancakes
+34.39506	132.45916	研屋町口御門跡								memorial
+34.39534	132.45845	ピアベルピア化粧品				cosmetics
+34.39536	132.45838	好日山荘				outdoor
+34.39530	132.45884	セブン-イレブン				convenience							24/7
+34.39320	132.45794	アクア薬局			pharmacy
+34.39366	132.45814	WAKO BRIDAL +WORK SHOP				jewelry
+34.39359	132.45809	CALIBAR			restaurant							curry
+34.39356	132.45808	宝			restaurant							japanese
+34.39367	132.45799	サバラン				pastry
+34.39450	132.45824	藝備銀行本店被爆柱頭								memorial
+34.39452	132.45813	広島銀行 役職員物故者慰霊碑								memorial
+34.39388	132.45686	ウォンツ			pharmacy
+34.39340	132.45673	キョーリツ				clothes
+34.39335	132.45667	広島四川飯店			restaurant							chinese
+34.39453	132.45920	BioGaia TALKS			cafe
+34.39441	132.45917	肉屋 のぶすけ			restaurant							barbecue
+34.39430	132.45893	ラー油蕎麦 IPPIN			restaurant							ramen	11:00-22:00
+34.39434	132.45878	ARIETTA			restaurant							italian
+34.39434	132.45872	中国飯店			restaurant							chinese
+34.39389	132.45991	どんつき左			restaurant							japanese
+34.39400	132.46001	大衆酒場 とんぼ			pub
+34.39404	132.45998	魚吉三平			restaurant							japanese
+34.39404	132.45991	我んが			restaurant							savory_pancakes
+34.39411	132.45965	ほりかわ			pub
+34.39410	132.45969	アカデミイ書店				books
+34.39493	132.45992	たなぼた			pub
+34.39464	132.45939	コスモス薬局			pharmacy
+34.39395	132.45964	炭焼 雷			pub
+34.39400	132.45979	大黒			pub
+34.39404	132.45979	じゅにあ			restaurant							savory_pancakes
+34.39407	132.45980	きよちゃん			restaurant							ramen
+34.39398	132.45925	LA MYSTERE				bakery
+34.39391	132.45950	串焼 狄			pub
+34.39391	132.45957	じゅじゅ HOUSE			restaurant							savory_pancakes
+34.39388	132.45960	米米食堂			restaurant							japanese
+34.39390	132.45953	てごう屋			restaurant							beef_tongue
+34.39377	132.45956	みっちゃんいせや			restaurant							savory_pancakes
+34.39376	132.45954	玄品ふぐ			restaurant							fish
+34.39374	132.45906	L'CAFE HIROSHIMA			cafe
+34.39375	132.45900	一汁			restaurant
+34.39376	132.45896	もつ鍋 田しゅう			restaurant							regional
+34.39377	132.45892	紅茶専科 紅一門			cafe
+34.39388	132.45878	ヒョンチャン・プルコギ			restaurant							korean
+34.39390	132.45867	一楽章f未完成			restaurant							curry
+34.39405	132.45902	LIFE COLLEZIONE				boutique
+34.39401	132.45917	and Bar / and Cafe			bar
+34.39408	132.45908	SAMOEDO'S			cafe
+34.39423	132.45909	RAJ CURRY			restaurant							curry
+34.39421	132.45908	morikita				jewelry
+34.39425	132.45909	ボクデン			restaurant							korean
+34.39371	132.45823	momiji			restaurant							italian
+34.39348	132.45913	にぎり屋けんた			restaurant							sushi
+34.39358	132.45941	餃子のかっちゃん			restaurant							chinese
+34.39338	132.45959	かつまる			restaurant							friture
+34.39340	132.45952	the stage				boutique
+34.39341	132.45945	COFFEE STAND FRIDAY			cafe
+34.39342	132.45939	大衆とり酒場 とりいちず			pub
+34.39347	132.45924	OrizuL			cafe
+34.39334	132.45907	サンドラッグ			pharmacy
+34.39238	132.46115	下村時計店				watches
+34.39233	132.46073	凛×穂の香			pub
+34.39232	132.46079	作			pub
+34.39233	132.46076	Vatty			restaurant
+34.39237	132.46079	SHACK			bar							grill
+34.39214	132.46136	WEGO				clothes
+34.39240	132.46131	ゑりべん				clothes
+34.39242	132.46131	ringram				jewelry
+34.39272	132.46011	Queen's new				boutique
+34.39271	132.46014	Attrait new				boutique
+34.39245	132.46035	ひつじやサロン				boutique
+34.39261	132.46052	3COINS				variety_store
+34.39253	132.46062	しゃぶ葉			restaurant
+34.39257	132.46062	SHIPS				clothes
+34.39278	132.46058	fukuma				clothes
+34.39283	132.46056	Standard Products				variety_store
+34.39279	132.46051	THREEPPY				variety_store
+34.39291	132.45997	REGAL				shoes
+34.39292	132.46010	びっくりドンキー			restaurant								08:00-23:00
+34.39299	132.45992	Kimura				boutique
+34.39297	132.45987	Ganesh			restaurant							indian
+34.39294	132.45986	ガチャ牧場				toys
+34.39295	132.45980	K.uno				jewelry
+34.39297	132.45975	Dream market				cosmetics
+34.39312	132.45975	Vlatte			cafe
+34.39333	132.45986	黒べぇさん			restaurant							steak_house
+34.39327	132.45989	Guest House Blue Mountain					guest_house
+34.39328	132.45986	ブルーマウンテン			cafe
+34.39328	132.45983	炭焼 一代め			pub
+34.39261	132.46134	EXELCO DIAMOND				jewelry
+34.39258	132.46133	GINZA DIAMOND SHIRAISHI				jewelry
+34.39261	132.46124	Royal Asscher				jewelry
+34.39262	132.46119	バーガーキング			fast_food
+34.39263	132.46113	いとや				clothes
+34.39265	132.46107	MOKUMEGANEYA				jewelry
+34.39266	132.46102	セカンドストリート				clothes
+34.39267	132.46096	agete				jewelry
+34.39268	132.46091	久乃せ				shoes
+34.39298	132.45971	ごちそう焼むすびおにまる			fast_food							riceballs
+34.39302	132.45959	WONDER COSME				chemist
+34.39305	132.45944	PRETTYSKIN				chemist
+34.39304	132.45949	PUSH ZONE				toys
+34.39314	132.45916	GACHAOUKOKU				toys
+34.39315	132.45910	HABA				chemist
+34.39316	132.45906	NOT CONVENTIONAL				boutique
+34.39301	132.45897	snow				jewelry
+34.39320	132.45887	RANDA				shoes
+34.39322	132.45882	谷口宝石				jewelry
+34.39285	132.45939	紅茶のお店linden			cafe	tea
+34.39324	132.45967	暫			pub
+34.39326	132.45968	つぶらや			pub
+34.39329	132.45969	てばとり			pub
+34.39338	132.45966	餃夢中			pub
+34.39332	132.45970	平和園			restaurant							chinese
+34.39320	132.45964	Dr. Martens				shoes
+34.39315	132.45962	やっぱりステーキ			restaurant							steak_house
+34.39278	132.45979	coca				boutique
+34.39284	132.45958	BIJOUPIKO				jewelry
+34.39376	132.45593	くら寿司			fast_food
+34.39424	132.45516	ホビーステーション				toys
+34.39428	132.45503	ホビーステーション				toys
+34.39425	132.45513	うずしお			restaurant							savory_pancakes
+34.39400	132.45517	ガチャ王国				toys
+34.39445	132.45616	サケサケ			pub
+34.39458	132.45596	広島西警察署跡								memorial
+34.39375	132.45632	おにぎり仁多屋			fast_food							riceballs
+34.39384	132.45658	#C-pla				toys
+34.39384	132.45661	どおらん				chemist
+34.39388	132.45660	喜多よし			pub
+34.39367	132.45658	ちから			fast_food							noodle;ramen
+34.39366	132.45663	キョーリツ				clothes
+34.39512	132.45596	カードボックス				toys
+34.39506	132.45596	ユニバース				toys
+34.39509	132.45597	ポピー			cafe
+34.39513	132.45580	G線			cafe
+34.39533	132.45561	木村屋本店			restaurant							japanese
+34.39536	132.45563	辛麺屋 輪			restaurant							ramen
+34.39529	132.45527	広島酒呑童子			pub
+34.39529	132.45520	藤屋			restaurant							sushi
+34.39533	132.45516	じょうや			pub
+34.39530	132.45515	Excia			public_bath
+34.39340	132.45882	むさし			fast_food							japanese;deli;regional
+34.39438	132.45862	Hotel San Hiroshima					hotel
+34.39279	132.45651	マツモトキヨシ			pharmacy
+34.39272	132.45651	大手町酒場 AKAMARU			pub
+34.39266	132.45637	アクト				sports
+34.39265	132.45640	MBTウォーキングショップ				sports
+34.39264	132.45647	東京油組総本店			restaurant							ramen
+34.39145	132.45659	史跡 広島原爆遺跡 旧日本銀行広島支店								memorial
+34.39368	132.46132	DOUBLE FLAT			cafe
+34.39370	132.46125	カープ鳥			pub
+34.39337	132.46130	1chimen in 立町			restaurant							ramen
+34.39340	132.46117	立町カヌレ				pastry
+34.39327	132.46094	Le temps des cerises				boutique
+34.39334	132.46096	やぶき			restaurant							ramen
+34.39321	132.46091	マナオ			restaurant							thai
+34.39338	132.46101	few. cafe			cafe
+34.39339	132.46099	今村家			restaurant							ramen
+34.39343	132.46103	ナカタニ				boutique
+34.39353	132.46083	아궁이			restaurant							korean
+34.39352	132.46087	焼肉ウルフ			restaurant							barbecue
+34.39357	132.46085	Blue Grosso			restaurant
+34.39356	132.46090	新時代			pub
+34.39364	132.46090	立町薬局			pharmacy
+34.39363	132.46091	サンキュー				chemist
+34.39361	132.46107	Rocinante II			restaurant
+34.39370	132.46092	Dining&Party Procida			restaurant
+34.39295	132.46120	chano-ma			cafe
+34.39311	132.46128	Fuoco.			restaurant							barbecue
+34.39190	132.45786	pizza juicy			restaurant							pizza
+34.39194	132.45701	heelandtoe nonocular tissues				boutique
+34.39263	132.45759	やきとりの名門 秋吉			restaurant							grilled_bird
+34.39216	132.45821	StockedBase				clothes
+34.39180	132.45808	grin				clothes
+34.39182	132.45806	maltid			cafe
+34.39197	132.45814	茶房つるや			cafe
+34.39203	132.45815	BECAUSE 1887				clothes
+34.39216	132.45819	鉄家			restaurant
+34.39217	132.45817	おばんや			restaurant
+34.39217	132.45818	Luce			pub
+34.39221	132.45822	野菜巻き串屋 うずまき			pub
+34.39225	132.45824	餃子の王将			restaurant							chinese;gyoza
+34.39187	132.45808	すずらん薬局			pharmacy
+34.39232	132.45826	すずらん薬局			pharmacy								Mo-Sa 09:00-18:00; Su off; PH off
+34.39225	132.45853	THE TICKEN				watches
+34.39225	132.45843	SMILEY'S				chemist
+34.39234	132.45871	Paul Smith				boutique
+34.39236	132.45870	福包酒場			pub							gyoza;xiaolongbao
+34.39236	132.45862	仁伊屋			pub
+34.39235	132.45861	Chacott				boutique
+34.39238	132.45850	ベクトル				second_hand
+34.39249	132.45850	まつかわ				supermarket
+34.39252	132.45851	魚椿			fast_food							sushi
+34.39256	132.45874	藁焼き わくら			pub
+34.39257	132.45874	鳥貴族			pub
+34.39258	132.45879	まいどおおきに			restaurant
+34.39276	132.45863	深山			restaurant							japanese
+34.39276	132.45862	ラソイ			restaurant							indian
+34.39285	132.45862	Sapphire				boutique
+34.39285	132.45863	新垣家			pub							regional
+34.39276	132.45859	買取むすび				second_hand
+34.39027	132.46126	Nice Day					hostel						Mo-Su 15:00-21:00
+34.39102	132.45579	ALOFT				bakery							Mo-Su 07:00-19:00
+34.39102	132.45594	コメダ珈琲店			cafe								Mo-Su 07:00-23:00
+34.39015	132.45926	WeBase Cafe			cafe								Mo-Su 07:00-22:00
+34.39014	132.45932	WeBase					guest_house
+34.39388	132.45571	Sketchers Outlet				shoes
+34.39222	132.45582	すえ廣			restaurant
+34.39499	132.45633	ばくだん屋			restaurant							ramen
+34.39123	132.45567	アル・マンドリーノ			restaurant							italian
+34.39251	132.45637	餃子家 龍			pub
+34.39251	132.45634	鉄板焼き　飛天			restaurant
+34.39252	132.45631	心尽くし			restaurant							sushi
+34.39252	132.45628	Stella Vista			bar
+34.39269	132.45619	中華酒場サモハン			restaurant							chinese
+34.39258	132.45607	板蕎麦香り家			restaurant							japanese
+34.39271	132.45611	MAPS				bakery
+34.39399	132.46104	西海岸 ANCHOR				clothes
+34.39387	132.46101	PICCIN PRIMA				clothes
+34.39390	132.46088	IROHA			restaurant							friture
+34.39391	132.46081	BAR BUSSHUKAN			bar
+34.39387	132.46048	珍来軒			restaurant							ramen
+34.39377	132.46046	Nido Setouchi			restaurant							italian
+34.39359	132.46060	こてまり			pub
+34.39359	132.46057	八黒			restaurant							barbecue
+34.39365	132.46033	MAC			bar
+34.39364	132.46037	ボラボラ ラグーン ファレ			restaurant
+34.39362	132.46039	ボラボラ			cafe
+34.39336	132.46024	Bling.Passport				toys
+34.39338	132.46019	T.T.COMPANY				clothes
+34.39331	132.46041	安芸若			pub
+34.39320	132.46032	コスモス薬局			pharmacy
+34.39316	132.46037	Y's for living				clothes
+34.39317	132.46037	92-NINETY TWO				shoes
+34.39316	132.45925	バーミヤン			restaurant
+34.39314	132.45924	おかげ庵			cafe
+34.39311	132.45924	月島もんじゃ くうや			restaurant
+34.39223	132.45972	Pennet.				clothes
+34.39238	132.46003	Corton			bar
+34.39237	132.46002	MELANGE De SHUHARI Creperie			cafe
+34.39243	132.46006	Tavy				clothes
+34.39242	132.45984	松長				clothes
+34.39230	132.45979	BAG TOWN COFFEE			cafe
+34.39248	132.45988	和牛世桜			restaurant							meat
+34.39248	132.45985	HONDORI INN					hotel
+34.39254	132.45987	YOGI			cafe							greek;acai
+34.39256	132.45989	Witt & Witt				boutique
+34.39421	132.45889	Bloom				clothes
+34.39428	132.45893	la sante				chemist
+34.39241	132.45934	薬膳家菜 聯聯			restaurant							chinese
+34.39242	132.45935	MABUI			bar							oyster
+34.39244	132.45927	炭焼 雷			pub
+34.39257	132.45920	Panchina			pub							pizza
+34.39258	132.45915	吉鮨			restaurant							sushi
+34.39245	132.45922	酒菜処きっすい			pub
+34.39248	132.45915	火場忠			pub
+34.39249	132.45904	BAR CEDAR			bar
+34.39249	132.45904	大衆肉酒場 いしい			pub
+34.39252	132.45895	GALAXY				clothes
+34.39266	132.45894	SUSHI BAL きいち			pub							sushi
+34.39253	132.45886	道楽ぼうず			pub
+34.39272	132.45878	酒肴 袋町 でんすけ			pub
+34.39262	132.45855	酒場ホリデー			pub
+34.39284	132.45864	小次郎			restaurant							sushi
+34.39284	132.45865	GYUMON			restaurant							ramen
+34.39296	132.45778	PREIN				clothes
+34.39331	132.45723	Baby doll				chemist
+34.39360	132.45810	寅や			pub
+34.39212	132.46055	多津瀬				confectionery
+34.39214	132.46046	infini Dress				clothes
+34.39215	132.46046	おべべ				clothes
+34.39227	132.46053	M☆スパイス				chemist
+34.39226	132.46046	regLAte				clothes
+34.39246	132.45965	PIC			bar
+34.39237	132.45954	わび蔵			pub
+34.39249	132.45950	MELANGE De SHUHARI			cafe
+34.39251	132.45945	LORINZA				boutique
+34.39211	132.46106	エコリング				second_hand
+34.39213	132.46108	TAKA狄			pub
+34.39219	132.46087	長右兵衛			pub
+34.39207	132.46074	いっぴんや 集来軒			pub
+34.39206	132.46078	nizzak				clothes
+34.39221	132.46062	Calme				clothes
+34.39218	132.45992	SteP				shoes
+34.39182	132.46125	I-PRIMO				jewelry
+34.39173	132.46126	セブン-イレブン				convenience							24/7
+34.39192	132.46133	Panerai				watches
+34.39209	132.46123	Waves				clothes
+34.39207	132.46122	炭火焼肉ぶち			restaurant							barbecue
+34.39194	132.46116	FOURTUNE			bar
+34.39195	132.46117	海鮮酒場 牡蠣いかだ屋			pub
+34.39195	132.46118	薄利多賣半兵ヱ			pub
+34.39202	132.46098	MANOA used clothing				clothes
+34.39116	132.45655	TAT by DD-STORE				cosmetics
+34.39121	132.45785	Lisululu				clothes
+34.39114	132.45772	パールハウス				jewelry
+34.39112	132.45709	ニシナ屋珈琲			cafe
+34.39123	132.45713	頼山陽先生日本外史著述宅趾								memorial
+34.39143	132.45696	広島市所蔵写真展示					museum
+34.39143	132.45673	広島市所蔵資料常設展示 近代広島の歩みと海外移民					museum
+34.39344	132.45728	J.sweets Harmony				confectionery							10:00-19:00
+34.39356	132.45752	MELANGE De SHUHARI			ice_cream								11:00-19:00
+34.39556	132.45541	asics				sports
+34.39529	132.45679	鈴木三重吉生誕の地								memorial
+34.39498	132.45611	ときわ亭			pub							barbecue
+34.39373	132.45625	若貴			restaurant							savory_pancakes
+34.39374	132.45625	三代目若貴			restaurant							savory_pancakes
+34.39375	132.45626	白李			restaurant							barbecue
+34.39429	132.45610	BOKU			cafe
+34.39494	132.45630	丸海屋 離			pub
+34.39442	132.45707	すずらん薬局			pharmacy
+34.39160	132.45952	広島中電話局鎮魂の碑								memorial
+34.39167	132.45773	VALPARA				jewelry
+34.39166	132.45801	AIDA with CAFE			cafe
+34.39166	132.45803	MEN&WOMEN				clothes
+34.39161	132.45802	TIMELESS				sports
+34.39151	132.45795	きものサロン梅と椿				clothes
+34.39143	132.45794	BAR LE CANTIQUE			bar
+34.39142	132.45795	ビストロ酒場イシイ			restaurant
+34.39138	132.45792	dif_supbox				clothes
+34.39137	132.45793	魚寅			pub
+34.39132	132.45791	G QUATTRO			restaurant							italian
+34.39127	132.45787	漢方ラボ千幸堂			pharmacy
+34.39127	132.45788	大衆酒場 SOUR-YA			pub
+34.39215	132.45821	壇光			restaurant							barbecue;noodle
+34.39249	132.45851	Art De Vivre				cosmetics
+34.39240	132.45788	TopNote別館			bar
+34.39240	132.45782	喰切じろう			restaurant							barbecue
+34.39247	132.45766	焼きとん 大黒			pub
+34.39237	132.45802	Plaisir			restaurant
+34.39238	132.45803	弐ノ弐			restaurant							gyoza
+34.39237	132.45809	H's Burger stand & Bar			bar							hamburger
+34.39233	132.45822	LE JYAN JYAN			restaurant
+34.39223	132.45819	ひし屋呉服店				clothes
+34.39232	132.45877	LISU LISU				gift
+34.39219	132.45879	MAISON Flamingo				clothes
+34.39203	132.45936	袋町キッチン			pub
+34.39205	132.45934	一利喜			pub
+34.39205	132.45917	dali			restaurant
+34.39225	132.45905	Lucy Lue				clothes
+34.39227	132.45899	立呑み 魚椿			pub
+34.39228	132.45894	立呑み 焼きとん 大黒			pub
+34.39171	132.45946	Graffity			restaurant							mexican
+34.39170	132.45948	Friendz			restaurant
+34.39170	132.45950	ふくろ屋			pub
+34.39169	132.45951	馬にっく			pub
+34.39169	132.45953	ええんで			pub
+34.39170	132.45981	Rute				jewelry
+34.39171	132.45976	果実と氷 岩澤			cafe							shaved_ice
+34.39178	132.45953	十六夜			pub
+34.39177	132.45954	なな屋			pub
+34.39177	132.45956	炭乃家			restaurant							barbecue
+34.39176	132.45958	てまひまや			pub
+34.39186	132.45953	A.P.C.				clothes
+34.39176	132.45979	marimekko				boutique
+34.39212	132.45988	muta MARINE KIDS				clothes
+34.39205	132.45986	45 bis “あわ”			pub
+34.39203	132.45995	45			restaurant
+34.39216	132.45976	Boule Vard				watches
+34.39207	132.45972	by SQUAT				clothes
+34.39211	132.45975	ChickenBob&Mike			pub
+34.39209	132.45966	LUOMU				clothes
+34.39207	132.45966	K/house				boutique
+34.39212	132.45953	酒BAR 艶			bar
+34.39220	132.45939	Coin			cafe
+34.39190	132.45966	カフェ ド ヨシユキ			cafe
+34.39195	132.45966	袋町SUE				clothes
+34.39199	132.45955	muta MARINE HIROSHIMA				clothes
+34.39192	132.45967	GarageFine				shoes
+34.39148	132.45993	THE NORTH FACE STANDARD				clothes
+34.39152	132.45974	ref.				clothes
+34.39155	132.46030	西文明堂			training	stationery
+34.39154	132.46030	焔心			pub
+34.39153	132.46038	ひろしまテッパン			pub
+34.39152	132.46037	シャルボン			pub
+34.39149	132.46046	HYBRYDS				clothes
+34.39145	132.46066	MARIO ESPRESSO			restaurant							pasta;pizza
+34.39136	132.46015	袋町地区原爆死没者慰霊碑								memorial
+34.39106	132.45953	VANillA				jewelry
+34.39118	132.45959	TEAMS				clothes
+34.39115	132.45954	菓酒MARU			pub
+34.39121	132.45956	ミルキー鉄男のかき小屋鉄ちゃん			restaurant							seafood
+34.39123	132.45957	がんすけ			restaurant							savory_pancakes
+34.39140	132.45966	ガロ			bar
+34.39139	132.45963	蕎場しらかわ			restaurant							soba
+34.39135	132.45961	そして。ニシナ屋			cafe
+34.39177	132.46046	Advance				jewelry
+34.39194	132.46043	noktual				clothes
+34.39190	132.46041	MEN'S SHOP				cosmetics
+34.39193	132.46041	鮨 まつもと			restaurant							sushi
+34.39192	132.46043	広島 かに真			restaurant							japanese
+34.39191	132.46042	oktav			bar
+34.39190	132.46040	セレーノそうわ				boutique
+34.39189	132.46041	MIRAI				clothes
+34.39175	132.46037	Darts Shop TiTO				sports
+34.39176	132.46038	미리내양곱창			restaurant							korean
+34.39178	132.46040	キッチン福本屋			pub
+34.39192	132.46030	おねぎや			pub
+34.39191	132.46035	kamer			pub
+34.39193	132.46033	わびすけ			pub
+34.39194	132.46034	食の縁 すみか			pub
+34.39195	132.46026	半地下酒場 じゃけえ広島			pub
+34.39199	132.46015	TOMIYA				watches
+34.39204	132.45915	Monday			pub
+34.39145	132.46116	ニューヨーク酒店			pub
+34.39145	132.46118	New York New York			restaurant
+34.39150	132.46120	Breitling				watches
+34.39157	132.46123	mini				jewelry
+34.39162	132.46107	BAPE STORE				clothes
+34.39178	132.46090	水産会社直営 魚右衛門			restaurant							fish
+34.39184	132.46076	grab				clothes
+34.39183	132.46076	わいく			pub
+34.39168	132.46078	鮨酒肴 杉玉			pub
+34.39185	132.46066	Dolce spazio Centonove			cafe							parfait;crepe
+34.39173	132.46053	BANANA BOMB				clothes
+34.39175	132.46053	LOWECO by JAM				clothes
+34.39187	132.46055	NOS				clothes
+34.39188	132.46055	やまつみ			pub
+34.39564	132.45520	アプコUnity薬局			pharmacy
+34.39207	132.45514	韓味家			restaurant							korean
+34.39196	132.45536	KARSIYAKA			restaurant							turkish
+34.39216	132.45500	VENERE			restaurant							italian
+34.39227	132.45500	400°C PIZZA HIROSHIMA			restaurant							pizza
+34.39137	132.45506	中國新聞創刊之地								memorial
+34.39176	132.45525	Cave de Oenophile			bar
+34.39079	132.45492	Quolia			ice_cream								"Mo,We-Su 12:00-21:00; Tu off"
+34.39107	132.45505	創作ダイニング JA-KEY			pub
+34.39018	132.45750	とくみ鮨			restaurant							sushi
+34.39077	132.45842	午前10時午後3時			cafe
+34.39054	132.45879	LIFEMENT GLANZ HOTEL Nakamachi					hotel
+34.39031	132.45871	お好み焼 ジュゲム			restaurant							savory_pancakes	17:00-20:00
+34.39030	132.45871	野菜肉巻き 逢楽			pub
+34.39031	132.45873	スペイン料理 IDEMOTO			restaurant							spanish
+34.39030	132.45874	Alphabed					guest_house
+34.39068	132.45854	TONKAN HIROSHIMA			cafe
+34.39063	132.45883	RIVER CENTRAL HIROSHIMA 中町					hotel
+34.39079	132.45905	Taverna BARBA			restaurant							italian
+34.39043	132.45873	旬菜和洋 Koharu亭			restaurant
+34.39048	132.45874	ゆうめいな店			pub
+34.39022	132.45872	炭火焼肉ホルモン はちすけ			restaurant							barbecue
+34.39021	132.45877	HACHIRO'S BAR AND CAFE			bar
+34.39037	132.45931	사위식당			restaurant							korean
+34.39016	132.45902	THE POWER HOUSE				sports
+34.39015	132.45904	一膳酒場			pub
+34.39005	132.45902	天麩羅 すえ廣			restaurant							friture;japanese
+34.39043	132.45931	洋食 こけもも			restaurant
+34.39049	132.45914	GERCE PARIS				clothes
+34.39058	132.45915	VINCENT				clothes
+34.39062	132.45904	天冨羅 天甲			restaurant							friture;japanese
+34.39061	132.45977	THE BURGER HOUSE			fast_food							burger
+34.39060	132.45982	炭焼 わが家			pub
+34.39031	132.45904	バル鈴5			pub
+34.39030	132.45905	醸 はせべ			pub
+34.39030	132.45910	鮭バル			pub							fish
+34.39103	132.46098	並木ヒルズ					apartment
+34.39251	132.45612	パシフィカ紙屋町ビル					apartment
+34.39053	132.46028	エフスタイル					apartment
+34.39091	132.46094	広島ホテル並木通り					apartment
+34.39694	132.45164	セブン-イレブン				convenience							24/7
+34.39731	132.45410	スターバックス			cafe								08:00-21:00
+34.39752	132.45451	Eggs 'n Things			restaurant							pancake
+34.39700	132.45427	野良道具製作所				outdoor
+34.39667	132.45442	ogawa Grand lodge				outdoor
+34.40147	132.45466	タコサンチェス			fast_food							mexican
+34.40169	132.45466	サンフレッチェ広島 オフィシャルストア				sports							10:00-19:00
+34.40108	132.45467	廣島汁なし担担麺-翼-2nd			restaurant							noodle
+34.40121	132.45473	広島サッカーミュージアム					museum						10:00-18:00
+34.39837	132.45131	GR Honkawa					hotel
+34.40050	132.45057	Hotel condominium					hotel
+34.39832	132.45130	A Not B					gallery
+34.39815	132.45127	Fukuma			bar
+34.39703	132.45099	きてや			restaurant
+34.39765	132.45097	みやび			restaurant
+34.39792	132.45170	Archive			cafe								08:00-18:00
+34.39890	132.45001	メリメロ			cafe
+34.39662	132.45066	メゾンラブレ				pastry
+34.39771	132.45413	永井隆歌碑								memorial
+34.39698	132.45131	パーソナルフィット Shoe maison				shoes
+34.39696	132.45136	ちか			restaurant							savory_pancakes
+34.39697	132.45131	ヒゲの野武士			pub
+34.39697	132.45126	麺屋廣島弐番			restaurant							ramen
+34.39903	132.45020	ラシャンティ本川					apartment
+34.39923	132.45075	ラフォート本川					apartment
+34.39916	132.45116	グランドール濱本					apartment
+34.39698	132.45147	第三ひまわりビル					apartment
+34.39669	132.45698	ヤマダデンキ				electronics							10:00-21:00
+34.39728	132.45769	リーガロイヤルホテル広島 (RIHGA Royal Hotel Hiroshima)					hotel						24/7
+34.39743	132.46061	タリーズコーヒー			cafe							coffee_shop	"Mo-Fr 07:00-20:00; Sa,Su,PH 07:30-17:00"
+34.40102	132.46113	池田勇人					artwork			memorial
+34.40158	132.46086	広島城跡								memorial
+34.40076	132.45922	慰靈								memorial
+34.40246	132.45905	広島城天守閣跡								memorial
+34.40075	132.46110	歩兵第十一聯隊兵営配置図								memorial
+34.39668	132.45816	県庁前							station
+34.40052	132.45527	GURUNAVI FOODHALL WYE Cafe			restaurant
+34.40057	132.45508	R Baker				bakery
+34.40094	132.45670	GARDEN HOUSE HIROSHIMA			restaurant							italian
+34.40059	132.45660	NORTHLINK HIROSHIMA LINKS			cafe
+34.40055	132.45536	ケンタッキーフライドチキン			fast_food
+34.40059	132.45519	kiond ひろしま					theme_park
+34.39753	132.45738	Restaurant Chambord			restaurant							french	"We-Su 11:30-14:00, 17:30-21:30; Tu 17:30-21:00"
+34.39695	132.45753	尾道らーめん 三公			restaurant							noodle;ramen;chicken;chinese;cuisine:ja=ラーメン	11:00-21:00	広島市		基町6	78
+34.39707	132.45702	Pacela				department_store
+34.39986	132.45836	SOKO Cafe			cafe	tea							Mo-Su 10:00-18:00
+34.39997	132.45813	うな輝			restaurant							japanese;eel
+34.39994	132.45825	八昌			restaurant							savory_pancakes
+34.39978	132.45827	ひろしまIPPIN				gift
+34.39667	132.45697	広島もとまち水族館					aquarium						10:00-19:00
+34.40090	132.45913	平成五年 御大典記念御社殿建設奉賛者御芳名								memorial
+34.40089	132.45915	献納								memorial
+34.40134	132.45888	由緒								memorial
+34.40142	132.45892	廣島護國神社 原爆被災 再建記念碑								memorial
+34.40142	132.45890	寶祚無窮矣								memorial
+34.40142	132.45888	天皇陛下皇后陛下 御親拝記念碑								memorial
+34.40105	132.45920	御社殿 竣工記念碑								memorial
+34.40019	132.45933	広島城城郭内全域図								memorial
+34.40212	132.45927	広島城本丸・二の丸図								memorial
+34.39715	132.45750	Bar Columba			bar								Mo-Su 17:00-00:00
+34.39671	132.45702	ロピア				supermarket
+34.40823	132.45036	セブン-イレブン				convenience
+34.40945	132.45113	ローソン				convenience							24/7
+34.40915	132.45161	CoCo壱番屋			fast_food							japanese	11:00-24:00
+34.40940	132.45461	ポプラ				convenience							24/7
+34.40576	132.45083	横川胡子神社			place_of_worship
+34.40947	132.45103	CASA VIENTO STAY INN					guest_house
+34.40960	132.45447	ロペズ お好み焼き			fast_food							japanese	Mo-Fr 16:30-23:00	広島市	楠町	1	7	13
+34.40800	132.45070	縁					hostel
+34.40858	132.45122	川崎薬店				chemist
+34.40826	132.45073	エディオン				electronics
+34.40879	132.45092	靴美				shoes
+34.40953	132.45080	ファミリーマート				convenience							24/7
+34.40960	132.45093	ジュネス				clothes
+34.40961	132.45097	串吉			pub
+34.40963	132.45103	Peperone			restaurant							spanish
+34.40968	132.45090	スグソン・コプチャン			pub							korean
+34.40691	132.45092	Images				pastry
+34.40941	132.45019	日本最初の国産乗合バス誕生の地								memorial
+34.40941	132.45089	天龍			pub
+34.40945	132.45084	relation.G			bar
+34.40942	132.45081	バッケンモーツアルト				pastry
+34.40913	132.45168	guenon			cafe
+34.40911	132.45127	オロチョン			restaurant							ramen
+34.40911	132.45132	武蔵坊			restaurant							ramen
+34.40909	132.45089	Kenboy Dining 将福			restaurant
+34.40945	132.45103	横川ビアガーデン			bar
+34.40956	132.45119	Trois Copain			bar
+34.40629	132.45873	COCO'S 白島店			restaurant
+34.40701	132.45882	マクドナルド			fast_food							burger
+34.40658	132.46002	洞門寺			place_of_worship
+34.40614	132.46075	大進ギフトランド				gift
+34.40645	132.45974	天山			restaurant							chinese
+34.40586	132.45946	笹			pub
+34.40709	132.45933	ファミリーマート				convenience
+34.40758	132.46027	新白島							station
+34.40588	132.45986	Wants 白島店			pharmacy
+34.40550	132.45661	マルナカ白島店				supermarket
+34.40749	132.46080	セブン-イレブン				convenience
+34.40537	132.45883	城北							station
+34.38918	132.46235	セブン-イレブン				convenience							24/7	広島市		三川町	9	18
+34.38879	132.46166	広島東急REIホテル					hotel
+34.38882	132.46643	ファミリーマート				convenience
+34.38903	132.46483	ポプラ 薬研掘店				convenience
+34.38395	132.46655	ALOFT 本店				bakery
+34.38641	132.46418	モスバーガー			fast_food							burger	Mo-Su 10:00-22:00
+34.38943	132.46328	かに道楽			restaurant
+34.38930	132.46357	明月			restaurant
+34.38861	132.46639	順教寺			place_of_worship
+34.38394	132.46324	セブン-イレブン				convenience							24/7
+34.38607	132.46430	フジグラン広島				supermarket							09:00-21:00
+34.38840	132.46426	音戸温泉			public_bath
+34.38849	132.46375	ホテル２８広島					hotel
+34.38952	132.46375	八昌			restaurant
+34.38982	132.46534	宵酔			restaurant
+34.38925	132.46186	ローソン				convenience							24/7	広島市		三川町	7	7
+34.38629	132.46398	電光石火			restaurant							japanese;okonomiyaki	11:00-22:30	広島市	宝町	2	1
+34.38817	132.46713	セブンイレブン				convenience											3	22
+34.38837	132.46316	平和園			restaurant
+34.38823	132.46367	Ozawa (Oriental Hotel)			restaurant							french
+34.38958	132.46665	セブン-イレブン 広島銀山町店				convenience
+34.38819	132.46381	オリエンタルホテル広島					hotel
+34.38911	132.46466	Lawson				convenience
+34.38977	132.46489	セブン-イレブン				convenience											5	2
+34.38862	132.46669	fav 広島平和大通り					hotel										7	15
+34.38900	132.46304	Smile Hotel					hotel
+34.38690	132.46448	Karabu			restaurant							japanese
+34.38674	132.46396	Atomic Bomb Memorial No.8								memorial
+34.38967	132.46396	Bar Little Happiness			bar								Mo-Th 19:00-25:00; Fr-Sa 19:00-26:00; Su 19:00-24:00; PH 19:00-24:00	広島市	流川町	5	14	1F
+34.38969	132.46345	The 50/50 Club			bar								"Su, Tu-Th 18:00-02:00; Fr-Sa 18:00-04:00"
+34.38968	132.46387	Bar 8 Street			bar
+34.38984	132.46510	広島牡蠣 鉄板焼き 十升本店			restaurant												10	15
+34.38882	132.46230	Bambino			bar
+34.38878	132.46223	焼肉 柳や			restaurant							barbecue
+34.38984	132.46252	KUROHIGE SEE FOOD SEA FOOD			restaurant							seafood
+34.38973	132.46203	広島中央通り薬局			pharmacy
+34.38950	132.46197	体育社				sports							"Mo,Th-Sa 11:00-20:00; Su,PH 10:00-19:00"
+34.38954	132.46246	やよい軒			restaurant							japanese
+34.38883	132.46226	屋台横丁			pub
+34.38969	132.46308	焼肉 ふるさと			restaurant							barbecue
+34.39001	132.46291	炭焼 楽月			restaurant							barbecue
+34.38639	132.47333	現代美術館					museum						Tu-Su 10:00-17:00
+34.38386	132.47050	仏立寺			place_of_worship
+34.38579	132.47104	善教寺			place_of_worship
+34.38680	132.47159	多聞院			place_of_worship
+34.38734	132.47278	浄土宗 長性院			place_of_worship
+34.38989	132.47325	デイリーヤマザキ				convenience							24/7
+34.38468	132.47313	Message for Peace from G7 Leaders								monument
+34.39002	132.47340	HOTEL 石本					hotel
+34.38789	132.47144	BENESU				shoes
+34.38807	132.47322	豆匠			restaurant							japanese
+34.38861	132.47252	キクイチ薬局			pharmacy
+34.38842	132.47235	斉藤宝飾				jewelry
+34.38870	132.47269	針塚								memorial
+34.38874	132.47266	別表神社 比治山神社								memorial
+34.38865	132.47279	奉寄進								memorial
+34.38870	132.47285	奉寄進								memorial
+34.38872	132.47270	握乾符而總六合								memorial
+34.38876	132.47274	得天統而包八荒								memorial
+34.38926	132.47269	Fam Carat				jewelry
+34.38368	132.46921	マワシゲリ			restaurant							savory_pancakes
+34.39349	132.46272	福屋				department_store
+34.39310	132.46429	広島三越				department_store
+34.39564	132.46776	幟町カトリック教会			place_of_worship
+34.39492	132.46680	六坪屋			fast_food							savory_pancakes
+34.39583	132.46392	モスバーガー			fast_food							burger
+34.39626	132.46297	セブン-イレブン				convenience							24/7	広島市	八丁堀		7	22
+34.39657	132.46306	ローソン・ポプラ				convenience							24/7	広島市		八丁堀	3	10
+34.39488	132.46251	ポプラ				convenience							24/7	広島市	八丁堀		11	12
+34.39380	132.46646	長久			fast_food							savory_pancakes
+34.39247	132.46566	みんみん			restaurant							noodle
+34.39299	132.46477	セブン-イレブン 広島胡町店				convenience
+34.39579	132.46359	みっちゃん 総本店 (Mitchan)			fast_food							savory_pancakes
+34.39346	132.46701	ファミリーマート				convenience							24/7
+34.39255	132.46257	ファミリーマート				convenience							24/7
+34.39176	132.46468	ファミリーマート				convenience
+34.39020	132.46221	ファミリーマート				convenience							24/7	広島市		三川町	2	8
+34.39203	132.46582	ファミリーマート				convenience
+34.39112	132.46714	セブン-イレブン				convenience
+34.39148	132.46335	ポプラ 新天地店				convenience
+34.39215	132.46676	ローソン・ポプラ				convenience
+34.39217	132.46390	ポプラ 堀川町店				convenience
+34.39463	132.46243	弁兵衛			pub							savory_pancakes
+34.39279	132.46418	みっちゃん (Mitchan)			fast_food
+34.39379	132.46249	Louis Vuitton				boutique
+34.39286	132.46404	胡子神社			place_of_worship
+34.39365	132.46318	蒸篭屋				confectionery
+34.39267	132.46467	ずぼら			restaurant
+34.39304	132.46594	ほんまもん			restaurant
+34.39275	132.46432	Italian Tomato Cafe Jr.			cafe
+34.39568	132.46306	ドトールコーヒーショップ			cafe							coffee_shop
+34.39587	132.46315	珈琲館			cafe							coffee_shop
+34.39353	132.46320	Tiffany				jewelry
+34.39318	132.46276	えびす坐			restaurant
+34.39197	132.46560	サロン・ド まつ本			bar
+34.39149	132.46591	木鶏屋			pub							chicken
+34.39120	132.46470	鳥長			pub							chicken
+34.39237	132.46147	スターバックス			cafe							coffee_shop	"Mo-Th 08:00-22:00; Fr-Sa 08:00-23:00; Su,PH 08:00-22:00"
+34.39459	132.46149	タリーズコーヒー			cafe							coffee_shop	Mo-Su 08:00-19:30
+34.39296	132.46355	タリーズコーヒー			cafe							coffee_shop	Mo-Su 10:00-22:00
+34.39425	132.46281	SUIT SQUARE				clothes
+34.39437	132.46230	Zara				clothes
+34.39305	132.46625	松屋			fast_food							japanese
+34.39570	132.46375	桂林			restaurant							chinese
+34.39272	132.46467	Wants			pharmacy
+34.39393	132.46485	セブン-イレブン				convenience
+34.39410	132.46514	ミスタードーナツ			fast_food							donut
+34.39387	132.46523	黒焼			restaurant
+34.39404	132.46383	ローソン				convenience							24/7
+34.39220	132.46766	ホテルパオ					hotel
+34.39130	132.46188	お好み村			food_court
+34.39168	132.46251	Zero Gate				department_store
+34.39051	132.46191	Shanti Yoga Vegan Café			cafe								Mo-Su 12:00-16:00
+34.39175	132.46685	ヴィアイン 広島銀山町					hotel
+34.39144	132.46252	ばくだん屋			restaurant
+34.39057	132.46231	CoCo壱番屋		coco壹番屋	fast_food
+34.39644	132.46462	ホテルアーバイン広島セントラル					hotel
+34.39392	132.46393	カフェ・ベローチェ			cafe							coffee_shop
+34.39596	132.46198	中華そば くにまつ 国松			restaurant
+34.39208	132.46622	Sophie			pub
+34.39246	132.46272	田頭茶舗			cafe							japanese;tea
+34.39181	132.46167	Sky			bar
+34.39350	132.46723	たまりbar			pub
+34.39340	132.46743	なか卯			fast_food							udon
+34.39338	132.46761	戦国大名			pub
+34.39356	132.46705	カプセルホテルCUBE					hostel
+34.39339	132.46755	るっき			fast_food							ramen
+34.39395	132.46785	金比羅神社			place_of_worship
+34.39353	132.46756	ホテルアクティブ！					hotel									幟町	15	3
+34.39558	132.46429	ホテルビスタ広島					hotel
+34.39573	132.46432	セブン-イレブン				convenience							24/7	広島市	鉄砲町		6	15
+34.39267	132.46178	ダイソー				variety_store							09:30-21:00	広島市		本通	1	11
+34.39292	132.46192	アカデミィ書店				books							10:00-20:00	広島市		本通	1	7
+34.39273	132.46207	マツモトキヨシ				chemist
+34.39245	132.46199	H&M				clothes
+34.39251	132.46161	セカンドストリート				clothes
+34.39305	132.46243	ウォンツ			pharmacy	chemist							09:00-22:00
+34.39435	132.46499	みっちゃん 太田屋			restaurant							savory_pancakes	Mo-Su 11:00-21:00					中区橋本町6-8
+34.39507	132.46347	CANDEO HOTELS					hotel
+34.39101	132.46288	新天地みっちゃん			restaurant							savory_pancakes	Tu-Su 11:00-21:30					6-12
+34.39135	132.46219	すき家			fast_food							beef_bowl
+34.39118	132.46233	ドン・キホーテ				variety_store							24/7
+34.39258	132.46180	LUSH				cosmetics
+34.39264	132.46209	サンマルクカフェ			cafe
+34.39457	132.46316	肉のますゐ			restaurant
+34.39162	132.46676	ビールスタンド重富			pub
+34.39281	132.46345	Daiso				variety_store
+34.39268	132.46398	Shamoni Monburan			restaurant
+34.39254	132.46240	Sum Curry			fast_food							curry
+34.39248	132.46264	グリーンオアシス			fast_food
+34.39246	132.46279	Frank Müller				watches
+34.39242	132.46286	ドーナツ・クッキー からす麦専門店			fast_food							donut
+34.39390	132.46408	Patagonia				clothes
+34.39348	132.46137	バケツ			pub
+34.39555	132.46367	39ひまわり			restaurant							barbecue;ramen
+34.39495	132.46425	尾道ラーメン 暁			fast_food							ramen
+34.39359	132.46537	NEST HOTEL					hotel
+34.39426	132.46270	UNIVERSAL LANGUAGE MEASURE'S				clothes
+34.39305	132.46196	ドトールコーヒーショップ			cafe							coffee_shop
+34.39112	132.46140	古着屋JAM 広島店				clothes							11:00-20:00
+34.39311	132.46198	マクドナルド			fast_food							burger	07:00-24:00
+34.39481	132.46773	COCOSTAY Global Noboricho#5					hotel
+34.39377	132.46446	Fabric's				clothes
+34.39152	132.46312	夕凪うなぎ			restaurant							unagi
+34.39060	132.46145	Indian & Nepali Restaurant Everest			restaurant							indian	Fr-Su 11:00-22:00; Mo-Th 17:00-22:00
+34.39230	132.46537	Bar Alegre			bar								Mo-Sa 07:00-02:00; Su 07:00-00:00
+34.39198	132.46469	Rum & Whisky Highball Bar Hiroshima			bar								Su-Th 19:00-00:00; Fr-Sa 19:00-01:00
+34.39255	132.46640	Bar If Hiroshima			bar								Tu-Th 18:00-00:00; Fr-Su 18:00-02:00
+34.39261	132.46599	Bar Upstairs Hiroshima			bar								Mo-Fr 16:00-24:00; Sa-Su 14:00-24:00; PH 14:00-24:00
+34.39199	132.46400	Bar Moon-Shiner			bar								We-Mo 19:00-04:00
+34.39116	132.46315	Bar Usquebaugh			bar
+34.39256	132.46757	広島銀行銀山町支店(旧店舗)								memorial
+34.39259	132.46759	廣島銀行銀山町支店								memorial
+34.39143	132.46320	Flat Sake Bar			bar
+34.39090	132.46597	バックパッカーズバー　キャメル			bar								Fr-Sa 20:00-07:00; Su-Th 20:00-04:00					1-8スワロウテイルビル2F
+34.39441	132.46502	ちから			fast_food							noodle
+34.39569	132.46563	NHK広島中央放送局								memorial
+34.39561	132.46591	ユアーズ				supermarket
+34.39468	132.46776	青柳屋本店				confectionery
+34.39480	132.46159	セブン-イレブン				convenience							05:00-23:00
+34.39572	132.46178	辣蕎麦			restaurant							ramen
+34.39561	132.46215	Chinese Dining 夢			restaurant							chinese
+34.39572	132.46180	おたべ			pub
+34.39583	132.46182	おこのみ魂 悟空			restaurant							savory_pancakes
+34.39392	132.46222	AMPHI				clothes
+34.39392	132.46213	とろり天使のわらびもち				confectionery
+34.39393	132.46204	広島酒菜 神楽			pub
+34.39449	132.46137	立町口御門跡								memorial
+34.39484	132.46518	ワーズワース			restaurant							japanese
+34.39226	132.46143	47			cafe
+34.39228	132.46146	靴下屋				clothes
+34.39240	132.46138	ABCマート				shoes
+34.39261	132.46157	永井紙店				stationery
+34.39251	132.46168	KOHSHINDO				clothes
+34.39249	132.46167	TUDOR				watches
+34.39249	132.46175	Samantha Thavasa				bag
+34.39256	132.46141	鳴門鯛焼本舗				pastry
+34.39447	132.46202	ドン・キホーテ				variety_store
+34.39292	132.46215	FRAMeWORK				clothes
+34.39286	132.46212	NOLLEY'S				clothes
+34.39280	132.46210	下村時計店				watches
+34.39298	132.46216	スポーツセンター				sports
+34.39308	132.46220	但馬屋				bag
+34.39303	132.46218	Spick & Span				clothes
+34.39313	132.46222	LETRIO ABAHOUSE				clothes
+34.39284	132.46188	辻山宝石店				jewelry
+34.39273	132.46185	しんや				clothes
+34.39277	132.46186	BILLY'S				shoes
+34.39317	132.46200	グランルージュ				second_hand
+34.39297	132.46194	WEIL				jewelry
+34.39301	132.46195	REGAL				shoes
+34.39315	132.46181	aruhi_morinonaka			restaurant
+34.39330	132.46205	鎌倉パスタ			restaurant							pasta	11:00-22:00
+34.39326	132.46205	Yesterday			cafe
+34.39322	132.46204	THE LAZARE DIAMOND				jewelry
+34.39316	132.46202	Gong cha			cafe
+34.39347	132.46206	わらしべ幸者			pub
+34.39349	132.46200	エビスキッチン			restaurant
+34.39347	132.46212	Quark				watches
+34.39345	132.46211	The 香水屋				cosmetics
+34.39343	132.46204	山下時計店				watches
+34.39339	132.46204	いいお酒 一彩			pub
+34.39338	132.46208	こちら買取販売本舗				second_hand
+34.39374	132.46149	壽ゑ廣餃子			restaurant							dumpling
+34.39351	132.46187	鉄板焼とワイン F.L.a.T			restaurant
+34.39345	132.46186	和彩 花水木			restaurant							japanese
+34.39349	132.46184	Fruit Cafe TAMARU			cafe
+34.39347	132.46195	こきゅう			restaurant							japanese
+34.39350	132.46197	一利喜 えびす			pub
+34.39371	132.46179	出汁とたまご			pub
+34.39369	132.46178	こきゅう 別邸			restaurant							japanese
+34.39366	132.46177	銀だこハイボール酒場			pub							takoyaki
+34.39356	132.46175	ちから			fast_food							noodle	Mo-Sa 11:00-15:00
+34.39377	132.46149	Coffee Story			cafe
+34.39377	132.46221	服部時計店				watches
+34.39382	132.46222	おにぎり仁多屋			fast_food
+34.39371	132.46221	cafe ave			cafe
+34.39366	132.46217	広島中央薬店			pharmacy
+34.39357	132.46210	TRUST				clothes
+34.39364	132.46138	naked			cafe
+34.39360	132.46148	アール・オートクチュール OMAE				boutique
+34.39362	132.46143	RESORT			restaurant							gratin
+34.39365	132.46144	博多酒場 あいらしか			pub
+34.39364	132.46144	居魚屋 うおはん			pub
+34.39360	132.46161	太閤らーめん			restaurant							ramen
+34.39314	132.46536	炭火串焼 白虎			pub
+34.39313	132.46541	快足屋				shoes
+34.39312	132.46550	九十九はなれ			pub
+34.39302	132.46549	Hammer			pub
+34.39309	132.46569	コスモス薬局			pharmacy
+34.39313	132.46377	丸善				books
+34.39341	132.46183	1 BAN CHO BAR			pub
+34.39327	132.46179	Calluna			pub							churrasco
+34.39327	132.46181	Jenny's			restaurant
+34.39325	132.46177	一軒め酒場			pub
+34.39333	132.46181	串揚げ酒家 ゆうなぎ屋			pub
+34.39330	132.46156	GALLEY				boutique
+34.39334	132.46137	bul del mare			restaurant							italian
+34.39310	132.46304	FUKUYA ADDICT				department_store
+34.39326	132.46308	叙々苑			restaurant							barbecue
+34.39318	132.46278	虎之介			pub
+34.39294	132.46286	むさし			restaurant							deli;japanese;regional
+34.39289	132.46249	三宅洋服店				boutique
+34.39295	132.46280	ミライザカ			pub
+34.39298	132.46267	XSELL				fashion_accessories
+34.39302	132.46253	Maison IENA				boutique
+34.39304	132.46250	Top Note			bar
+34.39311	132.46227	bar brown			bar
+34.39350	132.46173	寅卯			pub
+34.39352	132.46163	Luu Jewelry Parts				jewelry
+34.39352	132.46165	niche			cafe
+34.39343	132.46165	SakeBank HIROSHIMA			bar
+34.39348	132.46167	将軍			pub
+34.39347	132.46170	まるかんのお店				chemist
+34.39342	132.46170	麺匠 やま虎			restaurant							ramen
+34.39240	132.46240	KAITORI ELITE				second_hand
+34.39241	132.46233	ナガイ				jewelry
+34.39243	132.46233	ドクターごはん				deli
+34.39260	132.46232	バインミーHIRO-MY			restaurant							vietnamese
+34.39261	132.46227	SAKAMOTO				boutique
+34.39263	132.46219	m line				boutique
+34.39261	132.46219	mystic				boutique
+34.39242	132.46224	SUIT SELECT				clothes
+34.39230	132.46175	URBAN RESEARCH				clothes
+34.39220	132.46256	スシロー			fast_food
+34.39284	132.46298	えがお			restaurant							barbecue
+34.39286	132.46300	朝日珈琲サロン			cafe
+34.39293	132.46291	TERRA NATURALE				bakery
+34.39282	132.46162	ペコペゴもぐもご屋			fast_food
+34.39286	132.46165	鉄板酒場 しらさや			pub
+34.39286	132.46163	RedRock			restaurant							steak_house
+34.39334	132.46137	広島つけ麺 ぶちうま			restaurant							ramen
+34.39291	132.46168	parfait &C			cafe							parfait
+34.39292	132.46165	焼肉ホルモン酒場 たかちゃん			pub
+34.39296	132.46167	ラ・ミッション			restaurant							french
+34.39295	132.46168	ぐりる彦星			restaurant
+34.39323	132.46162	Petit Sige				boutique
+34.39319	132.46161	とり鉄			pub
+34.39317	132.46157	きたじま			restaurant							barbecue
+34.39303	132.46157	SHINKAWA				jewelry
+34.39306	132.46144	ひろしま旬彩 鶴乃や本店			restaurant							japanese
+34.39307	132.46140	21時にアイス			ice_cream
+34.39307	132.46176	Steam			restaurant							oyster
+34.39303	132.46172	酒笑 ぼんぼん屋			pub
+34.39304	132.46170	スパイスとタンドリーTABLA			restaurant							curry
+34.39304	132.46169	大衆食堂 遊のすけ			pub
+34.39307	132.46175	Salooon!!			bar
+34.39274	132.46299	レストランチューリッヒ			restaurant
+34.39275	132.46297	サワディ レモングラスグリル			restaurant							thai
+34.39274	132.46300	バッケンモーツアルト			cafe	pastry
+34.39269	132.46298	TIMEPEDIA				watches
+34.39264	132.46296	タリーズコーヒー			cafe
+34.39260	132.46296	ストラーダ			bar
+34.39250	132.46291	minomino			cafe							hamburger
+34.39249	132.46292	manzokuya				bag
+34.39246	132.46287	かけはし			pub
+34.39245	132.46290	鉄板串焼 炎魔			pub
+34.39250	132.46260	ナカオカ				jewelry
+34.39271	132.46260	しん			pub
+34.39270	132.46258	きずな屋			pub
+34.39275	132.46260	barcos			bar
+34.39275	132.46258	Cafe Latino			cafe							mexican
+34.39280	132.46260	焔仁			pub
+34.39284	132.46261	焼き鳥 御用			pub
+34.39280	132.46262	魚地心			pub
+34.39276	132.46244	LUCE			restaurant							italian
+34.39277	132.46246	釜八			fast_food							noodle
+34.39269	132.46246	チャーハン るつぼ			fast_food
+34.39265	132.46245	MATUNO屋			restaurant							ramen
+34.39241	132.46328	餃子の王将			restaurant							chinese;gyoza
+34.39593	132.46216	Kaisugi			restaurant
+34.39491	132.46686	Le Triskel			restaurant							french
+34.39489	132.46685	OUR STORE			pub
+34.39465	132.46722	和食屋きくお			restaurant							japanese
+34.39482	132.46720	MioBar			restaurant							italian
+34.39473	132.46757	Gemisch				variety_store
+34.39543	132.46537	味邑			restaurant
+34.39458	132.46355	オール薬局			pharmacy
+34.39474	132.46355	ウォンツ				chemist
+34.39449	132.46350	Wants薬局			pharmacy
+34.39496	132.46408	花山椒			restaurant							chinese
+34.39469	132.46408	FOUR SIS & CO.				boutique
+34.39426	132.46389	9			bar
+34.39426	132.46386	Shirley pop				pastry
+34.39417	132.46385	コスモス八丁堀薬局			pharmacy
+34.39397	132.46378	MON			cafe
+34.39485	132.46425	Mercure					hotel
+34.39559	132.46346	Okuda Roast Cafe			cafe
+34.39574	132.46392	辛めん屋 茂すけ			restaurant							ramen
+34.39574	132.46390	座・中村			restaurant							ramen
+34.39604	132.46343	Soba 無双			restaurant							soba
+34.39613	132.46377	DESTINY Line				boutique
+34.39598	132.46373	コスモス薬局			pharmacy
+34.39613	132.46461	Hotel INTERGATE HIROSHIMA					hotel
+34.39504	132.46362	SALVATORE CUOMO & BAR			restaurant							pizza
+34.39522	132.46371	すみた			restaurant							curry
+34.39522	132.46372	VINOSITE			bar
+34.39521	132.46375	とくあん			pub
+34.39530	132.46375	ウォンツ薬局			pharmacy
+34.39518	132.46416	広島大衆酒場とことこ			pub
+34.39184	132.46161	MARIO DESSERT			cafe
+34.39175	132.46157	atmos				shoes
+34.39165	132.46154	アプコ調剤薬局			pharmacy
+34.39138	132.46148	Rolex				watches
+34.39151	132.46149	HELIOPOLE				boutique
+34.39218	132.46698	Saikafu			bar								Mo-Su 19:00-27:00
+34.39185	132.46710	Quintessa					hotel
+34.39330	132.46439	Starbucks			cafe							coffee_shop
+34.39149	132.46235	M's			restaurant							savory_pancakes
+34.39151	132.46229	小夜曲			cafe
+34.39175	132.46238	AVIREX				clothes
+34.39148	132.46235	元祖へんくつや			restaurant							savory_pancakes
+34.39150	132.46229	元祖へんくつや			restaurant							savory_pancakes
+34.39145	132.46249	天下一品			restaurant							ramen
+34.39135	132.46205	じごや			restaurant							savory_pancakes
+34.39136	132.46205	姉妹			restaurant							savory_pancakes
+34.39137	132.46205	炎			restaurant							savory_pancakes
+34.39138	132.46205	進			restaurant							savory_pancakes
+34.39137	132.46206	お好み共和国 ひろしま村			food_court
+34.39129	132.46188	鉄板 彦一			restaurant							meat
+34.39130	132.46185	ゆずの小町			pub
+34.39129	132.46186	鶏と炉			pub
+34.39146	132.46186	古田正三郎村長之像								memorial
+34.39137	132.46192	牡蠣一番			restaurant							oyster;regional
+34.39117	132.46191	水軍			restaurant							savory_pancakes
+34.39117	132.46190	てつ			restaurant							savory_pancakes
+34.39144	132.46193	ええがい			restaurant							savory_pancakes
+34.39141	132.46193	てっ平駅前			restaurant							savory_pancakes
+34.39133	132.46190	かえるっ亭			restaurant							savory_pancakes
+34.39136	132.46191	厳島			restaurant							savory_pancakes
+34.39138	132.46192	あとむ			restaurant							savory_pancakes
+34.39146	132.46187	八戒			restaurant							savory_pancakes
+34.39125	132.46184	祿			restaurant							savory_pancakes
+34.39128	132.46185	大丸堂			restaurant							savory_pancakes
+34.39122	132.46183	PAL			restaurant							savory_pancakes
+34.39132	132.46189	てっ平			restaurant							savory_pancakes
+34.39135	132.46190	一絆			restaurant							savory_pancakes
+34.39138	132.46191	将ちゃん			restaurant							savory_pancakes
+34.39124	132.46183	たけのこ			restaurant							savory_pancakes
+34.39128	132.46184	ひろちゃん			restaurant							savory_pancakes
+34.39121	132.46182	かずちゃん			restaurant							savory_pancakes
+34.39118	132.46181	ロン			restaurant							savory_pancakes
+34.39137	132.46191	八昌			restaurant							savory_pancakes
+34.39134	132.46190	ちいちゃん			restaurant							savory_pancakes
+34.39131	132.46188	文ちゃん			restaurant							savory_pancakes
+34.39118	132.46180	山ちゃん			restaurant							savory_pancakes
+34.39121	132.46181	焼道楽			restaurant							savory_pancakes
+34.39124	132.46182	桃太郎			restaurant							savory_pancakes
+34.39127	132.46183	さらしな			restaurant							savory_pancakes
+34.39141	132.46198	本家 村長の店			restaurant							savory_pancakes
+34.39141	132.46177	PAGODA			bar
+34.39142	132.46178	Shot&Cocktail GROG			bar
+34.39143	132.46178	neuf cafe			bar
+34.39144	132.46179	piatto 悟空			restaurant
+34.39147	132.46179	立呑み 焼きとん 大黒			pub
+34.39167	132.46170	JOURNAL STANDARD				clothes							11:00-20:00
+34.39161	132.46169	ALVORADA CHURRASCARIA			restaurant							churrasco	"11:30-15:00,17:30-22:00"
+34.39169	132.46171	PARIGOT				boutique							11:00-20:00
+34.39146	132.46170	業務スーパー				supermarket
+34.39149	132.46160	スタンド ローキー			pub
+34.39150	132.46160	ニコジ			pub
+34.39151	132.46154	フォーサイト				second_hand
+34.39162	132.46155	蓬莱			restaurant							chinese
+34.39113	132.46291	ファミリーマート				convenience							24/7
+34.39107	132.46288	イタリアン居酒屋 Ceppo			pub							italian
+34.39058	132.46281	B-GARAGE			bar
+34.39207	132.46318	Crepe & Espresso			fast_food							crepe
+34.39218	132.46321	築地銀だこ			fast_food							takoyaki
+34.39144	132.46259	JEWELRY NAKATANI				jewelry
+34.39179	132.46320	ALFA II			bar
+34.39177	132.46320	MOLLY MALONE'S			pub
+34.39164	132.46306	Maison de couture PLANETE				clothes
+34.39162	132.46306	お酒の美術館			bar
+34.39158	132.46304	Maker's Shirt 鎌倉				clothes
+34.39167	132.46308	餃子家 龍			restaurant							chinese
+34.39181	132.46243	ジョイフル恵利				clothes
+34.39179	132.46239	買取大吉				second_hand
+34.39158	132.46248	広島ワシントンホテル					hotel
+34.39146	132.46306	CREPE DE CAFE GIRAFE			fast_food							crepe
+34.39141	132.46297	Progress LIFE STYLE COFFEE			cafe
+34.39136	132.46298	広島お好み焼き 修人			restaurant							savory_pancakes
+34.39265	132.46338	蔵屋			restaurant							savory_pancakes
+34.39262	132.46336	集 -TUDOH-			pub
+34.39275	132.46344	季の庭			pub
+34.39274	132.46344	道楽ゑもん			pub
+34.39249	132.46333	タケウチ				bag
+34.39240	132.46334	Bee			bar
+34.39238	132.46334	楽蔵			pub
+34.39237	132.46334	じぶんどき			pub
+34.39233	132.46334	3・6・5酒場			pub
+34.39216	132.46322	La Dam Hiro			restaurant							italian
+34.39221	132.46315	堀川町原爆慰霊碑								memorial
+34.39217	132.46322	莉庵			restaurant
+34.39225	132.46278	ムラサキスポーツ				sports
+34.39227	132.46276	スターバックス			cafe							coffee_shop
+34.39212	132.46276	URBAN RESEARCH DOORS				clothes
+34.39397	132.46394	Wants薬局			pharmacy
+34.39567	132.46387	安さん			pub
+34.39544	132.46381	アユカ			pub
+34.39520	132.46373	鉄板焼きどんとこ			restaurant
+34.39528	132.46346	まつぼっくり			pub
+34.39420	132.46554	Indian Kitchen Chidiya			restaurant							indian
+34.39573	132.46536	FOUQUE			bar								Mo-Sa 17:00-01:00
+34.39014	132.46377	すき焼き・しゃぶしゃぶ処 安芸亭			restaurant							japanese;sukiyaki;shabu-shabu	Mo-Su 17:00-09:00
+34.39098	132.46558	寿司と旬彩料理 獅子奮迅			restaurant							sushi;japanese	"Mo-We,Fr-Su 18:00-05:00"
+34.39268	132.46555	和食 旬の和朗			restaurant							japanese	Mo-Sa 17:30-24:00; Su off
+34.39008	132.46575	Revolution			bar								Mo-Fr 19:00-24:00; Sa 18:00-24:00; Su off
+34.39028	132.46556	Payth			bar
+34.39026	132.46223	三川町薬局			pharmacy								"Mo-We,Fr 09:00-18:00; Th,Sa 09:00-13:00; Su,PH off"
+34.39021	132.46215	サブウェイ			fast_food							burger
+34.39051	132.46226	scattrrin'				clothes
+34.39057	132.46229	とり酒場 博多華善			pub
+34.39103	132.46245	MYspazio			restaurant							chinese;malatang
+34.39102	132.46245	丸亀製麺			restaurant
+34.39070	132.46229	Le Salon d'or Roi			restaurant
+34.39063	132.46232	牛角			restaurant							barbecue
+34.39081	132.46238	ラ・コシーナ・デ・セレーソ			restaurant
+34.39081	132.46239	IL CUOCA			restaurant
+34.39087	132.46238	nude			bar
+34.39085	132.46241	HIGH TIDE			cafe
+34.39085	132.46240	BAR IV			bar
+34.39086	132.46238	櫻や			restaurant
+34.39087	132.46241	Bar Regista			bar
+34.39087	132.46239	あ・うん			bar
+34.39080	132.46241	かつや			fast_food
+34.39086	132.46242	いきなり！ステーキ			restaurant							steak_house
+34.39140	132.46699	カーサ縁					apartment
+34.39543	132.46373	b hotel 日経ビル八丁堀					apartment
+34.39509	132.46293	名王ビル					apartment
+34.39431	132.46770	hiroshima hotel 和 NAGOMI					apartment
+34.39362	132.46774	こうせい 海			pub
+34.39413	132.46313	Columbia				clothes
+34.39600	132.46847	セブン-イレブン 広島幟町東店				convenience
+34.39647	132.46931	ロイヤルホスト			restaurant							japanese;italian;french
+34.39492	132.47320	セブン-イレブン				convenience
+34.39245	132.47382	K's House Hiroshima					hostel
+34.39408	132.47064	セブン-イレブン				convenience
+34.39240	132.47036	広島インテリジェントホテルアネックス					hotel
+34.39213	132.47109	セブン-イレブン				convenience
+34.39473	132.47286	広島グランドインテリジェントホテル					hotel
+34.39153	132.47224	浄土宗 浄念寺			place_of_worship
+34.39539	132.47108	源光院			place_of_worship
+34.39607	132.47189	秀玉稲荷神社			place_of_worship
+34.39262	132.46870	ムッシム・パネン			cafe							coffee_shop
+34.39420	132.47357	なか卯			fast_food							udon
+34.39245	132.47228	ファミリーマート				convenience							24/7
+34.39381	132.47316	メンズ タムラ				clothes
+34.39361	132.46934	橋本町厳島神社			place_of_worship
+34.39483	132.47083	Trattoria liocorno			restaurant							italian
+34.39399	132.47032	板蕎麦 香り家			restaurant							noodle
+34.39310	132.47011	まなーむ ぴぃすぅあ			restaurant							thai
+34.39212	132.46828	スマイル			restaurant								Mo-Sa 11:00-21:50					2-10
+34.39541	132.47178	よっちゃん 京橋店			restaurant							japanese;regional	"Mo-Sa 11:30-14:30, 17:30-23:00; Su 11:30-14:30"					南区京橋町8-9
+34.39370	132.47375	こうちゃん			restaurant							ramen	Tu-Fr 09:00-03:00; Sa-Su 11:00-00:00					南区的場町1-4-8
+34.39372	132.47189	一平や			restaurant							ramen	"Mo-Fr 11:30-14:30, 18:00-23:00; Sa 11:30-14:30, 18:00-21:00; Su 11:30-14:30"					南区京橋町10-14
+34.39636	132.47381	広島五エ門 福屋広島駅前店			restaurant							japanese;regional	Mo-Su 11:00-22:00
+34.39651	132.47374	香月堂 エールエール店				confectionery							Mo-Su 10:00-20:00
+34.39653	132.47396	うえ田 広島駅前店			fast_food							japanese;regional	Mo-Su 10:00-20:00
+34.39621	132.47405	ジュンク堂				books
+34.39644	132.47373	福屋広島駅前店				department_store							Mo-Su 10:00-20:00
+34.39637	132.47355	セリア				variety_store
+34.39409	132.47248	KOKO HOTEL 広島駅前					hotel
+34.39407	132.47255	松屋		松屋	fast_food							beef_bowl
+34.39010	132.47434	お好み焼きりゅうちゃん			restaurant							savory_pancakes	"Mo-We 11:30-14:00,17:30-22:00; Th off; Fr-Su 11:30-14:00,17:30-22:00"
+34.39616	132.47313	松原町民戦争慰霊碑								memorial
+34.39640	132.47385	スーパースポーツゼビオ				sports
+34.39610	132.47393	LaLaKitchen				supermarket
+34.39620	132.47379	L.L.Bean				outdoor
+34.39625	132.47373	COACH				bag
+34.39626	132.47365	Emporio Armani				clothes
+34.39627	132.47369	Paul Smith				clothes
+34.39632	132.47358	Swarovski				jewelry
+34.39291	132.47438	ローソン				convenience							24/7
+34.39324	132.47428	魚三			restaurant							sushi
+34.39323	132.47426	lumiere			fast_food							crepe
+34.39330	132.47435	SHIMAJI COFFEE			cafe	coffee
+34.39276	132.47357	笑らい			pub
+34.39345	132.47202	やよい軒			restaurant							japanese
+34.39374	132.47186	京はし なが尾			restaurant							japanese
+34.39351	132.47154	市莉樹			pub
+34.39479	132.47310	STRAGEONE				toys
+34.39430	132.47341	被爆瓦								memorial
+34.39279	132.46861	ローソン				convenience							24/7
+34.39189	132.46861	柳橋こだに			restaurant							japanese
+34.39087	132.47166	クオール			pharmacy
+34.39456	132.46829	ローソン				convenience							24/7
+34.39447	132.46866	l'opera			bar
+34.39429	132.46928	BellaNeve			restaurant							italian
+34.39419	132.46910	鉄板屋 笑壺			restaurant							savory_pancakes
+34.39433	132.46912	西田家			pub
+34.39346	132.46924	Tea Garden Pul-Pul			cafe
+34.39321	132.46915	レモン&オイスターガーデン SANGO			restaurant							oyster
+34.39479	132.46939	il vento			cafe
+34.39461	132.46803	A TES SOUHAITS			restaurant							french
+34.39530	132.47332	駅前大橋								memorial
+34.39551	132.47210	広島乃風			restaurant							savory_pancakes
+34.39554	132.47206	ローソン				convenience							24/7
+34.39552	132.47105	EPURE			restaurant
+34.39565	132.47157	Le Poet-Laval			restaurant							french
+34.39447	132.47071	recolter*R			cafe
+34.39429	132.47080	Rifugio			restaurant
+34.39015	132.47401	焼肉大和			restaurant							barbecue
+34.39148	132.47088	きむらや			pub							ramen
+34.39143	132.47088	ちっちゃい きむらや			restaurant							barbecue
+34.39123	132.47082	老四川			restaurant							chinese
+34.39202	132.47107	きむらや			restaurant							barbecue;korean
+34.39230	132.47193	駅前通り								memorial
+34.39428	132.47075	Shimaji Coffee			cafe							coffee_shop
+34.39651	132.47401	広島市郷土資料館サテライト					museum							広島市		松原町	9	1
+34.39467	132.46894	Caféみたき			cafe								08:00-19:00
+34.39525	132.46913	若草コーヒー店			cafe							coffee_shop
+34.39367	132.46864	串カツ田中			pub								Mo-Fr 16:00-23:00; Sa 12:00-23:00; Su 12:00-22:00
+34.39262	132.47363	アートビル					apartment
+34.39480	132.47308	WAKO駅前ビル					apartment
+34.39209	132.47362	クリオ的場					apartment
+34.39214	132.46809	セリーヌ銀山					apartment
+34.39214	132.46800	花銀					apartment
+34.38890	132.47529	山王神社			place_of_worship
+34.38528	132.47573	マックスバリュ				supermarket
+34.38973	132.47729	ローソン				convenience
+34.38964	132.47664	ココス			restaurant							western;japanese
+34.38985	132.47872	聖ラフェエル教会			place_of_worship
+34.38745	132.47744	セブンイレブン				convenience
+34.38817	132.47741	LITTLE MERMAID				bakery
+34.38962	132.47729	すき家			fast_food							beef_bowl
+34.38623	132.48068	ローソン				convenience
+34.38714	132.48097	セブンイレブン				convenience
+34.38648	132.48004	ファミリーマート				convenience
+34.38970	132.47461	明泉寺			place_of_worship
+34.38528	132.47559	サイゼリヤ			restaurant							italian	10:00-22:00	広島市	段原南	1	3	52
+34.38521	132.47567	ブックオフ				books							10:00-21:00	広島市	段原南	1	3	52
+34.38823	132.47798	田中ビル		田中大樓			apartment
+34.38614	132.47567	ふるさと			restaurant							barbecue
+34.38776	132.47571	段原第二公園						park
+34.38827	132.47550	轍151A			restaurant							お好み焼き;鉄板焼き
+34.38535	132.47570	Daiso				variety_store							Mo-Su 10:00-21:00
+34.38725	132.47961	BREATH HIROSHIMA SPACE			cafe								Mo-Fr 10:00-19:00; Sa-Su 08:00-18:00
+34.38986	132.48508	セブン-イレブン				convenience							24/7	広島市		南蟹屋一丁目	3	42
+34.38720	132.48462	スターバックス			cafe
+34.38963	132.48231	proshop BOON				outdoor							"Mo-We,Fr-Su"	広島市		南蟹屋	1-7-24	1F
+34.39461	132.47979	広島インテリジェントホテル					hotel
+34.39364	132.47853	セブンイレブン				convenience
+34.39171	132.47971	CoCo壱番屋			fast_food
+34.39406	132.47807	カープ鳥			bar
+34.39578	132.47521	HOTEL KAWASHIMA					hotel
+34.39552	132.47506	ファーマシー薬局			pharmacy
+34.39587	132.47484	ビックカメラ				electronics							Mo-Su 10:00-20:00	広島市		松原町5	1
+34.39598	132.47954	ローソン				convenience
+34.39555	132.47673	YEBISU BAR			restaurant								Mo-Sa 11:30-23:00; Su 11:30-22:00; PH 11:30-22:00
+34.39438	132.48022	ローソン				convenience
+34.39584	132.47985	カラオケビリーザキッド愛宕店					attraction
+34.39594	132.47606	スターバックス			cafe							coffee_shop
+34.39584	132.47491	ソフマップ				electronics							10:00-21:00	広島市		松原町5	1
+34.39521	132.47621	Guest House Akicafe Inn					guest_house						24/7					2-7
+34.39215	132.47510	米徳			bar
+34.39511	132.47575	ファミリーマート				convenience							24/7	広島市	松原町		5	1
+34.39583	132.47627	エディオン蔦屋家電				electronics							10:00-21:00	広島市	松原町		3	1-1
+34.39597	132.47624	TSUTAYA				books
+34.39210	132.47861	ケーズデンキ				electronics
+34.39139	132.47575	セブン-イレブン				convenience
+34.39507	132.47664	ローソン				convenience							24/7
+34.39309	132.47488	乃きや			restaurant							udon
+34.39496	132.47664	相鉄フレッサイン 広島駅前					hotel
+34.39610	132.47500	被爆ポンプ								memorial
+34.39532	132.47474	HIROSHIMA Character Monument					attraction
+34.39487	132.47560	徳ちゃん			pub
+34.39481	132.47548	浜けん			pub
+34.39448	132.47597	Guesthouse coco Hiroshima					guest_house
+34.39503	132.47648	源蔵本店			pub
+34.39480	132.47621	和田党			restaurant							ramen
+34.39503	132.47630	美和			restaurant							barbecue
+34.39501	132.47627	ゲストハウス 広島ステーションイン					guest_house
+34.39506	132.47559	中華そば 陽気			restaurant							ramen
+34.39507	132.47564	まつの屋			restaurant							udon
+34.39577	132.47469	FEEL EASY				clothes
+34.39572	132.47467	暫			restaurant							regional
+34.39556	132.47531	ナカノターナーズ			pub
+34.39445	132.47579	Lotus			bar
+34.39444	132.47630	串焼処 かない屋			pub
+34.39460	132.47587	パディスコ			bar
+34.39461	132.47593	max			bar
+34.39473	132.47624	正寅			pub
+34.39477	132.47624	うえだ			restaurant							japanese
+34.39542	132.47607	オリタ薬局			pharmacy
+34.39305	132.47473	bar ジャンゴ			bar
+34.39308	132.47479	essential BANGKOK SHOP			restaurant							thai
+34.39302	132.47462	さくらんぼ薬局			pharmacy
+34.39335	132.47453	焼肉 ジャンゴ			restaurant							barbecue
+34.39339	132.47459	アリババ			bar
+34.39338	132.47462	三ツ星			pub
+34.39339	132.47465	鳥笑			pub
+34.39344	132.47468	お好み焼き 藤川			restaurant							savory_pancakes
+34.39370	132.47628	KOKI			restaurant							barbecue
+34.39648	132.47592	ABCマート				shoes
+34.39483	132.47748	ます家			pub
+34.39435	132.47643	Merci.				clothes
+34.39500	132.47631	さいらい			pub
+34.39497	132.47629	輪 創想			restaurant							japanese
+34.39496	132.47633	朝倉商店			restaurant							steak_house
+34.39492	132.47634	秀ちゃん			restaurant							savory_pancakes
+34.39490	132.47634	広島駅前横丁			food_court
+34.39486	132.47636	味よし			restaurant							sushi
+34.39480	132.47638	:ころん。離れ どろん。			pub
+34.39487	132.47633	饕餮黄記			restaurant							chinese;curry
+34.39478	132.47636	:ころん。			pub
+34.39482	132.47655	味の店 田舎			pub
+34.39517	132.47622	akicafe			cafe
+34.39519	132.47640	MABUI			pub
+34.39530	132.47632	札幌ぶたや			pub
+34.39523	132.47638	BAR LUX			bar
+34.39523	132.47640	AREA3			bar
+34.39522	132.47644	とりみや			pub
+34.39527	132.47629	丸海屋			pub
+34.39529	132.47630	広島ホルモン			restaurant							barbecue
+34.39532	132.47634	ぶあいそ			pub
+34.39471	132.47518	郷に到る					information			memorial
+34.39475	132.47515	猿猴橋モニュメント								memorial
+34.39470	132.47553	かばちゃ			restaurant							ramen
+34.39511	132.47525	銀座に志かわ				bakery
+34.39505	132.47555	宝石時計の山中				jewelry
+34.39490	132.47612	被爆ポンプ								memorial
+34.39473	132.47617	被爆ポンプ								memorial
+34.39297	132.47492	炙り亭			restaurant							barbecue
+34.39301	132.47492	Luv Wine			bar
+34.39303	132.47491	Cafe Igel			cafe
+34.39242	132.47526	OMOTENASHI			restaurant							barbecue
+34.39184	132.47559	てっぱん家			restaurant							savory_pancakes
+34.39193	132.47554	歩いてきんさい屋			restaurant							japanese
+34.39200	132.47549	岡文具				stationery
+34.39117	132.47538	いちもん			pub
+34.39127	132.47642	段原地区町民慰霊碑								memorial
+34.39516	132.47606	被爆ポンプ								memorial
+34.39018	132.47464	金光教段原教会			place_of_worship
+34.39041	132.47454	たちこま			restaurant							savory_pancakes
+34.39053	132.47480	ライカ薬局			pharmacy
+34.39462	132.47778	Nest Hotel					hotel
+34.39548	132.47841	広島餃子龍			pub
+34.39332	132.47825	ベッセルイン広島駅前  Vessel Inn Hiroshima Stashion					hotel
+34.39508	132.47769	巻の助			restaurant
+34.39505	132.47762	ふるさと			restaurant
+34.39395	132.48018	b hotel BALL PARK 駅前					apartment
+34.39015	132.48283	善通寺			place_of_worship
+34.39599	132.48449	妙覚寺			place_of_worship
+34.39084	132.48354	ローソン				convenience							24/7	広島市		南蟹屋二丁目	4	11
+34.39341	132.48122	RED HELMET			restaurant							friture;japanese;burger;diner;hotdog;curry;coffee_shop	Tu-Su 11:00-23:00; Mo 00:00-24:00					732-0804
+34.39263	132.48468	Sweep			fast_food
+34.39258	132.48432	Sweep			fast_food
+34.39091	132.48524	コンコースショップ				gift
+34.39191	132.48345	グッズショップ				gift
+34.39623	132.48540	セブン-イレブン				convenience
+34.39653	132.48250	伊藤ビル					apartment
+34.39769	132.46448	ファミリーマート				convenience
+34.39730	132.46618	モラドール				convenience
+34.39915	132.46392	セブン-イレブン				convenience							24/7
+34.39685	132.46469	プロマート				supermarket							09:00-20:00
+34.39709	132.46482	進物の大進				gift
+34.39729	132.46482	進物の大進				gift
+34.39820	132.46429	広島パシフィックホテル					hotel
+34.40300	132.46552	プランタン				confectionery
+34.40246	132.46578	セブン-イレブン 広島家庭裁判所前店			restaurant								24/7	広島市	東白島	20	8
+34.40011	132.46383	ファミリーマート				convenience							24/7	広島市		上八丁堀	5	24
+34.40008	132.46412	武蔵坊			restaurant								"Mo-Fr 11:00-15:00,17:30-21:00; Sa 17:30-20:30"
+34.39740	132.46440	すき家			fast_food							beef_bowl
+34.39974	132.46494	gallery G					gallery
+34.39929	132.46352	やまふじ			restaurant							udon
+34.39896	132.46485	ほっかほっか亭			fast_food
+34.40080	132.46546	ますひろ			restaurant							savory_pancakes	"11:00-14:00,17:00-22:00"
+34.39783	132.46157	中堀跡・三の丸南東隅櫓跡								memorial
+34.39806	132.46157	そうごう薬局			pharmacy
+34.39702	132.46348	上海総本店			restaurant							ramen
+34.39707	132.46350	あか弁			fast_food							barbecue
+34.39717	132.46355	ALTEC Me Satellite NISHiNAYA			cafe
+34.39750	132.46327	長安			restaurant							chinese
+34.39671	132.46312	からさわ			cafe
+34.39917	132.46348	やつなみ			restaurant							savory_pancakes
+34.39921	132.46349	広島県官報販売所				books
+34.39775	132.46440	ミキモト化粧品				chemist
+34.39755	132.46513	ハンコ卸売センター				stationery
+34.39670	132.46415	Wedding One				boutique
+34.39684	132.46425	來運			restaurant							ramen
+34.40291	132.46620	株式会社築田三樹園社			pharmacy
+34.39683	132.46418	そらや			pub
+34.40020	132.46528	木亭屋			pub
+34.39929	132.46474	おかず工房				supermarket
+34.39671	132.46822	東横イン 広島駅南口右					hotel
+34.39720	132.46838	広島復活教会			place_of_worship
+34.39781	132.46953	広島流川教会 (Hiroshima Nagarekawa Church)			place_of_worship
+34.39679	132.46980	ファミリーマート				convenience
+34.39982	132.46855	竹林						garden
+34.39696	132.47309	電光石火			restaurant							savory_pancakes	10:00-23:00	広島市		松原町	10	1
+34.39921	132.47352	ホテルニューまつお					hotel
+34.39752	132.47227	セブン-イレブン				convenience							24/7
+34.40115	132.47386	ゆめマート二葉の里				supermarket
+34.40207	132.47110	ナイスムラカミ 二葉の里店				supermarket
+34.40219	132.46886	airbnb Hiroshima					hotel
+34.39729	132.47270	上海			restaurant							ramen	Mo-Su 11:30-23:00
+34.39816	132.47262	広島ラーメン海松			restaurant							ramen	"Mo-Tu, Th-Sa 11:30-13:30, 18:00-23:00; Su, We 18:00-23:00"
+34.39710	132.47276	つけ麺本舗 辛部			restaurant							ramen	"Mo-Su 11:00-14:30, 17:30-23:45"
+34.39720	132.47259	高可 こうか			fast_food							japanese;friture;regional	Mo-Su 11:00-19:30
+34.40244	132.47404	陣歿軍人軍馬追悼之碑								memorial
+34.39747	132.47360	ローソン				convenience
+34.40085	132.47246	天然温泉 ホテルリブマックスPREMIUM 広島					hotel
+34.39834	132.47260	ベッコウ			pub							korean
+34.39698	132.47316	カプセルホテル					hotel
+34.39993	132.47390	アパホテル					hotel
+34.39741	132.47422	アバンセ				supermarket
+34.39723	132.47442	Merci life organics				bakery
+34.39678	132.47004	FLEX Cafe Chatty			cafe
+34.40033	132.46811	楊柳湾									bay
+34.39715	132.47231	大和製麺			restaurant								"Mo-Tu, Th-Sa 11:30-13:30, 17:30-21:00; We 17:30-21:00; Su off"
+34.39740	132.47254	広島駅前グリーンホテル					hotel
+34.40141	132.47310	ローソン				convenience							24/7
+34.39912	132.47133	LIT 広島駅前					guest_house
+34.39914	132.47160	廣島酒場。			pub
+34.39785	132.47254	RANDOR RESIDENCE HIROSHIMA SUITES					guest_house
+34.39715	132.47281	広島県民酒場			pub
+34.39726	132.47267	みなみ			restaurant							savory_pancakes
+34.39723	132.47263	角打福本屋			pub
+34.39714	132.47251	とりせん			pub
+34.39711	132.47247	こは			pub
+34.39709	132.47245	WABI			cafe
+34.39708	132.47242	若松			pub
+34.39717	132.47232	おおまさ			pub
+34.40510	132.46585	円光寺			place_of_worship
+34.40473	132.46672	妙風寺			place_of_worship
+34.40475	132.46532	ファミリーマート				convenience							24/7
+34.40551	132.46554	いとう薬局			pharmacy
+34.40731	132.46588	セブン-イレブン 広島白島中町店				convenience
+34.40652	132.46494	アレス薬局			pharmacy
+34.40718	132.46346	セブン-イレブン 広島東白島店				convenience
+34.40554	132.46240	あふ			pub
+34.40585	132.46142	たち花			pub
+34.40538	132.46643	禿翁寺			place_of_worship
+34.40497	132.46538	あみ焼の華			pub							barbecue
+34.40573	132.46755	光明院			place_of_worship
+34.40760	132.46682	宝勝院			place_of_worship
+34.40859	132.46618	心行寺			place_of_worship
+34.40746	132.46693	碇神社			place_of_worship
+34.40841	132.46156	新白島							station
+34.40630	132.46334	ローソン 広島東白島店				convenience
+34.40705	132.46587	サンブック白島店				books
+34.40506	132.46540	Yakeppachi			restaurant													15-3
+34.40346	132.46514	旧広島逓信病院外来棟平和資料館					museum						Mo off; Tu-Su 09:00-17:00	広島市		東白島町	19	16
+34.40748	132.46570	Roku 広島ゲストハウスroku					hostel
+34.40805	132.46147	ファミリーマート				convenience							24/7
+34.40925	132.46740	八剣神社			place_of_worship
+34.40424	132.46579	藤屋			pub
+34.40387	132.46588	菜お結び			restaurant
+34.40407	132.46539	味			pub
+34.40412	132.46540	野武士			pub
+34.40485	132.46479	TRATTORIA MARIO			restaurant							italian
+34.40487	132.46452	コメダ珈琲店			cafe							coffee_shop
+34.40473	132.46528	くろべん			fast_food							japanese
+34.40486	132.46535	味どころ桃兵衛			restaurant
+34.40933	132.47067	安楽寺			place_of_worship
+34.40725	132.47077	焼肉 みっちゃん			restaurant
+34.40827	132.47148	洋亭 MATSUTANI			restaurant
+34.40530	132.47002	浅野長勲公頌徳碑								memorial
+34.40467	132.46942	桑宅木原翁之碑								memorial
+34.40461	132.46939	小石河野先生碑								memorial
+34.40450	132.46933	饒津神社復興記念								memorial
+34.40456	132.46936	虎山坂井先生之碑								memorial
+34.40371	132.46949	饒津神社								memorial
+34.40352	132.47130	山縣豊太郎								memorial
+34.40342	132.47107	鶴羽根神社								memorial
+34.40435	132.47066	伴資健翁之碑								memorial
+34.40433	132.47065	景友碑								memorial
+34.40431	132.47065	加藤種之助墓碑								memorial
+34.40436	132.47067	南濵香川先生碑								memorial
+34.40442	132.47050	銭洗い不動尊								memorial
+34.40429	132.47043	明星院								memorial
+34.40428	132.47046	明星院大檀主 八木新兵衛翁銅像								memorial
+34.40429	132.47045	明星院縁起								memorial
+34.40375	132.47014	本尊 千手観世音菩薩								memorial
+34.40373	132.47020	日光山 大日密寺 明星院								memorial
+34.40523	132.47001	饒津神社			place_of_worship
+34.39806	132.47753	Sheraton					hotel							広島県広島市東区若草町12-1
+34.39776	132.47632	銀座ライオン			restaurant								Mo-Fr 11:00-23:00; Sa-Su 11:30-22:00; PH 11:30-22:00
+34.39905	132.47550	ホテルグランヴィア広島					hotel							広島市	松原町	1	5
+34.39853	132.47847	マックスバリュ				supermarket							Mo-Su 06:00-00:00
+34.39692	132.48075	セブン-イレブン				convenience							24/7
+34.39757	132.47595	スターバックス			cafe							coffee_shop	Mo-Su 07:00-22:00
+34.39941	132.47767	ローソン				convenience
+34.39762	132.47905	ルーパリ			restaurant							indian
+34.39779	132.47945	ENTAIKAKU			restaurant							chinese
+34.39945	132.47778	すし亭			restaurant
+34.39970	132.47823	和食茶夢			restaurant
+34.39979	132.47827	CHIKARA			restaurant
+34.40011	132.47898	ファミリーマート				convenience
+34.40043	132.47910	wants			pharmacy
+34.39997	132.47952	セブン-イレブン				convenience
+34.40016	132.47987	讃岐屋			fast_food
+34.40021	132.47998	みちまる			fast_food							ramen
+34.39991	132.47983	和さび			restaurant
+34.40008	132.48041	げんこつラーメン			fast_food
+34.40003	132.48048	広島四川食堂			restaurant
+34.39971	132.48072	ローソン				convenience
+34.39994	132.48092	鳥新			pub
+34.39957	132.48067	徒然茶房			cafe
+34.39917	132.48027	海の幸磯の坊			restaurant
+34.39709	132.48000	アーバイン広島エグゼクティブ					hotel
+34.39726	132.47818	グリーンリッチホテル広島					hotel
+34.39783	132.47750	ファミリーマート				convenience
+34.39837	132.47575	新幹線名店街			restaurant
+34.40078	132.47854	東横イン		東橫INN			hotel
+34.39754	132.47554	セブン-イレブン				convenience							Mo-Su 06:00-24:00		松原町		２−３７
+34.39787	132.47854	若草薬品			pharmacy
+34.39782	132.47866	美味軒			restaurant							chinese
+34.39823	132.47770	升兵衞			restaurant
+34.39755	132.47913	ハローチェリー				clothes
+34.39862	132.47587	廣文館 新幹線店				books
+34.39855	132.47520	廣文館				books
+34.39909	132.47451	味一			fast_food							soba;noodles	Mo-Su 07:20-19:30
+34.39771	132.47669	鮨広島 あじろや			restaurant							sushi	11:00-22:00
+34.39853	132.47558	むすびむさし 新幹線店			fast_food							deli;regional	Mo-Su 07:00-22:30
+34.39792	132.47647	むさし			fast_food							japanese;friture;deli	Mo-Su 07:00-21:00
+34.39765	132.47621	福ちゃん			restaurant							savory_pancakes	Mo-Su 11:00-23:00
+34.39696	132.47560	むさし			fast_food							japanese;deli;regional	07:00-19:00
+34.39911	132.47469	味一			fast_food							soba;noodles	Mo-Su 06:40-20:20
+34.39802	132.47593	にしき堂				confectionery							Mo-Su 08:00-20:00
+34.39859	132.47574	ひろしま駅弁 新幹線名店街店			fast_food							japanese;regional;deli	Mo-Su 08:30-20:00
+34.39849	132.47573	駅弁 さい彩			fast_food							japanese;regional;deli	Mo-Su 07:00-21:00
+34.39824	132.47595	ちから 広島駅前店			fast_food							soba;noodles	Mo-Su 08:00-22:00
+34.39817	132.47615	高可 キヲスク店			fast_food								Mo-Su 08:00-20:00
+34.39854	132.47568	膳七 広島新幹線 名店街店			fast_food							deli;japanese;regional	Mo-Su 08:30-20:00
+34.39774	132.47519	驛麺家			fast_food							soba;japanese;noodles	Mo-Su 06:30-22:30
+34.39805	132.47644	あじろや 広島駅新幹線口店			fast_food							deli;japanese;regional	Mo-Su 07:00-21:00
+34.39856	132.47564	むすびむさし ekie2階売店			fast_food							japanese;regional;deli	Mo-Su 07:00-21:00
+34.39788	132.47684	廣島つけ麺本舗 ばくだん屋			restaurant							ramen	Mo-Su 11:00-23:00
+34.39794	132.47639	じんぼ 広島駅ekie店			fast_food							deli;japanese;regional	Mo-Su 10:00-21:00
+34.39851	132.47535	広島	廣島	广岛					station
+34.39770	132.47613	いっちゃん			restaurant							savory_pancakes	11:00-21:00	広島市		松原町	1	2
+34.40305	132.47541	コハ今後生キノビテコノ有様ヲ ツタヘヨト天ノ命ナランカ								memorial
+34.40303	132.47540	原爆慰霊碑								memorial
+34.40261	132.47535	金光稲荷神社								memorial
+34.40264	132.47518	旌忠碑								memorial
+34.40261	132.47517	高木老儒之碑								memorial
+34.40238	132.47525	東照宮								memorial
+34.39739	132.47584	広島	廣島	广岛					station
+34.40226	132.47490	二葉の里桜並木復活記念碑								memorial
+34.39974	132.47486	ヴィアインプライム					hotel
+34.39793	132.47675	電光石火			restaurant							savory_pancakes	11:00-23:00	広島市		松原町	1	2
+34.39844	132.47526	おみやげ街道				gift
+34.39845	132.47536	ひろしま銘品館				gift
+34.39825	132.47530	焼肉ふるさと			restaurant							barbecue
+34.39822	132.47536	広島中華そば			restaurant							ramen
+34.39805	132.47593	セブンイレブン				convenience
+34.39811	132.48036	Hiroshima Garden Palace					hotel
+34.39810	132.47747	ぶあいそ別邸			restaurant							seafood
+34.39868	132.47811	焼き焼き亭			restaurant							barbecue
+34.39867	132.47809	我馬			restaurant							noodle
+34.39869	132.47802	三国団			restaurant
+34.39864	132.47812	海風土			restaurant							seafood
+34.39861	132.47817	鳥メロ			pub
+34.39860	132.47821	かき小屋 豊丸水産			restaurant							seafood
+34.39846	132.47854	康仁薬局			pharmacy
+34.39813	132.47903	アイン薬局			pharmacy
+34.40044	132.47970	かき傳			restaurant							japanese
+34.40047	132.48028	Lotta			cafe
+34.40081	132.48018	鰻 川賊			restaurant							seafood
+34.40078	132.48017	わらや			restaurant							sushi
+34.40080	132.48009	家路(とんかつ)			restaurant							japanese
+34.39732	132.47488	ホテルグランヴィア					hotel
+34.39705	132.47513	minamoa				mall
+34.39717	132.47468	UmiShima Dining			restaurant
+34.39705	132.47543	タリーズコーヒー			cafe
+34.39662	132.47587	ユニクロ				clothes
+34.39666	132.47532	スターバックス			cafe
+34.39703	132.47456	MLESNA TEA			cafe
+34.39690	132.47480	廣文館				books
+34.39729	132.47473	無印良品				variety_store
+34.39721	132.47603	成城石井				supermarket
+34.39729	132.47481	Green gourmet				deli
+34.39687	132.47495	PIERRE MARCOLINI			cafe	chocolate
+34.39697	132.47502	THE CITY BAKERY			cafe	bakery							Mo-Su 07:30-22:00
+34.39728	132.47491	茅乃舎				deli
+34.39673	132.47594	セブン-イレブン				convenience							06:30-23:00
+34.39693	132.47557	おみやげ街道				gift
+34.39726	132.47489	リトルマーメイド				bakery
+34.39705	132.47498	ココカラファイン			pharmacy
+34.39666	132.47527	Shake Shack			fast_food							burger
+34.40271	132.48015	光が丘山根公園						park
+34.40032	132.47823	エスマイル薬局			pharmacy
+34.40024	132.47817	あいら薬局			pharmacy								Mo-Fr 08:30-17:30; Sa-Su off; PH off
+34.40048	132.47834	ウォンツ薬局			pharmacy
+34.40030	132.47508	セブン-イレブン				convenience
+34.39965	132.47504	コメダ珈琲店			cafe
+34.40002	132.47544	ローソン				convenience							24/7
+34.39718	132.47481	ハンズ				variety_store								広島市	松原町	2丁目	３７
+34.39696	132.47831	ホテルニュー三笠					hotel
+34.39782	132.47649	ekie				mall							10:00-21:00	広島市		松原町	1	2
+34.39715	132.47476	SOUP CURRY KING FC広島駅店			restaurant
+34.39925	132.47566	三代目網元 さかなや道場			pub
+34.39911	132.47559	広島 個室 新和食 たなごころ			pub								17:00-24:00
+34.39961	132.47809	とくとく			pub								11:00-23:00
+34.39672	132.48187	愛宕神社			place_of_worship
+34.39961	132.48294	専光寺			place_of_worship
+34.40273	132.48317	聖光寺			place_of_worship
+34.40312	132.48116	國前寺			place_of_worship
+34.39878	132.48441	ローソン広島光町東店				convenience
+34.39890	132.48155	ユアーズ 光町店				supermarket
+34.39667	132.48176	ウォンツ愛宕店			pharmacy								Mo-Su 09:00-22:00
+34.40296	132.48263	増輝神社			place_of_worship
+34.39963	132.48688	セブン-イレブン				convenience
+34.39954	132.48172	いっちゃん			fast_food							savory_pancakes	11:00-15:00;17:00-21:00; Tu off
+34.39952	132.48180	J&T AIGAKE CURRY			restaurant							curry	Mo-Fr 10:30-19:00; Sa-Su 10:30-17:00
+34.40610	132.47811	二葉山									peak
+34.40436	132.48001	尾長天満宮			place_of_worship
+34.40502	132.47834	妙法寺			place_of_worship
+34.40518	132.47608	金光稲荷神社			place_of_worship
+34.40518	132.47870	正広寺			place_of_worship
+34.40370	132.47582	亥子石								memorial
+34.40405	132.47582	御山奥宮遥拝所								memorial
+34.40350	132.47566	広島東照宮			place_of_worship
+34.40361	132.48161	護法神社			place_of_worship
+34.40634	132.48244	MAHOGANY			restaurant
+34.40686	132.48609	尾長山									peak
+34.38255	132.48782	セブン-イレブン				convenience							24/7
+34.38752	132.49378	wants大洲店			pharmacy
+34.38759	132.49242	セブン-イレブン				convenience
+34.38808	132.49034	ファミリーマート				convenience
+34.38782	132.49179	牛庵			restaurant
+34.38719	132.49283	スパイラップガーデン大州				mall
+34.38670	132.49576	九牛			restaurant
+34.38984	132.49768	天神川							station
+34.39443	132.49082	ファミリーマート				convenience							24/7
+34.39540	132.48938	興福寺			place_of_worship
+34.39628	132.49142	法明寺			place_of_worship
+34.39510	132.49021	ファミリーマート				convenience							24/7
+34.39338	132.49995	タリーズコーヒー			cafe							coffee_shop	"Mo-Fr 10:00-22:00; Sa,Su,PH 09:00-22:00"
+34.39240	132.49811	ケンタッキーフライドチキン			fast_food							chicken	Mo-Su 10:00-22:00
+34.39305	132.49664	かっぱ寿司 広島矢賀店			restaurant
+34.39190	132.49779	廣隆寺			place_of_worship
+34.39208	132.49777	セブン-イレブン				convenience							24/7
+34.39205	132.49807	ガスト			restaurant
+34.39092	132.49800	Tamy Tenjingawa					hotel
+34.39220	132.49969	SOCIO RESIDENTIAL HOTEL(ソシオ レジデンシャル ホテル)					hotel
+34.39344	132.49975	フタバ図書TSUTAYA TERA				books
+34.39503	132.49857	コジマ×ビックカメラ				electronics
+34.39113	132.49973	Yakiniku 三甲			restaurant							barbecue
+34.39723	132.49873	マクドナルド			fast_food
+34.39694	132.49851	エディオン安芸府中店				electronics
+34.40131	132.49730	城谷山覚法寺			place_of_worship
+34.39885	132.49739	矢賀							station
+34.39860	132.49907	天下一品 府中店			restaurant							ramen
+34.39730	132.49925	麺屋 OPPO			restaurant							ramen
+34.40539	132.49773	男崎神社			place_of_worship
+34.40916	132.49677	新宮大石灯篭								memorial
+34.40894	132.49997	尋常小学校運動場拡張記念碑								memorial
+34.40884	132.49964	忠魂碑								memorial
+34.40785	132.49645	ローソン・ポプラ				convenience
+34.40772	132.49619	伽羅			restaurant							korean
+34.40875	132.49957	お好み焼き 絆心			restaurant
+34.41436	132.45305	ファミリーマート				convenience
+34.41072	132.45169	セブン-イレブン				convenience
+34.41135	132.45187	ホルモン焼肉ぶち			restaurant							barbecue
+34.41144	132.45170	リトルマーメイド				bakery
+34.41254	132.45206	福井薬局			pharmacy
+34.41577	132.45432	セブン-イレブン				convenience
+34.41593	132.45321	まど			restaurant							savory_pancakes
+34.41106	132.45416	セブン-イレブン				convenience
+34.41042	132.45082	横川							station
+34.41084	132.45079	REGALO			fast_food
+34.41070	132.45373	フジ				supermarket							09:00-23:00	広島市	三篠町	1	15	1
+34.40971	132.45100	辰屋			fast_food							noodle
+34.40977	132.45111	ウォンツ			pharmacy
+34.40978	132.45120	串吉2号店			pub
+34.41007	132.45151	ロマン			cafe
+34.40994	132.45053	むさし			fast_food							japanese
+34.40997	132.45071	セブン-イレブン				convenience
+34.40980	132.45083	マツモトキヨシ			pharmacy								09:00-22:00
+34.40990	132.45028	ウォンツ薬局			pharmacy
+34.40989	132.45017	ウォンツ			pharmacy
+34.40992	132.45041	Vie de France				bakery								広島市
+34.40972	132.45103	東西堂書店				books
+34.40970	132.45096	なゝしや			restaurant							ramen
+34.41071	132.45206	ニコイチマート			restaurant							japanese
+34.41302	132.45761	ファミリーマート				convenience
+34.41363	132.45817	セブン-イレブン				convenience
+34.41148	132.45924	般舟寺			place_of_worship
+34.41546	132.45488	ロイヤルホスト			restaurant
+34.41361	132.45713	正法寺			place_of_worship
+34.41577	132.45942	ユアーズ楠木店				supermarket
+34.41136	132.45615	assemble!				bakery
+34.41658	132.45340	ほっともっと			fast_food
+34.41709	132.45403	ユアーズ				supermarket
+34.41846	132.45613	Wants 三篠店			pharmacy
+34.41817	132.45597	サンクス				convenience
+34.41525	132.46754	FRESTA				supermarket
+34.41424	132.46509	炭火焼肉 しん			restaurant
+34.41064	132.46209	ローソン・ポプラ				convenience							24/7
+34.41087	132.46229	中野薬局			pharmacy
+34.41102	132.46232	わたしの食卓			restaurant
+34.41047	132.46468	洋食 みんな			restaurant
+34.41092	132.46275	白島							station
+34.41121	132.46337	RICK			restaurant							bistro;french;bar_and_grill	Mo-Su 18:00-24:00	広島市	白島北町		3	1-3
+34.41063	132.46208	ローソン・ポプラ				convenience
+34.41308	132.46913	Little Lithuania				clothes
+34.41466	132.47126	満景寺			place_of_worship
+34.41273	132.47413	マダムジョイ牛田店、ウォンツ牛田店				supermarket
+34.41232	132.47004	SATYAM INDIAN DINING			restaurant							indian
+34.40996	132.46992	田中米穀店（米、菓子）				confectionery
+34.41260	132.47428	牛田屋			bar	alcohol
+34.41204	132.47033	フレスタ牛田店 リトルマーメイド				bakery
+34.41177	132.47044	東宝薬局			pharmacy
+34.41103	132.47166	モンシェリー牛田店				confectionery
+34.41228	132.47293	菓子の木				confectionery
+34.41263	132.46977	ノムラ薬局牛田旭店			pharmacy
+34.41136	132.47166	讃岐屋牛田本店			restaurant
+34.41274	132.47415	Wants 牛田店			pharmacy
+34.41067	132.47118	食事処 暖家			restaurant
+34.41179	132.47112	マルシェ牛田店				supermarket
+34.41166	132.46968	ふくふく堂薬局			pharmacy
+34.41138	132.46933	LA NEIGE				confectionery
+34.41259	132.47420	ほっかほっか亭 牛田店			fast_food
+34.41246	132.47442	香る堂春長				confectionery
+34.41078	132.47113	お好みハウス エル			restaurant
+34.41341	132.46927	もみじきんつば千羽堂 義知				confectionery
+34.41097	132.47159	焼肉 大幸			restaurant
+34.41761	132.46720	広島市水道資料館					museum
+34.41809	132.46448	セブンイレブン				convenience
+34.41752	132.46479	牛田							station
+34.41381	132.47627	早稲田神社			place_of_worship
+34.41056	132.47942	セブンイレブン牛田東店				convenience
+34.41220	132.47462	焼肉 十兵衛			restaurant
+34.41204	132.47493	ノムラ薬局牛田店			pharmacy
+34.40984	132.48196	最上稲荷山 広島別院			place_of_worship
+34.40992	132.48150	蓮照寺			place_of_worship
+34.41019	132.48256	龍蔵院			place_of_worship
+34.41327	132.49556	大原神社			place_of_worship
+34.41218	132.49745	土井四郎氏頌徳碑								memorial
+34.41347	132.49757	修行大師像								memorial
+34.41067	132.49808	洋菓子工房ベルフィーユ				pastry
+34.41889	132.49956	tableベーカリー				bakery
+34.38476	132.47262	比治山公園						park
+34.37997	132.47348	比治山下公園						park
+34.38131	132.47651	モスバーガー			fast_food							burger
+34.38105	132.48015	献体慰霊碑								memorial
+34.38742	132.45224	大手町第二公園						park
+34.38984	132.45159	天満神社			place_of_worship
+34.38894	132.45664	ドーミーイン					hotel							広島市		小町	3	28
+34.38958	132.46051	サンチャゴホテル					hotel
+34.38848	132.45822	浄土宗 戒善寺			place_of_worship
+34.39566	132.45469	おりづるタワー					viewpoint
+34.38767	132.45461	コンフォートホテル広島大手町					hotel							広島市	大手町	3丁目	７	9
+34.38817	132.45473	ホテル呉竹荘					hotel							広島市	大手町	3丁目	７	3
+34.38997	132.45657	旧国泰寺愛宕池						garden
+34.39738	132.45489	Hiroshima Gate Park						park
+34.39459	132.44997	本川公園						park
+34.39155	132.45310	広島平和記念資料館東館					museum			yes			"Aug: Mo-Su,PH 08:30-19:00; Dec-Feb: Mo-Su,PH 08:30-17:00"				1	2
+34.39181	132.45210	広島平和記念資料館本館					museum			yes
+34.39383	132.45326	レストハウス								monument
+34.39310	132.45344	国立広島原爆死没者追悼平和祈念館					museum
+34.39475	132.45389	動員学徒慰霊塔								memorial
+34.39487	132.45241	平和の鐘								memorial
+34.39414	132.45276	原爆の子の像		原爆之子像						monument
+34.39488	132.45428	西向寺			place_of_worship
+34.39521	132.45439	華臺山 西蓮寺			place_of_worship
+34.39465	132.45202	原爆供養塔								memorial
+34.39516	132.45365	噴水跡								ruins
+34.39109	132.46041	袋町公園						park
+34.39428	132.45647	SUNMALL				mall
+34.39269	132.45519	大手町第一公園						park
+34.39073	132.46089	アレーホテル広島並木通り					hotel
+34.39033	132.45635	白神社			place_of_worship
+34.39298	132.45831	広島アンデルセン				bakery
+34.39390	132.45835	光照山 勝順寺			place_of_worship
+34.39201	132.45775	妙蓮寺			place_of_worship
+34.39140	132.45728	頼山陽史跡資料館					museum
+34.39719	132.45361	パーフェクトリバティー教団広島中央教会			place_of_worship
+34.39854	132.45371	5-Daysこども文化科学館					museum
+34.39819	132.45367	C59 161					attraction			locomotive
+34.39941	132.45110	空鞘稲生神社			place_of_worship												3	2
+34.40184	132.44968	眞行寺			place_of_worship
+34.40197	132.44997	常光寺			place_of_worship
+34.40223	132.44977	光円寺			place_of_worship
+34.40260	132.44986	徳應寺			place_of_worship
+34.39797	132.45459	2代目平和の鐘								memorial
+34.39807	132.45361	広島中津宮			place_of_worship
+34.40029	132.45790	広島城三の丸								castle
+34.40110	132.45887	広島護国神社			place_of_worship
+34.39920	132.45750	渝華園						garden
+34.40078	132.45923	中国軍管区司令部跡 (旧防空作戦室)					attraction			ruins
+34.40967	132.45079	フタバ図書				books
+34.40153	132.45951	広島城		廣島城			museum	park		castle				広島市		基町	21	1
+34.40158	132.45441	ひろしまスタジアムパーク						park
+34.40293	132.44992	浄専寺			place_of_worship
+34.40335	132.45005	光福寺			place_of_worship
+34.39826	132.45458	ハノーバー庭園						garden
+34.40948	132.45014	レトロバスモニュメント					attraction			bus
+34.40368	132.45038	品龍寺			place_of_worship
+34.40421	132.45043	本願寺広島別院			place_of_worship
+34.40465	132.45024	教順寺			place_of_worship
+34.40485	132.45051	実相寺			place_of_worship
+34.38812	132.46455	東横イン 平和大通り					hotel
+34.38994	132.46423	セジュールイン流川					hotel
+34.38833	132.46358	B-Hotel Heiwa Odori					apartment
+34.38650	132.46239	Hilton Hiroshima					hotel							Hiroshima			Fujimichō	11-12
+34.38923	132.46252	圓隆寺			place_of_worship
+34.38807	132.47214	救世軍広島小隊			place_of_worship
+34.38952	132.47211	法正寺			place_of_worship
+34.38858	132.47306	比治山神社			place_of_worship
+34.39583	132.47371	松原町公園						park
+34.39648	132.46397	超覚寺			place_of_worship									広島市		八丁堀	5	2
+34.39212	132.46263	広島PARCO新館				mall								広島市		本通	10	1
+34.39214	132.46198	広島PARCO本館				mall								広島市		本通	10	1
+34.39361	132.46696	チサンホテル広島					hotel							広島市		幟町	14	7
+34.39376	132.46156	中の棚稲荷神社			place_of_worship											立町	1	11
+34.39360	132.47165	新見旅館					hotel
+34.39379	132.46904	橋本町公園						park
+34.39161	132.46858	EN HOTEL					hotel
+34.39303	132.47100	稲生神社			place_of_worship
+34.39584	132.47138	天竜旅館					hotel
+34.39384	132.47177	なかのや旅館					hotel
+34.39383	132.47183	京橋旅館					hotel
+34.39427	132.47400	東横イン					hotel									的場町一丁目	1	1
+34.39342	132.47109	広寂寺			place_of_worship
+34.39538	132.47213	アパホテル					hotel
+34.39378	132.47216	専立寺			place_of_worship
+34.39061	132.47193	妙詠寺			place_of_worship
+34.38526	132.47586	広島段原ショッピングセンター				mall							10:00-21:00	広島市	段原南	1	3	52
+34.38553	132.47691	ウォンツ				chemist
+34.38604	132.47688	ジョリーパスタ			restaurant							pasta
+34.38650	132.47553	段原第3公園						park
+34.39495	132.47838	浄光寺			place_of_worship
+34.39431	132.47557	猿猴川東部河岸緑地						park
+34.39506	132.47924	アパホテル					hotel
+34.39477	132.48284	オンドルバン			restaurant							korean
+34.39372	132.48150	東横イン					hotel
+34.39999	132.46621	広島県立美術館					museum						"Sa-Th,PH 09:00-17:00; Mo off; Dec 25-Jan 01 off"
+34.39952	132.46695	泉水亭			cafe								Mo-Su 09:00-17:00
+34.39695	132.46310	京口門公園						park
+34.40119	132.46630	苗圃						garden
+34.39677	132.46998	ホテル フレックス					hotel
+34.40115	132.47099	二葉の里公園						park						広島市	二葉の里	1丁目	7
+34.40041	132.46771	縮景園						garden					Mar 16-Sep 15 09:00-18:00; Sep 15-Mar 15 09:00-17:00; Dec 29-31 off	広島市		上幟町	2	11
+34.40661	132.46868	白潮公園						park						広島市	白島九軒町		25
+34.40820	132.46439	ヴェスタ 白島店				supermarket
+34.40428	132.46521	萬行寺			place_of_worship
+34.40454	132.46991	饒津神社			place_of_worship
+34.40462	132.47049	明星院			place_of_worship
+34.40389	132.47130	鶴羽根神社			place_of_worship
+34.39823	132.47998	ニューたかはな					hotel
+34.39989	132.47806	末日聖徒イエス・キリスト教会			place_of_worship
+34.39751	132.47855	若草ふれあい広場						park
+34.39694	132.48014	Yorishiro					hotel
+34.39766	132.47977	お好み焼きレストラン 大名			restaurant
+34.39759	132.48013	ホテルクリスタル広島					hotel
+34.39739	132.48029	寄本旅館					hotel
+34.40056	132.47678	二葉の里第三公園						park
+34.40216	132.47503	シリブカ公園(二葉の里第二公園)						park
+34.40212	132.47567	二葉の里第七号緑地						park
+34.39860	132.48068	創価学会			place_of_worship									広島市
+34.40322	132.47561	東照宮			place_of_worship
+34.40589	132.47793	仏舎利塔			place_of_worship
+34.40746	132.47927	牛田東第二公園						park
+34.40758	132.48074	牛田東第一公園						park
+34.38090	132.49953	ファミリーマート				convenience
+34.39461	132.49919	イオンモール広島府中				mall							Mo-Su 10:00-22:00
+34.39017	132.49851	デイリーヤマザキ				convenience							24/7
+34.39128	132.49991	児玉センイ（株） 矢賀店				clothes
+34.39511	132.49597	セブン-イレブン広島矢賀				convenience
+34.39438	132.49551	矢賀新町第二公園						park
+34.39967	132.48881	尾長第二公園						park
+34.39720	132.49876	マクドナルド 安芸府中店			fast_food							burger
+34.39690	132.49861	エディオン安芸府中店				electronics
+34.39913	132.50004	ジョリーパスタ			restaurant							pasta
+34.39741	132.49913	うどんの釜くら			restaurant							noodle;regional;udon
+34.39783	132.49906	バーミヤン			restaurant							chinese
+34.40531	132.49107	中山公園						park
+34.40921	132.49311	中山西運動公園						park
+34.40645	132.49524	中山南第一公園						park
+34.40561	132.49735	中山南第五公園						park
+34.40680	132.49707	中山南第三公園						park
+34.40708	132.49642	中山南第二公園						park
+34.40772	132.49696	中山南第四公園						park
+34.40458	132.49824	熊野神社			place_of_worship
+34.41114	132.45118	三篠神社			place_of_worship
+34.41239	132.45902	エブリイ				supermarket
+34.41634	132.46033	大芝公園						park
+34.41826	132.46060	大芝公園交通ランド						park
+34.41671	132.46778	新牛田公園・牛田総合公園						park
+34.41389	132.48047	牛田早稲田第二公園						park
+34.41476	132.48256	牛田東第三公園						park
+34.41630	132.48342	牛田早稲田第三公園						park
+34.41791	132.48109	市営牛田早稲田公園						park
+34.41765	132.48014	牛田早稲田第五公園						park
+34.41651	132.48168	牛田早稲田第四公園						park
+34.41737	132.48164	牛田早稲田第一公園						park
+34.40992	132.49133	中山西第二公園						park
+34.41528	132.49625	中山上第四公園						park
+34.41122	132.49882	稲生神社			place_of_worship
+34.41121	132.49596	中山中町第一公園						park
+34.41489	132.49884	ちびっこひろば						park
+34.41779	132.49411	中山上第五公園						park
+34.41844	132.49652	中山上第一公園						park						広島市東区中山上1丁目
+34.41666	132.49751	パン屋さん				bakery
+34.41824	132.49684	石仏社（いしぼとけ）			place_of_worship
+34.41889	132.49883	中山上第二公園						park
+34.20942	132.96072	山陽新幹線		山阳新干线					station
+34.39954	132.45652	広島市中央公園						park					24/7
+34.38218	132.45767	東千田公園						park
+34.39547	132.45358	原爆ドーム		原爆遗址						building				広島市		大手町一丁目		10
+34.39316	132.45195	広島平和記念公園		廣島和平紀念公園			yes	park
+34.39163	132.45254	広島平和記念資料館					museum
+34.39147	132.45682	旧日本銀行広島支店			arts_centre		gallery			building			10:00-17:00	広島市		袋町	5	21
+34.39862	132.45809	ひろしま美術館					museum
+34.38735	132.46519	平和大通り 緑地帯						park
+34.39645	132.47372	エールエールA館				mall

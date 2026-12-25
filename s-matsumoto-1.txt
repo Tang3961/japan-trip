@@ -1,0 +1,403 @@
+36.21058	137.95954	マツモトキヨシ			pharmacy
+36.21083	137.96095	てんや			fast_food							fries
+36.21032	137.96422	セブン-イレブン				convenience
+36.21144	137.96079	テンホウ			restaurant
+36.21130	137.96081	カナディアンコーヒーハウス・ポプラ			cafe
+36.21097	137.96003	ケンタッキーフライドチキン			fast_food							chicken
+36.21698	137.95403	Alpha foxtrot					guest_house
+36.21451	137.95978	洋服の青山				clothes
+36.21474	137.95975	ダイソー				variety_store
+36.21205	137.96111	かっぱ寿司			fast_food							sushi
+36.21213	137.96085	茶千歳			cafe
+36.21217	137.96065	カナディアンロッキー			restaurant							steak_house	"Mo,We-Fr 11:30-14:45,17:00-21:45; PH,Sa-Su 11:00-15:00,17:00-21:45"
+36.21319	137.96017	丸源			restaurant							ramen
+36.21455	137.96060	ガスト			restaurant							western;japanese
+36.21425	137.96022	松屋		松屋	fast_food							beef_bowl
+36.21541	137.96063	マクドナルド			fast_food							burger
+36.21052	137.96888	ローソン				convenience
+36.21327	137.97711	100 Yen Store				variety_store							Mo-Su 10:00-20:00
+36.21727	137.97932	炭火焼肉七輪亭			restaurant							japanese
+36.21338	137.97993	蕎 友月			restaurant							noodle;soba
+36.21375	137.98003	東京靴流通センター				shoes
+36.23155	137.94601	セブン-イレブン				convenience
+36.22702	137.94167	大庭							station
+36.23151	137.94549	いちばん			restaurant							barbecue
+36.23146	137.94500	美蘭			restaurant							korean
+36.23142	137.94501	ナンハウス			restaurant
+36.23109	137.94362	開道記念碑								memorial
+36.22889	137.94898	信濃荒井							station
+36.22495	137.96386	セブン-イレブン				convenience								松本市		井川城一丁目	5	32
+36.22712	137.95628	渚							station
+36.23146	137.95606	ロイヤルホスト			restaurant							japanese;italian;french
+36.23146	137.96567	マクドナルド			fast_food							burger
+36.23127	137.96467	モスバーガー			fast_food							burger	Mo-Su 07:00-21:00
+36.23050	137.96474	駅そば			restaurant							japanese;soba
+36.23012	137.96567	セブン-イレブン				convenience							24/7
+36.23104	137.96464	スターバックス			cafe							coffee_shop	07:00-22:00
+36.23091	137.96474	NEW DAYS松本銘品館				gift							06:30-20:30
+36.23073	137.96444	松本							station
+36.22710	137.96333	西松本							station
+36.23134	137.96442	松本からあげセンター			restaurant							chicken;japanese
+36.23013	137.96633	サイゼリヤ			restaurant							italian	10:00-22:00	松本市	深志	1	2	30
+36.23158	137.96588	鳥こまち			pub							chicken;japanese
+36.23043	137.96459	NewDays				convenience
+36.23121	137.96447	マツモトキヨシ			pharmacy
+36.23150	137.96433	改造社書店				books
+36.23008	137.96585	Ace Inn					hotel
+36.23155	137.96619	元祖スタミナやきとり 松本駅前店			restaurant							chicken;japanese	Mo-Fr 17:00-00:00; Sa 16:30-00:00
+36.23087	137.96489	ヴィ・ド・フランス				bakery
+36.23139	137.96460	目利きの銀次			pub
+36.23157	137.96576	松本ハイボールバー			pub
+36.23281	137.94476	ホテルルートインコート松本インター					hotel
+36.23283	137.94420	ホテルルートインコート松本インター別館					hotel
+36.23203	137.94892	かっぱ寿司			fast_food							sushi
+36.23218	137.95245	ハムセンアライ				electronics
+36.23312	137.95537	スターバックス			cafe							coffee_shop
+36.23183	137.95574	豚さん食堂			restaurant							japanese
+36.23749	137.95928	ファミリーマート				convenience
+36.23192	137.95873	Matsumoto Wellton Hotel					hotel
+36.23464	137.96442	セブン-イレブン				convenience							24/7
+36.23398	137.96554	ホテルマツモトよろづや					hotel							松本市	中央	一丁目	24	1
+36.23163	137.96530	松屋			fast_food							japanese	24/7	松本市		中央一丁目	2	23
+36.23205	137.96550	CoCo壱番屋			fast_food							japanese	11:00-24:00
+36.23175	137.96522	アートフレンド					gallery
+36.23167	137.96520	EMBA				clothes
+36.23178	137.96540	日本海庄や			pub
+36.23180	137.96522	炉苑			cafe
+36.23373	137.96556	浄林寺			place_of_worship								24/7
+36.23723	137.96083	北松本							station
+36.23205	137.96535	Torishin			restaurant
+36.23191	137.96616	狼煙			restaurant							ramen	"11:30-27:00; Su,PH 11:30-24:00"	松本市		中央一丁目	5	21
+36.23355	137.96623	ポルトガル食堂			restaurant								"Mo-Su 11:30-14:30, 17:30-22:30"
+36.23358	137.96609	チェンバーテラス第一			restaurant
+36.23355	137.96584	蒼守稲荷大明神			place_of_worship								24/7
+36.23321	137.96585	くすりの栗林			pharmacy
+36.23431	137.96368	今町亘理神社			place_of_worship
+36.23309	137.96224	Matsumoto Backpackers					hostel									Shiraita		1-1-6
+36.23374	137.96451	Sushiten			restaurant							japanese;sushi	"Tu-We, Fr-Sa 18:00-21:30"
+36.23174	137.96501	セブン-イレブン				convenience
+36.23176	137.96576	Celts			pub							irish
+36.23188	137.96603	タツミ亭			restaurant
+36.23224	137.96454	鳥きん 駅前店			restaurant							noodle;ramen
+36.23231	137.96451	六鶴			pub
+36.23211	137.96437	せいこうえんラーメン			restaurant							noodle;ramen;japanese
+36.23177	137.96636	一光堂				jewelry
+36.23328	137.96445	タカノ書店				books
+36.23191	137.96527	一鳥			pub								Tu-Sa 17:30-23:30
+36.23187	137.96572	Italian Cross			restaurant							italian
+36.23175	137.96567	Pizza Verde			restaurant							pizza
+36.23952	137.95843	ラーメン　白			fast_food							ラーメン
+36.23976	137.96631	バックパッカーズ松本の宿					hostel
+36.24135	137.96480	ローソン				convenience
+36.23822	137.96436	tabi-shiro					hostel
+36.23822	137.96443	tabi-shiro LOUNGE			cafe								"20:00-22:00; We[2,4],Th[2,4],Fr[2,4],Sa[2,4] 13:00-16:00"
+36.21989	137.97738	デリシア				supermarket
+36.22085	137.97948	マクドナルド			fast_food							burger
+36.22397	137.97945	ピッツェリア			restaurant							italian
+36.23026	137.96645	デリシア				supermarket							Mo-Su 09:00-21:00
+36.22966	137.96730	丸善				books							Mo-Su 10:00-20:00
+36.23128	137.96948	ファミリーマート				convenience
+36.23123	137.96679	ファミリーマート				convenience							24/7
+36.23100	137.96800	しゅうま			restaurant							japanese;ramen	"Tu-Fr 11:30-23:00; Mo, Sa, Su 11:30-23:59"
+36.22924	137.96752	ローソン				convenience
+36.22956	137.97065	極楽寺			place_of_worship
+36.23065	137.96726	ファミリーマート				convenience							24/7
+36.23107	137.97182	High-Five			cafe
+36.22765	137.96933	セブン-イレブン				convenience
+36.22984	137.96755	あぜ道			cafe
+36.23029	137.96663	ブックオフ				books
+36.23011	137.96645	餃子の王将			restaurant							chinese;gyoza
+36.22955	137.96730	Hotel M Matsumoto					hotel
+36.22963	137.96730	ダイソー				variety_store
+36.22968	137.96715	Cafe & Sweets 彩香			cafe								We-Su 10:00-19:00
+36.22626	137.96653	Popotel 3					guest_house
+36.22867	137.97249	"Soba noodle & local cuisine ""Monogusa"" Matsumoto Nagano そば処ものぐさ"			restaurant							japanese
+36.23132	137.97413	Hop frog cafe & local beers			bar
+36.23054	137.97353	全久院			place_of_worship
+36.23132	137.97436	ココス			restaurant							western;japanese
+36.22556	137.97615	開道記念碑								memorial
+36.23133	137.97931	鉄道給水源跡								memorial
+36.23104	137.97372	栞日			cafe
+36.23135	137.97546	BENCH			cafe
+36.22214	137.97956	セブン-イレブン				convenience
+36.22303	137.97960	岐阜タンメン			restaurant							chinese
+36.23158	137.98150	ブーランジェリー・シエル				bakery
+36.22593	137.98444	らあめん寸八			restaurant							noodle
+36.22623	137.98258	筑摩神社			place_of_worship
+36.22979	137.98017	平和の誓い								memorial
+36.23031	137.98294	平和都市宣言								memorial
+36.23156	137.98419	あがたの森公園								memorial
+36.23136	137.98392	松本高等学校跡								memorial
+36.23089	137.98144	スズラン薬局			pharmacy
+36.23255	137.97193	うなぎのまつか			restaurant
+36.23387	137.96916	パントリー マルナカ				bakery							"Mo-Tu,Th-Su"
+36.23445	137.97097	かえる大明神			place_of_worship
+36.23216	137.96693	Robata shoya			restaurant
+36.23325	137.96755	ごりあて			cafe
+36.23406	137.96942	セブン-イレブン				convenience							"PH,Mo-Su 00:00-23:59+"
+36.23605	137.97244	松本 ホテル 花月					hotel
+36.23369	137.96991	Hiro			restaurant							japanese
+36.23427	137.97239	Marumo					hotel
+36.23371	137.97069	Crepes Minoriya			fast_food							crepe
+36.23493	137.97007	こばやし			restaurant							noodle	Mo-Su 11:00-20:00
+36.23318	137.96777	麺匠佐蔵			restaurant							japanese		松本市
+36.23681	137.97247	Shizuka			restaurant
+36.23398	137.97261	Matsumoto brewery			bar
+36.23380	137.96863	松本市時計博物館					museum						Tu-Su 09:00-18:00	松本市		中央一丁目	21	15
+36.23391	137.97260	Tap room brewery			bar
+36.23369	137.96977	Hula La - Hawaian dining			bar
+36.23296	137.96660	町田商店			restaurant							noodle
+36.23295	137.96653	ル・須澤			restaurant
+36.23356	137.96687	ボンバージュ			bar
+36.23373	137.96694	コタケ				clothes
+36.23352	137.96657	ふじもり				clothes
+36.23339	137.96680	びいどろ亭			bar
+36.23318	137.96679	田多井薬局			pharmacy
+36.23241	137.97285	源智の井戸					attraction
+36.23414	137.97042	時代おくれの洋食屋　おきな堂			restaurant
+36.23357	137.97058	Nomugi			restaurant								"Mo-Fr 11:30-14:00, 09:00-18:00; Sa, Su 11:30-15:00"
+36.23450	137.97069	Sweet			cafe							coffee_shop	Th-Tu 09:00-17:00
+36.23648	137.96796	Shioinoyu			public_bath								Tu-Su 15:00-22:00
+36.23384	137.97044	壱の蔵			restaurant							curry;japanese
+36.23346	137.96913	Old Rock			pub
+36.23659	137.96745	安立寺			place_of_worship
+36.23198	137.96691	和民			pub							japanese
+36.23376	137.96933	左大町街道								memorial
+36.23381	137.97068	松本商工会議所発祥の地								memorial
+36.23489	137.97176	Healthy penguin cafe vegan			cafe								"Mo, Th-Fr 11:00-17:00; Sa-Su 11:00-19:00"
+36.23421	137.96781	MIZUNO SQUARE MATSUMOTO				sports
+36.23442	137.96996	我逢人				jewelry
+36.23369	137.96759	旧開智学校跡								memorial
+36.23354	137.96733	飯ライス食堂 豊玉			restaurant
+36.23350	137.96728	PANDORA				clothes
+36.23637	137.97248	想雲堂			cafe
+36.23739	137.97011	国宝 松本城天守								memorial
+36.23440	137.96947	花いっぱい運動発祥の地								memorial
+36.23438	137.96942	松本市道路元標								memorial
+36.23503	137.96901	江戸時代の旧町名 土手小路								memorial
+36.23309	137.96923	牛つなぎ石								memorial
+36.23450	137.97053	江戸時代の旧町名 縄手								memorial
+36.23485	137.97026	四柱神社之碑								memorial
+36.23473	137.97000	伊勢神宮遥拝所								memorial
+36.23464	137.96990	明治天皇行在所舊址								memorial
+36.23625	137.96973	和食そば処 たかぎ そば打ち体験			restaurant								Mo-Su 11:00-20:00
+36.23566	137.96958	Noyie			cafe
+36.23396	137.96907	エゾバル バンバン			restaurant							italian
+36.23380	137.96961	Hana			restaurant							korean
+36.23439	137.97287	池田屋					hotel
+36.23363	137.97230	家庭料理 あや菜			bar							regional	Tu-Su 11:30-24:00
+36.23617	137.97203	パンセ 小松				bakery								松本市		大手四丁目	9	13
+36.23178	137.96664	レストランどんぐり			restaurant							italian
+36.23635	137.96720	丸山商店				stationery
+36.23542	137.96724	enoteca bar			bar
+36.23507	137.97194	Asian Station			restaurant
+36.23528	137.96902	松本市立博物館					museum							松本市		大手三丁目	2	21
+36.23220	137.96956	RK Parks			pub
+36.23349	137.97190	手仕事商會すぐり				variety_store								松本市		中央三丁目	2	13
+36.23647	137.97198	一歩			pub
+36.23634	137.97137	かつ玄			restaurant
+36.23272	137.96761	リッチモンドホテル					hotel
+36.23287	137.96753	ガスト			restaurant							western;japanese
+36.23283	137.96783	ファミリーマート				convenience
+36.23282	137.96816	アニメイト				anime
+36.23280	137.96832	無印良品				variety_store
+36.23258	137.96803	ABCマート				shoes
+36.23227	137.96676	noodle stand THREE P'S			restaurant							asian;japanese;noodles	"Su, We 17:00-23:00; Th 17:30-23:00; Fr-Sa 17:00-00:00"
+36.23520	137.97288	かめのや			cafe
+36.23408	137.97069	麺州竹中			restaurant							ramen
+36.23460	137.97217	Tipsy Coffee Place			cafe							coffee_shop
+36.23535	137.97257	the Source			restaurant							american
+36.23231	137.96878	壱山宿場					hostel
+36.23162	137.96722	元祖信州ひとくち餃子マルフク			restaurant							japanese	Mo-Sa 17:00-00:00
+36.23686	137.97107	Cha Noma			cafe								10:00-18:00
+36.23628	137.97109	Coffee To Go			cafe							coffee_shop
+36.23591	137.97117	Couch Potato Hostel					hostel
+36.23581	137.97114	Hanko In					guest_house
+36.23605	137.97103	Marutou				bakery							We-Su 10:00-14:00
+36.23490	137.96973	Tadachiya Cafe The Gate			cafe
+36.23638	137.96974	Cohiludo matsumoto			cafe
+36.23564	137.97105	松本 うなぎ割烹 桜家			restaurant
+36.23357	137.97669	ごはんカフェ　和み			restaurant
+36.23655	137.97601	正行寺			place_of_worship
+36.23312	137.97430	龍興寺			place_of_worship
+36.23497	137.97663	妙勝寺			place_of_worship
+36.23238	137.97323	瑞松寺			place_of_worship
+36.23416	137.97369	江戸時代末の旧町名本立寺小路								memorial
+36.23588	137.97888	町名の由来清水町								memorial
+36.23591	137.97754	江戸時代末の旧町名餌差町								memorial
+36.23624	137.97512	江戸時代末の旧町名下横田町								memorial
+36.23624	137.97509	松本医学専門学校開校時の学者並に寄宿舎提供の町								memorial
+36.23628	137.97468	江戸時代末の旧町名正行寺小路								memorial
+36.23587	137.97473	Doon 食堂 印度山			restaurant							indian	Mo-Sa 11:00-20:00
+36.23303	137.97368	そば処 種付			restaurant							japanese;noodle
+36.23217	137.97371	ミトモ薬局			pharmacy
+36.23393	137.97344	翁堂				confectionery
+36.23525	137.97828	善昌寺			place_of_worship
+36.23415	137.97703	H&M				clothes
+36.23400	137.97703	無印良品				variety_store
+36.23401	137.97918	イオンスタイル				department_store								松本市	中央	4	9	51
+36.23271	137.97944	サイゼリヤ			restaurant							italian	11:00-24:00	松本市	中央	4	6	23
+36.23176	137.97876	未来屋書店				books
+36.23206	137.97857	セリア				variety_store
+36.23376	137.97432	トラットリア　ビエーニビエーニ			restaurant							italian
+36.23213	137.97589	山がた			restaurant							japanese
+36.23307	137.97825	ノジマ				electronics
+36.23379	137.97817	スターバックス			cafe							coffee_shop
+36.23412	137.97703	スポーツオーソリティ				sports
+36.23379	137.97300	Matsumoto Public House			restaurant							international;japanese
+36.23382	137.97304	Matsumoto Public House			restaurant								Mo-Su 11:00-21:00
+36.23653	137.97451	まぜそば専門 とら 本店			restaurant
+36.23881	137.96743	そば庄			restaurant
+36.24384	137.97041	The Takahashi Family Residence					museum
+36.24046	137.97037	もとき開智店			restaurant							regional;soba
+36.23817	137.97149	松本市制100周年								memorial
+36.23925	137.96779	史蹟 松本城								memorial
+36.24021	137.96876	堀内桂次郎先生碑								memorial
+36.23971	137.96905	松本神社								memorial
+36.24282	137.96853	明治天皇行幸所開智學校								memorial
+36.24280	137.96853	明治天皇御駐蹕之處								memorial
+36.24004	137.97652	林昌寺			place_of_worship
+36.23882	137.97727	セブン-イレブン				convenience
+36.23871	137.97693	ビッグボーイ			restaurant							western;japanese	Mo-Su 10:00-02:00
+36.24128	137.97694	長称寺			place_of_worship
+36.23871	137.97479	二ツ井戸小路								memorial
+36.24398	137.97375	江戸時代末の旧町名安原町								memorial
+36.24232	137.97413	セブン-イレブン				convenience
+36.23908	137.97486	萬年屋				deli
+36.24394	137.97666	寳榮寺			place_of_worship
+36.24343	137.97388	松の湯			public_bath
+36.24109	137.97358	CRAFT BEER CAFE			pub
+36.23195	137.98164	鹿児島ラーメン桜島			restaurant							noodle
+36.23281	137.98140	（有）桑原冷凍機工業所			fast_food							ice_cream
+36.23801	137.97990	ピザーラ			fast_food							pizza
+36.23465	137.98003	昭和初年の旧町名金山町								memorial
+36.23411	137.97998	焼肉きんぐ			restaurant							japanese	"Mo-Fr 17:00-23:00, Sa-Su 11:00-23:00"	松本市		県	１丁目６−６
+36.24283	137.98153	モスバーガー			fast_food							burger
+36.24283	137.98388	Gosando Ryokan					hotel
+36.24696	137.94509	島内							station
+36.25532	137.95451	アルプス展望台					viewpoint
+36.25903	137.95404	Aussichts plattform					viewpoint
+36.24737	137.96794	昼間は民家カフェ					guest_house
+36.24599	137.97476	江戸時代末の旧町名天白町								memorial
+36.24594	137.97515	江戸時代末の旧町名中ノ丁								memorial
+36.24585	137.97544	江戸時代末の旧町名東ノ丁								memorial
+36.24599	137.97607	昭和初年の旧町名旭町								memorial
+36.24552	137.97583	万寿堂				confectionery
+36.24823	137.97690	会営薬局・検査センター			pharmacy
+36.24767	137.97593	明倫道書店				books
+36.24610	137.97462	天白神社			place_of_worship
+36.24597	137.97397	米屋商店				variety_store
+36.25483	137.97294	デリシア				supermarket							Mo-Su 09:00-23:00
+36.25207	137.97699	デイリーヤマザキ				convenience							24/7
+36.25494	137.97593	ドミノ			fast_food							pizza	Mo-Su 11:00-24:00
+36.25773	137.97486	刑務所作業製品展示場				gift							Mo-Fr 10:00-16:00
+36.25715	137.97550	やまや			restaurant
+36.25587	137.97559	麺とび六方			restaurant							noodle;ramen	"Mo,We-Fr 11:30-14:30,18:00-21:30; PH,Sa-Su 11:30-15:00,18:00-21:30"
+36.24911	137.98386	デリシア				supermarket
+36.25098	137.98214	旅館 静風荘					guest_house
+36.24534	137.98168	セブン-イレブン				convenience
+36.25687	137.98307	風光る								memorial
+36.25614	137.98093	土地家屋調査士制度発祥の地								memorial
+36.25736	137.98503	あさまパン			restaurant
+36.25798	137.97808	長野縣護國神社			place_of_worship
+36.25977	137.98047	水汲阿弥陀堂跡								ruins
+36.22059	137.99478	千鹿頭山　先の宮			place_of_worship
+36.21940	137.99598	神田　千鹿頭神社			place_of_worship
+36.21900	137.99905	廣澤寺			place_of_worship
+36.24721	137.99816	Tsuki no Shizuka					hotel
+36.24638	137.99842	鮨 居酒屋			restaurant
+36.21193	137.96132	ドン・キホーテ				variety_store							24/7
+36.21687	137.95737	高宮征矢野公園						park
+36.21862	137.97642	とをしや薬局			pharmacy
+36.21857	137.97686	しまむら				clothes
+36.21860	137.97728	セリア				variety_store
+36.21595	137.97946	しゃぶ葉			restaurant							buffet
+36.21475	137.97948	すき家			fast_food							beef_bowl
+36.21762	137.97193	ヤマダ電機				electronics
+36.21543	137.97176	出川公園						park
+36.21435	137.97886	ヤマダアウトレット				electronics
+36.21152	137.98076	民芸旅館　深志荘					hotel							松本市	並柳	2	11	21
+36.21861	137.98031	マツモトキヨシ			pharmacy
+36.21603	137.98118	ツルヤ				supermarket
+36.21437	137.98033	事務キチ				stationery
+36.21761	137.98001	スシロー		壽司郎	fast_food							sushi
+36.21679	137.98733	ファミリーマート			restaurant									松本市	神田	2	1	2
+36.21906	137.95853	高宮北公園						park
+36.22474	137.96566	旅館 松風					hotel							松本市深志
+36.22454	137.96576	旅館松風 別館					hotel
+36.23113	137.96460	MI DO RI				mall
+36.22961	137.96636	アルピコプラザホテル					hotel
+36.23020	137.96669	アルピコプラザ				mall								松本市	深志	1	2	30
+36.23128	137.96511	いこいの広場						park
+36.22943	137.96598	東横イン Toyoko Inn Matsumoto					hotel
+36.23336	137.94625	アルシエロ			restaurant							italian
+36.23305	137.95500	湯の華銭湯 瑞祥松本			public_bath
+36.23382	137.95511	ツルヤ				supermarket
+36.23451	137.95517	エディオン				electronics
+36.23198	137.95512	AOKI				clothes
+36.23227	137.96483	ホテルモルシャン					hotel
+36.23187	137.96481	ホテル飯田屋					hotel
+36.23223	137.96426	ホテルニューステーション					hotel								中央	一丁目	1	11
+36.23294	137.96409	スーパーホテル					hotel
+36.23694	137.96640	セブン-イレブン				convenience
+36.24387	137.96460	塩釜神社			place_of_worship
+36.22181	137.96670	井川城中公園						park
+36.21873	137.97851	はま寿司			fast_food							sushi
+36.23197	137.97887	イオンモール				mall								松本市
+36.23169	137.97673	松本市美術館					museum						Tu-Su 09:00-17:00	松本市
+36.23091	137.96875	ドーミーイン 松本					hotel
+36.22846	137.96775	松本駅前記念公園						park
+36.22774	137.96690	Natural Hot Spring Azumi no Yu Onyado Nono Matsumoto					hotel
+36.22908	137.96730	Tabino Hotel lit Matsumoto					hotel
+36.22971	137.97362	深志神社			place_of_worship
+36.23070	137.97457	トップガーデン						park
+36.22814	137.97900	ワークマン				clothes
+36.22834	137.97900	ファミリーマート				convenience
+36.22793	137.97462	富士の湯			public_bath
+36.23142	137.97383	菊の湯			public_bath
+36.22082	137.98008	ブックオフ				books
+36.21869	137.98004	はなまるうどん			restaurant							japanese;udon
+36.22099	137.98009	AOKI				clothes
+36.21929	137.98019	かんてんぱぱ			restaurant									松本市	筑摩	3	27	1
+36.22048	137.98698	セブン-イレブン				convenience
+36.23074	137.98343	あがたの森						park
+36.22851	137.98140	イタリアンキッチンおりべ			restaurant							italian
+36.23185	137.96892	東横イン					hotel
+36.23383	137.96943	あるかど			fast_food							noodle;ramen
+36.23490	137.97036	四柱神社			place_of_worship
+36.23603	137.96762	西総堀土塁公園						park
+36.23200	137.96844	松本市中央西公園						park
+36.23668	137.97177	Matcha Stand YAGURA			cafe									松本市		丸の内	2	11
+36.23689	137.97040	ファミリーマート				convenience
+36.23249	137.97050	やきとり大吉			restaurant							yakitori	18:00-01:00
+36.23393	137.97092	Itoya			pub
+36.23391	137.97108	Bun Bar & Grill			restaurant								"Mo-Sa 11:30-14:30,18:00-24:00; Su 11:30-14:30"
+36.23349	137.97191	手仕事商會すぐり				variety_store
+36.23490	137.96774	西堀公園						park
+36.23536	137.97370	ヒカリヤ			restaurant							japanese
+36.23308	137.97832	イオンモール				mall								松本市
+36.23836	137.96949	松本城公園						park
+36.23443	137.97819	イオンモール				mall								松本市
+36.23866	137.96893	松本城					museum			castle			Mo-Su 08:30-17:00; Apr 29-May 05 Mo-Su 08:00-18:00; Aug Mo-Su 08:00-18:00; Dec 29-Dec 31 off
+36.23955	137.97183	カトリック松本教会			place_of_worship
+36.24304	137.96824	旧開智学校					museum						Mo-Su 08:30-16:30
+36.24238	137.96750	開智公園						park
+36.24418	137.97559	セブン-イレブン				convenience
+36.24344	137.97810	岡宮神社			place_of_worship
+36.24177	137.97867	女鳥羽公園						park
+36.23416	137.98382	松本市あがた運動公園　芝生広場						park
+36.23259	137.98271	蚕糸記念公園						park
+36.23396	137.98098	セブン-イレブン				convenience
+36.23358	137.98130	あがた薬局			pharmacy
+36.23342	137.97979	旭鮨			restaurant							sushi
+36.23495	137.98016	マンマ・ミーア			restaurant
+36.23568	137.98017	田内屋			pub
+36.23869	137.98093	西友				supermarket							24/7
+36.23990	137.98083	TSUTAYA				books
+36.23913	137.98885	惣社公園						park
+36.23920	137.99185	デリシア				supermarket
+36.26459	137.95435	アルプス公園						park
+36.25722	137.98596	セブン-イレブン				convenience							24/7
+36.24645	137.99276	下惣緑地						park
+36.25980	137.97590	ファミリーマート				convenience
+36.24602	137.99876	白糸の湯			public_bath

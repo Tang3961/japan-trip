@@ -1,0 +1,1374 @@
+34.67162	135.80014	ラーメンかむくら			restaurant
+34.67001	135.80493	本家かまどや			fast_food							japanese
+34.67023	135.81005	ローソン				convenience
+34.66990	135.81341	南都大乗院門跡大安寺墓所								memorial
+34.66990	135.81342	大安寺村道路元標								memorial
+34.66983	135.81339	石清水八幡宮								memorial
+34.66972	135.81334	大安寺村役場跡								memorial
+34.66453	135.81983	サン薬局			pharmacy									奈良市	南京終町		710-1
+34.66261	135.82034	ぱんびより				bakery
+34.66476	135.82362	ローソン				convenience							24/7
+34.67065	135.82055	ザ・ビッグ				supermarket
+34.67059	135.82055	ミスタードーナツ			fast_food							donut		奈良県奈良市		南京終町1丁目	128	1
+34.66636	135.81910	麵屋 NOROMA			restaurant
+34.66988	135.81787	ロスパン専門店 ecoRICHE				bakery
+34.66712	135.81871	Happyさかい珈琲			cafe								Mo-Su 08:30-17:00	奈良市		東九条町	1556	10
+34.66578	135.81872	餃子の王将			restaurant							chinese;gyoza
+34.66653	135.81924	ファミリーマート				convenience
+34.66688	135.81920	やよい軒			restaurant							japanese
+34.66865	135.82803	福寺の跡								memorial
+34.66992	135.82867	京終							station
+34.66149	135.83193	しまむら				clothes
+34.66220	135.83231	アベイル				clothes
+34.66192	135.83203	シャンブル				clothes
+34.66102	135.83345	業務スーパー				supermarket
+34.66097	135.84027	ファミリーマート				convenience
+34.66372	135.84291	ビルマの塔			place_of_worship
+34.66335	135.84299	狛犬			place_of_worship
+34.66935	135.83323	マクドナルド			fast_food							burger
+34.66751	135.83316	ローソン				convenience
+34.67069	135.83055	椚神社			place_of_worship
+34.67067	135.83308	アンデス				bakery
+34.67126	135.83045	イマイ				clothes
+34.67085	135.83283	まんま舎			restaurant
+34.67094	135.83284	Happy Smile Komeko				bakery
+34.66582	135.83723	奈良ベタニヤ教会			place_of_worship
+34.66334	135.84303	四神の置物			place_of_worship
+34.67179	135.84694	彰功記念碑								memorial
+34.67102	135.84385	右 鹿野園を経て 東山近道								memorial
+34.66940	135.84791	ファミリーマート				convenience
+34.67071	135.84646	妙智院			place_of_worship
+34.67378	135.80166	Packet				supermarket
+34.67344	135.80100	AOKI				clothes
+34.67354	135.80027	街のみなと食堂			restaurant
+34.67808	135.80015	まりお流			fast_food							noodle;ramen
+34.67430	135.80126	スギ薬局				chemist
+34.68350	135.80109	割烹東吉			restaurant							japanese
+34.68163	135.80090	ホテルアジール・奈良アネックス					hotel
+34.68139	135.80006	四条大路食堂			restaurant
+34.68092	135.80005	ゴルフパートナー				sports
+34.68468	135.80101	にぎり 長次郎			restaurant							sushi
+34.68228	135.80362	飛天散華			restaurant
+34.68486	135.80242	セリア				variety_store
+34.68490	135.80194	トイザらス				toys
+34.67754	135.80806	ファミリーマート				convenience
+34.67344	135.80744	ファミリーマート				convenience
+34.67550	135.81124	宮池 記念碑								memorial
+34.67460	135.81241	蓮成寺			place_of_worship
+34.67445	135.81363	鳥井商店				confectionery
+34.68457	135.80845	かごの屋			restaurant							japanese	11:00-23:00
+34.68490	135.80649	梅光軒			restaurant							noodle
+34.68483	135.80617	Rosso			restaurant							italian
+34.68493	135.80852	ふみや			restaurant							japanese
+34.68171	135.80904	ラーメン 春友流			restaurant
+34.68262	135.80485	スターバックスコーヒー			cafe
+34.68271	135.80505	ファミリーマート				convenience
+34.68244	135.80483	蔦屋書店				books
+34.68229	135.80913	セブン-イレブン				convenience
+34.68161	135.80475	ローソン				convenience
+34.68139	135.81078	デイリーカナートイズミヤ				supermarket
+34.68329	135.81573	お好み焼鉄板焼 鉄処			restaurant							japanese
+34.68327	135.81532	こだわり餃子 獏獏			restaurant							chinese
+34.68328	135.81544	串揚げ ひょっとこ			restaurant							japanese
+34.68426	135.81294	CoCo壱番屋			fast_food							japanese
+34.68398	135.81304	ぷろぼの食堂			restaurant							japanese
+34.68458	135.81168	デイリーヤマザキ				convenience
+34.68459	135.81161	知床漁場			pub
+34.68150	135.81256	ローソン				convenience
+34.68154	135.81529	Crows Dart Bar			bar
+34.69003	135.80156	宇奈多理坐高御魂神社			place_of_worship
+34.69149	135.80338	極楽寺			place_of_worship
+34.68556	135.80246	ロピア				supermarket
+34.68525	135.80255	スギ薬局				chemist
+34.68538	135.80247	マックハウス				clothes
+34.68555	135.80231	しまむら				clothes
+34.68507	135.80175	奈良金魚ミュージアム					museum
+34.68554	135.80257	奈良いきものミュージアム					museum
+34.68813	135.80923	マクドナルド			fast_food							burger
+34.68508	135.80747	ソウルの家			restaurant							noodle
+34.68535	135.80872	大宮飯店			restaurant							chinese
+34.68516	135.80988	三九みつまた			restaurant							japanese
+34.68530	135.81015	赤から			restaurant							japanese
+34.68749	135.80518	ラ・ロイヤル・スパ			public_bath
+34.68547	135.80736	Lounge 秋篠			bar									奈良市	大宮町	6丁目	4	3
+34.68544	135.80742	Plan on NARA BLUE			bar									奈良市	大宮町	6丁目	4	3
+34.68544	135.80737	会員制 Plan on NARA BLUE			bar									奈良市	大宮町	6丁目	4	3
+34.68544	135.80733	Lounge HEAVEN			bar									奈良市	大宮町	6丁目	4	3
+34.68546	135.80741	LOUNGE TSUBAKI			bar									奈良市	大宮町	6丁目	4	3
+34.68519	135.80748	Lounge きみの華			bar
+34.68526	135.80872	フローラ			bar
+34.69144	135.81382	こはく。				bakery
+34.68502	135.81181	啓文堂書店				books
+34.68517	135.81213	松屋			fast_food							japanese	24/7
+34.68596	135.81177	セブン-イレブン奈良芝辻町店				convenience							Sa-Su 00:00-24:00
+34.68739	135.81191	サークルK				convenience
+34.68506	135.81210	天下一品			restaurant							ramen
+34.68503	135.81240	Buono Buono			restaurant							italian	"11:30-14:30, 17:30-22:30"
+34.68588	135.81176	スーパーホテル					hotel
+34.68653	135.81222	ローソンストア100				convenience
+34.68652	135.81120	東横イン					hotel						24/7
+34.68828	135.81086	ウエルシア薬局				chemist
+34.68588	135.81286	Wa Yamamura			restaurant							japanese
+34.68537	135.81164	新大宮							station
+34.69148	135.81283	一番			pub								17:00-01:00	奈良市		法蓮町		424番地の3
+34.68596	135.81226	ホテル葉風泰夢(ハーフタイム)					hotel
+34.68601	135.81217	ラ・ポーズ			cafe
+34.68591	135.81216	桃谷樓			restaurant							chinese
+34.68553	135.81214	粉もん屋八			pub
+34.68502	135.81145	プラザ			cafe
+34.69139	135.81428	鮨楽			restaurant
+34.68790	135.81522	水辺の楽校						park
+34.69322	135.80467	寛照寺			place_of_worship
+34.69247	135.80526	春日神社			place_of_worship
+34.69790	135.80657	翔								memorial
+34.69483	135.81596	狭岡神社			place_of_worship
+34.69174	135.81414	くるみの木			cafe
+34.69237	135.81155	芸亭伝承地の碑								memorial				奈良市
+34.69358	135.81245	空					guest_house
+34.69586	135.81653	野神			place_of_worship
+34.69179	135.81652	セブン-イレブン				convenience
+34.69182	135.81545	弌條製麺			restaurant							japanese;noodle
+34.69182	135.81284	いち屋				toys								奈良市		法蓮町		559-1
+34.69188	135.81331	ファミリーマート				convenience
+34.69480	135.81249	不退寺			place_of_worship								Mo-Su 09:00-17:00
+34.67505	135.81961	セブン-イレブン				convenience
+34.67830	135.82194	すし一			restaurant							sushi
+34.67833	135.82178	すし一			restaurant							sushi
+34.67770	135.82079	Kinatei			restaurant								Mo-Sa 11:30-14:30
+34.67758	135.82046	麺人 ばろむ庵			restaurant
+34.67619	135.82909	元興寺小塔院跡								castle
+34.67790	135.82931	奈良市杉岡華邨書道美術館					museum
+34.67774	135.82612	ナラルーテル教会			place_of_worship
+34.67606	135.82879	奈良市音声館					museum
+34.67192	135.82800	京終地蔵院			place_of_worship
+34.67739	135.82821	鎮宅霊符神社			place_of_worship
+34.67392	135.82445	コメダ珈琲店			cafe							coffee_shop
+34.67825	135.82921	756Sky			restaurant							cake;coffee_shop;curry;ice_cream
+34.67583	135.82879	中将姫之墓								memorial
+34.67707	135.82990	心樹庵			restaurant							japanese
+34.67633	135.82987	奈良町豆腐庵こんどう			restaurant							japanese	"17:00-22:00 || ""最終入店20:00"""	奈良市		西新屋町		44
+34.67660	135.82982	ならまち茶論 白銀			cafe
+34.67641	135.82984	茶房 暖暖（のんのん）			cafe							japanese
+34.67694	135.82959	絹の屋				clothes
+34.67643	135.82985	らいぶ＆ば〜 蔵武D			bar
+34.67440	135.82883	まんなおし地蔵尊			place_of_worship					wayside_shrine
+34.67568	135.82862	世界二聖・大日如来像								memorial
+34.67551	135.82860	中将姫石塔								memorial
+34.67571	135.82861	保田與重郎歌碑								memorial
+34.67551	135.82856	藤原豊成公石塔								memorial
+34.67760	135.82906	吉野葛 佐久良				confectionery
+34.67790	135.82896	奈良漬 あしびや本舗				deli
+34.67765	135.82906	染色工芸 二塚				variety_store
+34.67823	135.82938	シルバー & レザーワークス TEEPE				variety_store
+34.67830	135.82913	Glass beads & Glass Jewerly Jubee				variety_store
+34.67829	135.82904	一刀彫・布小物 青紫園				variety_store
+34.67263	135.82927	紅梅加楂								memorial
+34.67338	135.82896	ゲストハウス ならまち					guest_house
+34.67834	135.82908	六坊庵			restaurant
+34.67694	135.82914	風の栖				variety_store
+34.67694	135.82911	糸季				clothes
+34.67593	135.82976	白山神社			place_of_worship
+34.67731	135.82912	cervo bianco			restaurant
+34.67586	135.82979	足湯Cafe 茶の湯			cafe
+34.67629	135.82806	ならまち糞虫館					museum						Sa-Su 13:00-18:00
+34.67612	135.82792	Naramachi Bookspace ふうせんかずら				books							Mo-Su 07:00-23:00
+34.67607	135.82794	ならまち じんにいや			fast_food							noodle
+34.67612	135.82790	アトリエSHOPりんごさん				art	gallery
+34.67612	135.82797	すするか、すすらんか。			restaurant							ramen
+34.67820	135.82891	Nakanishi Yosaburo				confectionery
+34.67784	135.82675	阿弥陀寺			place_of_worship
+34.67234	135.82803	仔鹿			cafe
+34.67265	135.82901	平井時計店				watches
+34.67397	135.82917	プラス薬局			pharmacy
+34.67591	135.82886	安養寺			place_of_worship
+34.67630	135.82935	小塔院			place_of_worship
+34.67724	135.82766	松本薬局			pharmacy
+34.67778	135.82768	お茶の間薬局			pharmacy
+34.67440	135.82943	タイ食堂アロイアロイ			restaurant							thai
+34.67652	135.82650	はる家 ならまち					hotel						Mo-Su 08:30-21:00					31-4
+34.67838	135.82342	ジョーシン				electronics
+34.68081	135.81894	奈良							station
+34.68180	135.82079	Super Hotel JR Nara Ekimae					hotel
+34.68171	135.81843	ホテル日航奈良					hotel
+34.68211	135.82047	ケンタッキーフライドチキン			fast_food							chicken
+34.68113	135.81910	ビエラ奈良				mall
+34.68107	135.81901	ごはん処 やよい軒			fast_food
+34.68215	135.82049	わん			pub
+34.67947	135.82030	コンフォートホテル 奈良					hotel
+34.67957	135.81907	スマイルホテル奈良					hotel
+34.68075	135.81958	スーパーホテル Lohas JR奈良駅					hotel
+34.68084	135.81971	セブン-イレブン				convenience							24/7	奈良市		三条本町	1	2
+34.68105	135.81909	MOS&CAFE			fast_food							burger	"Mo-Su,PH 06:30-23:00"
+34.68073	135.82005	ローソン				convenience							24/7
+34.68077	135.81998	平宗				gift
+34.67968	135.82033	老麺茶屋 豚竹林			fast_food							ramen
+34.67912	135.81979	松屋		松屋	fast_food							beef_bowl	24/7	奈良市		三条本町	3	8
+34.68188	135.82120	やまと庵			pub							japanese	"Mo-Su 11:30-14:30,17:00-24:00"
+34.68189	135.82261	らーめん三ちゃん			fast_food							ramen
+34.68210	135.82293	ガスト			restaurant							western;japanese	"Mo-Su 00:00-02:00,07:00-24:00"
+34.68189	135.82157	サイゼリヤ			restaurant							italian	11:00-24:00	奈良市	三条町	491	1
+34.68222	135.82302	奈良ワシントンホテルプラザ					hotel
+34.68209	135.82135	奈良キッチン			restaurant							italian
+34.68189	135.82320	月日神社			place_of_worship
+34.68211	135.82097	木のうた			pharmacy								Mo-Su 09:00-21:00
+34.68208	135.82242	大和cafe			cafe							international
+34.68310	135.81874	中村屋				supermarket
+34.67888	135.82084	Guesthouse Nara Komachi					hostel
+34.68491	135.82236	西方寺			place_of_worship
+34.68204	135.82331	JA特産品アンテナショップ				supermarket
+34.68190	135.82099	サンマルクカフェ			cafe							coffee_shop
+34.68407	135.82189	かがりや			restaurant
+34.68108	135.82332	本妙寺			place_of_worship
+34.68424	135.81801	セブン-イレブン				convenience
+34.67840	135.82255	祭			restaurant							japanese
+34.67842	135.82192	餃子のざ			restaurant							chinese	We-Mo 16:00-22:00	奈良市				杉ヶ町12-4
+34.67843	135.82200	居酒屋キッチンまれびと			restaurant							japanese
+34.67859	135.82196	鹿の子杉ヶ町			restaurant							japanese
+34.68189	135.82239	セブン-イレブン				convenience							24/7	奈良市		三条町	475	1
+34.68187	135.82168	さかなや道場			pub								17:00-24:00
+34.68182	135.82157	坐・和民			pub								17:00-24:00
+34.68217	135.82156	山内農場			pub
+34.68240	135.81797	ウエルシア薬局			pharmacy
+34.68210	135.81827	本家かまどや			fast_food							japanese
+34.68209	135.81880	藪庵			restaurant							japanese
+34.68088	135.82076	たつや			restaurant							barbecue
+34.68059	135.82191	大福			restaurant							japanese
+34.68083	135.82088	樽いち			pub
+34.68073	135.82175	波道			pub
+34.68209	135.82112	あさおか				gift
+34.68227	135.82083	かすうどん			restaurant
+34.68208	135.82002	まついし			pub
+34.68185	135.82114	Naramange			restaurant
+34.68175	135.82108	シャララ			cafe
+34.68208	135.82120	朝日屋本家				gift
+34.68230	135.82084	桜坂			pub
+34.68223	135.82082	竹取物語			pub
+34.68190	135.82137	菊屋				confectionery
+34.68180	135.82113	酒楽			pub
+34.68208	135.82128	餃子の王将			restaurant							chinese;gyoza	11:00-23:00
+34.68404	135.82189	ホテルアジール・奈良					hotel							奈良市		油阪町	1	58
+34.68180	135.81976	スターバックス			cafe							coffee_shop
+34.68398	135.82025	ゲストハウス楓					guest_house									大宮町一丁目	12	1
+34.68321	135.81988	なら舎 楓					guest_house
+34.68326	135.81991	Ｆｅｒｉｅ奈良					guest_house
+34.68122	135.81905	KOHYO				supermarket
+34.68064	135.81772	ピアッツァホテル奈良					hotel
+34.68071	135.82049	Hostel & Gallery GisGood					hostel
+34.67859	135.82070	麺屋 あまのじゃく			restaurant
+34.67969	135.82076	Surugamachi no Okonomiyakiya			restaurant							Okonomiyaki
+34.68193	135.82307	メロン・ドゥ・メロン				bakery
+34.68187	135.82116	やまと庵はなれ			pub
+34.68188	135.82200	みむろ				confectionery
+34.67879	135.82328	徳願寺			place_of_worship
+34.68344	135.82198	明光寺			place_of_worship
+34.68114	135.81913	奈良のうまいものプラザ				gift
+34.68180	135.82104	ダイコクドラッグ			pharmacy	chemist
+34.68219	135.82139	きもの満足館				clothes
+34.68216	135.82150	鹿の角バームクーヘン				pastry
+34.68222	135.82165	九州自慢			pub
+34.68216	135.82167	鳥メロ			pub
+34.68187	135.82193	奈良銘品店				gift
+34.68211	135.82217	西出				gift
+34.68069	135.81953	カイセイ薬局			pharmacy
+34.68115	135.82059	大阪王			restaurant							chinese
+34.68174	135.82081	目利きの銀次			pub
+34.68191	135.82034	平城京太極殿跡								memorial
+34.68214	135.82015	野乃					hotel
+34.68213	135.81996	和音			cafe
+34.68213	135.82044	松のや			fast_food
+34.68211	135.82080	つのや			restaurant
+34.68221	135.82085	半蔵			pub
+34.68227	135.82051	楽			pub
+34.68265	135.82090	鶏 田村			pub
+34.68313	135.82060	鳥			pub
+34.68318	135.82059	Hiri Hostel					hostel
+34.68363	135.82112	センチュリオンホテルクラシック					hotel
+34.68470	135.82123	ウィステリア					hotel
+34.68212	135.82312	515			fast_food							juice
+34.68214	135.82084	麺屋 龍			restaurant							ramen
+34.68090	135.82312	敷島温泉			public_bath
+34.68115	135.81903	セブン-イレブン				convenience								奈良市		三条本町	1	1
+34.68253	135.81784	竹村電気パナショップ				electronics
+34.67994	135.81910	AB hotel Nara					hotel
+34.68188	135.82273	古着屋				clothes
+34.68477	135.81869	吉野家	吉野家	吉野家	fast_food							beef_bowl
+34.68457	135.81685	花内屋				clothes
+34.68456	135.81699	なのはな薬局			pharmacy
+34.68405	135.82288	HOTEL BASE NARA					hotel							奈良市		油阪	438	1
+34.68265	135.82052	ヒロホステル					hostel
+34.68283	135.81774	奈良旅館別館 Sweet 螢 源					hotel
+34.68459	135.82885	セブン-イレブン				convenience							"Mo-Su,PH 00:00-00:00"
+34.68190	135.82906	ファミリーマート				convenience							24/7	奈良市		橋本町	6
+34.68355	135.82781	パケット				supermarket
+34.68244	135.82742	サンドラッグ			pharmacy
+34.68207	135.82736	ぜいたく豆本舗				confectionery
+34.68301	135.82770	シャトードール (Château d'or)			cafe
+34.68304	135.82770	Château d'or				bakery								奈良
+34.68377	135.82778	デイリーヤマザキ				convenience
+34.68377	135.82773	啓林堂書店				books							09:00-21:00
+34.68208	135.82670	一心堂				deli							08:30-20:00
+34.68344	135.82868	ダイソー				variety_store							Mo-Su 10:00-21:00
+34.68369	135.82866	和食屋 八寶			restaurant							japanese
+34.68385	135.82867	銀杏や			cafe							cake
+34.68327	135.82832	フロレスタ（FLORESTA）			cafe
+34.68314	135.82812	Ponte Rosso			restaurant							italian
+34.68267	135.82866	奈良らーめん あおによし			restaurant							ramen
+34.68326	135.82842	珈琲豆専門店 羅漢			cafe							coffee_shop
+34.68282	135.82872	美食ダイニング 楽や			restaurant							japanese
+34.68343	135.82691	The Olive Dining			restaurant							italian
+34.68363	135.82753	ロクメイコーヒー奈良店			cafe							coffee_shop
+34.68345	135.82676	fue			restaurant
+34.68265	135.82746	poppet				clothes
+34.68378	135.82752	龍鰻うなぎ専門店近鉄奈良駅前店			restaurant							japanese
+34.68389	135.82675	シャンブル			cafe
+34.68224	135.82621	タケダ ドラッグ			pharmacy
+34.68356	135.82690	ラジスカーナ (Rajisukana)			restaurant							indian
+34.68351	135.82676	七輪 あぐらや			restaurant							barbecue
+34.68236	135.82742	万年堂				confectionery
+34.68205	135.82634	旅館南都 (Nanto)					hotel
+34.68309	135.82770	呉服 松越				clothes
+34.68215	135.82622	村田 はんや				stationery
+34.68389	135.82709	柿の葉寿司本舗 たなか 奈良ショップ				gift						sushi
+34.68356	135.82698	玄米菜食 こころ			restaurant
+34.68466	135.82500	教行寺			place_of_worship
+34.68352	135.82882	フルーク			cafe							italian
+34.68381	135.82884	ベビーフェイス			restaurant							japanese
+34.68391	135.82885	成城石井				supermarket
+34.68456	135.82705	ブーランジェリーリッシェ				bakery
+34.68188	135.82628	CoCo壱番屋			restaurant							curry;japanese	Mo-Su 11:00-24:00
+34.68208	135.82375	珈琲館			cafe							coffee_shop
+34.68205	135.82433	Manna糧			restaurant							indian		奈良市下三条町		44-2
+34.68185	135.82363	PINOCCHIO			cafe
+34.68209	135.82362	うなぎ 川はら 三条家			restaurant							eel
+34.68205	135.82423	きもの 大進				clothes
+34.68185	135.82475	リーガルシューズ				shoes
+34.68193	135.82886	中谷堂		奈良中谷堂		confectionery	attraction					confectionary	Mo-Su 10:00-19:00	奈良市				29
+34.68207	135.82544	串皇			restaurant							fried_food
+34.68180	135.82536	専念寺			place_of_worship
+34.68207	135.82432	居酒屋ニパチ			pub
+34.68207	135.82700	春日薬局			pharmacy
+34.68164	135.82647	ビジネス旅館白鳳					hotel
+34.68329	135.82751	ピープルズイン花小路					hotel
+34.68303	135.82809	cafe cachette			cafe
+34.68258	135.82888	フロレスタ			cafe							donut
+34.68369	135.82885	奈良 小鹿				gift							Mo-Su 09:00-20:00
+34.68314	135.82922	そよご			cafe
+34.68009	135.82861	春日大社大旅所			place_of_worship
+34.68148	135.82667	ゲストハウス 粋					guest_house											1-5
+34.68278	135.82949	日本聖公会 奈良基督教会			place_of_worship
+34.67958	135.82897	ダルマ薬局			pharmacy
+34.67880	135.82897	カレー座 楽			restaurant							indian
+34.67866	135.82819	なら工藝館					museum
+34.68182	135.82804	日本市奈良三条店				gift							"Mo-Su,PH 10:00-19:00"	奈良市				1
+34.68191	135.82788	平宗三条角振店				deli
+34.68024	135.82549	啓運寺			place_of_worship
+34.67953	135.82707	大國主命神社			place_of_worship
+34.67890	135.82435	来迎寺			place_of_worship
+34.68192	135.82876	ひより				gift
+34.68047	135.82874	オーケスト				supermarket
+34.68244	135.82881	山崎屋本店				deli
+34.68043	135.82874	晴朗邸勝手口			pub
+34.68037	135.82893	楽風				clothes
+34.68051	135.82874	Earth Work				clothes
+34.67981	135.82895	FUKUYA				clothes
+34.67924	135.82927	お地蔵さん			cafe							japanese	11:00-18:00; We-Th off
+34.67889	135.82920	宝島			cafe
+34.67921	135.82908	手づくり工房吉田				clothes
+34.67978	135.82908	飯村赤ちゃん				clothes
+34.68484	135.82755	そば切り百夜月			restaurant							soba
+34.68488	135.82889	BONHEUR ボヌール				clothes
+34.68487	135.82874	さくらバーガー			restaurant							burger
+34.68243	135.82703	Lamp Bar			bar								Mo-Fr 17:00-01:00; Sa 17:00-01:00; Su 05:00-23:00
+34.68291	135.82408	西照寺			place_of_worship
+34.68460	135.82710	見初社			place_of_worship
+34.68280	135.82359	住吉神社			place_of_worship
+34.67890	135.82906	Jazz spot Gentry			bar
+34.67887	135.82906	十月書林				books
+34.67890	135.82912	古着 Rolling up				clothes
+34.67876	135.82897	奈良町ののらねこ				variety_store
+34.67894	135.82906	福寿司			restaurant							sushi
+34.68188	135.82964	お好み焼 鉄板焼 かめや			restaurant							okonomiyaki
+34.68190	135.82980	お食事処 はりまや			restaurant
+34.68189	135.82975	しゃぶ亭 脇坂			restaurant							japanese
+34.68189	135.82972	加茂 公家芋本舗				confectionery
+34.68189	135.82956	奈良みやげ 三楽洞				gift
+34.68189	135.82968	朝日軒				gift
+34.68204	135.82941	おみやげ いろはや				gift
+34.68204	135.82951	おみやげ きくや				gift
+34.68204	135.82967	おみやげ ふじや				gift
+34.68204	135.82972	おみやげ 京屋				gift
+34.68204	135.82978	おみやげ 多津美				gift
+34.68204	135.82983	おみやげ 大阪屋				gift
+34.68204	135.82962	おみやげ 松田商店				gift
+34.68204	135.82957	おみやげ 玉屋				gift
+34.68191	135.82932	DRINK DRANK			cafe
+34.68192	135.82843	NADA SPORTS				sports
+34.68206	135.82880	Vingtaine poppet				clothes
+34.68190	135.82919	おみやげ 春日物産				gift
+34.68207	135.82915	はんこ 垣内明正堂				stationery
+34.68185	135.82831	Sugidama			restaurant								"Mo-Th 11:30-15:00,17:00-22:00; Fr 11:30-15:00,17:00-23:00; Sa 11:00-23:00; Su 11:00-21:30; PH 11:00-21:30"
+34.68207	135.82909	古梅田製墨 特約支店 梅林堂				stationery
+34.68185	135.82895	麺闘庵			restaurant
+34.68417	135.82883	ローソン				convenience							24/7	奈良市		東向中町		3
+34.67904	135.82907	Cafe-TANNE			cafe							sandwich
+34.68335	135.82765	さくら町バール			bar								"00:00-01:00, 17:00-24:00"
+34.68392	135.82639	庄や			pub							japanese
+34.68190	135.82748	カフェ・ド・クリエ			cafe							coffee_shop;sandwich	07:30-21:00
+34.68091	135.82731	あつをの台所			restaurant
+34.68325	135.82763	La Terrasse			restaurant							italian
+34.68139	135.82790	鬼無里			restaurant							japanese
+34.68052	135.82648	椿井市場			marketplace
+34.68106	135.82777	大和軒			restaurant							japanese
+34.68042	135.82732	大廣			restaurant							ramen	Mo-Sa 18:00-23:00; Su 17:00-23:00	奈良市
+34.68043	135.82737	ぷちパブ夢吉			pub
+34.67939	135.82608	ローソン				convenience							24/7
+34.68088	135.82723	バルNORI			bar
+34.67859	135.82494	大将寿し			restaurant							sushi
+34.67846	135.82525	カフェとスナックパレット			bar
+34.67844	135.82532	Ambient			pub							japanese
+34.67844	135.82445	焼肉おもに			restaurant							barbecue
+34.67858	135.82516	隆千穂			restaurant							japanese
+34.67844	135.82440	居酒屋輪			restaurant							japanese
+34.67861	135.82420	鉄板酒場宴の時			restaurant							japanese
+34.68413	135.82411	sun rock cafe			cafe
+34.68414	135.82505	チルアウト			bar								"00:00-02:00, 17:00-24:00"	奈良市				油阪町459-1
+34.68091	135.82747	apa apa cafe			cafe							diner	12:00-23:30	奈良市				椿井町51
+34.68022	135.82938	ぐるめ藤			pub								Mo-Sa 18:00-23:00
+34.68400	135.82882	回転寿司ととぎん			restaurant							sushi	11:00-22:00
+34.68409	135.82885	寛永堂本店				confectionery
+34.68395	135.82884	月日亭			restaurant							japanese	"11:00-15:00, 17:00-22:00"
+34.68403	135.82882	柿の葉寿司本舗 たなか				deli							Mo-Su 09:30-19:30
+34.68398	135.82885	風神			pub								"11:00-15:00, 17:00-24:00"
+34.68294	135.82862	つのふり			pub								"17:00-01:00, Sa-Su,PH 16:00-01:00"
+34.68051	135.82908	イタリアンキャラベル			restaurant							italian	17:00-21:30	奈良市	餅飯殿町		14
+34.67901	135.82574	ふじ門製麺			restaurant							ramen	We-Mo 10:00-14:00	奈良市		馬場町		11
+34.68271	135.82768	ドトールコーヒーショップ			cafe							coffee_shop		奈良県奈良市		東向南町	23	1
+34.68280	135.82793	mellow cafe			cafe									奈良県奈良市		小西町	1	8
+34.68077	135.82987	絆			restaurant							steak_house
+34.68085	135.82988	玉ろ			restaurant							sushi;japanese
+34.68342	135.82517	歌碑								memorial
+34.68355	135.82522	饅頭塚								memorial
+34.68118	135.82574	かえる石								memorial
+34.68117	135.82569	大神神社遥拝所								memorial
+34.68130	135.82595	歌碑								memorial
+34.68214	135.82514	仏足石								memorial
+34.68088	135.82646	率川橋跡								memorial
+34.67858	135.82483	おっちゃん			pub							japanese
+34.67845	135.82481	富久神社			place_of_worship
+34.68074	135.82456	奈良ウガヤゲストハウス					guest_house
+34.67995	135.82620	ホテル美松					hotel
+34.68081	135.82855	タリカロ			restaurant							indian	"11:30-14:00,18:00-20:30,20:30+"
+34.68244	135.82908	LBK Craft			restaurant							regional		奈良
+34.68417	135.82894	平宗 柿の葉ずし			restaurant								Mo-Su 09:00-19:00
+34.68414	135.82854	近鉄奈良		近鐵奈良					station
+34.68311	135.82835	志津香斧饭			restaurant
+34.68073	135.82899	若草カレー本舗			restaurant							indian
+34.68065	135.82909	魚万			restaurant	yes
+34.68314	135.82842	一兆			restaurant
+34.68314	135.82846	香具山			restaurant
+34.68325	135.82821	落語喫茶 古々粋亭			cafe
+34.68316	135.82848	Amigo				clothes
+34.68298	135.82861	ベトナム料理 コムゴン			restaurant							vietnamese
+34.68297	135.82881	釜粋			restaurant							udon	"11:00-15:00,17:00-21:30"
+34.68369	135.82780	餃子の王将			restaurant							chinese;gyoza
+34.68303	135.82865	マクドナルド			fast_food							burger
+34.68409	135.82790	大佛布丁				bakery							Mo-Su 09:00-20:00
+34.67901	135.82754	minamo			cafe
+34.67959	135.82753	ブライトンティールーム			cafe
+34.67860	135.82766	よしの舎			cafe							anmitsu
+34.67967	135.82982	こたろう				confectionery						taiyaki
+34.67843	135.82712	HANE			arts_centre	art	gallery
+34.67968	135.82974	Cherry's Spoon			cafe
+34.67967	135.82989	尾崎珈琲			cafe	art	gallery
+34.68185	135.82594	Hoo Nyan Boo				variety_store
+34.68209	135.82627	いしい				confectionery
+34.68237	135.82964	窪辨財天 御堂								memorial
+34.68237	135.82963	窪辨財天 御堂								memorial
+34.68204	135.82931	奈良市道路元標								memorial
+34.68358	135.82775	Monks on the Moon			restaurant							burger	"Tu-Sa 12:00-15:30, 18:00-21:30; Su 11:30-18:30"
+34.68219	135.82879	Trattoria Piano			restaurant							pizza
+34.68316	135.82841	ここまーる				confectionery
+34.68051	135.82929	パンバピピ				confectionery
+34.68247	135.82892	ベセル				variety_store
+34.68108	135.82897	necoco				variety_store
+34.68081	135.82897	優月				confectionery
+34.68018	135.82893	ほうせき箱				confectionery
+34.67992	135.82894	藤田芸香亭				variety_store
+34.67978	135.82617	tuBu			cafe
+34.68457	135.82402	勝手神社			place_of_worship
+34.68157	135.82752	Riche				bakery
+34.68090	135.82779	にこちゃん堂			cafe
+34.68094	135.82801	カフェ オリオン			cafe
+34.68089	135.82803	Reciaffe			bar
+34.68090	135.82797	二鶴			restaurant
+34.68192	135.82870	肉屋黒川 奈良店			restaurant							japanese	Mo-Sa 11:00-15:00; Su 11:00-14:30
+34.68104	135.82762	LIGHT			bar
+34.67901	135.82815	染谷商店			restaurant
+34.68409	135.82829	サイゼリヤ			restaurant							italian	11:00-23:00	奈良市	東向中町	28
+34.68099	135.82898	じゃるだん			cafe
+34.68192	135.82711	三条通り店			restaurant							japanese	Th-Tu 11:00-15:00
+34.68256	135.82866	Coto				cosmetics
+34.68192	135.82858	Owl Cafe Watawata			cafe								"Mo-Su,PH 11:00-17:00"
+34.68142	135.82896	ならまち保護どうぶつ園			cafe								Mo-Su 10:30-17:00
+34.68451	135.82781	すき家			fast_food							beef_bowl
+34.68451	135.82804	奈良 万葉若草の宿 三笠 月日亭					guest_house
+34.68457	135.82741	山田オブホルモン			restaurant
+34.68456	135.82742	一勝;Slow Nino Food			restaurant
+34.68453	135.82742	bar ipa			restaurant
+34.68462	135.82696	勝男			restaurant
+34.68463	135.82696	李朝園			restaurant
+34.68466	135.82696	鳥貴族			pub
+34.68456	135.82631	酔虎伝			restaurant
+34.68461	135.82745	天うま			pub
+34.68463	135.82906	串屋			pub
+34.67948	135.82896	沙羅双樹			cafe
+34.68305	135.82882	和食 一茶			restaurant							japanese
+34.67906	135.82907	天仁			restaurant
+34.67952	135.82910	京小づち			restaurant							japanese
+34.68001	135.82910	夢おり本舗				clothes
+34.68046	135.82988	南市恵毘須神社			place_of_worship
+34.68306	135.82743	Seattle's Best Coffee			cafe							coffee_shop	Mo-Su 07:30-21:00
+34.68237	135.82738	焼肉専門店 霜月			restaurant
+34.68110	135.82619	桜茶屋				confectionery
+34.68203	135.82441	開花天皇陵入口								monument
+34.67876	135.82488	町屋食堂菜々			restaurant								"11:00-14:00, 17:00-21:00"	奈良市南魚屋町3
+34.68227	135.82880	Kuriya			restaurant
+34.68362	135.82471	念仏寺			place_of_worship
+34.68414	135.82433	古都奈良かんざし美術館					gallery						"Mo-Su,PH 15:00-22:00"
+34.68303	135.82479	霊巌院			place_of_worship
+34.68124	135.82926	OYATSUYA 323				confectionery
+34.68278	135.82713	いろはグランホテル					hotel
+34.68462	135.82352	遊山					guest_house
+34.68391	135.82593	Moi tasta			cafe
+34.68213	135.82347	もつ粋			pub
+34.68182	135.82355	木のうた薬局			pharmacy
+34.68214	135.82383	日本和装				clothes
+34.68216	135.82414	板焚屋			pub
+34.68213	135.82430	やたいずし			restaurant							sushi
+34.68222	135.82624	しゅん坊			pub
+34.68239	135.82626	やたがらす			pub
+34.68282	135.82590	テバスを			pub
+34.68374	135.82640	変なホテル					hotel
+34.68413	135.82500	マリオフーズ			fast_food
+34.68411	135.82506	にぼしこいし			restaurant							ramen	Mo-Fr 19:00-22:00
+34.68450	135.82565	のんき			pub
+34.68451	135.82580	芋			fast_food
+34.68209	135.82492	Friends				clothes
+34.68184	135.82493	海風			pub
+34.68178	135.82494	かき小屋フィーバー			pub
+34.68111	135.82507	常徳寺			place_of_worship
+34.68063	135.82576	伝香寺			place_of_worship
+34.68019	135.82583	浄教寺 瑞翔庵			place_of_worship
+34.68005	135.82533	マリモ				clothes
+34.68004	135.82529	たが和			pub
+34.68018	135.82514	白銅屋				clothes
+34.68015	135.82507	アクアプリタ			restaurant							italian
+34.68000	135.82489	大和 皇神殿			place_of_worship
+34.68068	135.82418	なかむら本店				clothes
+34.67863	135.82750	まつ喜			pub
+34.68236	135.82880	天下一品			restaurant							ramen
+34.68053	135.82907	Ako Tombo Coffee			cafe
+34.68283	135.82787	café Oasis			restaurant							italian
+34.68178	135.82764	CHAMI - Specialty Coffee Roaster			cafe							coffee_shop
+34.67969	135.82942	Koushi 紅絲			restaurant
+34.68476	135.82752	latelier Cerisier				pastry
+34.68271	135.82866	Seims			pharmacy
+34.68236	135.82878	Mochizen			restaurant
+34.68396	135.82863	天理スタミナラーメン			restaurant							ramen
+34.68395	135.82861	焼肉龍苑			restaurant							barbecue
+34.68204	135.82753	Yamato modern			restaurant							japanese
+34.68205	135.82408	Samurai			restaurant							mazesoba
+34.67957	135.82781	Pleasure Bar			bar
+34.68051	135.82744	Kore Kara			restaurant
+34.68207	135.82786	Takoyaki Hachibe			restaurant
+34.67975	135.82584	Any B&B+Coffee			cafe							breakfast;coffee_shop
+34.68179	135.82596	Good Night Ice			cafe
+34.68143	135.82914	Château d'or				bakery
+34.67986	135.82895	おむすび 番旬			fast_food							japanese
+34.68179	135.82595	good knight ice NARA			ice_cream								Mo-Su 13:00-00:00
+34.67941	135.82519	coffeee			cafe								We-Su 14:00-21:00
+34.68339	135.82768	鶏soba座銀 近鉄奈良店			restaurant
+34.67940	135.82983	キッチンPEPITA			restaurant
+34.68340	135.82764	Zagin Kintetsu			restaurant
+34.68338	135.82879	福寿館奈良公園前店			restaurant							japanese	Mo-Su 11:00-19:00					12
+34.68189	135.82649	大仏いちご				confectionery
+34.68362	135.82860	どうとんぼり神座			restaurant
+34.68304	135.82786	焼肉ホルモン　かむら精肉店　近鉄奈良駅			restaurant
+34.67785	135.83511	ノモケマナ (Nomokemana)				bakery
+34.67780	135.83133	元興寺総合収蔵庫					museum
+34.67502	135.83067	ならまち格子の家					attraction
+34.67814	135.83189	宗岡薬房			pharmacy
+34.67274	135.83423	ファミリーマート				convenience
+34.67384	135.83020	天理教奈良大教会			place_of_worship
+34.67401	135.83520	木のうた薬局			pharmacy
+34.67328	135.83448	サン薬局			pharmacy
+34.67244	135.83486	Cafe ROYAL			cafe
+34.67691	135.83015	奈良町資料館					museum
+34.67528	135.83200	狂言大蔵流 宗家屋敷跡								memorial
+34.67429	135.83182	オーガニックフード フォー ベジタリアンズ あしゅ〜ら			restaurant								Fr-Tu 12:00-20:00
+34.67423	135.83156	中国茶カフェ ギャラリー 叙友舎			cafe							chinese
+34.67546	135.83114	美と和				variety_store
+34.67727	135.83203	杤			restaurant							chinese		奈良市		鵲町	15	3
+34.67699	135.83201	フランツ・カフカ			cafe									奈良市		毘沙門町	3	1
+34.67636	135.83285	法徳寺			place_of_worship
+34.67707	135.83016	吟松			restaurant							japanese
+34.67818	135.83052	旬彩ひより			restaurant							japanese
+34.67579	135.83050	京伊呉服店				clothes
+34.67553	135.83048	砂糖傳				confectionery
+34.67591	135.83193	ならまちまちかど博物館					museum
+34.67589	135.83201	リンコントロ			restaurant							italian
+34.67543	135.83373	よつばカフェ			cafe								Mo 11:00-19:00;Th-Su 11:00-19:00;Tu-We off
+34.67707	135.83497	ランナーズ バル コレール			bar
+34.67712	135.83503	すし創作料理 正悟屋			restaurant							sushi
+34.67721	135.83507	うどんカフェ 麺喰			restaurant							japanese
+34.67734	135.83292	味源吉松屋				deli
+34.67734	135.83300	手作りケーキとお茶の店 のこのこ			cafe
+34.67731	135.83271	CHUTTHI				clothes
+34.67724	135.83264	喫茶去庵			cafe
+34.67647	135.83076	史跡元興寺塔跡								memorial
+34.67631	135.82993	史跡 元興寺小塔院跡								memorial
+34.67722	135.83136	寧估庵			cafe
+34.67769	135.83321	ことあかり洋品店				clothes
+34.67772	135.83313	でぃあ珈琲			cafe
+34.67771	135.83317	わんちゃんモチーフ雑貨 ABCDOGS				variety_store
+34.67776	135.83317	古着屋NOOPYS				clothes
+34.67325	135.83317	阿波丸慰霊塔								memorial
+34.67447	135.83067	紙モノ・ステーショナリー・雑貨 アンフルール				variety_store
+34.67792	135.83509	RAHOTSU			restaurant							thai
+34.67782	135.83575	着物あそび にっこり				clothes
+34.67626	135.83335	マニ車								memorial
+34.67623	135.83338	不動明王像								memorial
+34.67623	135.83347	合掌観音像								memorial
+34.67611	135.83355	興福寺曼荼羅石								memorial
+34.67637	135.83340	魚養塚								memorial
+34.67625	135.83282	地蔵菩薩立像								memorial
+34.67648	135.83117	三山呑蔵入口								memorial
+34.67642	135.83374	Curry & Cafe 香炉里（こるり）			restaurant							coffee_shop;japanese
+34.67712	135.83046	菊岡漢方薬局			pharmacy									奈良市		中新屋町		3
+34.67704	135.83560	神奈寝					hostel
+34.67382	135.83063	食堂 竈 Kamado			restaurant
+34.67406	135.83113	鹿の舟 囀 Saezuri			restaurant
+34.67715	135.83148	ならまちミレー				variety_store
+34.67716	135.83282	のこのこ			cafe								Mo-Su 12:00-18:00
+34.67782	135.83561	ピエニブラン			cafe							cake
+34.67630	135.83006	率川神社			place_of_worship
+34.67590	135.82995	おスギ スイーツ カフェ			cafe
+34.67575	135.83387	サイド			restaurant
+34.67555	135.83375	ならまち醸造所			pub								"We-Fr 11:00-19:00; Sa,Su 11:00-20:00"
+34.67681	135.83371	チャポロ			cafe
+34.67700	135.83002	こといろ				confectionery
+34.67835	135.83168	CONFECTION				bakery							Th-Tu 09:00-18:00
+34.67821	135.83201	DIANA			cafe
+34.67613	135.83125	菩薩咖喱			restaurant
+34.67700	135.83004	ならまち はなこ			restaurant							japanese
+34.67199	135.83002	海造稲荷大明神			place_of_worship
+34.67358	135.83140	まこと屋			restaurant							ramen
+34.67811	135.83148	光伝寺			place_of_worship
+34.67723	135.83039	Naramachi Nigiwai-no-le 奈良町にぎわいの家					attraction
+34.67404	135.83180	Ranjatai Nara					hotel
+34.67800	135.83038	LUUS BAO			restaurant
+34.67735	135.83036	满布				clothes
+34.67735	135.83038	みどりや				gift
+34.67723	135.83886	頭塔 (Zuto Tower)								ruins
+34.67536	135.84227	教育資料館					museum
+34.67222	135.84070	ほっかほっか亭				deli
+34.67372	135.83905	7円コピーギブアンドテイク				stationery
+34.67398	135.83729	乾杯			pub
+34.67227	135.84039	COFFEE & REST ポントルソン			cafe
+34.67829	135.83702	千度石								memorial
+34.67834	135.83719	吉田庄五郎翁彰徳碑								memorial
+34.67837	135.83722	石段改築記念								memorial
+34.67812	135.83652	ほっとサロン とまり木			cafe
+34.67602	135.83966	喫茶 みりあむ			cafe
+34.67761	135.84035	空気ケーキ。			cafe
+34.67517	135.84003	奈良聯隊跡記念碑								memorial
+34.67555	135.83820	和廣飯店			restaurant							chinese
+34.67613	135.84253	愛縁喜縁			cafe
+34.67759	135.84139	たつや			restaurant							noodles;friture;sushi						奈良市高畑町１２１６−４
+34.67270	135.84029	いっぽのお弁当・サンドイッチ				deli
+34.67235	135.84036	伊吹洋菓子店				pastry
+34.67244	135.84034	ペンギン			cafe
+34.67891	135.83186	オリジナル着物小田				clothes
+34.67921	135.83204	ヒサゴヤ食堂			restaurant							japanese
+34.67883	135.83045	ぽくぽく			restaurant							japanese
+34.67858	135.83052	樫舎				confectionery
+34.68262	135.83362	はるきぬと いまか もろひと ゆきかへり ほとけのにはに はなさくらしも								memorial
+34.68275	135.83184	花之松ノ碑								memorial
+34.67880	135.83574	平城の飛鳥の万葉歌碑								memorial
+34.67876	135.83573	瑜伽山櫻楓歌碑								memorial
+34.67844	135.83518	あをがき			restaurant
+34.68197	135.83161	植桜楓之碑								memorial
+34.68311	135.83054	薪能金春発祥地								memorial
+34.68299	135.83040	西金堂跡								ruins
+34.68205	135.83002	risky(松本)				gift
+34.68205	135.83010	おみやげ てんぐや(黒河)				gift
+34.68205	135.82993	おみやげ ふじや				gift
+34.68205	135.83031	おみやげ 多津美屋				gift
+34.68205	135.83023	おみやげ 大力				gift
+34.68205	135.83006	おみやげ 奈良菊一文字(吉村)				gift
+34.68205	135.83018	おみやげ 山城屋				gift
+34.68205	135.82997	おみやげ 本田商店				gift
+34.68205	135.83027	おみやげ 花月堂				gift
+34.68205	135.83014	おみやげ 馬場商店				gift
+34.68189	135.82996	花椿 kimono SELECT SHOP				clothes
+34.68185	135.82996	足袋スニーカー専門店 TABI-JI				shoes
+34.68117	135.82996	味と憩のまんぎょく			restaurant							japanese
+34.68130	135.82997	田舎料理 いづみ			restaurant							japanese
+34.68052	135.83043	Bombuno			restaurant							italian
+34.67853	135.83061	21世紀への飛躍								memorial
+34.68107	135.82997	京富			pub								"Mo,Tu 17:00-22:00; Fr,Sa 17:00-22:00; Aug off"
+34.67991	135.83017	はまぐり屋			restaurant								"Mo 11:30-15:00,19:00-24:00; We-Su 11:30-15:00,19:00-24:00"
+34.68023	135.83020	マーブル			bar								20:00-24:00
+34.67926	135.83061	ブルーノート			bar								13:00-21:00	奈良市		勝南院町	11	1
+34.67864	135.83056	粟			restaurant
+34.67977	135.83041	Guest House Route53					hostel
+34.68021	135.83022	ゲストハウス枕					hostel
+34.67977	135.83081	旅館松前					hotel
+34.67955	135.83137	奈良古市旅館					hotel
+34.68076	135.83176	デイリーヤマザキ				convenience
+34.68146	135.83179	六道の辻					attraction
+34.67959	135.83102	ぷちまるカフェ			cafe
+34.67959	135.83114	そば処 季のせ			restaurant
+34.67957	135.83125	こんぺいとお			cafe
+34.67958	135.83191	パルコ			restaurant
+34.67864	135.83187	ぽっと			cafe
+34.67871	135.83200	アカート				variety_store
+34.67896	135.83185	ならの実				variety_store
+34.68241	135.83043	百度石								memorial
+34.68238	135.83060	額塚								memorial
+34.68232	135.82995	摩利支天石								memorial
+34.68205	135.83041	西國九番 南圓堂								memorial
+34.68246	135.83039	右近橘								memorial
+34.68282	135.83368	法相宗興福寺								memorial
+34.68282	135.83249	花乃井								memorial
+34.68090	135.83054	率川地蔵尊			place_of_worship					wayside_shrine
+34.67856	135.83063	chūin			bar
+34.67983	135.83107	GOLDEN Rabbit			pub
+34.67989	135.82997	Mini Inn Nara					hostel											28-3
+34.68475	135.83362	セブン-イレブン				convenience
+34.68026	135.83055	猿沢豆花			cafe
+34.68100	135.82997	ROKKAN ROOM			cafe								Tu-Sa 11:00-18:00
+34.67874	135.83566	瑜伽の玉乃井								memorial
+34.67882	135.83569	瑜伽の飛鳥乃井								memorial
+34.67932	135.83186	Atelier Ozaki				jewelry
+34.68485	135.83445	スターバックス		星巴克	cafe							coffee_shop
+34.68448	135.83511	拍子神社			place_of_worship
+34.67912	135.83043	田村青芳園茶舗			cafe	tea							Tu-We 10:00-15:00; Fr-Su 10:00-15:00	奈良市	奈良市	18
+34.68171	135.83019	スターバックス			cafe							coffee_shop
+34.68431	135.83181	世界遺産の碑								memorial
+34.68287	135.83020	西金堂跡の碑								memorial
+34.68087	135.83005	奈良御菓子製造所				confectionery												5
+34.68051	135.83023	朋花			cafe
+34.67859	135.83150	おくた			cafe								"Mo, We-Su 11:00-17:00"
+34.67960	135.83020	Kinari Pizza			restaurant								Th-Mo 11:00-15:00
+34.68483	135.82993	AN-GRANDE HOTEL 奈良					hotel
+34.67839	135.83041	Carpe Diem			cafe
+34.68485	135.83544	Shisui			restaurant							japanese
+34.68374	135.83602	奈良国立博物館								memorial
+34.67856	135.83333	大乗院跡								memorial
+34.68188	135.83487	名勝奈良公園								memorial
+34.68121	135.83474	荒池由来の碑								memorial
+34.68418	135.83737	下下味亭			cafe
+34.68471	135.84046	五百立神社鐵道供養塔参道								memorial
+34.68162	135.84093	明治天皇玉座阯								memorial
+34.68480	135.83740	茶花の庭					viewpoint
+34.68375	135.83898	ゐざさ				gift
+34.68354	135.83803	葉風泰夢			cafe
+34.68358	135.83807	Museum shop				books
+34.68204	135.83824	勝敗榊								monument
+34.68453	135.83924	mont bell				outdoor							Mo-Su 09:00-18:00
+34.68420	135.83977	東京庵本店			restaurant							ramen
+34.68132	135.84120	Field with a lot of deer					attraction
+34.68374	135.83904	ゐざさ茶屋			restaurant
+34.68401	135.83778	大鳥居奉納寄進者芳名碑								memorial
+34.68332	135.84002	春日大社参道								memorial
+34.68358	135.83995	名勝奈良公園								memorial
+34.68357	135.84001	木魅塚								memorial
+34.68384	135.83978	Park Kitchen			cafe
+34.68370	135.83920	Cafe Nagomi			cafe
+34.68394	135.83978	Cafe CONCE			cafe
+34.68875	135.82193	ことぶき薬局			pharmacy
+34.68837	135.82218	日の出湯			public_bath
+34.68654	135.82171	太田大明神			place_of_worship
+34.68807	135.82256	北市戎神社			place_of_worship
+34.68710	135.82172	こくら電化				electronics
+34.68730	135.82173	こくら電化				electronics
+34.68690	135.82190	自然農の店 五ふしの草				supermarket
+34.69143	135.82230	Makekura			cafe
+34.68985	135.82198	関西鉄道大仏駅記念碑								memorial
+34.68520	135.82331	蓮長寺			place_of_worship
+34.68584	135.82178	北新地ぎょうざ家			restaurant
+34.68791	135.82176	泉屋井戸洋品店				clothes
+34.68817	135.82176	CAFE＆RESUTAURANT POOL			restaurant
+34.68822	135.82172	ヤマザキYショップ				convenience
+34.68817	135.82196	ベーカリー・フジタ				bakery
+34.68827	135.82198	バンビ薬局			pharmacy
+34.68804	135.82199	こよみ			cafe
+34.68755	135.82197	珈琲と本 月舟町			cafe
+34.68498	135.81959	ローソン				convenience
+34.68582	135.82172	和が家			fast_food
+34.68620	135.82173	松原薬局			pharmacy
+34.68681	135.82970	ポポロ				bakery
+34.68627	135.82883	U's kitchen			restaurant							italian
+34.68836	135.82794	生協購買				convenience
+34.68620	135.82768	Dining Cafe 花梨 (Dining Cafe Karin)			restaurant
+34.68828	135.82825	生協食堂			restaurant
+34.68819	135.82799	たけだ書店				books
+34.68520	135.82886	豊住書店 (Toyosumi shoten)				books
+34.68843	135.82483	以文斎				stationery
+34.68616	135.82537	八嶋神社			place_of_worship
+34.68701	135.82470	稱名寺			place_of_worship
+34.68661	135.82621	カフェバルドー			cafe
+34.68547	135.82899	ce magasin			restaurant							french
+34.69144	135.82599	カフェわらふ堂			cafe
+34.68943	135.82853	カフェテラスライム			cafe
+34.69025	135.82590	プラトン			cafe
+34.69056	135.82983	吉寅ドラッグ				chemist
+34.68945	135.82836	居酒屋きき			pub
+34.68637	135.82884	洋食へいぞう produced by グリル仔牛			restaurant
+34.68957	135.82617	cozy planning				variety_store
+34.68952	135.82616	cozy cafe			cafe							italian
+34.68950	135.82854	お好み焼きコタロー			restaurant							japanese
+34.68677	135.82705	喫茶バオバブ			cafe
+34.68682	135.82737	POLA				chemist
+34.68668	135.82885	YOUR SHISEIDO				cosmetics
+34.68663	135.82898	BOOKS BENIYA				books
+34.68717	135.82980	初宮神社			place_of_worship
+34.68537	135.82875	LADY'S SHOP ELLE				clothes
+34.68657	135.82907	Boutique ふくむら				clothes
+34.68511	135.82876	ANNE- MARIE CAFE			cafe
+34.68502	135.82873	大学堂				books
+34.68496	135.82874	エル・ムンド			cafe
+34.68746	135.82853	カフェ Dear deer!			cafe								09:00-16:30
+34.68848	135.82762	皇太子継宮明仁親王殿下								memorial
+34.68700	135.82919	奈良きたまち食堂			restaurant							italian
+34.68643	135.82884	ラ・フォレム ド エテルニテ			restaurant							french
+34.68531	135.82875	村田美術					museum
+34.68689	135.82940	おがたま					gallery
+34.68688	135.82937	奈良 而今			restaurant
+34.68642	135.82884	CROCO			cafe
+34.68681	135.82741	もりわきファッションスクール				clothes
+34.68655	135.82897	レストラン吉川亭			restaurant
+34.68591	135.82891	ごはんの間			restaurant
+34.68506	135.82875	タケルのタ			fast_food
+34.68993	135.82982	菩薩咖喱（菩薩カレー）			restaurant
+34.68703	135.82927	Il Sorriso Della Famiglia			restaurant							italian
+34.68843	135.82444	Restaurant 小麦粉			restaurant							pasta;curry
+34.68834	135.82501	Big Mountain cafe & farm			restaurant							pizza;cake;pasta;japanese
+34.68598	135.82592	陸上競技専門店				sports
+34.68638	135.82583	松林堂				stationery
+34.68663	135.82621	かくれみの家			cafe
+34.68773	135.82589	丸誠武道具店				sports
+34.68686	135.82617	窪田武道具店				sports
+34.68680	135.82593	モカロン			cafe
+34.68662	135.82410	但馬屋呉服店				clothes
+34.68693	135.82917	サンバード			restaurant
+34.68538	135.82890	cafe WAKAKUSA			cafe							coffee_shop;breakfast;crepe
+34.68608	135.82879	HAKUSHI CAFE			fast_food
+34.68673	135.82412	Guest House 奈良日和					guest_house
+34.69158	135.82242	RIBBON				clothes
+34.69548	135.81875	常陸神社			place_of_worship
+34.69427	135.82233	興福院			place_of_worship
+34.69418	135.82683	公文碑								memorial
+34.69171	135.82746	八百岩			restaurant
+34.69163	135.82643	日本蔵食堂婦久家			restaurant							japanese
+34.69733	135.82637	奈良ユースホステル (Nara Youth Hostel)					hostel
+34.69370	135.82522	Paket鴻ノ池店				supermarket
+34.69207	135.82799	あじあの薬膳おばんざい 藍布（らんぷ）			restaurant							asian
+34.69078	135.83382	ごはん芽屋			restaurant
+34.69021	135.83592	正岡子規句碑								memorial
+34.68927	135.83192	此花橋跡								memorial
+34.68614	135.83531	夢窓庵			restaurant
+34.68950	135.83582	工場跡事務室			cafe							coffee_shop;cake;tea
+34.68583	135.83642	ときわ			cafe
+34.68733	135.83917	五十周年記念植樹								memorial
+34.68732	135.83919	鉄道職員殉職者供養塔								memorial
+34.68706	135.83974	會津八一歌碑								memorial
+34.68689	135.83959	眞言院								memorial
+34.68520	135.83834	依水園								memorial
+34.68564	135.83719	前園					viewpoint
+34.68538	135.83819	後園					viewpoint
+34.68546	135.83662	池の庭					viewpoint
+34.68518	135.83730	苔の庭					viewpoint
+34.68836	135.84267	鹿鳴園			restaurant							soba	Mo-Su 09:00-16:30
+34.68663	135.83676	Shop & Salon NOEL			cafe							japanese
+34.68910	135.84016	Buddha's Nostril					attraction
+34.68656	135.83662	je ê t nous				gift										"水門町53, 奈良市, 〒630-8208"
+34.68952	135.83872	光明皇后歌碑								memorial
+34.68647	135.83905	東大寺ミュージアム					museum
+34.68783	135.84034	東大寺大仏殿 第１売店				gift
+34.68849	135.84043	東大寺			place_of_worship
+34.69175	135.83035	佐保川天満宮			place_of_worship
+34.69210	135.83265	フルコト				gift							Mo-We 11:00-18:00; Fr 11:00-18:00; Sa-Su 11:00-17:00; PH 11:00-17:00; Th off
+34.69172	135.83474	史跡 東大寺旧境内								memorial
+34.69200	135.83265	器人器人				variety_store
+34.69169	135.83459	TEGAIMON CAFE			cafe								Mo-Su 11:00-17:00
+34.69234	135.83483	アトム電器				electronics
+34.69429	135.83513	鍛冶千			cafe							coffee_shop	10:00-16:00
+34.69454	135.83815	五劫院			place_of_worship
+34.69325	135.83893	空海寺			place_of_worship
+34.69903	135.80323	万葉歌碑								memorial
+34.69910	135.80626	祝 航空自衛隊創設三十周年記念事業完成								memorial
+34.69961	135.82796	ローソン				convenience
+34.69958	135.82855	ココス			restaurant							western;japanese
+34.69981	135.83625	十三重石宝塔								memorial
+34.69992	135.83620	般若寺型石灯籠								memorial
+34.69973	135.83640	三界万霊碑								memorial
+34.69991	135.83592	中興上人良恵大徳供養塔								memorial
+34.69987	135.83587	大塔宮護良親王供養塔								memorial
+34.69973	135.83569	平重衡 供養塔								memorial
+34.69998	135.83645	笠塔婆								memorial
+34.69968	135.83554	国宝 般若寺楼門								memorial
+34.69909	135.83463	殉職刑務官之碑								memorial
+34.69824	135.83547	南無大光明菩薩								memorial
+34.69848	135.83324	星のや奈良監獄					hotel							奈良市	般若寺町			18
+34.67788	135.84365	奈良学園セミナーハウス志賀直哉旧居					museum
+34.67270	135.84770	神明地蔵			place_of_worship					wayside_shrine
+34.67545	135.84632	神像石								memorial
+34.67651	135.84658	修行大師								memorial
+34.67666	135.84432	南果			cafe
+34.67681	135.84435	和古布クラフト 愛彩				variety_store
+34.67786	135.84338	たかばたけ茶論			cafe
+34.67700	135.84816	空也上人の旧跡								memorial
+34.67596	135.84812	Shop & Gallery 空蜜					gallery
+34.67773	135.84467	小道の店			cafe
+34.67526	135.84655	Fiore			restaurant							italian
+34.68409	135.84713	The Deer Park Inn					guest_house							奈良市 (Nara)				158-5
+34.68231	135.84338	春日荷茶屋			restaurant								10:00-16:00
+34.68093	135.84840	神石「出現石」or「額塚」					viewpoint
+34.68411	135.84329	Nara Kasuganoa			restaurant							french
+34.68385	135.84831	春日山遊歩道入り口（奈良公園）								memorial
+34.68063	135.84869	A lot of lined stoned lanterns					viewpoint
+34.68414	135.84704	Slow Cafe Miharu			cafe
+34.68428	135.84670	古都の宿むさし野					hotel						24/7					90
+34.68849	135.84410	石燈籠								memorial
+34.68540	135.84627	菊一文珠四郎包永				gift
+34.68507	135.84650	白銀屋			restaurant
+34.68551	135.84651	Deer Feeding Area					attraction
+34.68589	135.84581	古都				gift
+34.68599	135.84742	- 夕日見処ポイント					viewpoint
+34.69640	135.84486	ANDO HOTEL 奈良若草山					hotel							奈良市		川上町	728	若草山ドライブウェイ沿い
+34.69031	135.79585	平城宮跡歴史公園						park
+34.66955	135.80334	業務スーパー				supermarket							Mo-Fr 09:00-21:00	奈良市	八条	5	328	1
+34.67052	135.80049	餃子の王将			restaurant							chinese;gyoza
+34.67120	135.80101	ヤマダデンキ				electronics
+34.66972	135.80227	ゆららの湯奈良店			public_bath
+34.67006	135.80157	ローソン				convenience
+34.66802	135.80218	高鍋神社			place_of_worship
+34.66095	135.81110	菅原神社			place_of_worship
+34.66938	135.80553	サン薬局			pharmacy
+34.66960	135.80531	ココス			restaurant							western;japanese
+34.66794	135.81275	大安寺			place_of_worship
+34.66418	135.82003	ラ・ムー				supermarket
+34.66393	135.81980	サンドラッグ			pharmacy
+34.66305	135.82902	崇道天皇神社			place_of_worship
+34.66991	135.81902	煮四季				deli
+34.66806	135.82790	木山商店				confectionery
+34.66795	135.82792	木山商店				confectionery
+34.66813	135.82845	奈良羊の家教会			place_of_worship
+34.66851	135.82829	天理教秋津西分教会			place_of_worship
+34.66100	135.83260	丸亀製麺		丸亀製麵	fast_food							noodle
+34.66121	135.83260	バーガーキング			fast_food							burger
+34.66185	135.83303	くら寿司			fast_food							sushi
+34.66366	135.84288	手水舎			place_of_worship
+34.67172	135.84119	キリン堂			pharmacy
+34.66319	135.84318	本殿			place_of_worship
+34.66357	135.84245	奈良縣護國神社			place_of_worship									奈良市	古市町		1984
+34.67036	135.83443	万代			parking	supermarket
+34.67150	135.84122	セブン-イレブン				convenience
+34.67176	135.84051	U-たむら				variety_store
+34.66650	135.83775	カラオケ喫茶ポピュラー			cafe
+34.66654	135.83762	麺屋岡田			restaurant							ramen
+34.66950	135.83775	田村商店				confectionery
+34.66338	135.84313	社務所			place_of_worship
+34.67244	135.85026	東山緑地						park
+34.67197	135.84721	白毫山 西勝寺			place_of_worship
+34.67167	135.84708	宅春日神社			place_of_worship
+34.67165	135.84769	古漫画 漫族				books
+34.67032	135.84497	PUB HOUSE まどか			bar
+34.67368	135.79979	大起水産			restaurant							sushi
+34.67314	135.80086	回転寿司さんきゅう			restaurant
+34.67610	135.80074	ガスト			restaurant							western;japanese
+34.67210	135.80281	四条大路南町第1号街区公園						park
+34.68526	135.80219	ミ・ナーラ				mall
+34.68306	135.85547	奈良公園						park					24/7
+34.67504	135.80854	恋の窪二丁目北街区公園						park
+34.68516	135.80964	大宮町 六丁目 街区 公園						park
+34.67697	135.81712	ファミリーマート				convenience
+34.68498	135.80871	三厨			restaurant							japanese
+34.68498	135.80893	新大宮6丁目横丁			pub
+34.67885	135.81386	関西スーパー				supermarket
+34.68462	135.80763	MG-TERRACE			restaurant
+34.68475	135.80880	一条			pub
+34.68177	135.80993	得得			restaurant
+34.68304	135.80993	すぎ寿司			restaurant							sushi
+34.68304	135.81008	フードショップ大安				convenience
+34.68400	135.80524	JWマリオットホテル奈良					hotel
+34.68388	135.80644	Novotel NARA					hotel
+34.68459	135.81241	セブン-イレブン奈良大宮町５丁目				convenience
+34.68473	135.81110	セブン-イレブン				convenience
+34.67995	135.81118	焼肉久太郎			restaurant							barbecue
+34.67930	135.81191	さん天			restaurant							japanese
+34.67898	135.81551	マツダスポーツ				sports
+34.67860	135.81653	セブン-イレブン				convenience
+34.67963	135.81553	デイリーヤマザキ				convenience
+34.68976	135.80237	東院庭園						garden
+34.69201	135.80375	慈光殿					museum
+34.69219	135.80446	法華寺		法華寺	place_of_worship								09:00-16:30	奈良市		法華寺町		882
+34.69239	135.80366	名勝庭園						garden
+34.68821	135.80490	生鮮 & 業務 スーパー				supermarket
+34.68742	135.80733	ブックオフ				books							10:00-22:00	奈良市		法華寺町		226
+34.68803	135.80745	Lawson				convenience
+34.68817	135.80540	Louisiana Mama			restaurant							italian
+34.68624	135.80739	芝辻町４丁目緑地						park
+34.68537	135.80801	ビジネスホテルたかまど					hotel
+34.68811	135.80674	セカンドストリート				second_hand
+34.68727	135.80521	奈良ロイヤルホテル					hotel
+34.68624	135.81052	芝辻町四丁目街区公園						park
+34.68749	135.81229	和食さと			restaurant							japanese	Mo-Su 11:00-00:30
+34.68643	135.81088	サンディ				supermarket							10:00-19:30
+34.69081	135.81693	プライスカット (Price Cut)				supermarket
+34.69270	135.80575	海龍王寺			place_of_worship								09:00-16:30	奈良市		法華寺町		897
+34.69208	135.80519	華楽園						garden
+34.69201	135.81156	ジャンたこ				deli
+34.69182	135.81205	吉野家			fast_food							beef_bowl
+34.69236	135.81334	法連町街区公園						park
+34.67690	135.81711	ファミリーマート				convenience
+34.67419	135.82798	ビッグナラ				supermarket
+34.67709	135.82946	時の資料館					museum
+34.67707	135.82938	和モダンキッチン にこすたいる			restaurant							japanese
+34.67749	135.82915	ゆき亭			restaurant							french
+34.67807	135.82921	奈良町 みよし			restaurant							japanese
+34.67684	135.82974	Gallery Cafe 容			cafe
+34.67685	135.82951	カラオケ喫茶 キク			cafe
+34.67690	135.82928	今里電化社				electronics								奈良市		高御門町	14
+34.67664	135.82912	カウリ				variety_store
+34.67657	135.82917	桜舎					guest_house
+34.67643	135.82914	JANJI				variety_store
+34.67654	135.82963	bolik coffee			cafe							coffee_shop	Mo-Su 12:00-18:00
+34.67609	135.82916	琥珀					guest_house
+34.67530	135.82919	薬師如来 青面金剛 弘法大師			place_of_worship					wayside_shrine
+34.67521	135.82955	誕生寺			place_of_worship
+34.67670	135.82892	紫雲山 西光院			place_of_worship
+34.67828	135.82885	寧楽菓子司 中西与三郎				confectionery
+34.67834	135.82889	模型教材店 ミヤサ				stationery
+34.67538	135.82890	旅館 静観荘					hotel
+34.67491	135.82896	お好み焼 幸			restaurant							japanese
+34.67731	135.82809	奈良町にぎわい室からくりおもちゃ館					museum
+34.67820	135.82799	暁光山 正覺寺			place_of_worship
+34.67458	135.82861	一心山 称念寺			place_of_worship
+34.67412	135.82893	木下照僲堂				stationery
+34.67478	135.82977	安居呉服店				clothes
+34.67477	135.82927	花園新温泉			public_bath
+34.67824	135.82709	十念寺			place_of_worship
+34.67772	135.82744	森家住宅								monument
+34.67764	135.82746	細川家住宅								monument
+34.67569	135.82853	徳融寺			place_of_worship
+34.67583	135.82952	聖光寺			place_of_worship
+34.67365	135.82572	創作料理 花桜			restaurant							japanese
+34.67764	135.82573	竹の館			restaurant							japanese
+34.67255	135.82919	飛鳥神社（京終天神社）			place_of_worship
+34.67306	135.82505	セブン-イレブン				convenience							Mo-Su 00:00-24:00
+34.67310	135.82540	Welcia				chemist							00:00-24:00
+34.67611	135.82797	ならまち すーく				mall
+34.67209	135.82695	朝日温泉			public_bath								14:00-24:00
+34.67356	135.82459	キラメキノトリ			restaurant							ramen	11:00-23:00	奈良市奈良市		西木辻町	110-6
+34.68413	135.82995	登大路 ホテル					hotel
+34.67840	135.82890	提灯と和洋傘 えさき				clothes
+34.68072	135.82994	抹茶 吉田園			cafe
+34.68212	135.81986	丸三食堂			restaurant
+34.67872	135.81881	菩提川公園						park
+34.68225	135.82968	三重塔								building
+34.68485	135.82750	そば切り百夜月			restaurant							soba
+34.68395	135.82961	春日 ホテル					hotel
+34.68179	135.82729	おみやげ亀井				gift
+34.68471	135.82686	東横イン近鉄奈良駅前					hotel
+34.68359	135.82719	な・ら・ら			food_court
+34.67877	135.82909	酒房蔵乃間			pub
+34.67889	135.82888	つねかわ				stationery
+34.68306	135.82787	焼肉ホルモン　かむら精肉店　近鉄奈良店			restaurant								16:00～0:00
+34.68156	135.82937	メキシカンレストラン			restaurant
+34.68304	135.82829	アルテ館				mall
+34.67925	135.82917	町家空間				mall
+34.67982	135.82911	麺屋K			restaurant
+34.67860	135.82782	ダイニング 匠			pub											東城戸町	14	1
+34.68143	135.82657	スローハウス 奈良					guest_house							奈良市	上三条町	1-5
+34.68068	135.82749	古梅園				stationery							Mo-Fr 09:00-17:00
+34.68468	135.82501	教行寺			place_of_worship
+34.68228	135.82740	Cafe Luce			cafe
+34.68132	135.82566	率川神社			place_of_worship
+34.68352	135.82530	漢國神社			place_of_worship
+34.67865	135.82913	東京風鰻料理 江戸川			restaurant							japanese
+34.68325	135.82922	東向辨財天			place_of_worship					wayside_shrine
+34.68210	135.82937	手力雄神社			place_of_worship
+34.68110	135.82985	佳月庵				variety_store
+34.68208	135.82742	ローソン				convenience							24/7
+34.68238	135.82517	淨教寺			place_of_worship
+34.68462	135.82716	セブン-イレブン				convenience											13	2
+34.68210	135.82383	旭水公園						park
+34.67733	135.83321	かなかな			restaurant							japanese	11:00-19:00
+34.67741	135.83279	きっさきょってい			cafe
+34.67715	135.83390	きのしたあいせいどうやっきょく			pharmacy
+34.67726	135.83470	すずきでんき				electronics
+34.67702	135.83242	ふるかわでんきしょうかい				electronics
+34.67590	135.83051	篆刻 百足園				stationery
+34.67532	135.83462	ビジネス観光ホテルラクヨー					motel
+34.67529	135.83223	川之上町街区公園						park
+34.67309	135.83445	すき家			fast_food							beef_bowl
+34.67347	135.83441	奈良会営薬局			pharmacy
+34.67394	135.83283	はるかぜ薬局			pharmacy
+34.67381	135.83199	ならまち薬局			pharmacy
+34.67733	135.83106	Naot Nara				shoes
+34.67726	135.83133	CoCohana			cafe
+34.67726	135.83017	奈良町にぎわいの家					museum			building			Th-Tu 09:00-17:00
+34.67732	135.83329	洋食 春			restaurant							french
+34.67763	135.83317	French O.mo.ya 奈良町			restaurant							french
+34.67709	135.83205	吉桑洋服店				clothes
+34.67241	135.83449	わかくさ薬局			pharmacy
+34.67252	135.83451	阪神調剤薬局			pharmacy
+34.67554	135.83261	金躰寺			place_of_worship
+34.67553	135.83361	コトナギ				variety_store
+34.67602	135.83188	古本酒仙堂				books
+34.67571	135.83158	hananoco			restaurant							regional
+34.67477	135.83018	豊成山高坊高林寺			place_of_worship
+34.67418	135.83046	Asian Shop Muta San				variety_store
+34.67699	135.83404	今西家書院								monument
+34.67614	135.83369	電化サロンシミズ				electronics								奈良市		十輪院畑町	11	3
+34.67739	135.83373	御菓子司 木村屋				confectionery
+34.67773	135.83452	名勝大乗院庭園文化館					museum
+34.67658	135.83158	元興寺五重塔基壇								ruins
+34.67628	135.83092	南都御霊神社			place_of_worship
+34.67636	135.83331	十輪院			place_of_worship
+34.67497	135.83276	正覚寺			place_of_worship
+34.67621	135.83507	幸福スイーツ アルカイック				confectionery
+34.67699	135.83531	福智院			place_of_worship
+34.67698	135.83609	奈良漬 奈良屋本店				deli
+34.67703	135.83590	御菓子司 岡崎松光堂				confectionery
+34.67200	135.83333	梅香山 寳珠寺			place_of_worship
+34.67322	135.83333	璉珹寺			place_of_worship
+34.67366	135.83359	本殿			place_of_worship
+34.67359	135.83337	崇道天皇社			place_of_worship
+34.67379	135.83116	井上神社			place_of_worship
+34.67761	135.83594	道具屋 河添				variety_store
+34.67758	135.83562	手打そば 大喜多			restaurant							japanese
+34.67214	135.83045	春日若宮社			place_of_worship
+34.67647	135.83345	興善寺			place_of_worship
+34.67804	135.83410	天神島						garden
+34.67354	135.84006	中條文具店				stationery
+34.67382	135.83961	うまいもん鬼太郎			pub
+34.67340	135.83885	ベーカリーショップ みなみ				bakery
+34.67594	135.83849	天理教倭清水分教会			place_of_worship
+34.67645	135.83726	居酒屋 洒落			pub
+34.67716	135.83682	多賀時計電気店				electronics
+34.67636	135.83960	テーラーヌノウチ				clothes
+34.67582	135.84136	天理教初一分教会			place_of_worship
+34.67580	135.84127	閼伽井庵			place_of_worship
+34.67196	135.84007	エレトピア本店				electronics
+34.67193	135.83926	たばこショップ タカマ				variety_store
+34.67191	135.83897	ラーメン きみちゃん			restaurant							chinese
+34.67188	135.83908	喫茶 いつここ			cafe
+34.67682	135.84261	式内赤穂神社			place_of_worship
+34.67687	135.84202	コバト			cafe
+34.67700	135.83975	Cafe & gallery えすぱす			cafe
+34.67685	135.84145	茶房 ちゃいろ			cafe
+34.67718	135.83975	そば処 觀			restaurant							japanese
+34.67823	135.83784	お好み焼・甘党の店 山の上			restaurant							regional
+34.67754	135.83783	Cool Dude Nakamura				variety_store
+34.67748	135.83761	cafe&お食事 こっとん			restaurant
+34.67779	135.83676	木馬 cafe & ヨーロッパ雑貨			cafe
+34.67273	135.84083	なっきょん食堂			restaurant								11:30-14:00
+34.67291	135.84082	アゴラ						park
+34.67585	135.83706	超願寺			place_of_worship
+34.67617	135.83714	鎧地蔵堂			place_of_worship
+34.67695	135.84001	cafe zuccu			cafe
+34.67525	135.83824	天理教満洲眞勇分教会			place_of_worship
+34.68548	135.83774	依水園		依水园				garden					We-Mo 09:00-16:30; Tu off
+34.68509	135.83693	吉城園						garden					We-Mo 09:00-17:00
+34.67834	135.83432	旧大乗院庭園						garden
+34.68366	135.83666	なら仏像館					museum
+34.68061	135.84301	鹿苑					zoo							Nara				4-6-9
+34.67639	135.83656	鰻寮活活亭			restaurant							japanese
+34.67835	135.83718	奈良町天神社			place_of_worship
+34.67841	135.83604	発酵薬膳料理 らふぁえろ			restaurant
+34.67827	135.83518	みやげ・和雑貨 なら和み館				variety_store
+34.68121	135.83647	青葉茶屋					hotel
+34.68413	135.84427	甍庭園						garden
+34.68024	135.84283	春日大社		春日大社	place_of_worship					heritage			Mo-Su 06:00-17:00	奈良市	春日野町		160
+34.67950	135.83397	奈良ホテル					hotel
+34.68248	135.83223	五重塔					attraction			monument
+34.68353	135.83253	国宝館					museum
+34.68011	135.83058	寿司仕出し 古都舞妓			restaurant							sushi
+34.67975	135.83057	Slow jam				clothes
+34.68025	135.83058	はしむら				chemist
+34.67910	135.83206	とらや				confectionery
+34.67992	135.83061	松井薬局			pharmacy
+34.68048	135.83232	飛鳥荘					hotel
+34.67925	135.83062	blue note Naramachi			cafe							coffee_shop_&_bar		奈良市		勝南院町	11	1
+34.68172	135.83010	天平ホテル					hotel
+34.67902	135.83029	ネコ印の大駄羅軒				variety_store
+34.67942	135.83047	COCODE				clothes
+34.67956	135.83047	あーとぉ				clothes
+34.68056	135.83041	会員制 いち			pub
+34.68074	135.83038	吉野					hotel
+34.68002	135.83038	串かつ たま家			restaurant							japanese
+34.68044	135.83042	印傳本舗 神楽				variety_store
+34.68067	135.83037	味見世 阿慈味			restaurant
+34.68021	135.83039	PEPITADOR'O			restaurant							italian
+34.68012	135.83038	平宗				deli
+34.67989	135.83037	日用品 かわち				variety_store
+34.67970	135.83039	朝日屋洋服店				clothes
+34.67888	135.83067	住吉神社			place_of_worship
+34.67950	135.83063	森田洋装店				clothes
+34.67857	135.83068	NARA原				variety_store
+34.68174	135.83425	菊水楼					hotel
+34.68141	135.83160	衣掛茶屋				variety_store
+34.67884	135.83570	瑜伽神社			place_of_worship
+34.68152	135.83431	THE Main Dining at NARA PARK			restaurant
+34.68134	135.83517	四季亭					hotel
+34.68189	135.83264	旅館 大佛館					hotel
+34.68174	135.83357	菩提院大御堂（十三鐘）			place_of_worship
+34.68189	135.83100	柳茶屋			cafe								Fr-Tu 11:30-17:00
+34.68185	135.83021	采女神社			place_of_worship
+34.67969	135.83057	猿田彦神社 (道祖神)			place_of_worship
+34.68150	135.83584	江戸三					hotel
+34.68117	135.83617	江戸三					hotel
+34.67871	135.83398	メシマ						garden
+34.67851	135.83400	ヲシマ						garden
+34.67855	135.83452	中島						garden
+34.68070	135.83317	MIROKU NARA					hotel
+34.68131	135.83222	セトレならまち					hotel
+34.68159	135.83216	さるさわ池 よしだや					hotel
+34.68134	135.83327	Hotel CUBE					hotel
+34.68265	135.83052	南円堂売店				gift
+34.68326	135.83668	青銅器館					museum
+34.68277	135.83896	文化財保存修理所					museum
+34.68255	135.83915	仏教美術資料研究センター					museum
+34.68424	135.83732	cafe de nature			cafe
+34.68309	135.83831	奈良国立博物館					museum						Mo off; Tu-Su 09:30-17:00; Dec 28-Jan 01 off
+34.68216	135.83835	春日若宮御旅所			place_of_worship
+34.68454	135.83878	まほろば大仏プリン			cafe							プリン	"Mo-Fr 10:00-17:00; Sa,Su 10:00-18:00"
+34.68430	135.83788	氷室神社			place_of_worship
+34.68989	135.82583	ラーメン来来亭 奈良女子大前店 (Ramen Rairaitei)			restaurant							chinese
+34.68589	135.82874	ジュエリー イトウ				jewelry
+34.68650	135.82882	花しば			restaurant
+34.68574	135.82899	サン薬局			pharmacy
+34.68668	135.82876	化粧品ヨシモト				chemist
+34.68676	135.82900	お好み焼き屋 ulu			restaurant
+34.68611	135.82871	奈良白鹿荘					hotel
+34.68598	135.82869	奈良白鹿荘					hotel
+34.68552	135.82866	OAKHOSTEL奈良					hotel
+34.68694	135.82946	仕出し料理 久家			restaurant
+34.68537	135.82941	カトリック奈良教会			place_of_worship
+34.68539	135.82798	神道大教 うづめ大教会			place_of_worship
+34.69083	135.82922	普光院			place_of_worship
+34.69050	135.82962	フードセンターカネウマ				supermarket
+34.69135	135.82624	パナショップ				electronics
+34.69056	135.82649	ローソン				convenience							24/7	奈良市		法蓮町		1092-2
+34.68678	135.82617	Singh			restaurant							indian
+34.68626	135.82716	崇徳寺			place_of_worship
+34.68526	135.82748	メロディー薬局			pharmacy								"Mo,Th 09:00-15:00,17:30-20:30; Tu,Fr 09:00-17:00; Sa 09:00-12:30"
+34.68521	135.82767	中筋神社			place_of_worship
+34.68523	135.82837	がじゅまるの木 沖縄料理			restaurant
+34.68819	135.82367	エムハート薬局			pharmacy
+34.68798	135.82560	やくよけ観音寺 慈眼寺(jiganji)			place_of_worship
+34.68788	135.82592	panc				bakery
+34.68571	135.82896	EIGHTH SENSE				clothes
+34.68659	135.82902	Gentry			restaurant
+34.68548	135.82886	まぐろ小屋			restaurant							seafood
+34.69752	135.82996	鴻ノ池運動公園						park
+34.69488	135.82338	いさお画廊					gallery							奈良市
+34.69154	135.82172	畠山製菓				confectionery								奈良市		法蓮町		973-6
+34.69207	135.82188	リガーレ春日野					hotel
+34.69191	135.81698	ウエルシア薬局			pharmacy
+34.69473	135.82077	長慶寺			place_of_worship									奈良市
+34.69262	135.82871	カフェテラスFZ			cafe
+34.69213	135.82799	ちてはこcafe			cafe
+34.69179	135.82739	てる房			restaurant
+34.69194	135.82615	地獄らーめん			restaurant
+34.69496	135.82426	Nara-ken Seishonen-kaikan Youth Hostel					hostel
+34.69606	135.82638	スターバックスコーヒー鴻ノ池運動公園店			cafe							coffee
+34.68590	135.83258	奈良県立美術館					museum
+34.69065	135.83174	マールイ・ミール				variety_store
+34.68963	135.83162	天理教梅谷大教会			place_of_worship
+34.68987	135.83148	天理教梅谷大教会			place_of_worship
+34.68922	135.83182	北村薬局			pharmacy
+34.68829	135.83088	日本キリスト教団奈良教会			place_of_worship
+34.68761	135.83174	ホシヤ洋服店				clothes
+34.68734	135.83127	まめすず			cafe
+34.69028	135.83288	(株)ユニオンハートヤマダ				electronics
+34.69041	135.83478	CAFE SHALOM			cafe
+34.69029	135.83390	津国院			place_of_worship
+34.68923	135.83452	岸商店				confectionery
+34.68818	135.83175	菓子卸溝口商店				confectionery
+34.69138	135.83455	谷原呉服本店				clothes
+34.68998	135.83452	今小路電業				electronics
+34.68759	135.83201	LA・LIBERTE			cafe
+34.68793	135.83435	ホテルニューわかさ					hotel
+34.68795	135.83196	かやく			pub
+34.68883	135.83079	葉音			cafe							japanese
+34.68920	135.83260	念声寺			place_of_worship
+34.69039	135.83352	ミジンコブンコ			restaurant
+34.69039	135.83577	子規の庭						garden
+34.69061	135.83548	天平倶楽部			restaurant							japanese
+34.68926	135.83227	川中地蔵尊			place_of_worship					wayside_shrine
+34.68667	135.83105	久家別館					hotel							奈良市		鍋屋町	33
+34.68840	135.83437	ホテルたまる					hotel
+34.68798	135.83277	NORR COFFEE			cafe
+34.68759	135.83410	和鹿彩別邸					hotel
+34.68893	135.83490	祇園社八阪神社			place_of_worship
+34.68752	135.83183	コーヒーカレーの田川			restaurant
+34.68844	135.84232	二月庵				gift
+34.68604	135.83715	寧楽美術館					museum						We-Mo 09:30-16:30
+34.68699	135.83658	入江泰吉旧居					museum
+34.68679	135.83661	そば処 喜多原			restaurant							noodles;japanese
+34.69154	135.83307	幸王商店				convenience
+34.69145	135.83066	東芝ストア 電化のヤマト				electronics
+34.68834	135.84302	あぜくらや				gift
+34.69628	135.83613	東之阪児童遊園						park
+34.69224	135.83096	多門町街区公園						park
+34.69169	135.83388	御菓子司萬林堂				confectionery
+34.69349	135.83467	福田芸服				clothes
+34.69355	135.83474	白川たこ焼き屋			fast_food							japanese
+34.69157	135.83438	いとくゐや				confectionery
+34.69173	135.83257	吉岡商店				variety_store
+34.69341	135.83467	白川たこ焼			fast_food							japanese	Mo-Sa 10:00-18:00
+34.69472	135.83387	中在家桜広場						park
+34.69686	135.83523	光明山 賢故坊 浄福寺			place_of_worship
+34.69640	135.83520	三角屋			pub
+34.69989	135.83535	カフェレストラン いちづ			cafe
+34.69827	135.83757	セブン-イレブン				convenience
+34.70017	135.83605	般若寺			place_of_worship
+34.67557	135.84546	入江泰吉記念 奈良市写真美術館					museum
+34.67275	135.84794	はな			restaurant							japanese
+34.67544	135.84636	比賣神社			place_of_worship
+34.67534	135.84594	鏡神社			place_of_worship
+34.67583	135.84589	新薬師寺			place_of_worship
+34.67663	135.84658	おいなりさん			place_of_worship					wayside_shrine
+34.67664	135.84662	不空院 (Fukūin)			place_of_worship
+34.67661	135.84658	縁きりさん			place_of_worship					wayside_shrine
+34.67662	135.84658	縁結びさん			place_of_worship					wayside_shrine
+34.67667	135.84627	ろくさろん			cafe
+34.67716	135.84637	山本食料品店				supermarket
+34.67676	135.84525	日本基督教団 奈良高畑教会 第二礼拝堂			place_of_worship
+34.67665	135.84411	日本基督教団 奈良高畑教会			place_of_worship
+34.67717	135.84314	sabon				variety_store
+34.67683	135.84373	日蓮宗 感徳寺			place_of_worship
+34.67735	135.84381	食事処 鹿の子			restaurant
+34.67712	135.84814	隔夜寺			place_of_worship
+34.67719	135.84589	お茶どころ はなや			restaurant							coffee_shop
+34.67719	135.84768	そば処 吟松			restaurant							noodle	11:00-13:00
+34.67700	135.84707	鮮魚・仕出し 魚勝			restaurant							fish
+34.68349	135.84679	水谷茶屋			restaurant							japanese
+34.68152	135.84649	春日大社国宝殿					museum						Mo-Su 10:00-17:00
+34.68018	135.84922	若宮神社			place_of_worship
+34.67987	135.84907	夫婦國大社			place_of_worship
+34.67967	135.84917	夫婦國大社			place_of_worship
+34.68206	135.84450	萬葉植物園						garden
+34.68138	135.84845	林檎の庭						garden
+34.68880	135.84350	四月堂					attraction
+34.68859	135.84366	絵馬堂茶屋			cafe
+34.68844	135.84313	一貫堂				gift
+34.68797	135.84468	手向山八幡宮			place_of_worship								Mo-Su 07:00-16:00
+34.67960	135.83227	ホテル尾花					hotel
+34.68709	135.82013	畑中ふれあいパーク						park
+34.69305	135.83491	八鐵神社			place_of_worship

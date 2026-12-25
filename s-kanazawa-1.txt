@@ -1,0 +1,1361 @@
+36.54176	136.62752	横川５丁目児童公園						park
+36.54330	136.62729	セブン-イレブン				convenience
+36.55184	136.62624	セブン-イレブン				convenience
+36.55322	136.62674	伏見児童公園						park
+36.55765	136.62700	糸田第１児童公園						park
+36.55348	136.62911	西泉６丁目児童公園						park
+36.55541	136.62747	志庵			restaurant
+36.56385	136.62917	ファミリーマート				convenience
+36.56306	136.62922	ファミリーマート				convenience
+36.56636	136.62692	入江第１児童公園						park
+36.57056	136.62868	クスリのアオキ玉鉾店			pharmacy								Mo-Su 09:00-00:00					一丁目27
+36.57101	136.62827	ワークマン玉鉾店				clothes							Mo-Su 07:00-20:00
+36.54425	136.64857	泉が丘おあしす広場						park
+36.54054	136.65333	泉野出町第２児童公園						park
+36.54036	136.65274	泉野出町１丁目小公園						park
+36.54073	136.65068	泉野出町３丁目小公園						park
+36.54500	136.65528	泉野町一丁目たけのこ小公園						park
+36.54474	136.64979	泉野第２児童公園						park
+36.54615	136.65536	泉野第６児童公園						park
+36.54114	136.65491	緑が丘小公園						park
+36.55055	136.63170	MEGAドン・キホーテ				supermarket							08:00-24:00	金沢市	西泉	4	11
+36.54692	136.63589	清泉公園						park
+36.54879	136.63322	西泉２丁目小公園						park
+36.54726	136.63157	セブン-イレブン				convenience
+36.54691	136.63039	クスリのアオキ (Aoki Drug Store)			pharmacy	chemist
+36.55033	136.63237	サイゼリヤ			restaurant							italian	10:00-00:00	金沢市	西泉	4	11
+36.54755	136.63185	ラーメン世界 (Ramen Sekai)			restaurant							japanese
+36.54952	136.63260	ローソン				convenience
+36.54863	136.63779	泉本町児童公園						park
+36.55253	136.63688	泉本町５丁目小公園						park
+36.55345	136.63347	西泉							station
+36.55683	136.63334	増泉５丁目小公園						park
+36.55404	136.63287	泉本町あすなろ公園						park
+36.55765	136.63000	33						park
+36.55578	136.63145	西泉６丁目小公園						park
+36.55509	136.63709	増泉第３児童公園						park
+36.55783	136.63657	すき家			fast_food							beef_bowl
+36.55714	136.63669	ファミリーマート				convenience
+36.55679	136.63646	V・ドラッグ				chemist
+36.55406	136.63998	ファミリーマート				convenience
+36.54964	136.64425	弥生２丁目小緑地						park
+36.54750	136.64740	雀谷川緑地						park
+36.55073	136.65258	寺町台児童公園						park
+36.54986	136.65477	寺町２丁目小公園						park
+36.55000	136.65437	寺町３丁目緑地						park
+36.55223	136.65126	寺町５丁目小緑地						park
+36.54642	136.65223	泉野町２丁目小公園						park
+36.54912	136.65332	泉野町２丁目第２小公園						park
+36.54848	136.65295	泉野町２丁目第３小公園						park
+36.54874	136.65135	泉野町３丁目緑地						park
+36.55148	136.64971	太一坊			restaurant							japanese
+36.55135	136.65410	大連山妙法寺			place_of_worship
+36.55178	136.65365	実成寺			place_of_worship
+36.55217	136.65427	妙福寺			place_of_worship
+36.55251	136.65403	本因寺			place_of_worship
+36.55244	136.65301	立像寺			place_of_worship
+36.55905	136.64821	室生犀星記念館					museum
+36.55671	136.64743	西茶屋資料館					museum						09:30-17:00	"Nomachi, Kanazawa, Ishikawa"				2-25-18
+36.55648	136.64697	西茶屋やすらぎ緑地						park
+36.55695	136.64746	にし茶屋街					attraction
+36.55666	136.64714	甘納豆かわむら				confectionery
+36.55655	136.64692	金沢珈琲商会			cafe							coffee_shop
+36.55449	136.64663	Apa Hotel Kanazawa Nomachi					hotel							"Nomachi, Kanazawa, Ishikawa"				2-4-22
+36.55550	136.64865	願念寺			place_of_worship
+36.55521	136.64813	因徳寺			place_of_worship
+36.55387	136.64603	野町稲荷神社			place_of_worship
+36.55916	136.64262	100満ボルト アピタ金沢店				electronics
+36.55388	136.64493	炭火焼居酒屋 NOMACHI			pub
+36.55374	136.64527	わり勘			pub
+36.55510	136.64713	千成亭			pub
+36.55720	136.64857	Cafe Apache coffee & talk			cafe							cake;coffee_shop;japanese	Fr-Tu 12:00-00:00; We-Th 17:00-00:00					2ー1ー20安田ビル
+36.55855	136.64662	瑞泉寺			place_of_worship
+36.55720	136.64750	わいんばーる数登美			bar								19:00-23:00
+36.55712	136.64747	にし料理茶屋			restaurant							japanese	17:00-22:00
+36.55683	136.64742	明月			restaurant							japanese
+36.55390	136.64439	野町							station
+36.55723	136.64753	忍者武器ミュージアム					museum
+36.55703	136.64738	人形ミュージアム					museum						Mo-Sa 11:00-17:00; We off
+36.55732	136.64786	Vista			bar
+36.55828	136.64650	緑酒伝助			restaurant							japanese
+36.55843	136.64621	Paolo			restaurant							italian
+36.55839	136.64503	真宗大谷派 安閑寺			place_of_worship
+36.55873	136.65106	デイリーヤマザキ				convenience
+36.55289	136.65445	新桜坂緑地						park
+36.55482	136.65472	室生犀星文学碑								memorial
+36.55735	136.65559	オタクバーK3			bar
+36.55574	136.64926	本長寺			place_of_worship
+36.55538	136.64991	承証寺			place_of_worship
+36.55504	136.65045	極楽寺			place_of_worship
+36.55560	136.65014	宝勝寺			place_of_worship
+36.55801	136.65132	あら竹			restaurant							regional
+36.55820	136.65115	紙屋一べえ			restaurant							regional
+36.55813	136.65123	志げ野			restaurant							sushi	17:00-02:30	金沢市				1-8-22
+36.55908	136.65252	スマイルホテル金沢					hotel							"Katamachi, Kanazawa, Ishikawa"				1-10-18
+36.55898	136.65089	Hachiban Ramen			restaurant							ramen
+36.55779	136.65166	松よし			restaurant
+36.55582	136.64999	宝勝寺カフェ			cafe								10:00-16:00	金沢市	寺町			5-5-76
+36.55572	136.65038	ホテルフォレストイン金沢					hotel							金沢市	寺町			5-5-6
+36.55917	136.65167	まわる寿しもりもり寿し片町店			restaurant
+36.55856	136.65492	Kaname bar			bar								Mo-Fr 18:00-01:00; Sa 18:00-02:00; Su 18:00-22:00
+36.55518	136.65465	HIMITO			cafe
+36.55879	136.65464	スパイススタンド青春			restaurant							curry	Su-Th 12:00-22:00; Fr-Sa 12:00-23:00
+36.55551	136.65067	Tano いも屋			cafe							coffee_shop;tea	We-Mo 09:00-18:00
+36.55776	136.65026	北欧雑貨&カフェ KUPPI			cafe	antiques						coffee_shop;juice;dessert;donut;cake;pancake;bagel;焼き菓子;パン	Mo-Tu 12:00-17:30; Th-Su 12:00-17:00	金沢市	野町	1丁目	1	5
+36.55903	136.65060	Asile			bar
+36.55657	136.65484	preserved area					attraction
+36.55679	136.65423	Shijima Sai					apartment
+36.55923	136.65124	Tマークシティホテル金沢					hotel
+36.55918	136.65118	や台ずし 金沢片町			pub							japanese;izakaya
+36.55911	136.65108	とりいちず			restaurant							japanese;izakaya;yakitori
+36.55907	136.65098	きざわ			bar
+36.55905	136.65100	Kotodama			restaurant							ramen
+36.55906	136.65099	Coral Reef			bar
+36.55854	136.64992	千日山雨宝院			place_of_worship
+36.55832	136.64991	谷屋生菓子店				confectionery
+36.55819	136.64971	寿し良			restaurant							sushi
+36.55791	136.64948	懐石かめや			restaurant							japanese
+36.55761	136.64923	レストラン彩			restaurant							japanese
+36.55880	136.65484	マンガ道				books							11:00-20:00
+36.54519	136.65603	マルエー　泉野店				supermarket
+36.54203	136.66091	若草児童公園						park
+36.54242	136.66188	若草町北小公園						park
+36.54142	136.66031	若草町南小公園						park
+36.54116	136.66531	平和町公園						park
+36.54456	136.67307	城南公園						park
+36.54496	136.67005	城南１丁目児童公園						park
+36.54551	136.67396	笠舞本町１丁目小公園						park
+36.54567	136.67252	笠舞第５児童公園						park
+36.54728	136.65896	佳岩寺			place_of_worship
+36.54916	136.65934	長良坂緑地						park
+36.55146	136.66708	猿丸神社			place_of_worship
+36.55748	136.65839	はざま			restaurant
+36.55552	136.65590	Parlour KOFUKU			restaurant							italian
+36.55772	136.66137	鈴木大拙館					museum						Tu-Su 09:30-16:30
+36.55750	136.66088	鈴木大拙館緑地						park
+36.55536	136.65639	三宅雪嶺生家跡								memorial
+36.55650	136.66065	鈴木大拙誕生地記念碑								memorial
+36.55544	136.65581	cafe22			cafe
+36.55544	136.65591	ちくは寿司			restaurant
+36.55403	136.65630	Cafe Vespa			cafe
+36.55475	136.65638	K's House Kanazawa					hostel							Kanazawa
+36.55728	136.65919	釜炊きおにぎり みつや			restaurant								Tu-Su 11:00-15:00
+36.55492	136.65734	ファミリーマート				convenience							24/7
+36.55483	136.65714	Puits D'amour				pastry
+36.55657	136.65858	畑の子			marketplace
+36.55616	136.65587	Shintate-matchi					attraction
+36.55727	136.65656	Kanazawa Machiya Information Centre (free visit)					museum
+36.55815	136.66806	金沢くらしの博物館					museum						09:30-17:00
+36.55723	136.66308	大乗寺坂緑地						park
+36.55535	136.66542	本多町児童公園						park
+36.55640	136.66545	石引４丁目緑地						park
+36.55406	136.66840	二十人坂					attraction
+36.55566	136.66618	嫁坂					attraction
+36.55464	136.66869	Nyancafe-books				books
+36.55846	136.66242	加賀本多博物館					museum
+36.55300	136.66369	ファミリーマート				convenience
+36.55818	136.66419	"Nishi Chaya, Edo Tea House"					attraction
+36.55711	136.66828	橘珈琲店			cafe							coffee_shop	"Mo, Th-Su 12:00-19:00; Tu, We off"				5	1
+36.55581	136.66554	瑞光寺			place_of_worship
+36.55495	136.66848	真行寺			place_of_worship
+36.54799	136.67116	笠舞本町２丁目小公園						park
+36.55124	136.66920	笠舞第１児童公園						park
+36.55048	136.66945	笠舞２丁目小公園						park
+36.54896	136.67150	A.Coop				supermarket
+36.55266	136.67329	下馬地蔵					attraction
+36.55339	136.67263	春甚			restaurant							japanese	"Mo-Su 11:00-15:00, 17:00-22:00"				9	2
+36.55336	136.67265	etc.link			cafe								"Mo,We-Fr 16:00-24:00; Sa-Su,PH 11:00-24:00; Tu,We[1,3,5] off"				9	2
+36.55351	136.67289	ストロベリーコーンズ・ナポリの窯			fast_food							pizza	Mo-Su 11:00-22:00				16	42
+36.55428	136.67209	ファミリーマート				convenience							24/7				13	32
+36.55570	136.67192	石引ファーマライズ薬局			pharmacy								"Mo-Fr 08:30-17:00; Sa, Su, PH off"				8	8
+36.55553	136.67250	アカンサス薬局			pharmacy								"Mo-Fr 09:00-18:00; Sa 09:00-13:00; Su, PH off"				8	18
+36.55584	136.67214	済美会薬局			pharmacy								"Mo-Fr 08:30-18:00; Sa, Su, PH off"				8	10
+36.55380	136.67217	石引パブリック			cafe								"We-Sa 13:00-19:00; Su, Mo off"				8	2
+36.55330	136.67271	アートベース石引			arts_centre		gallery										9	2
+36.55323	136.67280	加賀豆腐大鋸本店				deli							"Mo-Fr 07:00-18:00; Sa, PH 07:00-17:00; Su off"				9	4
+36.55396	136.67198	若葉			restaurant							japanese;oden	Tu-Su 17:00-22:30; Mo off				7	11
+36.55379	136.67030	ミナ ペルホネン金沢店				clothes								金沢市	石引	２丁目	１７−１９
+36.55355	136.67485	法然上人尊像								memorial
+36.55516	136.66879	Enshoji			place_of_worship
+36.55529	136.66902	願寺			place_of_worship
+36.56569	136.63352	新神田緑道						park
+36.56110	136.63043	神田交通公園						park
+36.56334	136.62974	吉野家			fast_food							beef_bowl
+36.56267	136.63116	かつや		吉豚屋	fast_food							fried_food
+36.56382	136.64200	御影児童公園						park
+36.56350	136.63812	御影町小公園						park
+36.56219	136.63741	神田町児童公園						park
+36.55935	136.63780	やよい軒			restaurant							japanese
+36.56151	136.64053	サンクス				convenience
+36.56096	136.64058	Rose Berry					hotel
+36.56603	136.63342	新神田欅台緑地						park
+36.56696	136.63257	セブン-イレブン				convenience
+36.57219	136.64228	元菊町なかよし公園						park
+36.57059	136.63768	大和町小公園						park
+36.56656	136.63683	本江町小公園						park
+36.56512	136.64773	長町友禅館					museum
+36.56530	136.64511	富本町緑地						park
+36.55933	136.64698	白菊町小緑地						park
+36.56504	136.64641	長町２丁目緑地（仮称）						park
+36.55929	136.64259	BOOKSえみたす				books
+36.55949	136.64322	Seria				variety_store
+36.56303	136.64781	Kaga House					guest_house											13-16
+36.56290	136.65402	Atrio/Daiwa				supermarket
+36.56535	136.65352	ローソン				convenience
+36.55962	136.65238	セブン-イレブン				convenience
+36.55994	136.65343	村田屋旅館					hotel							"Katamachi, Kanazawa, Ishikawa"				1-5-2
+36.56445	136.64957	長町武家屋敷休憩館					attraction						09:00-17:00
+36.56280	136.65002	長町緑地						park
+36.56496	136.64961	大野庄用水					attraction
+36.56408	136.65000	長町武家屋敷跡 野村家					attraction						Mo-Su 08:30-16:30
+36.56323	136.65242	鞍月用水					attraction
+36.56279	136.65248	Bar KIRIKOU			bar									"nagamachi, Kanazawa-shi"				1-1-62
+36.56189	136.65106	大衆浪漫食堂　ハイカラトンボ			restaurant							japanese		石川県金沢市木倉町6-6
+36.55976	136.65240	ロンドベル/Rond Bell			bar
+36.56126	136.65214	片町 ツアーホテル					hotel
+36.56081	136.65182	新天地地蔵尊								memorial
+36.56099	136.65185	なかじま			pub
+36.56094	136.65194	Hakase			bar
+36.56102	136.65181	MAVERICK			restaurant
+36.56113	136.65185	Susun			bar
+36.56105	136.65178	ICHIGO Kitchen			restaurant
+36.56110	136.65181	家庭料理 みどり			restaurant							japanese
+36.56091	136.65198	OLIBAR			bar
+36.56102	136.65165	Natty			cafe
+36.56103	136.65182	芙蓉			pub
+36.56111	136.65166	Kappa堂				clothes
+36.56096	136.65189	BAL NWO			pub
+36.56072	136.65221	あづま寿し			restaurant							sushi
+36.56080	136.65197	たこ焼 遊楽寺			pub
+36.56082	136.65208	閻屋			pub
+36.56083	136.65194	ひめり			bar
+36.56077	136.65216	SPUMONI			bar
+36.56077	136.65202	居酒屋 兆助			pub
+36.56070	136.65210	すずらん			fast_food							onigiri
+36.56073	136.65206	赤城			pub							japanese
+36.56066	136.65215	あらまき			pub							oden
+36.56086	136.65204	うまっ			pub
+36.56089	136.65231	味多美			restaurant							chinese
+36.56082	136.65219	BANANA CHIPS			bar
+36.56091	136.65244	旬魚季菜 とと桜			restaurant							japanese
+36.56078	136.65224	居酒屋 金沢			pub
+36.56085	136.65236	チュンキンマンション			restaurant							chinese
+36.56134	136.65280	和食の店 花よし			pub							japanese
+36.56133	136.65284	寿し 五郎エ門			restaurant							sushi
+36.56132	136.65278	宴の園			bar
+36.56123	136.65267	談楽 金沢店			restaurant							japanese;izakaya
+36.56120	136.65272	Shotbar Benz			bar
+36.56130	136.65255	すみのこ			restaurant							japanese;izakaya
+36.56117	136.65269	焼肉うしまる			pub
+36.56144	136.65249	ガルシア63			bar
+36.56135	136.65244	ヴェッキオアルベロ			restaurant							pizza
+36.56139	136.65260	天ぷら天むら			restaurant							japanese;tenpura
+36.56146	136.65258	夢想酒場 ドランブイ			pub
+36.56150	136.65235	西洋膳所鏑木			restaurant							western
+36.56147	136.65243	スペイン料理 アロス			restaurant							spanish
+36.56145	136.65246	Sports Cafe			cafe
+36.56148	136.65239	一合半ぶん家			pub
+36.56136	136.65266	居酒屋花組			restaurant							japanese;izakaya
+36.56142	136.65226	カラオケ＆ダイニング金沢片町Hubb			bar
+36.56139	136.65235	Kitchen&Bar VOO-DOO			restaurant							japanese;izakaya
+36.56145	136.65219	ビッテ			restaurant
+36.56163	136.65212	すみれや				chemist
+36.56177	136.65172	欧風料理 タブリ			restaurant
+36.56179	136.65167	割烹 竹泉			restaurant
+36.56153	136.65194	浜の			restaurant							japanese
+36.56174	136.65184	居酒屋 五郎八			pub
+36.56184	136.65152	居酒屋 源左衛門			pub
+36.56189	136.65141	UVA UVA			pub							italian
+36.56195	136.65125	北村スポーツ				sports
+36.56186	136.65146	まごころの味 いな穂			restaurant
+36.56182	136.65159	割烹 かむら			restaurant
+36.56190	136.65136	とり丸			pub							yakitori
+36.56192	136.65131	にし花			pub
+36.56180	136.65162	Le Rubis			pub
+36.56268	136.65072	酒肴 なんざん			pub
+36.56333	136.65064	長町								memorial
+36.56060	136.65008	煙のJOE			restaurant							Smoke_and_grill	18:00-24:00	金沢市		片町二丁目	29	5
+36.56147	136.65460	Janome Sushi 			restaurant
+36.56021	136.65322	Sushi Ippei			restaurant
+36.55935	136.65062	Tamazuchi 			restaurant
+36.55947	136.65211	ローソン				convenience							24/7
+36.55995	136.65219	ファミリーマート				convenience
+36.56433	136.65331	東横イン					hotel						15:00-10:00	"korinbo, Kanazawa, Ishikawa"				2-4-28
+36.56187	136.65337	noor				clothes
+36.56105	136.65346	Mc Donald's			fast_food
+36.56088	136.65335	セブン-イレブン				convenience							24/7
+36.56020	136.65399	Village Vanguard				books
+36.56277	136.65345	スターバックス			cafe							coffee_shop
+36.56082	136.65474	風堂 金沢			restaurant							asian;japanese	Mo-Su 11:00-03:00
+36.56440	136.65237	アシルワード			restaurant							indian;nepalese		金沢市
+36.56408	136.64992	Nomura clan Samurai House					attraction
+36.56176	136.65217	旧大藪小路								memorial
+36.56138	136.65148	焼肉しんちゃん			restaurant
+36.56140	136.65145	美味い串焼きの店すみれ			restaurant
+36.56142	136.65143	やすらぎの里花里			pub
+36.56143	136.65141	地産地消の店丹波路			restaurant
+36.56136	136.65151	焼肉ミートブラザーズ			restaurant
+36.56134	136.65153	豚肉料理専門店ぶたのしっぽ			restaurant
+36.56132	136.65156	びやだるBJ			pub
+36.56130	136.65158	洋風屋台きまぐれ			pub
+36.56130	136.65146	酒房わらべ			pub
+36.56127	136.65150	金沢の味満月			restaurant
+36.56125	136.65153	ビストロ&ワインバーPetit2			bar
+36.56127	136.65155	元気屋台そのちゃん			pub
+36.56130	136.65151	寿司・一品料理鮨一			restaurant
+36.56132	136.65147	焼肉NOBU			restaurant
+36.56132	136.65143	酒菜きく家			pub
+36.56134	136.65140	癒し所一休庵恵子			pub
+36.56137	136.65136	居酒屋○なす			pub
+36.56139	136.65138	うまいぞいや哲			restaurant
+36.56137	136.65141	おふくろ酒場そのえ			pub
+36.56134	136.65144	一品料理五月			restaurant
+36.56075	136.65562	北京中華			restaurant							chinese
+36.56248	136.65340	サイゼリヤ			restaurant							italian	10:00-22:30	金沢市	香林坊	2	1	1
+36.56446	136.65260	Airbnb apartment					apartment
+36.56363	136.65076	長町武家屋敷					attraction											3
+36.56501	136.65244	Café Dumbo			cafe
+36.56096	136.65168	Fullmoon bar			bar								Mo-Su 18:00-01:00
+36.55930	136.65185	Manmaru			restaurant							japanese;izakaya
+36.55952	136.65462	Full of Beans			restaurant							western;japanese
+36.55969	136.65446	Kanazawa Music Bar			bar
+36.55947	136.65475	Stock Originals				clothes
+36.56193	136.65505	cafe nontan			cafe
+36.56189	136.65479	香林坊あおぞら薬局			pharmacy								"Mo-Sa 09:00-19:00; Su,PH off; Jan 01-03,Dec 29-31 off"
+36.56153	136.65409	タウンホテル41					hotel
+36.56136	136.65439	TRISTAR			restaurant
+36.56134	136.65470	ヒッコリー			cafe
+36.55948	136.65074	とんかつの屯活			restaurant								"Tu-Su 12:00-14:00, 17:30-21:00"
+36.56411	136.64996	Nomura Clan Samurai House					attraction
+36.56385	136.64999	Nagamachi Samurai District					attraction
+36.56399	136.64993	Nagamachi Samurais District					attraction
+36.56550	136.65442	COYA.				bakery							Th-Fr 07:00-17:00; Sa 09:00-17:00; Su 11:00-17:00	金沢市	尾山町		13	2
+36.56201	136.65428	中屋彦十郎薬局	中屋彦十郎藥局		pharmacy								Mo-Fr 09:00-18:00; Sa 09:00-16:00; Su off; PH off				1	29
+36.56045	136.65358	OMO5金沢片町					hotel							金沢市	片町	1丁目	4-23
+36.56159	136.65248	酒菜家			restaurant							japanese	Tu-Sa 16:00-23:00
+36.56380	136.65259	The Godburger			restaurant							burger;coffee_shop;tea	"Th-Tu 12:00-15:00, 18:00-22:00"		香林坊	2		12-10 1-A
+36.56391	136.65233	Kushiage Iyasaka			restaurant							japanese
+36.56462	136.65354	Love For All			restaurant
+36.56194	136.65452	香林居					hotel
+36.56239	136.65265	Pam Brothers				bakery
+36.56235	136.65334	うつのみや				books
+36.56071	136.65066	ホテルアマネク金沢					hotel
+36.56207	136.65259	クラフトビア 麦畑			restaurant													香ビル 4F
+36.56052	136.65324	カラオケJOYJOY			bar							local;pizza	"Mo-Fr 00:00-06:00, 10:00-00:00; Sa-Su 00:00-24:00"
+36.56053	136.65325	カラオケJOYJOY			pub							local;pizza	"Mo-Fr 00:00-06:00, 10:00-00:00; Sa-Su 00:00-24:00"
+36.56084	136.65285	H&M				clothes
+36.55982	136.65419	Cool Cat				clothes
+36.56191	136.65523	中國料理 SUIKA			restaurant							chinese
+36.56296	136.65464	旧仙石町								memorial
+36.56192	136.65517	ターバンカレー			restaurant							indian	Mo-Su 11:00-20:00
+36.56266	136.65495	四高校庭趾								memorial
+36.56149	136.65287	UCC Cafe Plaza			cafe							coffee_shop;french
+36.55970	136.65240	Allegro kanazawa			restaurant							italian;ramen
+36.56207	136.65398	Mister Donut				pastry
+36.56267	136.65396	Gucci				clothes
+36.56265	136.65427	COACH				fashion_accessories
+36.56190	136.65280	京祇園ねぎ焼 粉			restaurant
+36.56246	136.65323	ハンズ				variety_store								金沢市	香林坊	2丁目	1	1
+36.56366	136.65243	Mito Cafe			cafe
+36.56192	136.65192	Grill Otsuka			restaurant								"11:00-14:30,17:00-20:00"
+36.56196	136.65193	グリル オーツカ			restaurant								"Th-Tu 11:00-14:45, 17:00-19:50"
+36.56284	136.64937	isotope アイソトープ			cafe							coffee_shop	Fr-We 08:00-17:00
+36.56219	136.65280	Pizza			fast_food
+36.56179	136.65301	焼肉バル ラッキールウ			restaurant
+36.56306	136.65235	Complete			restaurant
+36.56193	136.65319	Fresh Haoka				convenience
+36.56185	136.65298	大黒屋			restaurant							izakaya
+36.56458	136.65426	変なホテル金沢 香林坊					hotel
+36.56310	136.65411	Atrio Kohrinbo				mall							Mo-Su 10:00-19:00
+36.56362	136.64977	Hario Cafe			cafe							coffee_shop
+36.56387	136.65173	Nagamachi Training School Garden					attraction
+36.56243	136.65342	United Arrows				clothes
+36.56205	136.65414	Tudor				watches
+36.56190	136.65542	Haane Cafe			cafe							turkish
+36.56189	136.65511	Guernica			restaurant
+36.56409	136.65259	Gelateria Ritorta			ice_cream
+36.56349	136.65244	金澤アンモナイト			restaurant							pizza;japanese
+36.56345	136.65229	味処高崎			pub
+36.56254	136.65551	石川四高記念館					museum							金沢市	広坂	2	2	5
+36.56191	136.65327	おでん菊一			restaurant							japanese
+36.56181	136.65334	紳士洋品オーダシャツの金港堂				clothes
+36.56185	136.65318	BAR NEST			bar
+36.56188	136.65315	ふたつ			restaurant							izakaya
+36.56174	136.65324	餃子のかっちゃん			restaurant
+36.56192	136.65287	らーめん前田慶次朗			restaurant							ramen
+36.56174	136.65299	ミュージックバー ミンシア			bar
+36.56173	136.65300	香林坊ジビルバ			pub
+36.56170	136.65299	バー キナセ			bar
+36.56153	136.65293	うなぎ福利			restaurant							japanese
+36.56130	136.65283	あんやと裏片町店			restaurant							japanese;izakaya
+36.56127	136.65281	焼肉酒場 吟べこ			restaurant							yakiniku;japanese
+36.56139	136.65285	串天ぷらスタンド ソル兵衛			restaurant							japanese;tempura
+36.56128	136.65295	希助 金沢店			restaurant							japanese
+36.56122	136.65292	やきとり鳥珍や			restaurant
+36.56117	136.65292	パリキング			restaurant							japanese;izakaya
+36.56108	136.65270	鮮魚酒場じわもん			restaurant							japanese;izakaya
+36.56117	136.65278	ニコバー金沢店			bar
+36.56115	136.65277	ごいし奴２			restaurant							japanese;izakaya
+36.56113	136.65275	ラーメン酒場 カドの樽造			restaurant							ramen
+36.56125	136.65261	和ごころ菫			restaurant							japanese;izakaya
+36.56126	136.65258	川端鮮魚店本店			restaurant							sushi
+36.56132	136.65251	スカラ			restaurant							italian
+36.56134	136.65230	Tobira			bar
+36.56137	136.65239	厨しんさく			restaurant
+36.56140	136.65230	韓国食堂 プルプル			restaurant							korean
+36.56138	136.65222	木倉町クサムラ			restaurant							japanese;izakaya
+36.56155	136.65220	わ食場はす家			restaurant							japanese;izakaya
+36.56153	136.65225	木倉町バルランプ			restaurant							japanese;izakaya
+36.56152	136.65230	Men'sシンボ				clothes
+36.56152	136.65247	旬肴みかど			restaurant
+36.56141	136.65254	大関			restaurant
+36.56084	136.65343	Takeuchi Bridal				clothes
+36.56091	136.65360	時蔵				watches
+36.56076	136.65372	ＷＩＮＧ 金沢店				watches
+36.56066	136.65377	ディファレンス				clothes
+36.56061	136.65380	Suit Select				clothes
+36.56076	136.65346	あんだーぐらうんどてーぶる			restaurant							japanese;izakaya
+36.56070	136.65354	ジャンティール				clothes
+36.56065	136.65358	Mizube				cosmetics
+36.56034	136.65390	銀座ダイヤモンドシライシ				jewelry
+36.56052	136.65381	炉端焼きと土鍋ご飯 ひじょうしき			restaurant							japanese;izakaya
+36.55972	136.65451	Kaname Inn Tatemachi					hotel
+36.55970	136.65425	ルーゼル金沢				clothes
+36.55971	136.65182	きものサロン金澤紅屋				clothes
+36.55964	136.65177	金澤おでん 赤玉本店			restaurant							japanese
+36.55960	136.65172	JIGGER BAR St.Louis			bar
+36.55956	136.65168	メープルハウス片町店			cafe							dessert
+36.56171	136.65365	東京油組総本店金沢片町組			restaurant
+36.56259	136.65415	果実園			cafe
+36.56813	136.64402	長土塀児童公園						park
+36.57178	136.64585	7-Eleven				convenience
+36.56602	136.64539	すぎ				cosmetics
+36.56604	136.64445	金水寿司			restaurant							sushi
+36.56625	136.64388	クスリワカムラ				chemist
+36.56696	136.64302	曹洞宗浄住寺			place_of_worship
+36.56739	136.64407	善照坊			place_of_worship
+36.56634	136.65103	ひらみぱん			cafe							french	08:00-16:00; 18:00-22:30	金沢市	長町	1	6	11
+36.56849	136.65541	尾山町小公園						park
+36.56587	136.65462	尾山町門前緑地						park
+36.56992	136.65379	松ヶ枝緑地取付小緑道						park
+36.57119	136.65467	大衆酒場「ククリ」串とん・もつ煮込			restaurant
+36.56923	136.65565	繆念			bar
+36.57036	136.65459	Hotel Resol Trinity Kanazawa					hotel							"Musashimachi, Kanazawa, Ishikawa"				1-18
+36.56996	136.65443	IL Griego			restaurant							italian_pizza
+36.57150	136.65561	ミスタードーナツ			cafe							donut	"Mo-Th,Su 07:00-21:00; Fr-Sa 07:00-22:00"
+36.57170	136.65524	スターバックス			cafe							coffee_shop
+36.56993	136.65447	7-Eleven				convenience							24/7
+36.57037	136.65499	ドトールコーヒーショップ			cafe							coffee_shop		金沢市	下堤町		7
+36.57128	136.65495	Lawson				convenience
+36.57059	136.65464	金沢カプセルホテル武蔵町					hostel						15:00-11:00				1	17
+36.56958	136.65521	伊太バル ブルーチェ ユニゾイン金沢百万石通り店			restaurant							japanese
+36.56650	136.65408	加賀てまり毬屋				gift							"Mo, Th-Su 09:30-18:00"	金沢市	尾山町		5	7
+36.57121	136.65553	かいてん寿し大倉			restaurant							sushi	"Mo-Tu,Th-Fr 10:30-18:00; We off; Sa-Su,PH 10:30-19:00"
+36.57116	136.65530	ファミリーマート				convenience							06:00-24:00
+36.56843	136.65452	ファミリーマート				convenience							24/7	金沢市	上堤町		1	15
+36.56818	136.65407	KUMU Kanazawa by THE SHARE HOTELS					hotel							金沢市	上堤町		2	40
+36.56892	136.65468	Mitsui Garden Hotel					hotel
+36.56641	136.65456	Blanket Cafe			cafe								"We-Su 11:00-18:00, Sa 19:00-22:00"
+36.56647	136.65441	水茶屋			cafe
+36.57138	136.65493	M'ZA				books
+36.57062	136.65504	the square hotel					hotel
+36.57073	136.65506	BANKRES STREET CAFE			cafe								07:00-17:00
+36.56643	136.65273	軽食喫茶　紅梅			cafe
+36.57196	136.65498	金沢エムザ				department_store
+36.57175	136.65504	キャンドゥ				variety_store
+36.56981	136.65358	Shaq Bighouse					hostel
+36.57093	136.65059	Kulton Hotel -  Kulton Apartment					hotel
+36.57112	136.65448	旧栄町								memorial
+36.57223	136.65471	住吉市場跡地								memorial
+36.57001	136.65447	セブン-イレブン				convenience							"Mo-Su,PH 00:00-00:00"
+36.56891	136.65422	Minn Kanazawa					hotel
+36.57211	136.65439	bimota				clothes
+36.57130	136.65303	Teä-Ta			cafe							tea
+36.56840	136.65156	Townsfolk Coffee			cafe							coffee_shop
+36.56955	136.65555	さか根			restaurant
+36.56973	136.65555	Yabuken Soba			restaurant								"We-Mo 11:30-14:30, 18:00-19:30"
+36.57110	136.65523	定食SAKABAとも家			restaurant							regional	Su-We 10:00-22:00; Fr-Sa 10:00-23:00
+36.56630	136.65071	お多福 長町店			restaurant
+36.56944	136.65536	さぶろうべい 尾山町店			restaurant
+36.57095	136.65555	VacationRent金沢					hostel
+36.57085	136.65548	29LaB BURGER			restaurant								11:00-21:00
+36.57132	136.65564	すゞめ				confectionery							"Mo,We-Sa 10:00-16:00; Tu,Su off"
+36.57136	136.65548	まんぷく屋			fast_food							chinese;regional	"Mo-Tu,Th-Su 08:30-15:30; We off"
+36.57125	136.65535	むすび			fast_food								11:00-17:00
+36.57116	136.65559	昆布の比賀				deli							"Mo-Tu,Th-Sa 10:30-18:00; We,Su off"
+36.57115	136.65542	喫茶閼珈			cafe							coffee_shop	"Mo-Sa 08:00-16:30; Su,PH off"
+36.57140	136.65562	丸年				clothes							"Mo-Tu,Th-Su 10:00-18:30; We off"
+36.57144	136.65565	八千屋			restaurant							japanese	10:30-22:30
+36.57149	136.65566	カレーのチャンピオン			restaurant							curry	11:00-16:00; Jan 01-02 off
+36.56610	136.65420	AVIREX				clothes
+36.57107	136.65543	コメヤ薬局				chemist							06:00-24:00
+36.56802	136.65398	Joining			restaurant
+36.56816	136.65355	Hotel Intergate Kanazawa					hotel
+36.56754	136.65394	Tokyu Stay Kanazawa					hotel
+36.56632	136.65411	Avirex				clothes
+36.56743	136.65392	KANADE café			cafe								Mo-Su 11:00-18:00
+36.57214	136.65512	TSUTAYA				books							Mo-Su 10:00-19:00
+36.56602	136.65448	Samurai Gift				gift
+36.56815	136.65355	Intergate Hotels					hotel
+36.57765	136.63527	二口町小緑地						park
+36.57361	136.63134	若宮小緑道						park
+36.57745	136.63512	そば処 大藪			restaurant							japanese
+36.57404	136.63096	珉来			restaurant							chinese
+36.57429	136.63186	くるまやラーメン			restaurant							ramen		金沢市	若宮	1	143
+36.57583	136.63757	金沢彩の庭ホテル					hotel
+36.57671	136.64244	金光堂 (時計店)				variety_store
+36.57889	136.63694	ステーキ宮 金沢中央店			restaurant
+36.57402	136.64070	マルエー元菊店				supermarket
+36.57460	136.64798	とと屋			pub
+36.57547	136.64814	ブッチャーズ百万石			restaurant
+36.57367	136.64440	元菊町北小公園						park
+36.57721	136.64654	北安江町小緑地						park
+36.57671	136.64625	広岡町小緑地						park
+36.57669	136.64632	日吉町小緑地						park
+36.57682	136.64371	駅西第３土地区画緑道						park
+36.57797	136.64876	もてなしドーム					attraction
+36.57478	136.64521	金澤どぜう きふじん			pub								"11:00-15:00, 17:00-21:30"
+36.57388	136.64897	神鮮 和さび			pub
+36.57450	136.64880	手羽先てばや			pub
+36.57404	136.64893	The ARATAKE -あら竹			pub
+36.57711	136.64881	旧玉井町								memorial
+36.57401	136.64881	寿司 大貴			restaurant
+36.57748	136.64714	おでん山さん			pub							oden	11:00-21:30
+36.57839	136.64734	廻る富山湾 すし玉			restaurant							sushi	11:00-21:00; Jan 01 off
+36.57874	136.64756	100banMART				supermarket							09:00-20:30
+36.57525	136.64880	山下屋			restaurant							能登牛専門ステーキ
+36.57455	136.64810	ばんばん			restaurant
+36.57455	136.64805	ホルモン大阪			restaurant
+36.57477	136.64824	雀や金沢駅前店			restaurant
+36.57396	136.64777	GOEN			pub							japanese;regional;seafood	Mo-Sa 17:00-24:00; Su 17:00-23:00
+36.57439	136.64799	bar Bonita			bar
+36.57442	136.64797	ワイン食堂ソワカ			restaurant
+36.57443	136.64793	Amigo			restaurant							pizza
+36.57805	136.64802	金沢							station
+36.57765	136.64664	アパホテル					hotel
+36.57865	136.64756	7-Eleven				convenience							05:00-01:30
+36.57805	136.64515	あおぞら薬局			pharmacy
+36.57886	136.64754	駅の蔵			pub
+36.57809	136.64640	サイゼリヤ			restaurant							italian	10:00-00:00	金沢市		広岡一丁目	9	25
+36.57816	136.64625	塚田農場			pub
+36.57805	136.64651	さかなや道場			pub
+36.57821	136.64620	金沢回転寿司 輝らり			restaurant							fish;sushi
+36.57796	136.64663	ローソン				convenience							24/7
+36.57774	136.64679	Seattle's Best Coffee			cafe							coffee_shop
+36.57301	136.64722	セブン-イレブン				convenience
+36.57661	136.64432	エキセー電化				electronics
+36.57540	136.64493	新村洋服店				clothes
+36.57605	136.64380	アート薬局			pharmacy
+36.57617	136.64392	麺屋 達			fast_food							noodle;ramen
+36.57621	136.64396	はんこ屋さん21				stationery
+36.57422	136.64717	べに屋			pub							japanese;regional;seafood	Mo-Sa 17:00-24:00; Su off
+36.57390	136.64902	居ろは			restaurant
+36.57393	136.64845	銀炉			pub
+36.57885	136.64897	やかん体、転倒する。					viewpoint
+36.57852	136.64737	酉笑。			pub							japanese	11:00-22:30
+36.57561	136.64799	せん			restaurant							japanese;seafood
+36.57553	136.64809	茜どき			restaurant							japanese;seafood
+36.57545	136.64856	ファミリーマート				convenience
+36.57880	136.64793	スターバックス			cafe							coffee_shop	Mo-Su 07:00-23:00
+36.57599	136.64841	セブンイレブン				convenience							24/7
+36.57778	136.64709	魚菜屋			restaurant							japanese;seafood;sushi	11:00-21:00
+36.57444	136.64714	金沢味食亭 よし久			restaurant							japanese
+36.57801	136.64653	AB HOTEL					hotel
+36.57806	136.64759	あんと				gift							Mo-Su 10:00-20:00
+36.57881	136.64861	お土産処				gift							Mo-Su 07:00-21:00
+36.57889	136.64868	白山そば			restaurant							soba
+36.57492	136.64623	ホテルルートイン金沢駅前					hotel
+36.57654	136.64590	セブン-イレブン				convenience
+36.57870	136.64767	ヴィアイン					hotel
+36.57757	136.64696	菜香樓			restaurant							chinese	10:00-21:00
+36.57751	136.64709	金沢肉食堂			restaurant							japanese	11:00-21:00
+36.57744	136.64724	加賀屋			restaurant							japanese	"Mo-Fr 11:00-15:00,17:00-21:00; Sa-Su 11:00-21:00"
+36.57726	136.64752	8番らーめん			restaurant							ramen	10:00-22:00
+36.57735	136.64762	ゴーゴーカレー			restaurant							japanese;curry	10:00-22:00
+36.57743	136.64746	鮨 歴々			restaurant							japanese;seafood;sushi	11:00-22:00
+36.57755	136.64718	黒百合 季節料理・おでん			restaurant							japanese	11:00-21:30
+36.57756	136.64713	金沢まいもん寿司			restaurant							japanese;seafood;sushi	11:00-21:30
+36.57766	136.64702	金沢かつぞう			restaurant							japanese	11:00-21:30
+36.57782	136.64712	すずめ			cafe							japanese;dessert	08:30-20:00
+36.57743	136.64764	佃の佃煮				deli							08:30-20:00
+36.57741	136.64769	四十萬谷本舗				deli							08:30-20:00
+36.57751	136.64793	マクドナルド			fast_food							burger	07:00-22:00
+36.57745	136.64789	杉野屋与作				deli							08:30-20:00
+36.57748	136.64786	鮨蒲本舗河内屋				deli							08:30-20:00
+36.57750	136.64775	ぶった農産				deli
+36.57753	136.64779	まるろく				deli
+36.57754	136.64773	金沢ヤマト醤油味噌				deli
+36.57758	136.64776	かわに風土				deli
+36.57762	136.64779	ダシの三幸				deli
+36.57759	136.64784	北珍 肴の匠				deli
+36.57757	136.64792	味の十字屋				deli							08:30-20:00
+36.57758	136.64799	たなつや				deli							08:30-20:00
+36.57769	136.64786	ひゃくまんぞく亭				deli							08:30-20:00; Jan 01 off
+36.57772	136.64773	鰤のたたき潮屋				deli							08:30-20:00
+36.57773	136.64768	金澤玉寿司				deli							08:30-20:00
+36.57776	136.64773	ますのすし本舗 源				deli							08:30-20:00
+36.57781	136.64776	大友楼				deli							08:30-20:00
+36.57785	136.64780	芝寿し				deli							08:30-20:00
+36.57754	136.64796	天狗中田				deli							08:30-20:00
+36.57833	136.64748	SAKE食堂			pub							japanese;regional	09:00-23:00
+36.57850	136.64761	不室屋カフェ			cafe							japanese;coffee_shop;dessert	09:00-21:00
+36.57846	136.64753	かなえきのちくわ			restaurant							japanese	11:00-21:00
+36.57840	136.64748	白鷺			restaurant							ramen	11:00-21:00
+36.57829	136.64740	ぶどうの森			cafe								11:00-21:00
+36.57824	136.64736	吉野家			fast_food							beef_bowl;japanese	07:00-21:30
+36.57837	136.64741	カンパーニュ			restaurant							italian	"Mo-Th,Su 07:00-22:30; Fr-Sa 07:00-23:00"
+36.57856	136.64754	ドンク			cafe							bakery	07:00-21:00
+36.57856	136.64743	マツモトキヨシ			pharmacy								09:00-21:00
+36.57847	136.64747	オリエンタルブルーイング			restaurant								11:00-22:00
+36.57857	136.64732	そじ坊			restaurant							japanese	11:00-21:30
+36.57849	136.64727	侍			restaurant							ramen	11:00-22:00
+36.57845	136.64734	温野菜			restaurant							japanese	"Mo-Fr 11:00-15:00,17:00-23:00; Sa-Su,PH 11:00-23:00"
+36.57800	136.64829	セブンイレブン改札内				convenience							05:40-21:00
+36.57820	136.64763	セブンイレブン				convenience							06:00-20:00
+36.57854	136.64762	近江町コロッケ			fast_food								10:00-18:00
+36.57558	136.64474	金澤串揚げ ざしき笑し			pub
+36.57399	136.64767	町中華 吉吉飯店mini			restaurant							chinese	Mo-Sa 18:00-02:00; Su off
+36.57395	136.64786	串揚げ いやさか			pub							japanese	Mo-Sa 17:00-02:00; Su off
+36.57769	136.64718	Matchamon			cafe							tea	Mo-Su 08:30-20:00
+36.57829	136.64734	土木			fast_food
+36.57636	136.64928	ホテル日航金沢					hotel							金沢市	本町	2丁目		15-1
+36.57567	136.65465	Sally's Cafe			cafe
+36.57494	136.65287	仁隋寺			place_of_worship
+36.57486	136.65049	願慶寺			place_of_worship
+36.57496	136.65201	照教寺			place_of_worship
+36.57539	136.65059	長田亭			cafe
+36.57709	136.65006	ガーデンホテル金沢					hotel
+36.57734	136.65388	Guesthouse Namaste					guest_house
+36.57345	136.65508	安江町緑地						park
+36.57311	136.65189	文殊院			place_of_worship
+36.57592	136.65162	ファミリーマート				convenience
+36.57677	136.65049	ひので屋					hotel
+36.57659	136.65077	高崎屋			restaurant							japanese;seafood	"Mo-Tu,Fr-Su 11:30-14:00,17:30-22:00; We-Th off"
+36.57727	136.65114	キバヤシ					hotel
+36.57678	136.65018	金沢茶屋					hotel
+36.57667	136.65304	中華食堂　此の花亭			restaurant							chinese
+36.57357	136.65125	旧白銀町								memorial
+36.57540	136.64991	旧田丸町								memorial
+36.57472	136.65250	旧弓ノ町								memorial
+36.57444	136.65358	むさし坊			restaurant							soba
+36.57517	136.65065	大衆居酒屋ランタン			restaurant
+36.57628	136.65242	かじ亭			restaurant							japanese		石川県金沢市本町1-9-5
+36.57779	136.65131	Good Neighbours Hostel					hostel							Kanazawa				4-19
+36.57657	136.65389	バッカナーレ			restaurant
+36.57260	136.65502	ANAホリデイイン金沢スカイ					hotel
+36.57603	136.65035	かはめ			restaurant							asian;japanese;barbecue	Tu-Su 17:00-23:00
+36.57595	136.65021	能登車座			restaurant							japanese;fish;asian	"Mo-Su 11:00-14:00, 18:00-20:30"
+36.57556	136.65164	モンベル金沢店		Mont-bell 金沢店		outdoor							Mo-Su 10:00-20:00				5	3
+36.57627	136.64951	鮨と麺 うまい門			restaurant							seafood;sushi;japanese;noodle
+36.57701	136.65115	Blue Hour Kanazawa					guest_house							金沢市	此花町	3		3
+36.57690	136.65112	九十九			restaurant
+36.57691	136.65121	海ん中			pub									金沢市	此花町	3		3
+36.57792	136.65082	加賀料理 大名茶家			restaurant							japanese
+36.57778	136.64911	鼓門					attraction
+36.57689	136.65249	此花町小学校跡地								memorial
+36.57648	136.64956	Blue Monday			cafe							coffee
+36.57382	136.65057	柴屋				clothes
+36.57383	136.65015	大笑			pub
+36.57652	136.65084	本店 加賀 彌助			restaurant							sushi
+36.57829	136.64949	北鉄金沢							station
+36.57710	136.65091	長八			restaurant							japanese;sushi;seafood
+36.57467	136.65106	マジックカフェ＆バーBELIEVE			bar								"Mo-Fr 20:00-24:00; Sa 14:00-17:00,20:00-24:00; Sa,PH 14:00-17:00"				1	20
+36.57609	136.65437	KADOYASU					guest_house
+36.57644	136.65418	麺屋 白鷺			fast_food							ramen	"Mo-Sa 11:30-14:30,18:00-22:00"
+36.57645	136.65399	酒粋 醍醐			pub
+36.57361	136.65315	升形								memorial
+36.57323	136.65400	スギ薬局			pharmacy	chemist
+36.57843	136.65197	"Game Bar - Hello, world!"			bar								Mo-Sa 20:30-04:00; Su 20:30-01:00	金沢市		此花町	９−１７	米沢ビル ３F
+36.57329	136.65523	ちょい呑みダイニング貴			restaurant							fish	Mo-Su 14:00-23:30
+36.57515	136.65136	や台ずし			restaurant
+36.57513	136.65191	桜はなび			restaurant							barbecue
+36.57753	136.65108	味村			pub								Mo-Sa 18:00-23:00; Su off
+36.57616	136.65024	丸庵			bar
+36.57816	136.65553	angolo caffè			cafe							breakfast;coffee_shop;fine_dining;italian	Th-Mo 08:00-16:00					10-1
+36.57539	136.65105	ファミリーマート				convenience							24/7
+36.57525	136.65012	かなめ			restaurant							barbecue
+36.57521	136.65061	サムギョプサルトンデムンシジャン			restaurant
+36.57600	136.65076	とり焼きたかじ			bar							chicken	Mo-Sa 18:00-23:00
+36.57595	136.65063	金沢町屋はっち			restaurant							italian	Tu-Su 18:00-23:00
+36.57781	136.65124	Tile			restaurant							japanese
+36.57846	136.65216	麺屋　達			restaurant							japanese;ramen	"Su-Th 11:00-14:30, 18:00-23:00; Fr-Sa 11:00-14:30, 18:00-00:00"
+36.57532	136.65428	藤の宿					hostel
+36.57534	136.65432	焼そば喫茶 山ランド			cafe
+36.57524	136.65416	山長			restaurant							japanese
+36.57520	136.65395	AIPINI			restaurant							italian
+36.57414	136.65452	MER RICHE			restaurant							french
+36.57423	136.65449	一誠			restaurant							japanese
+36.57366	136.65485	てらおか			restaurant							barbecue
+36.57430	136.65434	Mer Riche			restaurant							western		Kanazawa			12-28 Yasue-machi
+36.57717	136.65095	Yuzuki			restaurant							ramen
+36.57852	136.65255	焼肉ホルモン トリコ			restaurant							barbecue	Mo-Su 17:00-02:00
+36.57858	136.65141	つぼ八			pub
+36.57844	136.65208	encino			bar
+36.57843	136.65211	HOTEL TRIM					hotel
+36.57844	136.65203	味処 たか木			restaurant
+36.57846	136.65213	くせもの			pub
+36.57865	136.64927	Mælk				pastry
+36.57891	136.64961	Naughtiam				bag
+36.57880	136.64945	Uniqlo				clothes
+36.57988	136.64345	HOTEL MYSTAYS PREMIER					hotel
+36.57994	136.64383	セブン-イレブン				convenience
+36.57972	136.64818	スターバックス			cafe							coffee_shop	Mo-Su 07:00-23:00
+36.57983	136.64831	すし食いねぇ！			restaurant							sushi
+36.57947	136.65178	大笑			pub
+36.57896	136.65310	City Market				supermarket
+36.57898	136.64934	モチクリーム				confectionery
+36.57904	136.64979	Diesel				clothes
+36.57930	136.65400	Cucina Numma			restaurant							italian; japanese
+36.57896	136.65032	金沢炉端あっぱれ			pub
+36.57933	136.64964	しゃぶ菜金沢フォーラス			restaurant								Mo-Su 11:00-22:00
+36.56131	136.65568	カトリック金沢教会	金澤天主教會		place_of_worship												1	54
+36.56478	136.65887	戌亥櫓跡								ruins
+36.56325	136.66005	辰巳櫓跡								ruins
+36.56157	136.65812	金沢能楽美術館					museum						Tu-Su 10:00-18:00	Kanazawa			1-2-25
+36.56027	136.65676	広坂１丁目三角緑地						park
+36.56150	136.65732	山徳			cafe
+36.56154	136.66201	銅像の台座石								memorial
+36.56263	136.66205	榮螺山									peak
+36.56435	136.66205	Kenrokuen Garden					attraction
+36.55994	136.66115	Le musee de Kanazawa			cafe
+36.56085	136.65593	いたる			pub							sushi	Mo-Sa 17:30-23:30; Su off				3	8
+36.56164	136.65801	金沢クラフト広坂				gift							"Mo off; Tu-Su,PH 10:00-18:00; Jan 01-02,Dec 30-31 off"
+36.56158	136.65891	北山堂　九谷				gift							Mo off; Tu-Su 09:30-18:00
+36.56501	136.65723	玉泉院丸庭園					attraction						"Mo-Fr 07:00-17:00, Sa-Su 07:00-21:00"
+36.56100	136.65871	フュージョン21			restaurant								10:00-20:00
+36.56153	136.65829	古都美			cafe
+36.56025	136.65645	Re:Spice			restaurant							thai
+36.56039	136.65649	Tsubomi			restaurant							japanese
+36.56054	136.65629	手打そば 更科藤井			restaurant							noodle
+36.56073	136.65607	Little Hands			restaurant
+36.56093	136.65579	中華 北京			restaurant							chinese
+36.56561	136.66166	學は以て已むべからず								memorial
+36.56556	136.66157	金沢大学誕生の地								memorial
+36.56453	136.66173	皇太子殿下御結婚奉祝記念碑								memorial
+36.56183	136.65625	能作				gift							Mo-Su 10:00-19:00; We off				1	60
+36.56170	136.65730	[g]ift				gift
+36.56170	136.65726	金澤ななほしカレー			restaurant							curry	Mo-Fr 11:00-14:00; Sa 11:00-19:00; Su 11:00-15:00
+36.56570	136.65961	日本100名城スタンプ35・金沢城					attraction
+36.56142	136.65731	logic			cafe								Mo-Fr 10:00-16:00
+36.56166	136.65778	Tomo Café & Cake			cafe
+36.56094	136.65952	おあしす			cafe
+36.56187	136.65584	Tandoori Chickenpox			restaurant							indian
+36.56244	136.65806	カフェ&ブラッスリー ポール・ボキューズ			cafe
+36.56240	136.65814	金沢・しいのき迎賓館 ジャルダン ポール・ボキューズ			restaurant							french
+36.56022	136.65653	ASCOLTO			restaurant							italian
+36.56051	136.65631	ふるさと食堂だらず			restaurant
+36.56250	136.65603	石川近代文学館					museum							広坂		2	2	5
+36.55953	136.66500	大東亜聖戦大碑								memorial
+36.56182	136.66651	松山寺			place_of_worship
+36.56387	136.66441	加賀友禅 伝統産業会館					museum
+36.56565	136.66873	横山町児童公園						park
+36.55964	136.66875	木曽坂					attraction
+36.56211	136.66385	明治紀念之標								memorial
+36.56318	136.66326	眺望台					viewpoint
+36.56159	136.66385	竜石								memorial
+36.56162	136.66457	芭蕉の句碑								memorial
+36.56145	136.66470	山崎山									peak
+36.56274	136.66348	雁行橋								memorial
+36.56048	136.66286	金澤神社			place_of_worship
+36.56581	136.66353	Kururu Cafe			cafe
+36.56553	136.66232	前田利家公之像								memorial
+36.56507	136.66261	紺屋坂								memorial
+36.56034	136.66542	セブン-イレブン				convenience
+36.56494	136.66283	手作り箸				gift
+36.56533	136.66310	Hakuichi				gift
+36.56518	136.66304	Sway Coffee Roastery			cafe	coffee
+36.56510	136.66303	和傘屋				gift
+36.57196	136.65765	市媛神社			place_of_worship
+36.57227	136.65643	武蔵街園						park
+36.57238	136.65604	袋町小緑地						park
+36.56652	136.66214	白鳥路					attraction
+36.57219	136.65568	武蔵辻								memorial
+36.57160	136.65676	廻る近江町 市場寿し			restaurant							sushi;japanese;seafood	09:30-20:00
+36.57091	136.65682	活性化広場						park
+36.56942	136.65859	香りん寿司			restaurant							sushi	"Mo-Tu, Th-Sa 11:30-13:30, 17:30-22:00"					79
+36.57047	136.65646	浅田屋旅館					hotel
+36.57086	136.66091	Nakayasu Ryokan					hotel							"Owari-cho, Kanazawa, Ishikawa"				1-10-31
+36.57063	136.66109	Ryokan Yamamuro					hotel							"Owari-cho, Kanazawa, Ishikawa"				1-2-19
+36.56967	136.66071	セブン-イレブン				convenience
+36.57182	136.65654	いきいき亭			restaurant							japanese;seafood	"Mo,We-Su,PH 07:00-15:00; Tu off"
+36.57042	136.65830	エルボールーム			restaurant													57
+36.56890	136.65651	ホテル金沢 兼六荘					hotel							金沢市	尾山町			6-40
+36.57170	136.65617	もりもり壽司			restaurant							sushi	"Mo,We-Su 10:00-17:30; Tu off"
+36.57085	136.65606	魚旨			restaurant							japanese;seafood	11:00-16:00
+36.56917	136.66127	Los Angeles			restaurant								"Mo-Fr, Su 11:00-15:00"
+36.57158	136.65801	加登長総本店			restaurant							japanese;noodle	"Mo,Th-Fr,Su 11:00-21:00; Tu 11:00-16:00; We,Sa off"
+36.57113	136.66166	ニワトキ			cafe
+36.57112	136.66206	Maison de Mizuki				pastry
+36.57060	136.65705	東出珈琲店			cafe								"Mo-Tu,Th-Sa 08:00-19:00; We,Su,PH off"
+36.57082	136.65629	井ノ弥			restaurant							japanese;seafood	"Mo-Fr 11:00-15:00,17:00-19:00; Sa 10:00-19:00; Su,PH 10:00-15:00"
+36.57090	136.65793	大友家			restaurant							japanese;seafood	"Mo-Sa 11:30-14:00,17:30-22:00; Su off"
+36.57132	136.66166	Sunny bell coffee			cafe								10:00-17:00
+36.57142	136.66131	Yamada				watches
+36.56851	136.66083	大手町								memorial
+36.57228	136.65670	coil			restaurant
+36.57130	136.66174	MARICHOU-K			restaurant							chinese	"Tu-Su 11:00-14:45, 18:00-21:30"
+36.57187	136.65578	近江町市場			marketplace
+36.57076	136.65590	一番星			restaurant							japanese;seafood	11:00-20:00
+36.57114	136.65586	近江町食堂			restaurant							japanese;seafood	"Mo-Sa 10:30-15:00,17:00-22:00; Su 10:30-20:00"
+36.57094	136.65681	じもの亭			restaurant							regional;japanese;seafood	"Mo-Sa 11:00-15:00; Su,PH 09:00-15:00"
+36.57209	136.65721	Soki					hotel						24/7					2-1
+36.56865	136.65850	金澤屋珈琲店			cafe							coffee_shop
+36.57179	136.65699	スギ薬局			pharmacy								Mo-Su 09:00-22:00
+36.57083	136.65620	金沢カレー研究工房			restaurant							curry	"Th-Tu 10:00-14:30, 18:00-22:00"
+36.57029	136.65606	すし処 大国鮨			restaurant							sushi	"Th-Tu 11:00-13:00, 17:00-18:00"					31
+36.57204	136.66099	Fuwari			restaurant
+36.57059	136.65620	Hide and Seek			cafe								Mo-Su 08:00-18:30
+36.57076	136.65617	鮨　歴々			restaurant							japanese;seafood;sushi	"Mo-Su 11:00-14:30, 17:30-22:00"
+36.56919	136.65871	KURO Machiya Heritage Hotel					hotel
+36.56958	136.65876	OTAS			cafe
+36.57129	136.66037	Ihinoka			restaurant
+36.56932	136.65570	コルサロ			restaurant							italian
+36.57148	136.65611	金沢どら焼き堂				confectionery							"Mo-Tu,Th-Su 08:30-16:30; We off"
+36.57082	136.65660	Biquette Bonbons				confectionery							"Mo,Su off; Tu-Sa 10:00-16:00"
+36.57138	136.65610	オーミスーパー				clothes							"Mo-Sa 09:00-17:30; Su,PH 10:00-17:00"
+36.57139	136.65593	能登牛たくみ				deli							"Mo-Th off; Fr-Su,PH 10:00-16:00"
+36.57134	136.65591	海藻ライフ				deli							08:00-15:00
+36.57130	136.65582	近江町ラーメン			restaurant							ramen	"Mo-Tu,Th-Su 10:00-15:30; We off"
+36.57131	136.65572	まるひな良縁堂				deli							09:00-17:00
+36.57157	136.65567	紙文房あらき				stationery							Mo-Fr 08:30-18:00; Sa-Su 09:30-17:00
+36.57148	136.65595	ダイヤモンドL Ⅱ				deli							"Mo-Sa 08:00-18:00; Su,PH off"
+36.57160	136.65611	潮屋			restaurant							japanese;seafood	"Mo-We,Fr-Su 10:00-15:00; Th off; Jan 01 off"
+36.57176	136.65629	二六			ice_cream								09:00-17:00
+36.57186	136.65631	PETRA			cafe							coffee_shop	08:00-16:00
+36.57113	136.65572	まるこう商店				deli							"Mo,We-Su 08:30-17:00; Tu off"
+36.57120	136.65567	市場めし　あまつぼ			restaurant							japanese;seafood	"Mo-Tu,Th-Su 08:00-21:00; We off"
+36.57115	136.65597	刺身屋			restaurant							sushi;japanese;seafood	"Mo-Fr 10:30-21:00; Sa-Su,PH 09:30-21:00; Jan 01-04 off"
+36.57116	136.65601	中屋食品				deli							"Mo-Sa 08:30-17:00; Su,PH off"
+36.57114	136.65606	蒲富士食品				deli							"Mo-Sa 08:30-17:30; Su,PH off"
+36.57108	136.65599	近江町ととと			restaurant							japanese;seafood	"Mo-Tu,Th-Su 10:00-17:00; We off"
+36.57103	136.65608	海鮮つるや			restaurant								"Mo-Fr,Su 07:00-17:00; Sa 07:00-19:00"
+36.57180	136.65640	鳥由				deli							Mo-Sa 09:00-17:00; Su off
+36.57082	136.65600	奥野菓子舗				confectionery							"Mo-Sa 09:30-17:00; Su,PH off"
+36.57078	136.65606	能加万菜と成屋			restaurant							japanese;seafood	07:00-15:00
+36.57074	136.65600	能加万菜市場屋			restaurant							japanese;seafood	08:00-18:00
+36.57070	136.65620	キャラバンサライ			cafe							coffee_shop	09:00-17:30
+36.57088	136.65617	やおき			restaurant							japanese	"Mo,Th-Su 11:00-14:30,16:30-20:30; Tu-We off"
+36.57095	136.65619	鰻ジロー			restaurant							japanese;seafood	10:00-16:00
+36.57098	136.65625	鮨えのめ			restaurant							sushi;japanese;seafood	10:00-16:00
+36.57101	136.65620	石丸食品				deli							"Mo,We-Su 10:00-15:00; Tu off"
+36.57089	136.65629	豆腐屋しば田				deli							09:00-17:00
+36.57073	136.65638	金沢プリン亭				confectionery							"Mo-Tu,Th-Su,PH 10:00-16:00; We off"
+36.57079	136.65639	海道屋				deli							08:00-18:00; Jan 01-03 off
+36.57083	136.65640	海鮮丼ゆたか水産			restaurant							japanese;regional;seafood	"Mo-Tu,Th-Su,PH 07:00-15:00; We off"
+36.57091	136.65641	近江町市場寿し			restaurant							sushi	09:30-20:00
+36.57096	136.65641	あか井屋				clothes							"Mo-Sa 10:00-17:00; Su,PH off"
+36.57100	136.65669	海鮮丼屋ひら井			restaurant							japanese;regional;seafood	"Mo-Tu,Th-Fr 11:00-15:30; We off; Sa-Su,PH 10:30-15:30"
+36.57098	136.65701	舟楽			restaurant							japanese;regional;seafood;sushi	"Mo-Fr 09:00-17:00; Sa-Su,PH 09:00-15:00"
+36.57102	136.65727	旬彩焼(大松水産)			restaurant							japanese;seafood;regional	"Mo-Tu,Th-Fr 09:00-15:00; We off; Sa-Su,PH 09:00-15:30"
+36.57113	136.65748	ぶった農産				deli							"Mo-Tu,Th-Su 09:00-15:30; We off"
+36.57116	136.65735	潮屋近江町				deli							09:00-17:00
+36.57114	136.65706	いっぷく横丁			food_court							japanese;regional;seafood	"Mo,Th-Su,PH 09:00-17:00; Tu-We off"
+36.57132	136.65658	百万石うどん			restaurant							udon	"Mo-Tu 08:30-15:00; We off; Th-Sa 08:00-15:00; Su,PH 08:30-13:30; Jan 01-04 off"
+36.57139	136.65666	岩内蒲鉾店				deli							"Mo-Sa 08:00-17:00; Su,PH off"
+36.57145	136.65681	カナカン・ジョイ				supermarket							Mo-Sa 07:30-16:00; Su off
+36.57140	136.65784	もりもり寿し			restaurant							sushi;japanese;seafood	08:00-16:30
+36.57164	136.65668	まるか				deli							08:00-17:00
+36.57165	136.65673	ごはんやたつや			restaurant								Mo-Sa 11:30-15:00; Su off
+36.57168	136.65678	近江町のりちゃん			restaurant								"Mo-Th,Su,PH 10:00-16:00; Fr-Sa 10:00-16:00,17:00-21:00"
+36.57170	136.65686	カキマニア			restaurant							japanese;seafood	Mo off; Tu-Su 10:30-17:00
+36.57170	136.65692	近江町山さん			restaurant							sushi;japanese;seafood	09:00-16:00
+36.57180	136.65672	今川焼寿美田				confectionery							"Mo-We,Fr-Su 10:00-17:00; Th off"
+36.57174	136.65670	近江町珈琲			cafe							coffee_shop	"Mo,Th-Su 08:30-17:30; Tu-We off"
+36.57140	136.65571	鮮彩えにし			restaurant							japanese;seafood	"10:00-15:00,17:00-21:00"
+36.57144	136.65574	仙桃広東料理			restaurant							chinese	"11:00-15:00,17:00-21:00"
+36.57149	136.65580	うどん・そば麺丼や			restaurant							japanese;seafood;udon	"Mo,We-Su 11:00-21:00; Tu off"
+36.57157	136.65582	口福			restaurant							japanese;seafood	"Mo,We-Su 11:00-22:00; Tu off"
+36.57153	136.65573	市の蔵			restaurant							japanese;seafood	11:00-22:00
+36.57163	136.65578	近江屋伝兵衛			restaurant							japanese;sushi;seafood	Mo-Fr 11:00-20:00; Sa 11:00-20:30; Su 11:00-19:30
+36.57162	136.65591	海鮮丼家ひら井			restaurant							japanese;seafood	"Mo-Tu,Th-Fr 11:00-17:00; We 11:00-15:30; Sa-Su,PH 10:30-17:00; Jan 01 off"
+36.57158	136.65573	ラーメンみなと屋			restaurant							ramen	11:00-19:00
+36.57167	136.65588	こだわり玉子だし巻き屋				deli							09:00-17:00
+36.57168	136.65595	能登の台所				deli							"Mo-Tu,Th-Su 10:00-15:30; We off"
+36.57167	136.65610	マツモトキヨシ				chemist							09:00-20:00
+36.57133	136.65632	海鮮丼いちば			restaurant							japanese;seafood	09:00-15:00
+36.57138	136.65636	海道屋				deli							08:00-18:00; Jan 01-03 off
+36.57147	136.65655	ダイヤモンド				supermarket							"Mo-Sa 08:00-18:00; Su,PH off"
+36.57141	136.65650	近江町どてや			restaurant								09:00-19:00
+36.57121	136.65689	七福丸		七福丸	restaurant								"Mo,Th-Su 09:00-17:00; Tu-We off"
+36.57125	136.65701	六角		六角	pub								"Mo,Th-Su 09:00-17:00; Tu-We off"
+36.57120	136.65700	いっぷく屋			restaurant							japanese;seafood;regional	"Mo,Th-Su 09:00-17:00; Tu-We off"
+36.57121	136.65676	大口水産 焼き焼きコーナー			restaurant							japanese;regional;seafood	"Mo-Tu,Th-Su 09:00-15:00; We off"
+36.57070	136.65777	living			restaurant								"Mo-We,Fr-Su 16:00-23:00; Th,We[-1,1,3] off"
+36.57054	136.65762	Cafe HOTEL PACIFIC			cafe								08:00-22:00
+36.57145	136.65600	近江町クロッケ			fast_food
+36.57156	136.65616	Kanazawa Dorayakido				confectionery							Mo-Su 08:30-16:30
+36.57127	136.65668	Nikuo			fast_food
+36.56928	136.66359	寺島蔵人邸跡					museum
+36.56711	136.66310	竹屋			cafe
+36.57090	136.66716	徳田秋聲記念館					museum						09:30-17:00
+36.57192	136.66553	東山河岸緑地						park
+36.57230	136.66363	主計町茶屋街					attraction
+36.56950	136.66390	金沢菓子木型美術館					museum						Mo-Su 09:00-17:00	金沢市	大手町
+36.57233	136.66646	Hakuici		箔一（金箔霜淇淋）	ice_cream
+36.57225	136.66720	sui-ren			bar
+36.57209	136.66760	Ryomon			restaurant
+36.57207	136.66663	Higashiyama Wakon			restaurant
+36.57120	136.66416	HUM&Go			cafe
+36.57197	136.66794	Fluffy			cafe
+36.57091	136.66352	石川縣里程元標								memorial
+36.57221	136.66494	鮨処 たかしま			restaurant							sushi	"Mo-Su 13:30-14:00, 17:00-22:00"					1-33
+36.57158	136.66820	波の綾			restaurant							japanese;sushi	Fr-Tu 11:00-18:00
+36.56853	136.66404	スギ薬局			pharmacy								24/7
+36.56878	136.66408	Unfini				confectionery
+36.57168	136.66707	BONNY BUTTERFLY			cafe								Mo-Su 10:00-18:00
+36.57145	136.66399	Barrier			restaurant							local	Mo-Su 12:00-22:30
+36.57097	136.66319	Sonrisa			restaurant							spanish
+36.57142	136.66485	北鐵金澤/拉麵			restaurant							ramen
+36.57101	136.66267	Meimei			restaurant							chinese
+36.57098	136.66412	あおぞら薬局			pharmacy
+36.57132	136.66392	岡薬局			pharmacy
+36.57122	136.66424	THE SHAREHOTELS HATCHi					hotel
+36.57177	136.66407	はやし				confectionery
+36.57155	136.66400	八百萬本舗				gift
+36.56991	136.66439	大樋美術館					museum
+36.57028	136.66446	金城樓			restaurant							japanese;regional
+36.57066	136.66380	東田薬店			pharmacy
+36.56846	136.66467	ファミリーマート				convenience							24/7
+36.56869	136.66441	幸兵衛寿し			restaurant							sushi
+36.56945	136.66391	森八				confectionery							Mo-Su 09:00-18:00	金沢市		大手町
+36.57230	136.66769	森八				confectionery
+36.57231	136.66795	Fumuroya				confectionery							Mo-Su 10:00-17:30
+36.57213	136.66616	Crepe kimiya			cafe							crepe	Mo-Su 10:00-18:00
+36.56093	136.67141	天神町児童公園						park
+36.55991	136.67426	天神町緑地						park
+36.56192	136.66986	扇町ふれあい緑地						park
+36.55942	136.67307	天神町通り					attraction
+36.55985	136.67120	馬坂					attraction
+36.56950	136.67110	卯辰山公園						park
+36.57216	136.67174	子来町さくら公園						park
+36.56685	136.67362	常盤町緑地						park
+36.56670	136.67131	材木町緑地						park
+36.56892	136.67274	東御影町小公園						park
+36.56921	136.67137	東御影町小緑地						park
+36.57123	136.66914	観音町緑地						park
+36.56967	136.67057	泉鏡花句碑								memorial
+36.57176	136.66898	五本松					viewpoint
+36.56958	136.67352	Toyokuni Jinja Shire			place_of_worship
+36.56969	136.67353	Utatsu Tenmangu Shire			place_of_worship
+36.56980	136.67356	Atago Jinjia Shire			place_of_worship
+36.56995	136.67490	Zenmyoji Temple			place_of_worship
+36.57109	136.66950	観音院			place_of_worship											3	4	2
+36.57184	136.66943	寶泉寺			place_of_worship									金沢市	子来町
+36.57234	136.67068	伝灯院			place_of_worship
+36.57029	136.67260	卯辰山花菖蒲園					attraction
+36.56942	136.67116	Les mailles			restaurant							french	"Th-Mo 12:00-15:00, 18:00-22:00"					58-2
+36.56989	136.66983	六角堂Grill＆Bar			restaurant							steak_house
+36.57030	136.66957	松魚亭			restaurant							japanese	"Th-Tu 11:30-14:30, 17:00-22:00"
+36.57145	136.67035	卯蕎			restaurant							japanese;soba	Mo-Su 11:30-14:30
+36.57277	136.65680	Paparoku			restaurant
+36.57445	136.65614	美春			cafe
+36.57239	136.65855	Fuwari			restaurant
+36.57565	136.65739	ひょうたん児童公園						park
+36.57432	136.65574	横安江町広場						park
+36.57239	136.65607	武蔵ヶ辻小緑地						park
+36.57255	136.65678	美味しい本屋さん OH LIFE（オー ライフ）			cafe							sandwich	09:30-18:00
+36.57443	136.65667	あのんね堂				bakery
+36.57271	136.65594	鮨 えのめ			restaurant
+36.57276	136.65569	ホテルフォルツァ金沢					hotel
+36.57599	136.65650	マルエー 彦三店				supermarket							Mo-Su 09:30-22:30
+36.57364	136.65633	あぶら屋			restaurant									金沢市
+36.57840	136.65618	西源寺			place_of_worship
+36.57265	136.65682	I’m			pub
+36.57376	136.66599	金沢市立安江金箔工芸館					museum						09:30-17:00
+36.57388	136.66680	東山木町緑地						park
+36.57291	136.66743	東山１丁目小公園						park
+36.57256	136.66668	ひがし茶屋街		東茶屋街			attraction
+36.57307	136.66792	卯辰山山麓寺院群					attraction
+36.57305	136.66814	宇多須神社			place_of_worship
+36.57512	136.66789	玄門寺			place_of_worship
+36.57585	136.66831	妙応寺			place_of_worship													17-1
+36.57600	136.66865	長久寺			place_of_worship
+36.57267	136.66689	寒村庵			cafe
+36.57285	136.66703	東山 ロベール・デュマ			restaurant
+36.57256	136.66687	お茶屋 志摩					attraction
+36.57385	136.66631	金箔屋さくだ 本店				gift							Mo-Su 09:00-17:00	金沢市	東山	1丁目	3	27
+36.57578	136.66537	やきとり たかた			restaurant							yakitori	"Tu-Su 17:00-02:00, Mo closed"
+36.57743	136.66459	ファミリーマート				convenience							Mo-Su 06:00-23:00
+36.57401	136.66655	Stella					guest_house
+36.57243	136.66650	Higashiyama Ikkyu			cafe
+36.57283	136.66529	Café Maruju			cafe
+36.57424	136.66626	金澤着楽々				clothes
+36.57284	136.66526	Ville de croquette			fast_food
+36.57239	136.66631	Jiyuken			restaurant
+36.57245	136.66746	Former Kamiya main building and storehouse					attraction
+36.57267	136.66802	Tamon			cafe							pancake	09:00-16:00
+36.57344	136.66734	Inspice Kanazawa			cafe
+36.57292	136.66785	東山菅原神社			place_of_worship
+36.57249	136.66635	Tea House			ice_cream
+36.57269	136.66386	PHOTOS SHOT					attraction
+36.57266	136.66391	Photo Shot					attraction
+36.57303	136.66783	Cafe たもん			cafe							pancake	08:00-17:00	金沢市	東山	1丁目	27	7
+36.57246	136.66614	Ushioya			restaurant
+36.57263	136.66415	くわな湯			public_bath								Tu-Su 13:00-23:00	金沢市		東山三丁目	1	5
+36.57657	136.66485	大和温泉			public_bath								"Mo-Th,Sa-Su 14:00-23:00; Fr off"	金沢市		東山三丁目	25	17
+36.57250	136.66602	きんつば中田屋 東山茶屋街店				confectionery							Mo-Su 09:00-17:00
+36.57260	136.66580	金箔屋さくだ 町屋店				gift							Mo-Su 09:00-17:00	金沢市	東山	1丁目	5	7
+36.57239	136.66506	多華味屋 TAKAMIYA				bakery							Th-Mo 11:00-17:00					1番2号
+36.57268	136.66769	東山みずほ			restaurant							japanese	Th-Tu 11:00-15:00					26-7
+36.57778	136.66481	恵比須寿し			restaurant							sushi	Mo-Su 17:30-21:00				25	6
+36.57300	136.66487	味の十字屋				convenience							Mo-Su 10:00-18:00	金沢市		東山三丁目	2	18
+36.57350	136.66737	bonne journee une			cafe								Mo-Su 10:30-17:00
+36.57571	136.66517	GAOoo					guest_house						08:00-22:00
+36.57335	136.66728	Roji Omoya			cafe								11:00-17:00
+36.57400	136.66774	One Stop Coffee			cafe							coffee_shop
+36.57443	136.66644	上栄堂				confectionery
+36.57486	136.66677	Gallery & Cafe Muku			cafe
+36.57306	136.66708	Perchè			restaurant							pizza	"Mo-Tu,Th-Sa 18:00-24:00; We off; Su 18:00-23:00"
+36.57421	136.66623	Bar W			bar
+36.57359	136.66766	Winecafé Marco			bar
+36.57331	136.66549	Shogun Burger			fast_food							burger
+36.57298	136.66520	金澤烏鶏庵				pastry							Mo-Su 09:30-17:00	金沢市		東山一丁目	3	1
+36.57281	136.66766	ヤマト醤油味噌 東山直売所				gift							"Th-Tu 10:00-12:00,13:00-17:00"	金沢市	東山	1丁目	27	11
+36.57616	136.66523	花うさぎ			pub
+36.57421	136.66624	Kuroneco Jack				pastry
+36.57458	136.66660	東山ちたる					guest_house
+36.57269	136.66467	やつはし			restaurant							japanese;regional
+36.57285	136.66509	金澤カレー			restaurant							curry
+36.57271	136.66500	鳥肌			pub
+36.57264	136.66495	綿谷小作薬局			pharmacy
+36.57340	136.66525	百番屋				gift
+36.57255	136.66451	Sumibi Yakitori Ryo			restaurant
+36.57358	136.66745	金魚庵			cafe
+36.57252	136.66712	Hakuza Hikarigura				gift
+36.57962	136.65916	昌永町児童公園						park
+36.57911	136.66402	すき家			fast_food							beef_bowl
+36.57917	136.66446	中田屋				confectionery
+36.57945	136.66451	マクドナルド			fast_food							burger
+36.57578	136.66909	卯辰山麓苑						park
+36.57657	136.67338	山の上町東山公園						park
+36.57749	136.67291	山の上町汐見が丘児童公園						park
+36.57682	136.67306	山の上町緑地						park
+36.57506	136.67009	東山２丁目緑地						park
+36.57572	136.67430	汐見坂緑地						park
+36.57381	136.67095	宗龍寺			place_of_worship
+36.57343	136.67023	松尾神社			place_of_worship
+36.57427	136.67094	広昌寺			place_of_worship
+36.57310	136.67140	持名寺			place_of_worship
+36.57394	136.67376	Utasu Jinja Shire			place_of_worship
+36.57652	136.66913	全性寺			place_of_worship
+36.57679	136.66884	蓮覚寺			place_of_worship
+36.57606	136.66926	妙正寺			place_of_worship
+36.57593	136.66981	本光寺			place_of_worship
+36.57641	136.66963	妙国寺			place_of_worship
+36.57722	136.66935	本法寺			place_of_worship
+36.57695	136.66986	赤門寺			place_of_worship
+36.57863	136.67154	お食事バーつばめ			cafe
+36.57898	136.67431	山の上町小緑地						park
+36.55349	136.62914	西泉６丁目児童公園						park
+36.57135	136.62918	玉鉾１丁目小公園						park
+36.56897	136.62696	コープいしかわ				supermarket
+36.57025	136.62772	買取専門店 ザ・ゴールド				second_hand
+36.56856	136.62630	入江白山神社			place_of_worship
+36.57017	136.62782	シャトレーゼ				confectionery
+36.57670	136.62769	出雲神社			place_of_worship
+36.57632	136.62499	出雲中央公園						park
+36.57775	136.62905	セブン-イレブン金沢薬師堂店				convenience
+36.54597	136.64126	いずみ公園						park
+36.54475	136.63481	文具スーパー事務キチ金沢店				stationery								石川県金沢市西泉１丁目２
+36.54459	136.63038	ラ フォレスタ (La Foresta)			restaurant							italian
+36.54471	136.63519	サークルＫ 金沢二万堂店				supermarket								石川県金沢市西泉１丁目１−２
+36.54039	136.63661	有松児童遊園						park
+36.54284	136.63683	Bagel & Coffee　トムハナの木				bakery
+36.54360	136.64086	有松きぶね公園						park
+36.54081	136.64038	有松たつあがり公園						park
+36.54486	136.64928	地黄八幡神社			place_of_worship
+36.54422	136.64854	泉が丘オアシス広場						park
+36.54546	136.64627	泉が丘１丁目児童公園						park
+36.54331	136.64718	アルビス 泉が丘中央店				supermarket
+36.54410	136.65328	ファミリーマート金沢泉野店				convenience
+36.54195	136.65113	泉野第５児童公園						park
+36.54500	136.65158	泉野第１児童公園						park
+36.54293	136.64959	泉野第４児童公園						park
+36.54389	136.65089	浜口長生堂				confectionery
+36.54390	136.65438	泉野第３児童公園						park
+36.55055	136.63178	ラパーク				mall							Mo-Su 08:00-24:00	金沢市	西泉	4	11
+36.55950	136.64266	アピタ金沢店				mall							09:00-21:00	金沢市	中村町			10-20
+36.55952	136.63548	神泉児童公園						park
+36.55750	136.63587	マックスバリュ 増泉店				supermarket							24/7
+36.55869	136.63490	サンクス 金沢増泉店				convenience
+36.55773	136.63014	糸田新町ふれあい公園						park
+36.54908	136.64447	弥生さくら公園						park
+36.54698	136.64715	泉が丘１丁目致芳公園						park
+36.55178	136.64709	野町もも公園						park
+36.55135	136.64629	弥生１丁目小公園						park
+36.55102	136.64852	開禅寺			place_of_worship
+36.55168	136.65452	坂の上ベーカリー				bakery							"Mo-Tu, Fr-Su 08:00-14:00; We, Th off"			3	2	27
+36.55028	136.65482	融山院			place_of_worship
+36.55287	136.65531	桜坂河岸緑地						park
+36.55536	136.64903	妙立寺(忍者寺)			place_of_worship								09:00-16:00	"Nomachi, Kanazawa, Ishikawa"				1-2-12
+36.55804	136.64899	神明宮			place_of_worship
+36.55285	136.64702	光専寺			place_of_worship
+36.55272	136.65017	玉龍寺			place_of_worship
+36.55764	136.64662	増泉１丁目緑地						park
+36.55737	136.64764	西茶屋小緑地						park
+36.55755	136.64859	大蓮寺			place_of_worship
+36.55308	136.64858	泉野菅原神社			place_of_worship
+36.55766	136.65514	竪町広場						park
+36.55382	136.65283	日蓮宗妙典寺			place_of_worship
+36.55468	136.65192	寺町５丁目緑地						park
+36.55337	136.65323	高岸寺			place_of_worship
+36.55523	136.65140	つば甚			restaurant							japanese	"Mo-Su 11:00-15:00, 17:00-21:00"				1	8
+36.55307	136.65370	長久寺			place_of_worship
+36.55434	136.65120	松月寺			place_of_worship
+36.55579	136.65086	谷口吉郎・吉生記念 金沢建築館					museum
+36.55384	136.64927	国泰寺			place_of_worship
+36.55315	136.65273	寺町鐘声園						park
+36.55849	136.65127	Iwashigumi			restaurant
+36.54489	136.66160	八幡神社			place_of_worship
+36.54024	136.67102	西大桑町児童公園						park
+36.55158	136.65685	Yura-ruru-saisai					hotel
+36.54686	136.65941	宝集寺			place_of_worship
+36.54747	136.65870	闕野神社			place_of_worship
+36.54758	136.66834	笠舞第４児童公園						park
+36.54984	136.66643	城南２丁目小公園						park
+36.54917	136.66823	笠舞本町２丁目西小公園						park
+36.54917	136.66484	藤棚白山神社			place_of_worship
+36.55866	136.66276	いしかわ赤レンガミュージアム 石川県立歴史博物館					museum						09:00-17:00	金沢市	出羽町	3		1
+36.55868	136.66100	本多公園						park
+36.55907	136.66178	国立工芸館					museum
+36.55936	136.66401	石川護国神社			place_of_worship
+36.55654	136.66882	木村屋ベーカリー				bakery							Mo-Fr 07:00-18:00; Sa off; Su 07:00-17:30				1	1
+36.55763	136.65956	ローソン				convenience
+36.55879	136.66055	金沢市立中村記念美術館					museum
+36.55815	136.66043	松風閣庭園						garden
+36.55777	136.66110	鈴木大拙館					museum
+36.55305	136.66549	猿丸児童公園						park
+36.55444	136.66652	小立野台緑地						park
+36.55521	136.66589	唯念寺			place_of_worship
+36.55762	136.66255	長谷院			place_of_worship
+36.55687	136.66858	りきちゃん			restaurant							savory_pancakes	"Mo-Sa 11:30-15:00, 17:00-20:00; Su off"				5	5
+36.54943	136.67318	笠舞第２児童公園						park
+36.54902	136.66993	日吉神社			place_of_worship
+36.55282	136.67316	石引下馬地蔵広場						park
+36.55427	136.67262	石引１丁目児童公園						park
+36.55426	136.67219	平野屋				confectionery											13	31
+36.55554	136.67140	石引広見						park
+36.55518	136.67044	吉野薬局			pharmacy								"Mo-Fr 09:00-20:00; Sa 09:00-19:00; Su, PH off"				6	5
+36.55401	136.67190	JO-HOUSE			restaurant							curry;pizza	"Mo-Sa 11:30-15:00, 17:30-24:00; Su off; PH 17:30-24:00"				7	10
+36.55370	136.67279	ござれ市				deli							"Tu-Fr 11:00-17:00; Sa 10:00-17:00; Mo, Su off"				15	27
+36.55403	136.67237	石引亭よし松			restaurant							noodle;japanese	"Mo, We-Su 11:00-15:00,17:30-21:00; Tu off"				13	29
+36.55299	136.67361	専修寺			place_of_worship												16	34
+36.55305	136.67066	石引温泉亀の湯			public_bath								Mo-Su 12:30-24:00				15	31
+36.55527	136.67216	まんぷく食堂			restaurant							japanese
+36.56287	136.63502	新神田１丁目児童公園						park
+36.56358	136.63166	新神田２丁目児童公園						park
+36.56332	136.62977	吉野家			fast_food							beef_bowl
+36.56114	136.63963	クスリのアオキ			pharmacy
+36.55938	136.63775	やよい軒			restaurant							japanese
+36.55949	136.63656	松屋			fast_food							japanese
+36.56208	136.63706	神田神社			place_of_worship
+36.57033	136.64248	三社町南児童公園						park
+36.56961	136.63931	大和町広場						park
+36.57070	136.63739	春日神社			place_of_worship
+36.56987	136.64217	神保緑地						park
+36.57063	136.64206	ファミリーマート 金沢元菊店				convenience
+36.56623	136.64206	長土塀緑地						park
+36.56730	136.64085	長土塀３丁目小公園						park
+36.56728	136.64155	駅南児童公園						park
+36.56014	136.64658	白菊町緑地						park
+36.56128	136.64417	中村町児童公園						park
+36.56366	136.64591	犀川神社			place_of_worship
+36.56532	136.64771	等雲寺			place_of_worship
+36.56006	136.64485	満天の湯金沢店			public_bath									Kanazawa
+36.56236	136.65312	クラソ・プレイス香林坊				mall								金沢市	香林坊	2	1	1
+36.56266	136.65035	金沢市老舗記念館					museum						09:30-17:00
+36.56169	136.65139	木倉町広場						park
+36.56155	136.65315	ファミリーマート				convenience
+36.56051	136.65097	ローソン				convenience
+36.56159	136.65288	のど黒めし本舗いたる			restaurant							japanese					7	5
+36.56163	136.65290	いたる			pub							japanese	Mo-Sa 17:30-23:30; Su off				7	5
+36.56133	136.65081	養智院			place_of_worship
+36.56242	136.65099	前田土佐守家資料館					museum
+36.56377	136.64935	長町やすらぎ緑地						park
+36.56495	136.64925	旧加賀藩士高田家跡					attraction						09:30-17:00
+36.56328	136.65414	香林坊大和				department_store								金沢市	香林坊	1	1	1
+36.56279	136.65307	金沢東急ホテル					hotel						10:00-20:00	"korinbo, Kanazawa, Ishikawa"				2-1-1
+36.55969	136.65070	片町広場						park
+36.56288	136.65222	香林坊にぎわい広場						park
+36.56098	136.65476	ホテルクラウンヒルズ金沢					hotel										2	44
+36.56310	136.65568	いしかわ四高記念公園						park
+36.56597	136.65544	尾山神社			place_of_worship
+36.56252	136.65577	石川四高記念文化交流館					museum							金沢市		広坂二丁目	2	5
+36.57235	136.64422	三社町小公園						park
+36.57177	136.64524	三社町児童公園						park
+36.56790	136.64479	丸亀製麺金沢店			restaurant							udon	"Mo-Fr 11:00-22:00; Sa,Su,PH 07:30-22:00"	金沢市				2-6-33
+36.56733	136.64472	ファミリーマート長土塀店				convenience
+36.56989	136.64740	加登長長土塀店			restaurant							japanese
+36.56897	136.64813	穴水町児童公園						park
+36.57010	136.64747	SaiPe			restaurant							international
+36.56961	136.65291	松ヶ枝緑地						park
+36.56999	136.65161	近世資料館			community_centre		museum
+36.56590	136.64985	金沢市足軽資料館					museum						Mo-Su 09:30-17:00
+36.56653	136.65354	ニューグランドホテル					hotel
+36.56614	136.65482	尾山神社神門					attraction
+36.56868	136.65416	トリフィート ホテル&ポッド					hostel						15:00-10:00				2	33
+36.56954	136.65516	Four Points Flex by Sheraton Kanazawa					hotel
+36.56762	136.65523	平岡結納舗				gift							"Mo, We-Su 10:00-16:00; Tu off"				10	11
+36.56851	136.65538	尾山小公園						park
+36.57803	136.63499	八幡神社			place_of_worship
+36.57748	136.63110	若宮神社			place_of_worship
+36.57560	136.63148	若宮神社			place_of_worship
+36.57446	136.63505	向島公園						park
+36.57286	136.63292	大豆田公園						park
+36.57856	136.63033	薬師堂公園						park
+36.57522	136.63123	若宮中央公園						park
+36.57681	136.63381	戸板ホール								building							ロ	17
+36.57539	136.64132	長田菅原神社			place_of_worship
+36.57692	136.64231	クスリのアオキ (Kusuri no Aoki)			pharmacy
+36.57712	136.64205	願楽寺			place_of_worship
+36.57754	136.64114	長田町公園						park
+36.57653	136.63638	食遊亭惣楽二口本店				supermarket
+36.57327	136.64089	らーめん　神やぐら			restaurant
+36.57343	136.63670	サンクス				convenience
+36.57991	136.64001	駅西第３児童公園						park
+36.57970	136.63656	8番ラーメン			restaurant							japanese;ramen	11:00-24:30
+36.57644	136.64832	ANAクラウンプラザホテル金沢					hotel
+36.57311	136.64655	スギ薬局			pharmacy								08:00-22:00
+36.57333	136.64653	金沢シティホテル					hotel
+36.57480	136.64760	ガスト			restaurant
+36.57458	136.64741	東横イン金沢東口					hotel
+36.57703	136.64628	平岡野神社			place_of_worship
+36.57584	136.64532	醒ヶ井公園						park
+36.57852	136.64330	駅西第１児童公園						park
+36.57658	136.64284	醒ヶ井小緑地						park
+36.57556	136.64678	昭和町公園						park
+36.57393	136.64880	村田うどん店			restaurant							うどん、丼物		金沢市本町2丁目6-1
+36.57393	136.64873	あぶり肉 がらん			restaurant							肉料理		石川県金沢市本町２丁目６－２
+36.57438	136.64781	そろばん			restaurant
+36.57398	136.64805	富久寿司			restaurant							japanese;seafood;regional;sushi	Mo-Sa 11:30-22:00; Su off
+36.57340	136.64747	ゲストハウスPongyi					hostel										2	22
+36.57730	136.65232	此花町緑地						park						Kanazawa				4-19
+36.57487	136.65477	真宗大谷派金沢別院			place_of_worship
+36.57725	136.65348	乗善寺			place_of_worship
+36.57680	136.65549	光教寺			place_of_worship
+36.57780	136.65417	報恩寺			place_of_worship
+36.57654	136.65045	真乗寺			place_of_worship
+36.57659	136.65304	晩酌亭いっさん			pub
+36.57856	136.65022	ホテル金沢					hotel
+36.57590	136.65053	Hotel ナカダ					hotel
+36.57553	136.65006	白髯神社			place_of_worship
+36.57582	136.65083	旅館　しばや					hotel
+36.57631	136.65078	旅館　鹿島屋					hotel
+36.57541	136.64942	MJダイニング			restaurant
+36.57301	136.65022	福念寺			place_of_worship
+36.57421	136.65025	護方山 専光寺			place_of_worship
+36.57456	136.65240	発心寺			place_of_worship
+36.57871	136.65189	岡ホテル					hotel
+36.57656	136.65387	"バッカナーレ, Il Baccanale"			restaurant							italian	17:00-02:00	石川県金沢市				6-4
+36.57641	136.65309	Guest house 和んで					guest_house						16:00-10:00	石川県金沢市本町1-9-5
+36.57858	136.65339	安江八幡宮			place_of_worship
+36.57416	136.65235	西福寺			place_of_worship
+36.57744	136.65575	本願寺金沢別院			place_of_worship
+36.57654	136.65588	照円寺			place_of_worship
+36.57890	136.65552	恵光寺			place_of_worship
+36.57921	136.64972	金沢フォーラス				department_store							Mo-Su 10:00-20:00
+36.57901	136.65040	Daiwa Roynet Hotel Kanazawa					hotel
+36.57883	136.65157	金沢セントラルホテル					hotel
+36.57827	136.64925	ライトコート						garden
+36.57922	136.65062	ドーミーイン金沢					hotel							金沢市		堀川新町	2	25
+36.56085	136.65821	金沢２１世紀美術館		金沢21世紀美術館			museum						Su-Th 10:00-18:00; Fr-Sa 10:00-20:00
+36.56247	136.65787	石川県政記念しいのき迎賓館			events_venue		attraction						Mo-Su 09:00-22:00; Dec 29-Jun 03 off				1	1
+36.56297	136.66124	三芳庵			restaurant							japanese
+36.56352	136.66180	兼六亭			cafe	gift
+36.56347	136.66144	清水亭			cafe	gift
+36.56336	136.66136	城山亭			cafe	gift						japanese
+36.56285	136.66117	夕顔亭			cafe					building
+36.56361	136.66158	堤亭			cafe	gift
+36.56419	136.66204	見城亭			cafe	gift
+36.56412	136.66195	蓬莱堂			cafe	gift
+36.56093	136.66063	石川県文化財修復工房					museum
+36.56193	136.66150	時雨亭			cafe					yes		tea
+36.56399	136.66187	万清亭			cafe	gift
+36.56272	136.66132	三芳庵水亭			restaurant					building		japanese
+36.56531	136.65697	玉泉庵			cafe							tea	"Mo-Su 09:00-12:00, 13:00-16:30"
+36.56303	136.65807	広坂緑地						park
+36.56127	136.66002	石浦神社			place_of_worship													金沢市本多町3-1-30
+36.56033	136.65660	柿木畠三角公園						park
+36.56374	136.66276	寄観亭			cafe	gift
+36.56104	136.66326	成巽閣					museum						Mo-Su 09:00-17:00
+36.56106	136.66401	県立伝統産業工芸館					museum							金沢市	兼六町
+36.56494	136.66322	石川県観光物産館				gift
+36.56257	136.66394	ことぶき亭			cafe	gift
+36.56259	136.66232	内橋亭			cafe					yes			"09:00-17:00; Jan 01-Feb 29,Oct 16-Dec 31 09:00-16:00"
+36.56390	136.66403	かなざわ玉泉邸					museum
+36.56374	136.66397	西田家庭園「玉泉園」						garden					Th-Tu 09:00-17:00
+36.56433	136.66268	白鳥			restaurant
+36.56179	136.66598	八坂		八坂			attraction
+36.56558	136.66474	珈琲いしかわ門	珈琲石川門		cafe								Mo-Su 07:30-21:00				3	76
+36.56242	136.66243	兼六園	兼六園					park
+36.56568	136.65947	金沢城公園						park					Mar 01-Oct 15 Mo-Su 07:00-18:00; Oct 16-Feb 29 Mo-Su 08:00-17:00
+36.56563	136.65957	金沢城								castle			Mo-Su 09:00-16:30
+36.57024	136.66885	了願寺			place_of_worship
+36.57265	136.66147	彦三緑地						park
+36.56793	136.66210	金沢白鳥路ホテル					hotel
+36.56534	136.65733	玉泉院丸庭園						garden
+36.56908	136.66026	KKRホテル金沢 (KKR Hotel Kanazawa)					hotel
+36.56926	136.65749	尾崎神社			place_of_worship
+36.57198	136.66030	ファヴォリ				confectionery
+36.56921	136.65838	黒門前緑地						park
+36.56918	136.65877	ゲストハウス白					guest_house
+36.57063	136.65772	ホテルパシフィック金沢					hotel
+36.57074	136.65982	LINNAS Kanazawa					hostel							県金沢市	尾張町	1丁目	2	8
+36.56796	136.65649	大谷廟所			place_of_worship
+36.56908	136.66150	ファミリーマート				convenience
+36.57193	136.66764	西源寺			place_of_worship
+36.57021	136.66251	尾張町児童公園						park
+36.57035	136.66344	まつ本					hotel
+36.57084	136.66372	金沢文芸館					museum						We-Mo 10:00-18:00; Tu off			Owari-cho 1-chome	7	10
+36.57127	136.66270	金沢蓄音器館					museum
+36.57181	136.66838	寿経寺			place_of_worship
+36.57187	136.66299	久保市乙剣宮			place_of_worship
+36.56781	136.66818	又五郎町やすらぎ緑地						park
+36.57144	136.66313	泉鏡花記念館					museum
+36.57120	136.66381	尾張町２丁目緑地						park
+36.57163	136.66451	橋場町緑地						park
+36.55969	136.67053	瑞雲寺			place_of_worship
+36.56252	136.67142	西光寺			place_of_worship												18	38
+36.57711	136.65584	上宮寺			place_of_worship
+36.57833	136.65662	西勝寺			place_of_worship
+36.57641	136.65885	松立寺			place_of_worship
+36.57739	136.65798	聞善寺			place_of_worship
+36.57840	136.65619	西源寺			place_of_worship
+36.57731	136.65764	崇禅寺			place_of_worship
+36.57377	136.65725	ファミリーマート				convenience							24/7
+36.57582	136.66091	福わ家			restaurant							"udon, soba"	"11:30-14:30,17:30-20:30"
+36.57276	136.66066	光福寺			place_of_worship
+36.57733	136.66159	ラ・パレット			cafe
+36.57681	136.66434	馬場児童公園						park
+36.57268	136.66285	主計町緑水苑						park
+36.57269	136.66608	円長寺			place_of_worship
+36.57321	136.66762	加登長			restaurant							udon;そば
+36.57442	136.66677	即願寺			place_of_worship
+36.57506	136.66863	永久寺			place_of_worship
+36.57633	136.66843	妙泰寺			place_of_worship
+36.57368	136.66688	實相寺			place_of_worship
+36.57841	136.66647	浄光寺			place_of_worship
+36.57741	136.66719	西善寺			place_of_worship
+36.57539	136.66537	東山３丁目小公園						park
+36.57345	136.66885	慈雲寺			place_of_worship
+36.57478	136.66885	来教寺			place_of_worship
+36.57934	136.65841	廣誓寺			place_of_worship
+36.58015	136.66832	元町第２児童公園						park
+36.58032	136.66258	淺野神社			place_of_worship									金沢市	浅野本町	1丁目	6	1
+36.57259	136.66933	子来町緑地						park
+36.57399	136.66947	蓮昌寺			place_of_worship
+36.57464	136.67008	西養寺			place_of_worship
+36.57488	136.66963	本蔵寺			place_of_worship
+36.57542	136.67008	誓願寺			place_of_worship
+36.57546	136.67109	真成寺			place_of_worship
+36.57575	136.67129	三宝寺			place_of_worship
+36.57804	136.67027	光覚寺			place_of_worship
+36.57828	136.67093	善導寺			place_of_worship
+36.57867	136.67306	小坂神社			place_of_worship
+36.57910	136.67152	乗光寺			place_of_worship
+36.58011	136.67238	真宗大谷派 浄教寺			place_of_worship
+36.54091	136.67220	辰巳用水					attraction
+36.55162	136.64257	泉八幡神社			place_of_worship
+36.57416	136.64978	光善寺			place_of_worship
+36.56016	136.66115	石川県立美術館					museum
+36.56230	136.67171	兼六温泉			public_bath								"Mo-Th, Sa 14:00-22:30; Su, PH 13:00-22:30; Fr off"				18	36

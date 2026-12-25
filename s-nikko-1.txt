@@ -1,0 +1,302 @@
+36.73042	139.59634	鳴虫山									peak
+36.74810	139.58231	糠塚稲荷社			place_of_worship
+36.74915	139.58032	芭蕉句碑					attraction
+36.74912	139.58024	Dainichido Ruins								ruins
+36.74909	139.58918	並び地蔵					attraction
+36.74919	139.58953	憾満が淵					viewpoint
+36.75048	139.58117	トレインダイナー久次良			restaurant							burger;noodles;sandwich	Fr-Mo 11:00-15:00
+36.75151	139.58487	ピノキオ Shaved Ice			cafe							curry;japanese
+36.75063	139.58236	あかりの宿ヴィラ・リバージュ					hotel							日光市		久次良町	1800
+36.75273	139.59017	丸石								memorial
+36.75283	139.59036	延命地蔵大士								memorial
+36.75187	139.58675	補陀洛本舗 本店			cafe							japanese;sweets						1935-1
+36.74968	139.59141	西町太子堂			place_of_worship
+36.76562	139.59156	滝尾稲荷神社			place_of_worship
+36.74979	139.59213	含満の茶屋			cafe
+36.75454	139.59763	Key Coffee			cafe
+36.75313	139.59626	Bell			restaurant									日光市		安川町	6	39
+36.75389	139.59168	一汁山菜 麺工房 寛			restaurant
+36.75399	139.59214	Pizzaリンネ			restaurant							pizza
+36.75203	139.59272	たくみ庵			restaurant							noodle;japanese;soba	"Mo,We-Su 11:00-14:00; Tu off"
+36.75318	139.59171	茶寮			cafe								"Mo,We-Su 11:00-15:00; Tu off"
+36.75421	139.59327	金谷ホテルベーカリー 侍屋敷店				bakery
+36.75458	139.59650	日光まるひで食堂本店			restaurant							japanese	We-Mo 11:00-16:00
+36.75204	139.59621	磐裂神社								memorial
+36.75445	139.59664	西参道								memorial
+36.75164	139.59456	菅笠日限地蔵堂								memorial
+36.75299	139.59231	中本町								memorial
+36.75163	139.59407	日光型庚申塔								memorial
+36.75168	139.59571	Silver Daisy Stay Nikko					hotel
+36.75343	139.59363	シャカンカン			restaurant							local	Th-Sa 11:30-14:00	日光市		本町	6	40
+36.75210	139.60405	日光金谷ホテル		日光金谷酒店			hotel							日光市		上鉢石町	1300
+36.75347	139.60111	星の宮磐裂神社			place_of_worship
+36.75426	139.60171	日光開山　勝道上人之像								memorial
+36.75394	139.60418	本宮カフェ			cafe
+36.75374	139.60421	日光市道路元標								memorial
+36.75405	139.60386	Grill & Steak myogetsubo			restaurant							steak_house;meat
+36.75542	139.60185	Sannaisaryo Taikobo			restaurant							japanese
+36.75376	139.60429	一、野國一之宮　二荒山神社　別官　本宮神社								memorial
+36.75338	139.60358	東照宮　輪王寺　二荒山神社　表参道								memorial
+36.75527	139.59978	日光山輪王寺								memorial
+36.75386	139.60014	ビームス				clothes
+36.74816	139.61718	ファミリーマート				convenience							24/7				267	1
+36.74877	139.61461	ゆば亭ますだや			restaurant								Fr-We 11:00-16:00	日光市		石屋町	439	2
+36.74864	139.61764	Mako			restaurant
+36.74803	139.61679	Gyoza no Umechan			restaurant
+36.74881	139.61407	えんや			restaurant							steak_house;burger;yakiniku
+36.74798	139.61773	Cheese Garden			cafe
+36.75323	139.60494	神橋受付所			place_of_worship
+36.75319	139.60572	季の遊					hotel							日光市		上鉢石町	1030
+36.75217	139.60715	Yasai Cafe Meguri			cafe								Sa-We 11:30-18:00	日光市		中鉢石町	909
+36.75335	139.60533	あさやレストハウス			restaurant
+36.75271	139.60481	みはし			restaurant
+36.75222	139.60668	ギャラリーなかむら				gift
+36.75226	139.60861	モケイ				toys
+36.75115	139.60874	大野屋					hotel
+36.75023	139.61041	お食事処 栞			restaurant							japanese
+36.75237	139.60649	日光湯波巻き 全 - ZEN			restaurant							japanese	"We-Mo,PH 11:00-15:00,17:00-18:30"
+36.75022	139.61113	Nikko Rusk Café			cafe
+36.75219	139.60704	自然茶寮 廻			cafe
+36.75358	139.60543	Shinkyo Inn					hotel
+36.75114	139.60850	湯葉御膳 さんフィールド			restaurant							japanese		日光市		下鉢石町	818
+36.75135	139.61611	STAY日光ゲストハウス					guest_house
+36.74935	139.61306	そば　とんかつ　桔梗			restaurant
+36.75086	139.61251	虚空蔵尊			place_of_worship
+36.74934	139.61287	Karin Cafe			cafe
+36.74943	139.61265	ニ幸			restaurant							ramen
+36.75001	139.61452	西行戻石								memorial
+36.75037	139.61289	しょうげつ			restaurant
+36.75156	139.61253	ポーラーリゾート日光4					hotel										670	10
+36.75859	139.59623	化灯籠					attraction
+36.75854	139.59597	高天原			place_of_worship
+36.75868	139.59606	円石								memorial
+36.75907	139.59608	恒霊山神社			place_of_worship
+36.76055	139.59829	北野神社			place_of_worship
+36.75781	139.59924	眠り猫					attraction
+36.75725	139.59928	三神庫					attraction
+36.75589	139.59931	きしの			restaurant							japanese
+36.75729	139.59906	「想像の象」（狩野探幽下絵）					attraction
+36.75605	139.59961	東照宮								memorial
+36.76537	139.59203	滝尾神社			place_of_worship
+36.76382	139.59487	行者堂　護摩堂			place_of_worship
+36.76492	139.59456	滝尾高徳水神社			place_of_worship
+36.76296	139.59448	行者堂			place_of_worship
+36.76478	139.59365	John K. Emmerson								memorial
+36.76200	139.60916	太郎モミ								monument
+36.75655	139.60707	Hotel Kosho					hotel
+36.75643	139.61626	Nikko Park Lodge					hotel
+36.75633	139.61628	うるし博物館					museum						Sa-Mo 10:00-16:30					日光市小倉山２８２９
+36.75845	139.61734	The Green Terrasse			restaurant							chinese;grill;italian;japanese;pizza;soba	"Mo-Su 11:30-14:30, 17:00-21:00"
+36.76504	139.60858	日光小倉山温泉；春暁庭ゆりん			public_bath
+36.74191	139.63481	温泉保養センター；日光温泉			public_bath
+36.74251	139.63797	ヤオハン				supermarket
+36.74171	139.63785	カワチ薬品			pharmacy								Mo-Su 09:00-20:00
+36.73165	139.66457	砲弾打込杉					attraction
+36.74731	139.62024	Nikko Guest House Sumica					hostel
+36.74716	139.62077	てづくりパン工房せんば				bakery							Mo-Su 07:00-19:00	日光市		相生町	4	115
+36.74755	139.61867	日光カステラ本舗				gift
+36.74787	139.61946	東武日光			luggage_locker				station
+36.74718	139.62194	日光							station
+36.74739	139.61960	金谷ホテルベーカリー				bakery
+36.74809	139.61920	明治の館			cafe							coffee_shop	Mo-Su 10:00-18:00	日光市		松原町	4	3
+36.74695	139.62168	Café & restaurant Plaisir			cafe
+36.74766	139.61814	こめきちこうずし			restaurant							sushi	Mo-Su 11:00-21:30
+36.74725	139.61884	らんぶる			restaurant							japanese;chicken;international	Mo-Fr 09:00-18:00; Sa-Su 09:00-18:30	日光市		松原町	12	3
+36.74851	139.61794	クスリ			pharmacy
+36.74722	139.61893	カフェ・フルール			cafe								Mo-Su 09:00-17:30	日光市		松原町	12	1
+36.74737	139.61961	カフェ・ラ・セゾン			cafe
+36.74476	139.62404	ウエルシア薬局			pharmacy								Mo-Su 09:00-21:00
+36.74707	139.62132	Sakura			restaurant
+36.74709	139.62064	山六			restaurant							udon;japanese;noodle	"Mo-Tu,Th-Su 11:00-14:30; We off"
+36.74774	139.61881	旭屋			restaurant							noodle;japanese;soba	11:30-15:00
+36.74772	139.61882	旭屋				gift							10:00-18:00
+36.74708	139.61911	Nikko Park Lodge					hotel
+36.74710	139.61926	Kamal's Steak & Curry Nikko Ten			restaurant							steak_house;curry
+36.74798	139.61934	祈祷室			place_of_worship
+36.74397	139.62446	セブン-イレブン				convenience							24/7
+36.75587	139.61881	Narusawa Lodge					hostel
+36.74348	139.63501	セブン-イレブン				convenience							24/7
+36.76177	139.61791	フェアフィールドバイマリオット栃木日光					hotel							Nikko		Tokorono		1541-3
+36.77657	139.62243	そば処霧降庵			restaurant
+36.77701	139.62336	山のレストラン			restaurant								Fr-We 10:00-19:00	日光市		所野	1546	2
+36.72220	139.67957	パロット			restaurant							ステーキ;ハンバーグ
+36.72778	139.68148	上今市							station
+36.72664	139.68102	滝尾神社			place_of_worship
+36.72314	139.68331	びしゃもん			cafe							焼きうどん
+36.72267	139.68871	華まる			pub
+36.72274	139.68876	味の大塩			restaurant
+36.72047	139.68727	今市							station
+36.72282	139.68795	こだま食堂			restaurant							定食
+36.72099	139.68773	しもさか茶店			cafe
+36.72081	139.68942	日光市歴史民俗資料館					museum
+36.72566	139.68949	報徳二宮神社			place_of_worship
+36.72315	139.68900	ファミリーマート				convenience							24/7	日光市		中央町	7	14
+36.72377	139.68899	ニジコ			restaurant							chinese
+36.72458	139.68851	日光珈琲　玉藻小路店			cafe							coffee_shop
+36.72455	139.68836	ヰザワドーナツ			fast_food							ドーナツ
+36.72609	139.68754	Nyorai-ji			place_of_worship
+36.72468	139.69173	こばやし				clothes
+36.72501	139.69163	さか村			restaurant
+36.72499	139.69182	まるい			restaurant
+36.72461	139.69169	ヨコセ薬局			pharmacy
+36.72563	139.69280	下今市							station
+36.73246	139.69195	大谷向							station
+36.73564	139.69312	玄蕎麦河童			restaurant
+36.73461	139.69339	パン工房輝麦			fast_food							パン
+36.73506	139.69359	ダイソー				variety_store
+36.73598	139.69352	セブン-イレブン				convenience
+36.74101	139.68515	明静寺			place_of_worship
+36.73682	139.69555	ココス			restaurant							western;japanese
+36.72502	139.70107	セブン-イレブン				convenience
+36.72507	139.69988	マクドナルド			fast_food							burger
+36.72337	139.70336	業務スーパー今市店				supermarket							Mo-Su 09:00-19:30					栃木県日光市今市１０１５−１
+36.73017	139.70533	ユニクロ				clothes
+36.73310	139.70465	セブン-イレブン				convenience
+36.73360	139.70485	コナカ				clothes
+36.73908	139.70852	スーパーモール今市				mall
+36.73966	139.70820	ベイシア				supermarket
+36.73925	139.71026	ケーズデンキ				electronics
+36.74197	139.71078	バーミヤン			restaurant							chinese
+36.74052	139.71040	横浜家系ラーメン日光家			restaurant
+36.74250	139.71218	ビッグボーイ			restaurant
+36.74262	139.71139	センショープラザ今市				mall
+36.74227	139.71095	ウェルシア			pharmacy
+36.74176	139.71026	文教堂書店				books
+36.74182	139.71155	シュープラザ				shoes
+36.74381	139.71343	しまむら				clothes
+36.74287	139.71360	アベイル				clothes
+36.74341	139.71365	シャンブル				variety_store
+36.76045	139.71335	大桑							station
+36.77936	139.70585	たまり漬け				gift
+36.77324	139.71044	Western village					theme_park
+36.77946	139.71118	新高徳							station
+36.74916	139.58963	慈雲寺			place_of_worship
+36.75257	139.59127	田母沢御用邸記念公園						park					"Tu off; Apr-Oct We-Mo 09:00-17:00, ""Last entry: 16:30""; Nov-Mar We-Mo 09:00-16:30, ""Last entry: 16:00""; Dec 29-Jan 01 off"	日光市		本町	8	27
+36.75049	139.58802	東大付属植物園日光分園						garden					Apr 01-Nov 30 Tu-Su 09:00-16:30
+36.75154	139.58396	ホテルナチュラルガーデン日光					hotel
+36.75334	139.58983	釈迦堂			place_of_worship
+36.75288	139.59035	延命地蔵堂			place_of_worship
+36.75280	139.59003	八幡神社			place_of_worship
+36.75226	139.58711	花石神社			place_of_worship
+36.75583	139.60320	禅智院			place_of_worship
+36.75594	139.60024	日光東照宮宝物館					museum						"Apr 01-Oct 31 Mo-Su 08:00-17:00; Nov 01-Mar 31 Mo-Su 08:00-16:00; ""Final admission 30 min before closing"""	日光市		山内	2301
+36.75449	139.59451	日光カステラ磐梯日光店				confectionery
+36.75408	139.59539	ローソン				convenience							24/7
+36.75438	139.59738	レストセンター福助			restaurant
+36.75407	139.59782	ランカトルグカフェ ニッコー			cafe
+36.75464	139.59687	山楽			restaurant
+36.75547	139.59665	日光西町倶楽部 あらとうと					hotel
+36.75559	139.59662	やまびこ			restaurant
+36.75576	139.59661	お休み処吉澤			cafe
+36.75419	139.59282	金谷ホテル歴史館					museum						Mar-Nov Mo-Su 09:30-16:30; Dec-Feb Mo-Su 10:00-16:00
+36.75387	139.59197	めん処縞屋			restaurant
+36.75443	139.59496	日光真光教会			place_of_worship
+36.75394	139.59442	セーブオン				convenience
+36.75040	139.59230	Annex Turtle Hotori-an					hotel
+36.75130	139.59600	Nikko Turtle Inn					hotel
+36.75457	139.59371	青龍神社			place_of_worship
+36.75221	139.59621	磐裂神社			place_of_worship
+36.75149	139.59298	浄光寺			place_of_worship								24/7
+36.75427	139.59322	金谷ホテルベーカリー カテッジイン・レストラン＆ベーカリー			restaurant
+36.75422	139.60085	逍遥園						garden
+36.75440	139.60101	宝物館					museum
+36.75318	139.60004	小槌の宿 鶴亀大吉					hotel							日光市		安川町	2	53
+36.75377	139.60159	護光院			place_of_worship
+36.75384	139.60128	照尊院			place_of_worship
+36.75377	139.60100	安養院			place_of_worship
+36.75375	139.60074	医王院			place_of_worship
+36.75379	139.60051	光樹院			place_of_worship
+36.75412	139.60223	浄土院			place_of_worship
+36.75430	139.60211	教光院			place_of_worship
+36.75454	139.60194	法門院			place_of_worship
+36.75475	139.60186	實教院			place_of_worship
+36.75416	139.60380	妙月坊			place_of_worship
+36.75434	139.60319	唯心院			place_of_worship
+36.75470	139.60349	南照院			place_of_worship
+36.75464	139.60433	本宮神社			place_of_worship
+36.75493	139.60426	四本龍寺			place_of_worship
+36.75559	139.60412	桜本院			place_of_worship
+36.75543	139.60304	本竜庵			cafe
+36.75552	139.60276	自楽亭			restaurant
+36.75566	139.60243	日増院			place_of_worship
+36.75327	139.60141	日光ゆば遊膳			restaurant								Th-Tu 11:30-16:30					日光市安川町１－２２
+36.75332	139.60404	神橋					attraction
+36.75486	139.60077	輪王寺			place_of_worship					heritage			Apr-Oct Mo-Su 08:00-17:00; Nov-Mar 08:00-16:00
+36.74772	139.61677	ラーメン梵天			restaurant							ramen
+36.74527	139.61794	Lion d'Or				supermarket							"Mo-Su,PH 09:00-21:00"
+36.74990	139.61116	焼きそば専門店 晃のや			restaurant							yakisoba	11:00-18:00
+36.75185	139.60751	日光煉羊羹 吉田屋				confectionery
+36.75269	139.60644	日光くじら食堂			bar							japanese		日光市		上鉢石町	1041	1
+36.75260	139.60608	"Murmur ""Biiru"" Stand"			pub
+36.75246	139.60625	ひっぱり風			restaurant
+36.75088	139.61484	稲荷町防災公園						park
+36.75041	139.61168	ガスト			restaurant							western;japanese	"Mo-Sa 10:00-00:00; Su,PH 07:00-00:00"
+36.75009	139.61166	THE STANDARD BAKERS				bakery							"Mo-Fr 10:00-17:00; Sa,Su,PH 08:30-18:00; Tu off"
+36.75524	139.61297	風のひびき					hotel
+36.75840	139.59462	大猷院霊廟			place_of_worship					heritage			"Apr-Oct 08:00-17:00; Nov-Mar 08:00-16:00; ""Final admission 30 min before closing"""
+36.75839	139.59638	二荒山神社			place_of_worship					heritage			Apr 01-Oct 31 Mo-Su 08:00-17:00; Nov 01-Mar 31 Mo-Su 08:00-16:00	日光市		山内	2307
+36.75694	139.59653	さんない食堂			restaurant
+36.75760	139.59634	常行堂			place_of_worship
+36.75783	139.59601	法華堂			place_of_worship
+36.75886	139.59576	あづまや			cafe								08:30-16:00
+36.75890	139.59550	日光連山遥拝所			place_of_worship
+36.75771	139.59909	日光東照宮			place_of_worship					heritage			"Apr-Oct 09:00-17:00; Nov-Mar 09:00-16:00; ""Final admission 30 min before closing"""	日光市		山内	2301
+36.75779	139.60025	東照宮美術館					museum						"Apr-Oct 08:00-17:00; Nov-Mar 08:00-16:00; ""Final admission 30 min before closing"""
+36.75648	139.60393	華蔵院			place_of_worship
+36.75687	139.60298	明治の館			restaurant
+36.75682	139.60232	フランス懐石ふじもと			restaurant							french
+36.75714	139.60239	ふじもと			restaurant
+36.75719	139.60284	堯心亭			restaurant
+36.75969	139.59922	開山堂			place_of_worship
+36.75897	139.59849	奥宮			place_of_worship
+36.75605	139.59966	社御標								memorial
+36.75827	139.59904	石柵					attraction
+36.75637	139.60332	"Kodama Hall, Rinnoji Temple"			place_of_worship
+36.76501	139.60849	日光小倉山温泉；春暁庭ゆりん			public_bath
+36.74191	139.63482	温泉保養センター；日光温泉			public_bath
+36.73745	139.67054	丸山公園						park
+36.74644	139.61911	ステーションホテル2番館					hotel
+36.74576	139.62033	Izakaya			restaurant
+36.74400	139.62569	むつみ庵　そば			restaurant
+36.75866	139.61839	ホテルカジュアルユーロ					hotel						07:00-22:00
+36.75910	139.61880	えーちゃん食堂			restaurant							noodle;ramen
+36.75803	139.61890	やまがたや			restaurant							noodle
+36.75935	139.61874	Le Michel			restaurant							crepe	11:30-16:00
+36.74582	139.65184	ローソン				convenience
+36.77713	139.60459	美濃原森林公園						park
+36.72835	139.67698	杉並木公園						park
+36.72224	139.68829	キクチ靴店				shoes
+36.72198	139.68859	まるきち			restaurant
+36.72133	139.68741	風のギャラリー			cafe
+36.72159	139.68754	熱海館					hotel
+36.72073	139.68932	あかほり公園						park
+36.72344	139.68985	ホテル 村上					hotel
+36.72363	139.68533	松月氷室　天然かき氷			cafe
+36.72505	139.68535	グレートスケートジャパン				sports
+36.72466	139.68745	セブン-イレブン				convenience							24/7
+36.72479	139.68841	道の駅日光				supermarket
+36.72490	139.68786	日本のこころのうたミュージアム 船村徹記念館					museum
+36.72596	139.69284	SL展示館					museum
+36.72506	139.69331	ベイシアマート				supermarket							Mo-Su 07:00-20:00	日光市		今市	1109	1
+36.72502	139.69375	珈茶話　天然氷			cafe
+36.72582	139.69373	転車台広場						park
+36.73526	139.69281	創価学会			place_of_worship									日光市	今市
+36.73448	139.69050	ヤオハン				supermarket
+36.73504	139.69109	カワチ薬品			pharmacy								Mo-Su 09:00-21:00
+36.73596	139.69444	フライングガーデン			restaurant							steak
+36.73429	139.68980	バースデイ				clothes
+36.73043	139.70346	日光今市ショッピングセンター				mall
+36.72763	139.71019	今市運動公園						park
+36.72285	139.70403	コジマ				electronics
+36.72325	139.70840	たいらや				supermarket
+36.74255	139.71283	魚べい			restaurant							sushi
+36.74352	139.70654	ファミリーマート				convenience
+36.75052	139.71057	倉ケ崎SL花畑						park
+36.77244	139.71029	ウエスタン村跡								ruins
+36.77890	139.70995	高徳中岩河川公園						park
+36.77755	139.70660	日光ろばたづけ				gift
+36.77390	139.71035	ローソン				convenience
+36.75239	139.59131	田母沢御用邸					museum						09:00-17:00
+36.75839	139.61792	ほの香			public_bath								10:00-22:00
+36.73540	139.66247	日光だいや川公園						park
+36.75940	139.61925	ホテルユーロシティー					hotel

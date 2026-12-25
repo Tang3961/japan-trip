@@ -1,0 +1,2874 @@
+34.96202	135.67630	高島屋洛西店		高岛屋		department_store
+34.96508	135.67815	ラーメン 大ちゃん			restaurant							ramen
+34.96501	135.67844	ほっかほっか亭			fast_food							japanese
+34.96507	135.67803	パティシエ Takemi				confectionery
+34.96632	135.67674	いけ田 すし居酒屋			restaurant
+34.96214	135.67683	エディオン				electronics
+34.96212	135.67677	ラクセーヌ				mall
+34.96515	135.68043	KYOTO COOP				supermarket
+34.96534	135.67955	酒屋 京			pub
+34.96513	135.67967	ダックス 西京洛西中央店			pharmacy
+34.97039	135.67597	炭火焼肉 さかい			restaurant
+34.97090	135.67573	CoCo壱番屋			fast_food							japanese
+34.97065	135.67734	和風レストラン 大枝			restaurant							japanese
+34.97088	135.67604	幸楽苑			fast_food							ramen
+34.96767	135.67616	ローソン 洛西ニュータウン店				convenience							24/7
+34.96910	135.67592	ライフォート			pharmacy
+34.96887	135.67523	ファミリーマート				convenience							24/7
+34.96935	135.67590	メロディー			restaurant
+34.96972	135.67581	本家かまどや			fast_food							japanese
+34.96951	135.67685	わた奈べ			restaurant
+34.97308	135.67681	地福寺			place_of_worship
+34.97211	135.67895	岡邑明日天如来								memorial
+34.97101	135.68191	丸亀製麺			restaurant							noodle
+34.97169	135.68213	ドン・キホーテ				variety_store							24/7
+34.96720	135.67959	ちゃ蔵			restaurant
+34.96701	135.67955	洛西松正			restaurant
+34.96739	135.67919	独活			restaurant
+34.96765	135.68083	大枝稲荷神社			place_of_worship
+34.97160	135.68200	ダイソー				variety_store
+34.97239	135.68329	はま寿司			fast_food							sushi
+34.97344	135.68410	天鏡院			place_of_worship
+34.98155	135.68058	ラ・コリーヌ			restaurant
+34.98148	135.68060	セレネ			restaurant
+34.99211	135.68550	池大雅美術館					museum
+34.99289	135.68567	松室やすらぎの庭						garden					09:00-17:00
+34.99184	135.68363	大仏次郎文学碑								memorial
+34.99200	135.68491	虚子句碑								memorial
+34.99188	135.68426	千少庵居士遺蹟								memorial
+34.99188	135.68427	岩倉具視公舊蹟								memorial
+34.99287	135.68359	枯山水石組						garden
+34.99338	135.68554	鈴蟲の寺 華厳禅寺								memorial
+34.99335	135.68551	鳳潭でら								memorial
+34.99386	135.68538	関山墓道								memorial
+35.00381	135.67609	松尾山									peak
+35.00018	135.68530	松尾大社			place_of_worship								Mo-Su 08:30-16:00
+34.99961	135.68528	お松明神			place_of_worship					memorial
+34.99960	135.68529	末高龍神			place_of_worship					memorial
+34.99959	135.68529	地主神			place_of_worship					memorial
+34.99959	135.68530	古永備財天			place_of_worship					memorial
+35.00051	135.68475	上古の庭								monument
+35.00358	135.68245	妙珠寺			place_of_worship
+35.00552	135.68130	蔵泉庵			place_of_worship
+35.01141	135.67647	宗像神社			place_of_worship
+35.01172	135.67725	渡月亭			cafe
+35.01192	135.67892	Udon ที่ Arashiyama			restaurant
+35.01154	135.67801	Togakushi		戶隱蕎麥麵店	restaurant
+35.01168	135.67863	遊月			restaurant
+35.00980	135.67776	電電宮			place_of_worship
+35.00994	135.67809	電電塔								monument
+35.01000	135.67721	法輪寺			place_of_worship
+35.01129	135.67718	嵐山温泉花筏					hotel							京都市	嵐山中尾下町		57
+35.01143	135.67645	櫟谷神社			place_of_worship
+35.01074	135.67792	YADO Arashiyama					hotel
+35.01121	135.67779	渡月亭 (碧川閣)					hotel							京都市	嵐山中尾下町		54	4
+35.01090	135.67773	Musubi Cafe - sweets factory			cafe							cake;coffee_shop;japanese;tea	We-Mo 10:30-18:00
+35.01137	135.67963	かるかや			cafe
+35.01025	135.68111	ミニストップ				convenience
+35.01074	135.68053	京都 嵐山温泉 花伝抄					hotel
+35.01206	135.67980	五木茶屋			restaurant
+35.01032	135.68087	RANZAN			cafe
+35.01049	135.68024	花伝抄					hotel
+35.01193	135.67952	錦		錦	restaurant
+35.00975	135.68031	芳汕			restaurant							soba
+35.01004	135.68191	嵐山							station
+35.00983	135.68177	嵐山ハイブリッド美術館					museum
+35.00765	135.68073	西光院			place_of_worship
+35.00753	135.68090	洛西三十三所 第二十九番札所								monument
+35.01029	135.68151	ローソン				convenience
+35.00913	135.68106	たから寿司			restaurant							japanese;sushi
+35.00958	135.67956	Ranohkyo					hotel											32-5
+35.01857	135.67603	京都嵐山オルゴール博物館					museum
+35.01425	135.67777	ARASHIYA				gift
+35.01492	135.67754	よしだや			restaurant							regional
+35.01466	135.67761	三日月			restaurant
+35.01418	135.67778	京ばやし			restaurant							noodle
+35.01394	135.67785	嵐山龍				confectionery
+35.01473	135.67759	平の家			restaurant
+35.01445	135.67770	新渡月			restaurant								Fr-We 11:00-20:30
+35.01450	135.67769	松風軒				gift
+35.01487	135.67754	梵梵			restaurant							noodle
+35.01435	135.67773	コクミンドラッグ				chemist
+35.01440	135.67771	釜めし茶屋			restaurant							regional
+35.01848	135.67858	mon pot			restaurant
+35.01852	135.67830	平成院			place_of_worship
+35.01826	135.67517	法然寺			place_of_worship
+35.01791	135.67632	UN MOMENT POOR SOI 矢田作十路記念館					museum
+35.01769	135.67647	三忠				confectionery
+35.01365	135.67725	よしむら		岚山吉村日本面馆	restaurant
+35.01380	135.67719	松が枝			restaurant
+35.01356	135.67574	いこい			restaurant
+35.01357	135.67546	嵐月			restaurant
+35.01354	135.67590	熊彦			restaurant
+35.01379	135.67761	さくら			cafe
+35.01369	135.67764	本家桜もち 琴きき茶屋				confectionery
+35.01371	135.67754	車折神社 嵐山頓宮			place_of_worship
+35.01404	135.67758	嵯峨野コロッケ				deli
+35.01491	135.67729	丁字屋			restaurant
+35.01747	135.67686	竹むら			restaurant							japanese
+35.01706	135.67695	京 嵯峨野 竹路庵				confectionery
+35.01549	135.67749	京おばんざいバイキング			restaurant
+35.01505	135.67800	タリーズコーヒー			cafe							coffee_shop
+35.01529	135.67800	嵐山							station
+35.01519	135.67750	井筒八ッ橋本舗				confectionery
+35.01451	135.67739	ローソン				convenience
+35.01571	135.67707	史蹟及名勝 天龍寺庭園								memorial
+35.01561	135.67708	大本山天龍寺								memorial
+35.01575	135.67705	歴史的風土特別保存地区								memorial
+35.01612	135.67635	東向大黒天								memorial
+35.01597	135.67672	東向福聚大黒天								memorial
+35.01533	135.67561	奉納 湯豆腐 嵯峨野								memorial
+35.01613	135.67696	大黒天								memorial
+35.01591	135.67573	水槢福壽大辨戝天								memorial
+35.01593	135.67601	西山 弘源禅寺								memorial
+35.01593	135.67593	毘沙門天								memorial
+35.01467	135.67812	イクスカフェ 嵐山本店			cafe								Sa 10:00-17:30; Su-Fr 10:00-17:30
+35.01383	135.67794	新八茶屋				confectionery							Mo-Su 09:00-17:30					37-17
+35.01714	135.67664	老松			cafe								Mo-Su 09:00-17:00
+35.01519	135.67878	MITATE			restaurant							french
+35.01757	135.67685	上島珈琲店			cafe							coffee_shop
+35.01628	135.67715	嵐山 りらっくま茶房			cafe							cake;coffee_shop						15
+35.01511	135.67718	マールブランシュ				confectionery							Mo-Su 10:00-17:00
+35.01506	135.67696	豆政				confectionery
+35.01508	135.67706	福寿園　嵐山茶屋				confectionery
+35.01504	135.67686	本家 西尾八ツ橋				confectionery
+35.01498	135.67703	半兵衛麩				deli
+35.01500	135.67712	嵐山　ちりん				deli
+35.01500	135.67724	京つけもの　西利				deli
+35.01804	135.67657	鯛匠HANANA			restaurant
+35.01761	135.67635	古都芋本舗			ice_cream
+35.01865	135.67611	和んこ堂 嵐山店				variety_store
+35.01609	135.67849	梨花和服				clothes
+35.01507	135.67768	First cabin					hotel
+35.01482	135.67514	パンとエスプレッソと嵐山庭園				bakery							Mo-Sa 08:00-18:00
+35.01898	135.67614	Pizzeria Lugara			restaurant							pizza
+35.01354	135.67644	アラビアカ 京都嵐山			cafe							coffee_shop	Mo-Su 09:00-18:00
+35.01529	135.67845	キモノフォレスト					attraction						24/7
+35.01367	135.67641	小督塚								memorial
+35.01755	135.67652	スヌーピーショコラ				confectionery
+35.01444	135.67817	嵐山のむら			restaurant							japanese;coffee_shop	"Th-Mo,PH 11:00-17:00"
+35.01728	135.67695	嵯峨とうふ 稲			restaurant							japanese	Mo-Su 11:00-21:00	京都市	北造路町	46-2
+35.01617	135.67910	たいやき 松風			fast_food							japanese
+35.01763	135.67655	南 天龍寺嵐山								memorial
+35.01448	135.67705	菟月			fast_food
+35.01450	135.67700	京クレープ はんなり			fast_food
+35.01443	135.67702	天龍らーめん			fast_food
+35.01436	135.67712	牛本家 岡田屋			fast_food
+35.01460	135.67771	みっふぃー桜べーかりー				bakery
+35.01479	135.67764	いしかわ 竹乃店				gift
+35.01359	135.67809	琴き々橋跡								memorial
+35.01360	135.67793	史蹟 及 名勝 嵐山								memorial
+35.01361	135.67658	MUNI ALAIN DUCASSE			restaurant							french
+35.01847	135.67642	赤マンマ			restaurant
+35.01684	135.67743	嵐山 喜重郎			restaurant
+35.01422	135.67622	Takahashi			cafe
+35.01364	135.67517	Arashiyama Benkei hotel					hotel
+35.01445	135.67722	Teuchi Soba Sobashiki Arashiyama Sohonten			restaurant							japanese	Mo-Su 10:00-19:00	Kyoto	Ukyo-ku	Sagatenryuji Monzencho	3-25-2	"1F, Arashiyama Square"
+35.01439	135.67746	Kyoto Arashiyama Wagyu Rokueitei			restaurant							japanese	10:00-19:00	右京区	嵯峨天竜寺芒ノ馬場町	Sagatenryuji Monzencho	3-25-2	"1F, Arashiyama Square"
+35.01527	135.67876	Gion Duck Noodles			restaurant
+35.01742	135.67658	嵐山烏冬			restaurant
+35.01851	135.67947	たにのり			cafe
+35.01645	135.68144	嵐電嵯峨							station
+35.01702	135.68133	sagano-yu			cafe								Mo-Su 11:00-20:00
+35.01408	135.67945	良彌 奥の庭			restaurant
+35.01623	135.67925	platz				gift							Fr-We 10:00-19:00					5
+35.01818	135.68137	さかのや			restaurant
+35.01799	135.68133	プラナス			cafe
+35.01789	135.68113	京友禅アート館				clothes
+35.01756	135.68127	キララ小町				clothes
+35.01758	135.68127	葵				deli
+35.01745	135.68126	おばあのかすり屋				clothes
+35.01864	135.68006	ジオラマ京都JAPAN					attraction
+35.01650	135.68088	デイリーヤマザキ				convenience
+35.01807	135.68116	嵐山カレー			restaurant							curry
+35.01842	135.68200	Hotel Binario Saga Arashiyama					hotel
+35.01886	135.68122	セブンイレブン				convenience
+35.01659	135.68014	ペンション マインドゲーム					hotel
+35.01671	135.68119	London Book				books
+35.01675	135.68101	天龍堂				books
+35.01723	135.68572	スープとお惣菜 PanBoo				deli							"Tu-Sa 11:00-18:30, Su-Mo off"
+35.01600	135.68179	La Vie en Rose			cafe
+35.01714	135.68105	ヒロセ			cafe
+35.01746	135.68561	セブン-イレブン				convenience							24/7
+35.01878	135.68141	嵯峨嵐山							station
+35.01633	135.67989	中村屋惣菜製作所				deli
+35.01724	135.68561	米毬			fast_food
+35.01710	135.68086	旅宿あたごや					guest_house
+35.01757	135.68110	Rickshaw Cafe			cafe								Mo-Su 09:00-17:00
+35.01629	135.67978	かくれ布や				clothes
+35.01669	135.68090	サンテ薬局			pharmacy
+35.01699	135.68568	鹿王院							station
+35.01871	135.67998	京まつり			restaurant							japanese
+35.01855	135.68075	Sagano Romantic Train					attraction
+35.01859	135.68071	トロッコ嵯峨							station					京都市		嵯峨天龍寺車道町
+35.01731	135.68107	Doi Katsumen Unagi			restaurant							japanese	Mo-Su 11:00-20:00
+35.02056	135.67900	ローソン				convenience
+35.02406	135.67881	旧嵯峨御所華道総司所								memorial
+35.02407	135.67891	旧嵯峨御所大覚寺門跡								memorial
+35.02403	135.67880	大覚寺								memorial
+35.02400	135.67878	大覺寺門跡								memorial
+35.02388	135.67899	愛宕大神								memorial
+35.02409	135.67888	愛宕大神								memorial
+35.02287	135.67535	嵯峨豆腐 森嘉			restaurant								Th-Mo 08:00-18:00					42
+35.02104	135.67867	京都 嵯峨漬物やまじょう				deli
+35.01954	135.67585	開運毘沙門天								monument
+35.01972	135.67645	ぼくらの食堂			pub
+35.01968	135.67582	味生			restaurant							japanese
+35.01965	135.67616	Le Bouchon T Masako			restaurant							french
+35.02385	135.67872	左 化野								memorial
+35.02390	135.67866	右 愛宕								memorial
+35.02389	135.67868	不生の六道延命地蔵								memorial
+35.02380	135.67867	六道乃辻								memorial
+35.01952	135.67578	開運毘沙門天			place_of_worship
+35.02043	135.68149	発酵食堂 カモシカ			restaurant
+35.02047	135.68085	カモシカのお菓子				confectionery
+35.02105	135.68558	ラーメンキャプテン			restaurant							noodle	"Mo,Tu,Th,Fr 11:00-16:00; Sa,Su,PH 11:00-21:00; We off"
+35.01993	135.68134	すし磯			restaurant							sushi
+35.01929	135.68137	いのうえ			pub
+35.02091	135.68347	ル・プラ・プリュ			restaurant							french	"We-Mo 11:30-14:00,17:30-20:30"
+35.02042	135.68046	STEAK OTSUKA			restaurant							STEAK	Mo-Fr 11:00-14:30	京都市	嵯峨天龍寺若宮町		２１－３
+35.02047	135.68077	洋食 西原			restaurant							french	"Sa-Su 11:30-14:30,17:00-22:00"
+35.02069	135.68057	MAHA			restaurant							indian;nepalese
+35.02085	135.68248	カイトリNo.1				second_hand
+35.02031	135.68227	天使の里霞中庵					museum
+35.02745	135.67779	華供養塔								monument
+35.02744	135.67783	華供養塔								memorial
+35.02739	135.67814	いけばな発祥の地								memorial
+35.02854	135.67843	秩父宮御手植								memorial
+35.02844	135.67836	常陸宮御手植								memorial
+35.02855	135.67854	久邇宮御手植								memorial
+35.02845	135.67830	三笠宮御手植								memorial
+35.02855	135.67868	賀陽宮御手植								memorial
+35.02806	135.67877	天皇陛下　皇后陛下　行幸啓記念樹								memorial
+35.02828	135.67876	北白川宮大妃御手植								memorial
+35.02845	135.67845	高松宮御手植								memorial
+35.02742	135.67909	大澤乃池								memorial
+35.02710	135.67904	嵯峨の細みち								memorial
+35.02916	135.67959	舊心経殿趾								memorial
+35.02964	135.68099	名古曽瀧趾								memorial
+35.02762	135.67927	津嵜邨岡碑								memorial
+35.02768	135.67926	名勝　大澤池　附　名古曽の瀧趾								memorial
+35.02997	135.68108	名古曽瀧趾								memorial
+35.02910	135.68164	名勝 大澤池 名古曾滝跡								memorial
+35.02896	135.68085	いけばな発祥の地								memorial
+35.03423	135.67740	直指庵			place_of_worship
+34.96435	135.69756	HAYASHI BAKERY				bakery
+34.96400	135.69632	Woodpecker			cafe							barbecue
+34.96414	135.69812	本家かまど家				deli
+34.96151	135.69319	崇恩聯芳塔			place_of_worship
+34.96078	135.69674	旭米顕彰碑								monument
+34.97145	135.68718	大妙寺			place_of_worship
+34.97327	135.68604	松屋			fast_food							japanese
+34.97163	135.69046	樫原三ノ宮神社			place_of_worship
+34.97143	135.68961	洞雲寺			place_of_worship
+34.97283	135.69198	高圓寺			place_of_worship
+34.97273	135.69034	三好			restaurant
+34.97254	135.68998	ローソン				convenience
+34.97163	135.69025	樫原三ノ宮天満宮			place_of_worship
+34.97123	135.69446	ファミリーマート				convenience
+34.96796	135.69393	よね政			pub
+34.96801	135.69393	音羽鮨			restaurant							sushi
+34.97192	135.69400	樫原のパン屋さん				bakery						パン
+34.97295	135.69406	串蔵			pub
+34.97257	135.69274	魚匠もとき			restaurant							seafood
+34.97304	135.69552	すき家			fast_food							beef_bowl
+34.96977	135.69499	あい薬局			pharmacy
+34.96987	135.69420	ココカラファイン			pharmacy
+34.97228	135.69417	前川薬局			pharmacy
+34.97302	135.69493	セブン-イレブン				convenience
+34.97005	135.69825	ファミリー衣料 たんぽぽ				clothes
+34.97024	135.69878	珈琲処 花ゆうぜん			cafe
+34.97010	135.69486	Coffee わ			cafe
+34.97050	135.69493	居酒屋 まさ			pub
+34.97049	135.69487	スナック ダック			bar
+34.97046	135.69482	焼肉 権			restaurant
+34.97288	135.69473	ピィー・カブ				clothes
+34.97288	135.69642	ナチュラルプラス				supermarket
+34.97014	135.69437	しょうあん			restaurant
+34.97256	135.69420	姫			bar
+34.96742	135.69420	ゆう薬局			pharmacy
+34.96927	135.69376	生そばあずま樫原店			restaurant							japanese	Th-Tu 11:00-22:00
+34.97326	135.69330	瀘川			restaurant							chinese
+34.96148	135.70501	プラザ薬局			pharmacy
+34.96154	135.70360	あい薬局			pharmacy								09:00-20:00	向日市	寺戸町	七ノ坪	139
+34.96217	135.70455	230CAFE			cafe
+34.96380	135.70319	洛西口							station
+34.96390	135.70326	ローソン				convenience
+34.96439	135.70505	macaron à la mina				confectionery
+34.96439	135.70510	Flavor tree			cafe							coffee_shop
+34.96380	135.70261	まるまる			pub
+34.96393	135.70260	凡蔵屋			restaurant							ramen
+34.96313	135.70322	スーパーフレスコ				supermarket
+34.96434	135.70473	クロックムッシュ			restaurant
+34.96413	135.70325	Mere				bakery
+34.96495	135.70316	たけ井			restaurant							ramen
+34.96427	135.70311	百圓寿司スタンドえにし			pub							sushi
+34.96473	135.70317	OLU BURGER KYOTO			restaurant							burger
+34.96481	135.70316	ひより			restaurant							pasta
+34.96181	135.70794	ジョーシン				electronics
+34.96214	135.70727	ダイソー				variety_store
+34.96272	135.70556	竣工記念碑								memorial
+34.96402	135.70709	極みとんかつ かつ喜			restaurant							japanese	11:00-22:00	京都市		久世高田町	376	1
+34.96454	135.71041	桂川							station
+34.96382	135.70697	大垣書店				books
+34.96378	135.70913	イオンスタイル				supermarket
+34.96358	135.70858	柿安 口福堂				confectionery
+34.96369	135.70806	スターバックス			cafe							coffee_shop
+34.96394	135.70837	カフェランテ			cafe
+34.96378	135.70776	クリマレ バイ ディーホリック				cosmetics
+34.96346	135.70783	ダックス			pharmacy
+34.96339	135.70748	チュチュアンナ				clothes
+34.96328	135.70699	アクシーズファム				clothes
+34.96259	135.70685	ハイダウェイ ジープラス				clothes
+34.96260	135.70722	アース ミュージック＆エコロジー ナチュラルストア				clothes
+34.96227	135.70725	オンリー				clothes
+34.96234	135.70676	r・p・s				clothes
+34.96391	135.70794	シセラ				clothes
+34.96347	135.70762	ランダ				shoes
+34.96318	135.70730	フォルム フォルマ				clothes
+34.96301	135.70729	ウッディーハウス				clothes
+34.96268	135.70723	イング				clothes
+34.96391	135.70710	清修庵			restaurant							soba	11:00-22:00	京都市		久世高田町	376	1
+34.96388	135.70742	美山			restaurant							japanese	11:00-22:00	京都市		久世高田町	376	1
+34.96365	135.70731	マザームーンカフェ			cafe								11:00-22:00	京都市		久世高田町	376	1
+34.96358	135.70720	洋麺屋五右衛門			restaurant							pasta;japanese	11:00-22:00	京都市		久世高田町	376	1
+34.96230	135.70713	イチヨンプラス				clothes
+34.96244	135.70720	靴下屋				clothes
+34.96276	135.70671	エヌプラス				clothes
+34.96305	135.70674	グローバルワーク				clothes
+34.96282	135.70723	niko and ...				clothes
+34.96294	135.70726	ハートマーケット				clothes
+34.96311	135.70729	アメリカンホリック				clothes
+34.96348	135.70803	ベイフロー				clothes
+34.96345	135.70840	パラスパレス				clothes
+34.96361	135.70909	イオンスタイル				clothes
+34.96400	135.70892	カラースタジオ				cosmetics
+34.96401	135.70705	揚げ天まる			fast_food							japanese
+34.96401	135.70716	ナマステタージマハル			restaurant							indian
+34.96396	135.70734	パルメナーラ			restaurant							italian
+34.96356	135.70704	牛角			restaurant							barbecue
+34.96395	135.70812	ブリーズ				clothes
+34.96360	135.70819	築地銀だこ			fast_food							takoyaki
+34.96359	135.70803	ジグソーパズルのお店 マスターピース				games
+34.96358	135.70792	DISNEY POP-UP STORE by BABYDOLL				clothes
+34.96348	135.70853	志津屋				bakery
+34.96392	135.70808	スタディオ クリップ				clothes
+34.96374	135.70756	ロペピクニック				clothes
+34.96336	135.70702	ザ キャップ				clothes
+34.96327	135.70733	ランジェノエル				clothes
+34.96292	135.70679	アズール バイ マウジー				clothes
+34.96188	135.70713	メガスポーツ				sports
+34.96203	135.70697	CNS				sports
+34.96400	135.70669	倉式珈琲店			cafe								10:00-22:00	京都市		久世高田町	376	1
+34.96353	135.70700	ポムの樹			restaurant							omurice	11:00-22:00	京都市		久世高田町	376	1
+34.96384	135.70696	BAQET			restaurant							bread	11:00-22:00	京都市		久世高田町	376	1
+34.96372	135.70725	韓美膳	韓美膳		restaurant							korean	11:00-22:00	京都市		久世高田町	376	1
+34.96368	135.70749	仙台牛たん森商店			restaurant							japanese		京都市		久世高田町	376	1
+34.96237	135.70713	パーツクラブ				fashion_accessories
+34.96286	135.70672	ハッシュパピー				clothes
+34.96332	135.70741	ピュアトレ				fashion_accessories
+34.96306	135.70709	ナナズグリーンティー			cafe
+34.96347	135.70830	オーペック ドット クリップ				clothes
+34.96387	135.70830	ルカ				clothes
+34.96383	135.70778	アーバンリサーチドアーズ				clothes
+34.96382	135.70763	センスオブプレイス バイ アーバンリサーチ				clothes
+34.96403	135.70694	モスバーガー			fast_food							burger
+34.96367	135.70733	ドラゴンクレープ＆デリ			restaurant							coffee_shop;crepe
+34.96383	135.70694	お茶漬け 京都桂川食堂			fast_food							japanese
+34.96366	135.70819	サーティワンアイスクリーム			ice_cream
+34.96342	135.70852	マクドナルド			fast_food							burger
+34.96318	135.70730	クロックス				shoes
+34.96340	135.70703	モイモルン				clothes
+34.96360	135.70840	オーガニックプラザ				supermarket
+34.96364	135.70848	ビアードパパの作りたて工房				pastry
+34.96361	135.70688	杬之蔵			restaurant							japanese	11:00-22:00	京都市		久世高田町	376	1
+34.96346	135.70705	海の穂まれ			restaurant							japanese	11:00-22:00	京都市		久世高田町	376	1
+34.96371	135.70706	ステーキ＆ハンバーグ 雨明			restaurant							steak_house	11:00-22:00	京都市		久世高田町	376	1
+34.96188	135.70708	無印良品				variety_store
+34.96302	135.70728	コーエン				clothes
+34.96342	135.70769	ダブルエー オリエンタルトラフィック				shoes
+34.96345	135.70789	アルファベッツ アルファベット				clothes
+34.96396	135.70858	カンテボーレ				bakery
+34.96385	135.70810	イーブスサプライ				clothes
+34.96384	135.70796	エルエルビーン				outdoor
+34.96374	135.70733	鶏三和			fast_food							japanese
+34.96387	135.70720	豚屋とん一			fast_food							japanese
+34.96386	135.70698	テキサスキングステーキ			restaurant							steak_house
+34.96376	135.70754	アスビーキッズ				shoes
+34.96394	135.70797	アスビー				shoes
+34.96395	135.70821	マーキーズ				clothes
+34.96353	135.70819	スガキヤ			restaurant							ice_cream;noodle
+34.96357	135.70783	ストーンマーケット				fashion_accessories
+34.96291	135.70674	カールカナイ				clothes
+34.96299	135.70676	WEGO				clothes
+34.96306	135.70676	タカキュー				clothes
+34.96341	135.70830	わくわく広場				supermarket
+34.96370	135.70826	久世福商店				supermarket
+34.96377	135.70766	ラティス				fashion_accessories
+34.96386	135.70669	串まる			restaurant							japanese	11:00-22:00	京都市		久世高田町	376	1
+34.96320	135.70730	エメフィール				clothes
+34.96327	135.70692	スケッチャーズ				shoes
+34.96343	135.70760	モントロンド シュシュ				jewelry
+34.96386	135.70819	グランドパーク				clothes
+34.96374	135.70743	レピピアルマリオ				clothes
+34.96377	135.70764	プティマイン				clothes
+34.96342	135.70830	ケンタッキーフライドチキン			fast_food							chicken
+34.96303	135.70727	3COINS				variety_store
+34.96266	135.70722	きものやまと				clothes
+34.96364	135.70858	パティスリー キャンディ＆サーカス				pastry
+34.96301	135.70680	レプシィム				clothes
+34.96393	135.70697	風月			restaurant							okonomiyaki	11:00-22:00	京都市		久世高田町	376	1
+34.96414	135.70716	にぎりの徳兵衛			restaurant							sushi	11:00-22:00	京都市		久世高田町	376	1
+34.96253	135.70674	エニィスィスブラン				clothes
+34.96286	135.70701	ラバーズルーム				shoes
+34.96343	135.70779	ピーアールエス				bag
+34.96349	135.70818	リーバイスストア				clothes
+34.96400	135.70909	DHC				cosmetics
+34.96390	135.70849	フィーアジト				cosmetics
+34.96401	135.70727	丸亀製麺		丸亀製麵	fast_food							udon
+34.96381	135.70734	ラーメン魁力屋			fast_food							ramen
+34.96368	135.70692	油そば だ			restaurant							noodle
+34.96396	135.70848	ブランシェス				clothes
+34.96347	135.70819	銀しゃり家			fast_food							japanese
+34.96342	135.70840	ミスタードーナツ			fast_food	confectionery						donut
+34.96360	135.70810	スラップスリップ バイ ベベ				clothes
+34.96326	135.70732	だがし夢や				confectionery
+34.96286	135.70724	ユニクロ				clothes
+34.96262	135.70679	イッカ ザ ビューティフルライフ グリーンストア				clothes
+34.96282	135.70674	ドラスティック ザ バゲージ ロッソ				bag
+34.96421	135.70688	市場小路			pub							japanese	11:00-22:00	京都市		久世高田町	376	1
+34.96328	135.70734	ディープラス				fashion_accessories
+34.96319	135.70690	グラニフ				clothes
+34.96400	135.70925	スターバックス			cafe							coffee_shop
+34.96274	135.70673	ユニオンステーション				clothes
+34.96401	135.70732	馳走小町			restaurant								11:00-22:00	京都市		久世高田町	376	1
+34.96379	135.70718	龍神丸			restaurant							japanese	11:00-22:00	京都市		久世高田町	376	1
+34.96332	135.70697	ラブトキシック				clothes
+34.96269	135.70678	ロデオクラウンズ ワイドボウル				clothes
+34.96375	135.70669	カルビ大将			restaurant							barbecue	11:00-22:00	京都市		久世高田町	376	1
+34.96402	135.70697	梅蘭			restaurant							chinese	11:00-22:00
+34.96364	135.70713	菜菜麻辣湯			restaurant							chinese	11:00-22:00	京都市		久世高田町	376	1
+34.96389	135.70734	石焼きビビㇺパとスンドゥブの店 ビビㇺ			restaurant							korean
+34.96361	135.70692	一風堂		一風堂	restaurant							ramen
+34.96342	135.70869	アスビー				shoes
+34.96337	135.70747	ツツミ				jewelry
+34.96319	135.70678	ライトオン				clothes
+34.97130	135.70031	ホビーショップ コスモ				toys							"Mo-Tu 14:00-19:00, Fr-Su 14:00-19:00"
+34.97303	135.69926	ブーシェリーやち			restaurant
+34.97298	135.70049	まる			pub
+34.97284	135.69950	たこ焼き焼きそば ひゃくばんち			fast_food
+34.97041	135.70030	天理教金京分教会			place_of_worship
+34.97319	135.70924	珍龍			fast_food							noodle;ramen
+34.97325	135.70956	ジョイフル			restaurant							western
+34.97597	135.68779	仁左衛門の湯			public_bath
+34.97605	135.68730	三ノ宮神社			place_of_worship
+34.97879	135.68897	廣見寺			place_of_worship
+34.97620	135.69421	モスバーガー			fast_food							burger
+34.97335	135.69431	ドミノ			fast_food							pizza
+34.97449	135.69341	龍淵寺			place_of_worship
+34.97447	135.69398	石焼き生パスタ蔵之助			restaurant							pasta
+34.97598	135.69779	ローソン				convenience							"Mo-Su,PH 00:00-24:00"
+34.97638	135.69812	リコルディ			restaurant							italian	We-Mo 11:30-14:00; Tu off
+34.97588	135.69422	ほっともっと				deli
+34.97940	135.69343	くいしんぼー山中			restaurant							steak
+34.97771	135.69819	ゆう薬局			pharmacy
+34.97332	135.69720	ファーバル薬局			pharmacy
+34.97596	135.69744	パン工房 りとるばぁど				bakery
+34.97595	135.69737	鶏九			pub
+34.97631	135.69830	やひろ				clothes
+34.97632	135.69837	こーひー もなりざ			cafe
+34.97862	135.69354	サイゼリヤ			restaurant							italian	11:00-02:00	京都市	御陵溝浦町	27
+34.97699	135.69413	プラ・ヴィダ				bakery
+34.97942	135.69854	あい薬局桂店			pharmacy
+34.97856	135.69722	聖ステパノ教会			place_of_worship
+34.97338	135.69406	万魚亭			restaurant							seafood
+34.97346	135.69405	のざき			restaurant							noodle
+34.98100	135.69227	西友				supermarket
+34.98121	135.69173	ピザリトルパーティー			fast_food							pizza
+34.98019	135.69026	京都一麦桂教会			place_of_worship
+34.98006	135.69111	天下一品			restaurant							ramen
+34.98286	135.69332	セブン-イレブン				convenience
+34.98308	135.69408	幸せの100円パン職人				bakery
+34.98418	135.69463	焼肉天壇			restaurant
+34.98265	135.69307	大勝軒			restaurant							noodle
+34.98333	135.69296	新福菜館 物集女店			restaurant							ramen	"Mo-Tu, Th-Fr 11:00-15:30, 17:30-21:00; Sa-Su 11:00-21:00"
+34.98028	135.69318	ファミリーマート				convenience
+34.98046	135.69323	吉田屋				confectionery
+34.98146	135.69839	日野屋				clothes
+34.98147	135.69788	上田湯葉店				deli
+34.98498	135.69275	フレスコ				supermarket
+34.98053	135.69828	まつかぜ薬局			pharmacy
+34.98218	135.69813	阿弥陀寺			place_of_worship
+34.98392	135.69508	ショップ5条				supermarket
+34.98315	135.69600	ラーメン桂			restaurant							noodle
+34.98322	135.69799	プライベートレストランR			restaurant							french
+34.98024	135.69360	あさひ薬局 西京店			pharmacy
+34.98264	135.69276	ラーメン一陽			restaurant							noodle
+34.98629	135.69770	赤から			restaurant
+34.98615	135.69731	スギ薬局			pharmacy
+34.97989	135.69393	ツルハドラッグ				chemist
+34.97357	135.70266	セブン-イレブン				convenience
+34.97943	135.70326	桂							station
+34.97967	135.70272	菓匠 千鳥屋 阪急桂店				confectionery
+34.97540	135.70206	革島春日神社			place_of_worship
+34.97561	135.70121	三ノ宮神社			place_of_worship
+34.97445	135.70167	冷聲院			place_of_worship
+34.97778	135.69924	カトリック桂教会			place_of_worship
+34.97559	135.70266	延福寺			place_of_worship
+34.97692	135.70248	大宮社			place_of_worship
+34.97731	135.70387	本願寺西山別院			place_of_worship
+34.97332	135.69955	サンマルク			restaurant
+34.97690	135.70272	アランシア				pastry
+34.97332	135.70485	ブックパル				books
+34.97336	135.70122	Haleiwa cafe			restaurant							pasta;sandwich;cafe;burger;coffee	Mo-Fr 11:00-22:00; Sa-Su 10:00-22:00
+34.97343	135.70157	キリン堂			pharmacy
+34.97370	135.70273	フリーゾーン			bar
+34.97419	135.70276	スマイル薬局			pharmacy
+34.97880	135.70236	オークフード				bakery
+34.97800	135.70235	ピザーラ			fast_food							pizza
+34.97612	135.70284	Bloom			cafe
+34.97700	135.70224	常楽寺			place_of_worship
+34.97709	135.69931	幸福の科学			place_of_worship
+34.97965	135.70199	ミスタードーナツ			fast_food							donut
+34.97965	135.70172	ココカラファイン			pharmacy
+34.97951	135.70073	茶月			fast_food							sushi
+34.97906	135.70238	サンコー薬局			pharmacy
+34.97939	135.70357	なか卯			fast_food							udon
+34.97963	135.70362	ヴィ・ド・フランス				bakery
+34.97973	135.70364	フレスコ				supermarket
+34.97972	135.70347	マツモトキヨシ			pharmacy
+34.97925	135.70376	桂駅前薬局			pharmacy
+34.97930	135.70392	大阪王将		大阪王將	restaurant							japanese;chinese
+34.97942	135.70196	ツルハドラッグ			pharmacy
+34.97947	135.70145	サムソン				supermarket
+34.97844	135.69965	やきとり串揚げ夢叶			restaurant
+34.97939	135.70063	宝や 桂店			pub
+34.97860	135.70357	焼肉かずや			restaurant
+34.97821	135.70346	鳥貴族			pub
+34.97829	135.70347	Cafe de neuf			cafe
+34.97620	135.69963	天地守教団京都分教会			place_of_worship
+34.97937	135.70196	鳥貴族			pub
+34.97643	135.70150	ここち			pub
+34.97784	135.69963	まるや				deli
+34.97764	135.70228	あかぴーまん			restaurant
+34.97372	135.70459	喫茶コロ			cafe
+34.97956	135.70317	ローソン				convenience
+34.97933	135.70091	ダックス西京桂駅西口店			pharmacy
+34.97547	135.70610	スーパーマツモト				supermarket							Mo-Su 09:00-22:00
+34.97943	135.70571	バンボシュール桂店				pastry
+34.97920	135.71154	ダックス			pharmacy
+34.97889	135.71167	第一旭			restaurant							noodle	Mo-Su 11:00-03:00
+34.97759	135.71185	シュープラザ桂店				shoes
+34.97788	135.71185	マクドナルド			fast_food							burger
+34.97466	135.70942	長福寺			place_of_worship
+34.97469	135.70859	保福寺			place_of_worship
+34.97437	135.70976	蓮生塔								memorial
+34.97574	135.70612	ドラッグユタカ				chemist
+34.97950	135.70678	コーヒーショップハヤシ			cafe
+34.97456	135.70632	絆			pub
+34.97779	135.70673	焼鶏バードマン			pub
+34.98162	135.70022	春日神社			place_of_worship
+34.98350	135.70092	ピッコロモンドヤマダ			restaurant							pizza;pasta
+34.98003	135.70239	ファミリーマート				convenience
+34.98005	135.70234	ターバンカレー			restaurant							curry
+34.98045	135.70438	日本キリスト教団 桂教会			place_of_worship
+34.98331	135.69891	弥勒寺			place_of_worship
+34.98458	135.70415	桂書房				books
+34.98437	135.70670	セブン-イレブン				convenience
+34.98273	135.70790	ラーメン来来亭			restaurant							noodle
+34.98005	135.70981	ローソン				convenience
+34.98033	135.71022	牛角			restaurant							barbecue
+34.98472	135.70771	下桂御霊神社			place_of_worship
+34.98092	135.70806	桂地蔵寺			place_of_worship
+34.98011	135.70660	デリカシェフ				supermarket
+34.98045	135.70796	サンディ桂店				supermarket
+34.98010	135.70706	ポプラ				convenience
+34.97997	135.70761	ぼんち食堂			restaurant
+34.98114	135.70955	天天有			restaurant							noodle
+34.98092	135.70903	皇琲亭			cafe
+34.98155	135.70950	Aqua			bar
+34.96535	135.71714	安禅寺			place_of_worship
+34.96332	135.71532	セブン-イレブン				convenience
+34.96175	135.71352	Wayside shrine			place_of_worship
+34.96317	135.71600	ブックオフ 久世橋店				books							Fr-Mo 10:00-23:00					京都市南区久世上久世町779
+34.96336	135.71221	居酒屋幸恵			pub
+34.96389	135.71599	綾戸國中神社			place_of_worship
+34.96453	135.71474	浄光院			place_of_worship
+34.96360	135.72106	西国街道								memorial
+34.96045	135.72034	Ueda				clothes
+34.96325	135.72101	ペンション 恋都					guest_house
+34.96023	135.72183	金蔵寺			place_of_worship
+34.96192	135.72131	久世ニューリバー公園								memorial
+34.96871	135.71772	串虎			restaurant							barbecue
+34.96890	135.71457	セブン-イレブン				convenience							24/7
+34.97299	135.71251	ファミリーマート				convenience
+34.96809	135.71482	光福寺蔵王堂			place_of_worship
+34.96910	135.71822	焼肉きんぐ			restaurant							barbecue
+34.96833	135.71802	とくら			restaurant
+34.97009	135.71671	セカンドストリート				second_hand
+34.96714	135.71672	パレット				clothes							10:00-20:00	京都市	久世	上久世町	485
+34.96715	135.71701	スギ薬局				chemist							09:00-21:00	京都市	久世	上久世町	485
+34.96773	135.71720	ダイソー				variety_store							10:00-21:00	京都市	久世	上久世町	485
+34.96772	135.71734	THREEPPY				variety_store							10:00-21:00	京都市	久世	上久世町	485
+34.96727	135.71718	COMPASS				stationery							10:00-21:00	京都市	久世	上久世町	485
+34.96482	135.72660	ローソン				convenience
+34.96616	135.73547	なか卯			fast_food
+34.96361	135.73537	ローソン				convenience
+34.96618	135.73479	セブン-イレブン				convenience
+34.96560	135.73816	ローソン				convenience
+34.96754	135.72636	はなはな			fast_food							savory_pancakes
+34.96749	135.72636	まったく			restaurant							japanese
+34.96770	135.72638	ポテトカントリー			fast_food							japanese
+34.96759	135.72637	大将			restaurant							chinese
+34.96744	135.72636	韓国料理 成美			restaurant							chinese
+34.97103	135.72516	一字一国 大乗妙典塔								memorial
+34.97106	135.72519	ひむき地蔵尊								memorial
+34.97104	135.72520	日向地蔵尊								memorial
+34.96676	135.73087	マツモトキヨシ			pharmacy
+34.97106	135.72509	西之茶屋								memorial
+34.97014	135.73551	セブン-イレブン				convenience
+34.96993	135.73405	ファミリーマート				convenience
+34.97032	135.73565	本家かまどや				deli
+34.97028	135.73514	シースピリットステーキハウス			restaurant
+34.97361	135.71322	HOBBY SHOP ○△□				toys
+34.97370	135.71394	TARK				toys
+34.97702	135.71314	セブン-イレブン				convenience
+34.97715	135.71233	ファミリーマート				convenience
+34.97737	135.71233	スシロー		壽司郎	fast_food							sushi
+34.97852	135.72428	マクドナルド			fast_food							burger
+34.97447	135.71855	楠赤手拭稲荷大明神			place_of_worship
+34.98453	135.71913	ローソン				convenience
+34.98442	135.72474	セブン-イレブン				convenience
+34.98131	135.72172	セブン-イレブン				convenience
+34.98349	135.72019	PIZZA LITTLE PARTY			fast_food							pizza
+34.98344	135.72023	ポポロ			cafe
+34.98625	135.72395	西中公園						park
+34.98051	135.72274	喫茶クラウン			cafe
+34.98587	135.72018	ガスト			restaurant							western;japanese
+34.97505	135.72758	まこ			cafe
+34.97495	135.72739	８番ラーメン			restaurant							noodle
+34.97912	135.73305	グルメシティ				supermarket
+34.97792	135.73324	天下一品			restaurant							ramen
+34.97840	135.73684	不二家				confectionery
+34.97858	135.73791	新鮮激安市場！				supermarket
+34.97796	135.73336	さかゑ			pub
+34.97814	135.73720	夕鶴			restaurant
+34.97643	135.73343	あゆみ薬局			pharmacy
+34.97430	135.73388	お好み焼き まさ			restaurant							regional
+34.97874	135.73321	ファミリーマート				convenience
+34.97507	135.73632	イオン京都洛南店				supermarket
+34.97862	135.73790	そうごう薬局			pharmacy
+34.97645	135.73395	サンディ				supermarket							Mo-Su 10:00-19:30
+34.97837	135.73600	相生本舗				confectionery
+34.97806	135.73594	京都リトルバレイ			cafe
+34.98405	135.72624	すき家			fast_food							beef_bowl
+34.98393	135.72923	ローソン				convenience
+34.98441	135.72628	ローソン				convenience
+34.98424	135.72758	もも福				gift
+34.98400	135.72651	餃子の王将			restaurant							chinese;gyoza
+34.98273	135.73295	ＫＣＩギャラリー					museum							京都市	七条御所ノ内南町	103
+34.98002	135.73255	すき家			fast_food							beef_bowl
+34.98439	135.73291	若一神社			place_of_worship
+34.98083	135.73228	まん長			pub
+34.98076	135.73208	セブン-イレブン				convenience
+34.98063	135.73170	味峯			pub
+34.98484	135.73275	スギ薬局			pharmacy
+34.98355	135.73280	ラーメン からあげ 天龍			restaurant							japanese
+34.98009	135.73251	ファミリーマート				convenience
+34.98187	135.73203	妙玄寺			place_of_worship
+34.98069	135.73248	ブラッスリーコントワール			restaurant							french
+34.98548	135.73178	mina mina				bakery
+34.98543	135.73237	乃が美				bakery
+34.98073	135.73790	史蹟 西寺阯								memorial
+34.98114	135.73210	西大路							station
+34.98593	135.73218	セブン-イレブン				convenience
+34.98095	135.73216	クーズコンセルボ			cafe
+34.98423	135.73602	寺子屋			restaurant
+34.96376	135.74262	上鳥羽村道路元標								memorial
+34.96363	135.74843	ローソン				convenience
+34.96540	135.74819	天下一品			restaurant							ramen
+34.96303	135.74598	CoCo壱番屋			restaurant							curry;japanese
+34.96203	135.74549	JUMBLE STORE				clothes
+34.96412	135.74556	くら寿司			fast_food							sushi
+34.96079	135.74543	しゃぶ銀			restaurant							japanese
+34.96262	135.74528	セブン-イレブン				convenience
+34.96277	135.74545	丸源ラーメン			restaurant							ramen
+34.96972	135.74144	セブン-イレブン				convenience
+34.97261	135.74878	マクドナルド			fast_food							burger
+34.97004	135.74628	あたか飯店			restaurant							chinese
+34.97175	135.74587	シャモニー			cafe
+34.97878	135.74220	ほっかほっか亭			fast_food							japanese
+34.97898	135.74461	ムラカミデンキ				electronics
+34.97881	135.74234	しあわせ家			cafe
+34.97960	135.74147	ミスター·ギョーザ			restaurant								Fr-We 11:30-20:30					42
+34.97931	135.74261	羅城門遺址								memorial
+34.97685	135.74125	サイゼリヤ			restaurant							italian	11:00-02:00	京都市	唐橋経田町	4	2
+34.97485	135.74403	Kyoto Brewing Company			pub
+34.97713	135.74267	時宝堂				watches
+34.97785	135.74248	あろま			restaurant
+34.97645	135.74154	ルパンベーカーズ				bakery
+34.97894	135.74371	Solkatt Coffee Kyoto			cafe							coffee_shop	Tu-Su 09:00-17:00
+34.97538	135.74646	ローソン				convenience
+34.97354	135.74747	セブン-イレブン				convenience
+34.97550	135.74647	Healin' Feelin'			cafe
+34.97483	135.74584	ジョリーパスタ			restaurant							pasta
+34.97948	135.74756	史蹟 教王護国寺境内								memorial
+34.97948	135.74787	眞言宗総本山 東寺								memorial
+34.97626	135.74626	パンペルデュ			restaurant
+34.97917	135.74972	Madoi Cafe			cafe							breakfast	Mo-Fr 07:00-12:00; Sa-Su 07:00-09:00; PH off
+34.97896	135.74504	ぽるて菓子工房				bakery							"Mo,Th off; Tu-We,Fr-Su 10:00-18:00"
+34.98341	135.73979	蓮華寺			place_of_worship
+34.98381	135.74031	明治維新 都滅六勇士之墓在								memorial
+34.98367	135.73986	浄土宗西山派 蓮華寺								memorial
+34.98120	135.74786	阿吽			cafe
+34.98226	135.74857	やまぶき			cafe
+34.98136	135.74673	天降石								memorial
+34.98136	135.74677	尊勝陀羅尼の碑								memorial
+34.98136	135.74659	高野山遙拝所								memorial
+34.98458	135.74565	神龍池 鯉魚塚								memorial
+34.98454	135.74598	南区 戦没者慰霊之碑								memorial
+34.98435	135.74599	六孫王神社								memorial
+34.98468	135.74574	六孫王会館								memorial
+34.98439	135.74601	弘法大師御作　誕生水辨財天								memorial
+34.98464	135.74535	源経基公歌碑								memorial
+34.98352	135.74844	行者神變大菩薩								memorial
+34.98348	135.74841	石上神社								memorial
+34.98342	135.74844	弘法大師								memorial
+34.98467	135.74599	六孫王神社								memorial
+34.98435	135.74578	六孫王神社								memorial
+34.98440	135.74875	ソニヤ			restaurant							indian
+34.98280	135.74791	宝菩提院			place_of_worship					heritage
+34.98264	135.74790	観智院			place_of_worship								Mo-Su 09:00-17:00
+34.98151	135.74754	御朱印所					attraction
+34.99063	135.68716	地蔵院					attraction
+34.99049	135.69003	右 浄住寺								monument
+34.99030	135.69593	上桂							station
+34.99096	135.69315	スギ薬局			pharmacy
+34.98742	135.69865	大垣書店				books
+34.99031	135.69685	Oyama Guesthouse					hostel
+34.99068	135.69251	そうごう薬局			pharmacy
+34.99069	135.69610	カツラ				clothes
+34.99067	135.69448	サンディ上桂				supermarket
+34.99071	135.69344	おばんざい処 bigman 賀茂鶴			restaurant
+34.99054	135.69803	カラオケスナック たんぼぽ			pub
+34.99080	135.69803	上桂御霊神社			place_of_worship
+34.99052	135.69769	セブン-イレブン				convenience
+34.98772	135.69878	アジョシ			restaurant							korean
+34.99286	135.69598	光専寺			place_of_worship
+34.98817	135.69879	鮨清			restaurant							sushi
+34.99051	135.69259	ファミリーマート				convenience
+34.99449	135.68976	Y's Cafe			cafe								11:00-18:00
+34.99861	135.68821	魚末			restaurant
+34.99679	135.68644	押見宿祢霊社遺跡								memorial
+34.99419	135.68741	Andante			cafe
+34.99443	135.68662	谷ヶ堂 最福寺 開山延朗上人旧蹟地								memorial
+34.99841	135.68866	セブンイレブン				convenience
+34.99150	135.70313	ジョリーパスタ			restaurant							pasta
+34.98820	135.70504	ほっかほっか亭			fast_food							japanese
+34.98873	135.70494	ローソン				convenience
+34.98801	135.69911	セブン-イレブン				convenience
+34.99001	135.70177	ローソン				convenience
+34.99168	135.70469	餃子の王将			restaurant							chinese;gyoza
+34.98954	135.70385	セブン-イレブン				convenience
+34.99058	135.70266	鎌倉パスタ			restaurant							pasta
+34.98985	135.70433	満福			restaurant
+34.99065	135.70356	さくさく			bar
+34.98995	135.70076	丸源			restaurant							ramen
+34.99167	135.70500	ハードオフ				second_hand							"Mo-Su,PH 10:00-20:00"	京都市	桂徳大寺北町	8
+34.98848	135.69957	コムギノキラメキ<小麦>			restaurant							noodle
+34.99085	135.70222	フレスコ				supermarket
+34.98780	135.70429	巣林寺			place_of_worship
+34.98834	135.69936	中華そば 東東			restaurant							noodle
+34.98931	135.69985	とりでん			restaurant							chicken
+34.98749	135.70489	資さんうどん			restaurant							noodle
+34.99225	135.70609	チファジャ			restaurant
+34.98694	135.70847	洛西キリスト教会			place_of_worship
+34.98719	135.70721	Living Room パグカフェ			cafe							coffee_shop
+34.99043	135.70672	向西寺			place_of_worship
+34.98952	135.70738	三之宮神社			place_of_worship
+34.99382	135.70251	ダックス			pharmacy
+34.99354	135.70201	ユニクロ				clothes
+35.00032	135.68824	松尾大社							station
+35.00004	135.68785	京菓子司 松楽				gift
+35.00026	135.68744	松尾村道路元標								memorial
+35.00061	135.68761	松尾大社								memorial
+35.00039	135.68657	西京区戦没者 招魂碑								memorial
+35.00168	135.69164	Suun			cafe								"Mo-Sa 09:30-19:00; PH,Sa[2,4] off"
+35.00108	135.69079	花壇公園						park
+35.00068	135.68735	京料理 鳥米			restaurant							japanese	"Th-Tu 11:00-15:00, 17:00-22:00"					66
+35.00370	135.69865	スギ薬局			pharmacy	chemist
+35.00212	135.69268	スーパーフレスコ				supermarket
+35.00371	135.69499	猿田彦神・宇寿女命			place_of_worship					memorial
+35.00285	135.69486	橋本経亮宅址								memorial
+35.00397	135.69503	百度石								memorial
+35.00385	135.69503	見切石								memorial
+35.00412	135.69504	またげ石								memorial
+35.00413	135.69470	影向石								memorial
+35.01243	135.68867	嵯峨美術大学・嵯峨美術短期大学附属博物館					museum
+35.00369	135.70469	すき家			fast_food							beef_bowl
+35.00387	135.70441	セブン-イレブン				convenience
+35.00325	135.70196	ローソン				convenience
+35.00383	135.70566	ファミリーマート				convenience
+35.00129	135.70576	餃子の王将			restaurant							chinese;gyoza	"Mo-Su,PH 10:30-22:30"
+35.01050	135.70798	ファミリーマート太秦小学校前店				convenience
+35.00731	135.71188	伯清稲荷大神			place_of_worship
+35.01072	135.70800	サンドラッグ			pharmacy
+35.01039	135.70740	市川神社			place_of_worship
+35.01013	135.70763	ラーメン じゅげむ			restaurant							ramen
+35.00843	135.70745	新鮮激安市場!				supermarket
+34.99248	135.71837	西京極							station
+34.99265	135.72290	京友禅			fast_food							noodle
+34.98997	135.72456	A-PRICE				supermarket
+34.98874	135.72456	ローソン				convenience
+34.99251	135.71944	ファミリーマート				convenience
+34.98784	135.72008	ファミリーマート				convenience							24/7
+34.99233	135.72245	コープパリティ				supermarket
+34.99559	135.71369	ケンタッキーフライドチキン			fast_food							chicken
+34.99900	135.71941	ファミリーマート				convenience
+34.99860	135.71987	本家かまど屋			fast_food							japanese
+34.99648	135.72106	キリン堂			pharmacy	chemist
+34.99593	135.72028	かっぱ寿司			fast_food							sushi
+34.99629	135.72006	ザめしや			restaurant
+34.99477	135.72492	万代				supermarket
+34.99482	135.72459	セリア				variety_store
+34.99500	135.72472	しまむら				clothes
+34.99494	135.72444	ココカラファイン			pharmacy
+34.99773	135.72140	セブン-イレブン				convenience
+34.99341	135.72156	ライフ				supermarket
+34.98826	135.73058	Sakura Guesthouse Kyoto					guest_house
+34.99088	135.73022	Shio-Gen-Sui ramen			restaurant
+34.98947	135.72951	セブン-イレブン				convenience
+34.98902	135.73001	kinzan ramen			restaurant
+34.98892	135.72705	吉野家	吉野家	吉野家	fast_food							beef_bowl
+34.98919	135.72755	なか卯			fast_food							udon
+34.98877	135.72699	サンディ				supermarket
+34.99272	135.72813	小川珈琲			cafe							coffee_shop
+34.98908	135.73033	勝裕（とんかつ・かつひろ）			restaurant
+34.98907	135.73022	きんざん			restaurant							ramen
+34.98932	135.73084	ラーメン　また此処で			restaurant							ramen
+34.98803	135.73273	くら寿司			fast_food							sushi
+34.98973	135.73200	ライフ				supermarket
+34.99008	135.73263	スーパーフレスコ				supermarket
+34.98750	135.73271	ローソンストア100				convenience
+34.98803	135.73232	darts cafe garden			cafe
+34.99286	135.73254	セントラルスクエア				supermarket
+34.99173	135.73216	ほっともっと			fast_food							japanese
+34.99058	135.73265	ダイソー				variety_store
+34.99284	135.73619	かたぐるま			fast_food							ramen
+34.98908	135.73285	BetoKitchen			restaurant							asian
+34.99084	135.73630	シガコーヒー			cafe
+34.98931	135.73740	やきとり大吉 西七条店			restaurant							japanese;やきとり;chicken	17:00-24:00; Th off	京都市	西七条北東野町		25
+34.98935	135.73619	マスヤ				stationery
+34.98802	135.73587	松尾神社御旅所			place_of_worship
+34.98810	135.73624	松尾神社御旅所								memorial
+34.98943	135.73399	ファミリーマート				convenience							24/7
+34.98967	135.73412	Fujitaya BnB					guest_house
+34.98939	135.73494	Thali House			restaurant							indian
+34.99407	135.72596	ローソン				convenience
+34.99911	135.72520	業務スーパー				supermarket
+34.99832	135.72570	ラーメン荘 地球規模で考えろ ソラ			restaurant							ramen	Tu-Sa 11:00-23:45; Tu-Sa 14:45-18:00 off; Su 11:00-21:45; Mo off
+34.99462	135.72722	麺屋またたび			restaurant							ramen
+34.99641	135.72944	京都ラーメン　おおの			restaurant							ramen
+34.99600	135.73188	マクドナルド		麦当劳	fast_food							burger
+34.99840	135.73180	セブン-イレブン				convenience							24/7
+34.99699	135.73600	たんぽぽ薬局			pharmacy
+34.99450	135.73607	中国料理 志成園			restaurant							chinese
+34.99776	135.73186	やる気			restaurant
+34.99637	135.73783	湯葉弥				deli
+34.99637	135.73337	さかきや			restaurant
+34.99641	135.73314	牛牛亭			restaurant
+34.99578	135.73737	TSUTAYA				books							Sa-Su 10:00-02:00
+34.99924	135.73186	若菜屋				confectionery
+34.99840	135.73230	ピーターパン			cafe
+34.99579	135.73745	スターバックス			cafe							coffee_shop
+34.99449	135.73244	スギ薬局			pharmacy
+34.99473	135.73607	お好み焼き 妃真			restaurant							japanese
+34.99467	135.73606	キッチン DON FREAK			restaurant							japanese
+34.99414	135.73626	延命地蔵			place_of_worship
+34.99635	135.73325	3匹の子豚			restaurant							korean
+34.99371	135.73248	GRILL FOG			restaurant
+34.99936	135.73608	ギョーザ食堂　京都とんたま＋			restaurant							chinese
+34.99773	135.73600	オーツカ市立病院前薬局			pharmacy
+34.99784	135.73601	V・drug			pharmacy
+34.99925	135.73608	焼肉　シオミ			restaurant
+35.00081	135.71652	リサイクル王国				second_hand
+35.00130	135.71278	サンディ				supermarket
+35.00237	135.71325	ライフ				supermarket
+35.00218	135.71326	セリア				variety_store
+35.00555	135.71990	くら寿司			fast_food							sushi
+35.00349	135.71865	すき屋			fast_food							beef_bowl
+34.99967	135.72296	ファミリーマート				convenience							24/7
+35.00343	135.71900	Lawson store 100				convenience
+35.00343	135.71857	ラーメン横綱			fast_food							noodle;ramen
+35.00256	135.71941	来来亭			fast_food							noodle;ramen
+35.00606	135.71998	洋服の青山				clothes
+35.00199	135.72395	西院野々宮神社			place_of_worship
+35.00327	135.72017	TSUTAYA				books
+35.00381	135.72113	セカンドストリート				second_hand							Mo-Su 10:00-21:00
+35.00430	135.72088	イオン				supermarket
+35.00440	135.72108	ヤマダデンキ				electronics
+35.00461	135.72093	無印良品				variety_store
+35.00409	135.72100	ユニクロ				clothes
+35.00585	135.71944	キラメキラーメン			restaurant							ramen
+35.00892	135.71643	セブン-イレブン				convenience
+35.00843	135.71739	猿田彦神社			place_of_worship
+35.01124	135.71416	しまむら				clothes
+35.01103	135.71534	スーパーフレスコ				supermarket
+35.01124	135.71664	Paese御池			cafe
+35.01009	135.71545	アローズ			cafe
+35.01024	135.71506	嵐電天神川							station
+35.00980	135.71593	お好み焼 鉄板焼 いわもと			restaurant
+35.00960	135.71536	丼丸			fast_food
+35.01101	135.71752	かつ丼 玄			restaurant
+35.01081	135.71563	太秦天神川		太秦天神川					station
+35.01097	135.71481	アイン薬局			pharmacy
+35.01217	135.71378	Kitchen Ohana			restaurant
+35.01144	135.71509	大衆酒場　天			pub
+35.01191	135.71300	蚕ノ社							station
+35.00845	135.71384	サンディ				variety_store
+35.01060	135.71836	ヤマザキショップ				convenience							Mo-Fr 08:00-18:00
+35.01061	135.71815	京學堂				supermarket
+35.01052	135.71814	THE COMMONS G			restaurant
+35.00631	135.71983	マクドナルド			fast_food							burger
+35.00840	135.72404	MARUFUKU BURGER			fast_food							burger
+35.00840	135.72338	山ノ内電気店				electronics
+35.00844	135.71938	さぶやん			restaurant							chinese
+35.00837	135.72013	アプリコ			cafe
+35.00836	135.72055	イムノファーマシー			pharmacy
+35.00840	135.72258	山ノ内薬品			pharmacy
+35.00698	135.71999	フレンドマート				supermarket
+35.01062	135.71868	丸善				books
+35.00832	135.72315	山ノ内							station
+35.01159	135.71894	京味鶴　藤			restaurant							japanese
+35.00976	135.72360	山王神社			place_of_worship
+35.00372	135.72575	ローソン				convenience
+35.00372	135.73139	マクドナルド		麦当劳	fast_food							burger
+35.00345	135.73030	Den Shichi 'sushi' (iK)			restaurant							japanese
+35.00070	135.72993	佰食屋			restaurant
+35.00310	135.73106	才			restaurant
+35.00283	135.73035	かしわ			restaurant
+35.00310	135.73126	餃子の王将			restaurant							chinese;gyoza
+35.00336	135.73041	らぁ〜めん 京			restaurant
+35.00480	135.72945	西院村道路元標								memorial
+35.00335	135.72624	良販商店				second_hand
+35.00238	135.72992	ほし山			restaurant							korean
+35.00320	135.72998	山崎印象店				stationery
+35.00479	135.73007	春日神社								memorial
+35.00332	135.73147	ファミリマート				convenience
+35.00195	135.72574	éa			cafe
+35.00369	135.73056	ローソン				convenience
+35.00360	135.72665	"Caffellatte, Italian cafe and gelato"			ice_cream								Mo-Su 13:00-19:00					70-1
+35.00263	135.73110	LIVE HOUSE GATTACA			bar								Mo-Su 12:00-00:00					西院西三蔵町13-1
+35.00318	135.73171	松屋		松屋	fast_food							beef_bowl
+35.00313	135.73172	吉野家	吉野家	吉野家	fast_food							beef_bowl	24/7
+35.00239	135.73221	ファミリーマート				convenience
+35.00336	135.73221	ローソン				convenience							24/7
+34.99981	135.73316	ドラッグ セガミ			pharmacy
+35.00386	135.73242	高山寺			place_of_worship
+35.00247	135.73176	わらわら			pub
+35.00276	135.73171	モスバーガー			fast_food							burger
+35.00293	135.73164	多津美			restaurant
+35.00185	135.73175	VILLAGE/VANGUARD				books
+35.00376	135.73165	あおい書店				books
+35.00303	135.73173	サーティワンアイスクリーム			ice_cream							ice_cream
+35.00375	135.73637	Mito Denki				electronics
+35.00374	135.73628	橋谷洋服店				clothes
+35.00412	135.73419	大黒屋			restaurant
+35.00369	135.73323	セブン-イレブン				convenience							24/7
+35.00276	135.73176	焼肉天壇ニュースタイルビュｯフェ			restaurant								Mo-Su 11:30-23:30
+35.00389	135.73166	サイゼリヤ			restaurant							italian	11:00-02:00	京都市	西院東淳和院町	1	1
+35.00346	135.73595	ファミリーマート				convenience							24/7
+35.00357	135.73177	西院							station
+35.00362	135.73359	西院							station
+35.00372	135.73586	平安京跡発掘調査記念碑								memorial
+35.00006	135.73590	Outsiders Coffee			cafe
+35.00372	135.73164	スシロー		壽司郎	fast_food							sushi
+35.00381	135.73166	餃子のかっちゃん 西院店			restaurant
+35.00489	135.73175	ケンタッキーフライドチキン			fast_food							chicken
+35.00372	135.73731	CoCo壱番屋			restaurant							curry;japanese
+35.00369	135.73278	Rabbit Bagels			restaurant
+35.01067	135.72524	マツモト				supermarket
+35.01094	135.73063	西大路御池		西大路御池					station
+35.00860	135.73106	こいのぼり			fast_food
+35.00860	135.73099	Jaanese Curry Akadaya			restaurant							curry;japanese
+35.00849	135.72638	ベーカリー　どんぐり				bakery
+35.00874	135.73770	キリン堂			pharmacy	chemist							Mo-Su 09:00-21:45
+35.01071	135.73218	スーパーフレスコ				supermarket							24/7
+35.01047	135.73211	ダックス			pharmacy
+35.00863	135.73286	教宣寺			place_of_worship
+35.01017	135.73208	本家かまどや			fast_food							japanese
+35.01112	135.73223	ごはん日和			restaurant
+35.00649	135.73440	太秦キリスト教会			place_of_worship
+35.01113	135.73717	大山			restaurant							barbecue
+35.01185	135.73590	ココカラファイン			pharmacy
+35.00861	135.73407	BABY FACE planet's			restaurant
+35.00850	135.73470	北野天満宮瑞								memorial
+35.00839	135.73645	TENGUDO				bakery							Tu-Sa 07:00-20:00
+35.00837	135.73166	西大路三条							station
+35.01109	135.73243	アーカス サーカス				second_hand							Mo-Su 10:30-19:30
+35.00812	135.73637	さいラーメン			restaurant							ramen	"Mo,Th-Su 11:00-15:00,17:30-20:30"
+35.01042	135.73513	トキ			cafe							japanese;sandwich;coffee_shop;snackbar	Mo-Su 09:00-20:00
+35.00807	135.73784	セブンイレブン				convenience
+35.01157	135.73454	たまゆら			cafe
+35.01119	135.73601	松屋		松屋	fast_food							beef_bowl
+35.00731	135.73207	PIZZA MONSTAR MIGI			restaurant								Mo-Su 17:00-02:00					シャピタン六角1F
+35.01561	135.68894	清少納言社			place_of_worship
+35.01704	135.68587	パンドレ				bakery
+35.01716	135.68585	新月				confectionery
+35.01738	135.68604	フレスコ				supermarket							Mo-Su 09:00-21:00
+35.01716	135.69157	おいで家			pub
+35.01431	135.69083	cafe GROW Arashiyama			cafe							coffee_shop	Mo-Su 08:00-22:00
+35.01738	135.68912	エムジー				supermarket
+35.01735	135.68685	こころ鶏料理店			pub								Tu-Su 18:00-23:00
+35.01720	135.68626	パン処太陽				bakery							Th-Mo 07:30-18:00
+35.01422	135.68828	明星咖喱			restaurant							curry
+35.01542	135.68981	正定院			place_of_worship
+35.01675	135.68903	車折神社							station
+35.01818	135.69437	音羽屋				confectionery
+35.01456	135.69877	Little Heaven			restaurant
+35.01521	135.69461	有栖川							station
+35.02516	135.69081	澤乃家			restaurant							japanese
+35.02530	135.69073	澤乃家			restaurant							japanese
+35.02133	135.68708	ウエルシア薬局				chemist							09:00-21:00
+35.01981	135.68637	さぬき			restaurant							noodle	Su-Fr 11:00-15:00; Sa off
+35.02392	135.68869	富岡大明神			place_of_worship
+35.01974	135.69171	ハッピーカレー			restaurant							curry	"Fr-Su 11:30-15:30,17:30-21:30; Mo,Th 11:30-15:30"
+35.02344	135.68916	遍照寺			place_of_worship
+35.02247	135.68619	828 Kyoto					apartment
+35.02152	135.69776	コープ				supermarket
+35.02147	135.69825	ダックス			pharmacy
+35.02126	135.69781	来来亭		来来亭	restaurant							ramen
+35.02119	135.69229	中国料理 ほぁんほぁん			restaurant							chinese
+35.01948	135.69771	とりそば ささ			restaurant							ramen	"Tu-Su 11:00-14:30, 17:30-21:00"
+35.02531	135.69236	池の茶屋			restaurant							japanese
+35.01721	135.70170	ファミリーマート				convenience
+35.01521	135.70327	ファミリーマート				convenience
+35.01500	135.70083	すき家			fast_food							beef_bowl
+35.01525	135.70040	帷子ノ辻							station
+35.01478	135.69981	スマート			cafe							cake;coffee_shop
+35.01455	135.69959	餃子の王将			restaurant							chinese;gyoza
+35.01658	135.69929	垂箕山大明神			place_of_worship					wayside_shrine
+35.01700	135.70109	太秦							station
+35.01583	135.70291	撮影所前							station
+35.01381	135.70363	キネマカフェ			cafe
+35.01358	135.70444	三吉稲荷神社			place_of_worship
+35.01367	135.70501	京つけもの もり				deli
+35.01893	135.70975	マツモト				supermarket
+35.01343	135.70832	太秦広隆寺							station
+35.01666	135.70783	開化亭			restaurant							noodle
+35.01690	135.70846	水戸黄門ショップ				gift
+35.01394	135.71009	常楽寺			place_of_worship
+35.01382	135.70859	たかや印房				stationery
+35.01286	135.70790	Cafe Honu			cafe
+35.01343	135.70571	京やさい居酒屋 おふくろ			pub
+35.02098	135.70518	スギ薬局				chemist
+35.02073	135.70525	粉ものや蛸鳴			restaurant							たこ焼き;お好み焼き;焼きそば	Mo-Su 10:30-19:00	京都市	常盤馬塚町	12	12
+35.02119	135.70099	焼肉 石屋			restaurant							barbecue
+35.02124	135.70387	Hat'n Hat Hostel					hostel											9-8
+35.02060	135.70489	常盤							station
+35.02009	135.70737	てんぐ			fast_food							noodle;ramen
+35.01991	135.70785	八剣伝			pub
+35.01976	135.70812	ガスト			restaurant							western;japanese
+35.02360	135.70579	鳴滝							station
+35.02595	135.68771	兒神社			place_of_worship
+35.03701	135.69190	ローソン				convenience
+35.03440	135.69871	Ryokan Yamazaki					hotel
+35.02702	135.69960	宇多野ユースホテル					hostel
+35.03067	135.69886	五智山蓮華寺			place_of_worship
+35.02870	135.71155	セブン-イレブン				convenience							24/7	京都市右京区
+35.02889	135.70902	福王子神社			place_of_worship
+35.02774	135.70921	ビッグボーイ			restaurant							western;japanese
+35.02742	135.70926	Friends Food				supermarket
+35.02858	135.71026	ヤマザキショップ				convenience
+35.02862	135.70878	宇多野薬局			pharmacy
+35.03203	135.71146	大窪寺			place_of_worship
+35.03222	135.71109	御室八十八カ所霊場					attraction
+35.03050	135.71132	霊山寺			place_of_worship
+35.02716	135.71009	宇多野							station
+35.03209	135.70832	妙光寺			place_of_worship
+35.03523	135.70130	三寳寺			place_of_worship
+35.03434	135.70208	順興寺			place_of_worship
+35.03757	135.70958	御室八十八カ所霊場					attraction
+35.03614	135.71110	三角寺			place_of_worship
+35.03393	135.70657	西寿寺			place_of_worship
+35.03232	135.70564	法蔵寺			place_of_worship
+35.01911	135.71587	法金剛院			place_of_worship								Mo-Su 09:00-16:00
+35.01868	135.71795	デイリーヤマザキ				convenience							24/7
+35.01859	135.71771	花園							station
+35.01512	135.71669	セリア				variety_store
+35.01504	135.71685	マクドナルド			fast_food							burger
+35.01467	135.71359	縮縮緬仲間								memorial
+35.01386	135.71352	蚕神社								memorial
+35.01385	135.71355	木嶋座天照御魂神社								memorial
+35.01432	135.71340	椿丘大明神								memorial
+35.01294	135.71927	ドミノ・ピザ			fast_food							pizza
+35.01664	135.72289	タイムテリア			restaurant							chinese
+35.01544	135.72302	Tentation d'Ange			cafe
+35.01935	135.71828	ツルハドラッグ			pharmacy
+35.02038	135.71829	松尾大明神								memorial
+35.02037	135.71823	村社 今宮神社								memorial
+35.02001	135.71370	三の丘									peak
+35.02193	135.71364	二の丘									peak
+35.02449	135.71290	一の丘									peak
+35.02085	135.72110	阿じろ			restaurant							japanese
+35.01967	135.71895	伊藤薬局			pharmacy
+35.01973	135.71903	餃子の王将			restaurant							chinese;gyoza
+35.01996	135.71865	竹とり			restaurant							chicken
+35.01936	135.71887	CoCo壱番屋			fast_food							japanese
+35.01955	135.72414	セブン-イレブン				convenience
+35.02092	135.72002	花園村道路元標								memorial
+35.02075	135.71996	山本商店				confectionery
+35.02231	135.72163	本山中興開山日峰禅師之塔所								memorial
+35.02243	135.72124	名所及史蹟 玉鳳院庭園								memorial
+35.02221	135.72108	本山 四派渕源 雪江禅師塔所								memorial
+35.02182	135.72104	津田家菩提所 長輿院								memorial
+35.02046	135.71856	今宮大明神								memorial
+35.02174	135.72012	名勝及史蹟 妙心寺庭園								memorial
+35.02375	135.71920	德雲院								memorial
+35.02364	135.71955	贈正四位象山佐久間先生墓道								memorial
+35.02324	135.71961	西田幾多郎先生墓								memorial
+35.02189	135.71973	名勝および史跡 退蔵院庭園								memorial
+35.02477	135.71932	石田三成一族菩提所								memorial
+35.02455	135.71999	齊藤内蔵助公夫妻墓所								memorial
+35.02412	135.71994	春日局菩提寺								memorial
+35.02394	135.71976	堀尾家菩提所 春光院								memorial
+35.02481	135.72224	名勝及び史蹟 桂春院庭園								memorial
+35.02509	135.72223	雲祥院								memorial
+35.02253	135.72081	名勝及史蹟 東海菴書院庭園								memorial
+35.02451	135.72186	海福院墓所								memorial
+35.02147	135.72092	龍泉菴堺目								memorial
+35.02100	135.72018	大本山 妙心寺								memorial
+35.02321	135.72093	歌碑								memorial
+35.01732	135.72657	花園大学歴史博物館					museum
+35.01745	135.72979	セブン-イレブン				convenience
+35.01566	135.72977	ファミリーマート				convenience							24/7
+35.01843	135.73152	吉野家	吉野家	吉野家	fast_food							beef_bowl
+35.01845	135.73137	ローソンストア100				convenience							24/7
+35.01845	135.73128	ドトールコーヒーショップ			cafe							coffee_shop		京都市	西ノ京	円町	8
+35.01832	135.73105	セブン-イレブン				convenience
+35.01845	135.73145	キラメキノトリ			restaurant							ramen	Mo-Fr 10:00-24:00; Mo-Fr 15:30-17:30 off; Sa-Su 11:00-24:00
+35.01846	135.73121	なか卯			fast_food							udon	"Mo-Su,PH 04:00-03:00"
+35.01838	135.73014	Steps			restaurant
+35.01846	135.73112	木村屋コロッケ				deli
+35.01887	135.72711	たこ壱			fast_food							takoyaki
+35.01890	135.72587	セブン-イレブン				convenience							24/7
+35.01818	135.73035	円町							station
+35.01767	135.73019	真徳寺			place_of_worship
+35.01719	135.73009	朱八会館建設記念碑								memorial
+35.01408	135.72591	ファミリーマート		全家便利商店		convenience
+35.01662	135.72994	ホワイトベル			cafe
+35.01456	135.73646	ファミリーマート				convenience							24/7
+35.01878	135.73595	スーパーフレスコ				supermarket
+35.01874	135.73215	すき家			fast_food							beef_bowl
+35.01874	135.73223	CoCo壱番屋			restaurant							curry;japanese
+35.01620	135.73569	業務スーパー				supermarket							Mo-Su 09:30-20:00
+35.01838	135.73244	ホテルエクセレンス円町駅前					hotel
+35.01895	135.73203	ムギュ Vol.1			restaurant							ramen	11:00-22:30
+35.01406	135.73589	阪急オアシス				supermarket							"Mo-Su,PH 09:00-20:00"
+35.01369	135.73657	天理教　須知分教会			place_of_worship
+35.01892	135.73202	あいよっ！！			pub
+35.01845	135.73232	いただき（ITADAKI）			restaurant
+35.01600	135.73165	Bird Taishimichi				bakery
+35.01909	135.73201	養老乃瀧			pub
+35.01846	135.73273	スギ薬局			pharmacy
+35.01607	135.73563	川本コーヒー			cafe							coffee_shop	Mo-Su 09:00-18:30
+35.01577	135.73599	キリン堂			pharmacy								"Mo-Su,PH 09:00-21:45"
+35.01569	135.73637	きたがわ			restaurant							german
+35.01888	135.73205	華多麗			bar
+35.01449	135.73161	ラーメン魁力屋			restaurant							ramen
+35.01825	135.73335	イチムラ				sports
+35.01620	135.73167	シスト				second_hand
+35.01844	135.73749	まるたまち薬局			pharmacy
+35.01888	135.73202	池田屋			restaurant							ramen
+35.02131	135.72964	北野神社御旅所			place_of_worship
+35.02164	135.72528	成願寺			place_of_worship
+35.02094	135.73009	愛ちゃん			pub
+35.02103	135.73011	和				deli
+35.02108	135.73159	ガッツいってつ			pub
+35.02267	135.73151	将陽			restaurant							ramen;chinese
+35.02383	135.72990	piu cafe			cafe
+35.02384	135.73002	鉄板洋食　鐵			restaurant							japanese
+35.02122	135.73011	セブン-イレブン				convenience
+35.02113	135.72970	北野神社御旅所								memorial
+35.01976	135.73156	ローソン				convenience							24/7
+35.01996	135.73323	法輪寺			place_of_worship
+35.01950	135.73164	山崎麺二郎			restaurant
+35.01919	135.73163	Earth Cafe			cafe							hot_dog
+35.02106	135.73163	Chocolat				pastry
+35.02407	135.73217	洛西教会			place_of_worship
+35.02511	135.73541	法華寺			place_of_worship
+35.02424	135.73581	京みやび					guest_house
+35.02495	135.73595	南無妙法蓮華経								memorial
+35.02566	135.73609	芦雪の墓　此寺にあり								memorial
+35.02539	135.73596	四拾八願所　東光寺								memorial
+35.02539	135.73596	東光寺								memorial
+35.02471	135.73595	地蔵尊								memorial
+35.02026	135.73776	Guesthouse Rakutendo					guest_house
+35.02683	135.71827	Tamon				supermarket
+35.03168	135.71706	住吉大伴神社			place_of_worship
+35.02682	135.71395	Family Kitchen			restaurant								"Mo-Fr 11:00-17:00; Sa,Su 11:00-16:00"
+35.02814	135.71403	史蹟仁和寺御所址								memorial
+35.02812	135.71353	歴史的風土 特別保存地区								memorial
+35.03132	135.71310	菅公腰掛石								memorial
+35.03110	135.71317	閼伽井								memorial
+35.03089	135.71310	御室水かけ地蔵尊由来								memorial
+35.02888	135.71517	梵			restaurant							japanese
+35.03088	135.71290	下乗								memorial
+35.03107	135.71282	弘法大師御寶前								memorial
+35.03107	135.71291	弘法大師御寶前								memorial
+35.03088	135.71279	御室成就山八十八ヶ所 御山めぐり					information			memorial
+35.02645	135.71396	御室仁和寺							station
+35.02647	135.71816	妙心寺							station
+35.02720	135.71731	おからはうす			restaurant
+35.03170	135.72194	Your			restaurant							coffee_shop
+35.02610	135.72478	ジャンボお好み焼き(Okonomi)			restaurant							japanese	Mo-Su 11:00-23:00
+35.02970	135.72405	居酒屋　燎			pub
+35.02610	135.72483	とんかつ			restaurant
+35.03127	135.72464	喫茶店のひとみ			restaurant
+35.02777	135.72358	浅田電機				electronics
+35.03088	135.71946	龍安寺山								memorial
+35.03150	135.71955	臨済宗妙心寺派 多福院								memorial
+35.02967	135.72395	Coffee さーくる			cafe								Mo-Sa 08:00-19:00
+35.02955	135.72403	割烹　竹茶寮			pub
+35.02902	135.72291	おでん　どんぐり			pub
+35.02789	135.72119	龍安寺							station
+35.02784	135.72391	等持院・立命館大学衣笠キャンパス前							station
+35.02576	135.72031	大本山 妙心寺								memorial
+35.03249	135.71628	宇多源氏始祖追遠々碑								memorial
+35.03398	135.72439	喫茶ゆんげ			cafe
+35.03277	135.72245	諒友館食堂 (Ryoyukan canteen)			restaurant							japanese
+35.03325	135.72413	存心館食堂 (Zonshinkan canteen)			restaurant							japanese
+35.03273	135.72262	諒友館コンビニ				convenience
+35.03273	135.72274	できた亭			fast_food							japanese
+35.03310	135.72147	やまねこ軒			cafe							international	Fr-We 11:00-17:30
+35.03256	135.71957	名勝 龍安寺庭園								memorial
+35.03290	135.71941	歴史的風土特別保存地区								memorial
+35.03292	135.71997	もり				gift
+35.03292	135.72005	わびすけ				gift
+35.03292	135.72001	聖護院 八つ橋				gift
+35.03413	135.71865	史蹟名勝龍安寺方丈庭園								memorial
+35.03580	135.72203	衣笠山									peak
+35.03342	135.72405	ブックセンター　ふらっと				books
+35.03057	135.73122	かごの屋			restaurant							japanese
+35.03143	135.72508	以学館食堂			restaurant							japanese
+35.02716	135.73109	イズミヤ				supermarket
+35.02798	135.73127	なか卯			fast_food							udon
+35.02644	135.73127	スーパーフレスコ				supermarket
+35.02821	135.73106	ローソン				convenience							24/7
+35.03216	135.72711	アミッチ			restaurant							coffee_shop
+35.03216	135.72717	べんけい			restaurant							japanese
+35.03216	135.72611	マハカレー			restaurant							indian
+35.03118	135.72625	音楽喫茶　ムジーク			cafe
+35.03152	135.72625	無限洞			restaurant
+35.03216	135.72616	あくた川			restaurant							ramen
+35.02590	135.73126	ファミリーマート				convenience
+35.03186	135.73039	わからん			restaurant							japanese
+35.02863	135.73121	Habour Cafe			cafe							coffee_shop	24/7
+35.03214	135.72755	ピカンテ			restaurant							coffee_shop
+35.03183	135.73035	ハイライト			pub
+35.03125	135.73114	酒吞童子			pub
+35.03161	135.73070	ルヴァンクレール			cafe
+35.03135	135.73127	オーガニックプラザ				supermarket
+35.02897	135.73122	セカンドストリート				second_hand							Mo-Su 10:00-22:00
+35.02803	135.73126	チファジャ			restaurant							barbecue
+35.03165	135.73129	平野神社前薬局			pharmacy
+35.02742	135.73087	北野白梅町							station
+35.03165	135.73123	ポッサム			restaurant							korean
+35.03186	135.72990	BRASS			cafe							coffee_shop
+35.02787	135.73128	鳥貴族			pub							japanese
+35.02790	135.73129	鳥二郎			pub							japanese
+35.02783	135.73128	やたいや　白梅町店			pub							japanese;居酒屋
+35.02932	135.72958	陶然亭			restaurant							japanese
+35.02599	135.72649	やきとり一番			pub
+35.02901	135.72767	嵐			pub
+35.02706	135.73076	セリア				variety_store
+35.02719	135.73074	ジョーシン キッズランド				electronics							Mo-Su 10:00-20:00
+35.02706	135.73097	ココカラファイン			pharmacy
+35.03160	135.73167	Boulangerie Briant				bakery
+35.02661	135.73451	高津古文化会館					museum
+35.02712	135.73309	餃子の王将			restaurant							chinese;gyoza
+35.02662	135.73197	ドラッグひかり			pharmacy
+35.02738	135.73318	天下一品			restaurant							ramen	"Mo-Su,PH 10:30-24:00; We 10:30-15:00; Th[1],Th[3] off"
+35.03147	135.73603	la			restaurant
+35.02749	135.73200	ケンタッキーフライドチキン			fast_food							chicken
+35.02807	135.73170	串八			restaurant							japanese
+35.02797	135.73171	傳七			restaurant							sushi
+35.03071	135.73163	セブン-イレブン				convenience								北区				平野宮本町73-1
+35.03069	135.73690	老松				confectionery
+35.03113	135.73650	天神堂				confectionery
+35.02884	135.73751	餃子の三宝			restaurant
+35.02584	135.73372	成願寺			place_of_worship
+35.02891	135.73508	信榮講								memorial
+35.02895	135.73508	十一面観世音菩薩								memorial
+35.02898	135.73507	四国霊場 八十八ヶ所								memorial
+35.02898	135.73507	洛陽第三十壱番								memorial
+35.02890	135.73509	神変大菩薩								memorial
+35.02907	135.73516	谷将聖翁碣銘								memorial
+35.02873	135.73571	露の五郎兵衛碑								memorial
+35.02992	135.73569	北野大茶湯之址								memorial
+35.03031	135.73442	奉寄進石柱								memorial
+35.03033	135.73441	宿坊 梅椿								memorial
+35.03018	135.73430	梅椿								memorial
+35.03112	135.73456	菅公御歌								memorial
+35.02856	135.73611	カステラ ド パウロ			cafe
+35.02863	135.73611	京都北野 四恩			restaurant							noodle
+35.02845	135.73607	古の花			restaurant
+35.03117	135.73474	御土居の紅葉								memorial
+35.03224	135.73508	松永伍作氏顕彰碑								memorial
+35.03223	135.73529	伊達彌助氏顕彰碑								memorial
+35.03203	135.73526	禁煙								memorial
+35.03141	135.73481	御神用水								memorial
+35.03139	135.73482	手向山楓								memorial
+35.03073	135.73515	菅公詩碑								memorial
+35.02975	135.73526	筆塚								memorial
+35.02958	135.73526	伴氏社								memorial
+35.02833	135.73597	Castella do Paulo				bakery
+35.02766	135.73517	粟餅所 澤屋			cafe								Fr-We 09:00-17:00
+35.02720	135.73220	ももじろう			pub
+35.02710	135.73769	宥清寺			place_of_worship
+35.02647	135.73774	本山 宥清寺								memorial
+35.02651	135.73762	南妙法蓮華経								memorial
+35.02662	135.73751	南妙法蓮華経								memorial
+35.02612	135.73593	大分唐揚専門店 三羽唐			restaurant							chicken
+35.02615	135.73605	矢杉文具センター				stationery
+35.02619	135.73400	方j除守護 大将軍八神社								memorial
+35.02613	135.73387	乾三十三所 第貳拾九番 成願寺								memorial
+35.03127	135.73639	cafe 蕪庵			cafe
+35.02982	135.73610	三平餅				confectionery
+35.02618	135.73540	大将軍商店街 一条妖怪ストリート					attraction
+35.02606	135.73346	マホにかかったロバ			bar
+35.02781	135.73560	とようけ茶屋			restaurant								Fr-We 11:00-15:00
+35.02641	135.73217	長文屋				supermarket							"We, Fr-Mo 10:00-18:00"
+35.02585	135.73654	回向院			place_of_worship
+35.02764	135.73582	たわらや			restaurant							noodle;udon		京都市	御前通今小路下る	馬喰町	918
+35.02781	135.73581	北野ラボ			cafe
+35.02892	135.73771	Better Days				second_hand
+35.02823	135.73292	天野屋利兵衛之墓								memorial
+35.02825	135.73291	花山天皇陵　二條天皇陵　参道								memorial
+35.02802	135.73633	京都市電北野線記念碑								memorial
+35.02614	135.73203	夜半亭巴人 墓所								memorial
+35.02615	135.73203	洛陽三十番 地蔵院								memorial
+35.03467	135.72756	なか卯			fast_food							udon
+35.03475	135.72804	くら寿司			fast_food							sushi
+35.03390	135.72611	レストラン カルム			restaurant							japanese
+35.03254	135.72523	至徳館購買部				convenience
+35.03517	135.72606	堂本印象美術館					museum
+35.03468	135.72727	麺や未曾有			restaurant							noodle
+35.03235	135.72755	藤井			restaurant							japanese
+35.03231	135.72754	ココット			restaurant							coffee_shop
+35.03310	135.72770	ロイズガーデン			cafe							international
+35.03234	135.72690	とさや			restaurant							japanese
+35.03327	135.72674	鉄平			restaurant							japanese
+35.03463	135.72710	とりのすけ			restaurant							japanese
+35.03259	135.73118	ドラッグランドひかり			pharmacy
+35.03299	135.73119	松屋　立命館大学前店			fast_food							beef_bowl
+35.03277	135.73122	生鮮館なかむら				supermarket
+35.03634	135.73153	わら天神宮			place_of_worship
+35.03403	135.72552	タリーズコーヒー			cafe							coffee_shop
+35.03524	135.72835	マザーグース			cafe
+35.03530	135.72841	花＊花			cafe							sandwich;cake;cafe
+35.03517	135.73088	洛陽パプテスト教会			place_of_worship
+35.03483	135.72729	しるカフェ			cafe
+35.03497	135.73141	タンタシオン・ダンジュ わら天神店				pastry
+35.03348	135.73125	京めん処　さくら庵			restaurant							japanese
+35.03495	135.73138	Tentation d'Ange			cafe
+35.03484	135.73152	八幡神社								memorial
+35.03705	135.73304	ダックス			pharmacy
+35.03454	135.73254	マクドナルド			fast_food							burger
+35.03493	135.73238	和食nowジョイ			restaurant
+35.03389	135.73409	天理教西陣大教会			place_of_worship
+35.03569	135.73258	スギ薬局			pharmacy
+35.03811	135.73323	Kinugasa Zen			restaurant
+35.03722	135.73259	BAIKAL				confectionery
+35.03302	135.73634	Oto Guest House					guest_house
+35.03551	135.73638	京紫					hostel							北区
+35.03534	135.73187	はま寿司			fast_food							sushi
+35.03530	135.73241	京菓子司 笹屋守栄				confectionery
+35.03377	135.73235	しまむら				clothes
+35.03453	135.73173	ガネーシャ			restaurant							indian
+35.03426	135.73166	櫟			restaurant							japanese;soba
+35.03553	135.73251	牛角			restaurant							barbecue
+35.03518	135.73399	おむすび　柿の木			fast_food							japanese
+35.03695	135.73359	黒豆珈琲			cafe								Fr-Tu 10:00-17:00					9-1
+34.99073	135.73933	ラーメン名門			restaurant							noodle;ramen
+34.99265	135.74370	旅館 さんき					hotel
+34.99247	135.74433	花車			restaurant							japanese
+34.99234	135.74433	松栄					hotel
+34.99255	135.74296	東鴻臚館址								memorial
+34.98932	135.74334	SIZUYA				bakery							"07:00-22:00; Jan 01, Jan 02 off"	京都市下京区朱雀正会町1-1
+34.98758	135.74426	パークカフェ			cafe
+34.98929	135.74371	挙ラーメン			restaurant								"Th-Tu 11:30-14:30, 18:00-22:00"					1-16
+34.99165	135.73968	香来			restaurant							chinese;ramen
+34.98865	135.74319	梅小路京都西							station					京都市
+34.99261	135.74420	ギャラリーたんとん					gallery
+34.99251	135.74338	長州藩志士 久坂玄瑞の密議の角屋								memorial
+34.98933	135.74326	Pound			fast_food							burger
+34.98789	135.74424	ファミリーマート				convenience
+34.98810	135.74435	ザ ロイヤルパークホテル 京都梅小路		京都梅小路皇家公園酒店			hotel
+34.98933	135.74302	セブン-イレブン				convenience
+34.99028	135.74045	KAGANHOTEL - 河岸ホテル -					hotel							京都市	朱雀宝蔵町			99
+34.98934	135.73976	Ayome 文月					hostel
+34.98960	135.74153	京・朱雀 すし市場			restaurant							sushi	"Mo-Su 10:30-14:30, 17:00-20:30"					80
+34.98928	135.74049	K-ing			cafe							coffee_shop
+34.98929	135.74069	市場食堂 うお福			restaurant							fish
+34.98958	135.74893	セブン-イレブン				convenience							24/7
+34.98797	135.74898	ミニストップ			toilets	convenience
+34.99280	135.74531	三昇堂小倉				confectionery
+34.99282	135.74540	割烹大関			restaurant
+34.99278	135.74589	やきとりまん天			restaurant
+34.99239	135.74516	豆蔵				deli
+34.98854	135.74867	Hostel HARUYA Aqua					hostel							Kyoto
+34.98934	135.74944	想夫恋			restaurant
+34.98750	135.74940	Bossche			cafe
+34.98901	135.74891	クローバー薬局			pharmacy								"Mo-We, Fr 09:00-17:30; Th 09:00-17:00; Sa 09:00-12:30; Su, PH off"
+34.98805	135.74897	都野菜賀茂			restaurant							japanese
+34.98792	135.74940	本家かまどや大宮七条店				deli							10:00-24:00
+34.98931	135.74952	SUN BEAM			restaurant
+34.98735	135.74648	市電カフェ			cafe
+34.99006	135.74910	いろは					guest_house
+34.99035	135.74766	onsen					hotel
+34.99266	135.74769	みやこ食堂			restaurant
+34.99279	135.74887	Stay Sakura Kyoto					guest_house
+34.99223	135.74778	Oyo					hotel
+34.99248	135.74846	Good Time Coffee			cafe							coffee_shop	10:00-17:00
+34.98775	135.74959	セブン-イレブン				convenience
+34.98742	135.74573	梅小路ポテル京都					hotel
+34.99494	135.73892	セブン-イレブン				convenience
+34.99579	135.73894	かごのや五条七本松店 (Kagonoya)			restaurant							japanese
+34.99644	135.74277	セブン-イレブン				convenience
+34.99583	135.74123	ユニクロ				clothes							"Mo-Fr 10:00-20:00; Sa,Su 11:00-20:00"
+34.99584	135.74091	ラーメン百万石			restaurant								Mo-Fr 11:00-23:00
+34.99320	135.74286	島原西門碑								memorial
+34.99450	135.74016	平安貴族のの暮らしと文化								memorial
+34.99587	135.74266	駅前漢方ごじょう			pharmacy
+34.99585	135.73961	モスバーガー			fast_food							burger
+34.99525	135.73982	レストランPATIO			restaurant
+34.99701	135.74082	さんまる			bar
+34.99343	135.74446	法華寺			place_of_worship
+34.99356	135.74303	辯天天女								memorial
+34.99521	135.73997	AND CAFE			cafe
+34.99570	135.74239	丹波口							station
+34.99638	135.74023	やきとり大吉 五条七本松店			restaurant							japanese;chicken;やきとり	Mo-Sa 17:00-24:00	京都市	中堂寺南町		59	6
+34.99643	135.74168	ゴーゴーカレー			fast_food							curry	"Mo-Su,PH 10:55-21:55"
+34.99588	135.74103	東邦薬局			pharmacy
+34.99572	135.73948	焼鳥 伸			pub
+34.99580	135.73953	えんじゅ			pub
+34.99551	135.73954	アジアン ダイニング スバ ビハニ			restaurant							indian
+34.99691	135.74049	むらかた			restaurant
+34.99702	135.73967	円応教 栄昌教会			place_of_worship
+34.99644	135.74389	丹波口調剤薬局			pharmacy
+34.99559	135.73949	韓食堂AYAN			restaurant							korean
+34.99639	135.74058	やきや			restaurant							barbecue
+34.99595	135.74580	RAJU			restaurant							indian
+34.99604	135.74938	ファミリーマート				convenience							24/7
+34.99606	135.74884	横綱			restaurant							noodle;ramen
+34.99605	135.74738	ローソン				convenience
+34.99453	135.74894	東横イン					hotel
+34.99519	135.74885	住吉神社			place_of_worship
+34.99675	135.74990	五香湯			public_bath								"Tu-Sa 14:30-00:30, Su 07:00-24:00"
+34.99660	135.74938	APA Hotel Kyoto Gojo Omiya					hotel
+34.99820	135.74630	艮立院			place_of_worship
+34.99859	135.74646	長円寺			place_of_worship
+34.99858	135.74679	中堂寺			place_of_worship
+34.99854	135.74735	西照寺			place_of_worship
+34.99822	135.74722	善徳寺			place_of_worship
+34.99795	135.74723	末慶寺			place_of_worship
+34.99771	135.74738	専求寺			place_of_worship
+34.99774	135.74692	玉樹寺			place_of_worship
+34.99779	135.74670	長圀寺			place_of_worship
+34.99749	135.74687	宝蓮寺			place_of_worship
+34.99816	135.74768	勝光寺			place_of_worship
+34.99857	135.74792	專故院			place_of_worship
+34.99896	135.74870	正法院			place_of_worship
+34.99906	135.74835	法宣寺			place_of_worship
+34.99944	135.74901	サンディ				supermarket							"Mo-Su,PH 10:00-19:30"
+34.99338	135.74907	樋口金松堂				bakery
+34.99602	135.74632	マツヤ				clothes
+34.99649	135.74493	エスペリアホテル京都					hotel
+34.99598	135.74501	駅前漢方ごじょう			pharmacy
+34.99997	135.74337	ローソンストアー100				convenience
+35.00374	135.73911	ローソン				convenience							24/7
+35.00349	135.73949	サトウ				jewelry
+35.00373	135.73949	朱雀院跡								memorial
+35.00146	135.74462	Kyoto Seishu Netsuke Art Museum		京都清宗根付馆			museum						Mo-Su 10:00-17:00					46-1
+35.00347	135.74364	あにき			restaurant
+35.00354	135.74237	スローハウス京都					guest_house							中京区	壬生高樋町			6-9
+35.00180	135.74393	『あゝ新撰組』歌碑								memorial
+35.00248	135.74440	幸福堂				confectionery
+35.00176	135.74408	近藤勇胸像								memorial
+35.00186	135.74377	三界万霊碑								memorial
+35.00174	135.74400	新選組隊士慰霊塔								memorial
+35.00173	135.74402	誠・新選組顕彰碑								memorial
+35.00174	135.74397	百度石								memorial
+35.00188	135.74343	明星桜								memorial
+35.00374	135.74199	シャム			restaurant							ramen;thai	"Mo-Su 11:30-14:30,17:30-21:30; We off"
+35.00374	135.74194	担担			restaurant							noodle
+35.00374	135.74205	キムチのミズノ				deli
+35.00003	135.74087	ブリエ京都丹波口					hotel											28-2
+35.00372	135.74253	ローソン				convenience							24/7
+35.00180	135.74438	だんだら珈琲店			cafe
+35.00415	135.73898	Forgiveme			cafe
+35.00373	135.74625	ローソン				convenience
+35.00248	135.74909	CoCo壱番屋			fast_food							japanese
+35.00301	135.74885	スーパーフレスコ				supermarket							24/7
+35.00248	135.74886	中国食府			restaurant							chinese
+35.00404	135.74837	ドラッグユタカ			pharmacy
+35.00343	135.74600	なか卯			fast_food							udon	"Mo-Su,PH 07:00-01:00"
+35.00376	135.74997	ファミリーマート				convenience
+35.00398	135.74889	セブン-イレブン				convenience							24/7
+35.00307	135.74933	マクドナルド			fast_food							burger
+35.00411	135.74832	餃子の王将 四条大宮店			restaurant							chinese;gyoza
+35.00376	135.74843	セブン-イレブン				convenience
+35.00597	135.74547	だいこんのはな			restaurant
+35.00376	135.74992	さくら水産 (Sakura Suisan)			restaurant
+35.00342	135.74979	ぜッテリア			fast_food							burger
+35.00348	135.74992	松屋		松屋	fast_food							japanese	24/7
+35.00325	135.74849	四条大宮							station
+35.00349	135.75000	DONGURI			restaurant							barbecue
+35.00308	135.74929	京龍			restaurant							ramen
+35.00390	135.74955	ダイソー				variety_store
+35.00394	135.74955	ダイソー			internet_cafe	gift							24/7
+35.00307	135.74924	らーめん 京龍			restaurant
+35.00509	135.74705	やたいや			bar
+35.00517	135.74696	対馬			bar
+35.00588	135.74636	あやに			restaurant
+35.00307	135.74910	Hattory			cafe
+35.00351	135.74979	ヤオイソ				confectionery
+35.00333	135.74985	天下の焼肉 大将軍			restaurant
+35.00307	135.74921	立ち呑み 庶民		庶民居酒屋	bar								Th-Tu 11:00-23:00
+35.00332	135.74981	串八			bar
+35.00347	135.74848	ガスト			restaurant							western;japanese
+35.00346	135.74776	アークホテル					hotel
+35.00491	135.74905	壺味			restaurant							japanese
+35.00498	135.74903	ハイカラ亭			restaurant
+35.00344	135.74858	進々堂				bakery
+35.00470	135.74892	Saikai Sakaba			bar									京都市	錦大宮町			141
+35.00392	135.74946	不二家				confectionery
+35.00004	135.74932	ファミリーマート				convenience							24/7
+35.00432	135.74888	大衆酒場 かぞく			bar
+35.00270	135.74804	法善寺			place_of_worship
+35.00214	135.74805	光林寺			place_of_worship
+35.00227	135.74842	成道院			place_of_worship
+35.00271	135.74844	西方寺			place_of_worship
+35.00019	135.74724	Amuse			restaurant
+35.00145	135.74892	"京都市下京区綾大宮町 66番地, 600-8383, Japan"					hotel
+35.00364	135.74859	大宮							station
+35.00500	135.74751	Thilaga			restaurant							indian
+35.00342	135.74544	ライフ				supermarket
+35.00024	135.74843	西往寺			place_of_worship
+35.00373	135.74777	Hotel M's Plus Shijo Omiya					hotel
+35.00598	135.74594	京都市営交通事業記念碑								memorial
+35.00419	135.74820	京一本店			restaurant							noodle
+35.00494	135.74724	サウスバウンドキョウト			restaurant							italian						1F 55
+35.00378	135.74981	Holly's Cafe			cafe							coffee_shop	Mo-Su 07:00-23:00
+35.00243	135.74816	太祇居士墓/四明翁句碑 當寺内ニ在リ								memorial
+35.00243	135.74817	山陽先生瘞髪碑								memorial
+35.00414	135.74985	京都ボードゲームカフェ エース				games
+35.00414	135.74981	まつり			bar
+35.00578	135.74934	真蓮寺			place_of_worship
+35.00400	135.74927	マツモトキヨシ			pharmacy
+35.00395	135.74926	なの花薬局			pharmacy
+35.00388	135.74921	セリア				variety_store
+35.00607	135.74567	てら田や			restaurant							ramen;japanese
+35.00348	135.74753	ファミリーマート				convenience							24/7
+35.00379	135.74995	コメダ珈琲店			cafe							coffee_shop	Mo-Su 07:00-22:00
+35.00308	135.74956	Sumiyaki Kiwami			restaurant
+35.00376	135.74736	Toyoko Inn Kyoto Shijo Omiya					hotel											6-2
+35.00225	135.74624	三羽唐			restaurant
+35.00249	135.74913	立ち飲み AZUKIYA はなれ			bar
+35.00347	135.74666	スギ薬局				chemist
+35.00371	135.74646	ホップイン京都四条大宮					hotel
+35.00477	135.74901	おでん 盛司			bar
+35.00119	135.74928	オキナワ食堂 地下のナンクル			bar
+35.00536	135.74706	粋酒屋 スリーピース 酒x肴x肉			bar
+35.00459	135.74891	モっさんのべたやき			restaurant
+35.00378	135.74799	浜焼ボーイと串カツガール			restaurant
+35.00872	135.74288	ファミリーマート				convenience							24/7
+35.01053	135.74115	Vivi二条 (Vivi Nijo)				mall
+35.01126	135.74205	モスバーガー			fast_food							burger	08:00-22:00
+35.00951	135.74228	たわわ			restaurant
+35.01025	135.74103	大垣書店				books
+35.01052	135.74143	はなまるうどん			restaurant							japanese;udon	"Mo-Su,PH 10:00-22:00"
+35.00990	135.74122	たかばしラーメン			restaurant							noodle;ramen
+35.01047	135.74124	カプリチョーザ			restaurant							italian
+35.01068	135.73914	くら寿司			fast_food							sushi	"Mo-Fr 11:00-24:00, Sa,Su 10:20-24:00"
+35.01167	135.74049	なか卯			fast_food							udon	"Mo-Su,PH 04:00-03:00"
+35.00836	135.74246	セブン-イレブン				convenience							24/7
+35.01249	135.74180	サンディ				supermarket							Mo-Su 10:00-19:30
+35.01063	135.74162	ちゃんぽん亭			fast_food							noodle;ramen	"Mo-Su,PH 11:00-23:00"
+35.01064	135.74096	ローソン				convenience							24/7
+35.00799	135.74052	卸売ひろば タカギ				supermarket
+35.01103	135.74173	二条							station				"Mo-Su,PH 05:00-23:53"
+35.01071	135.74447	炭火焼やちむん			restaurant							japanese
+35.01120	135.74284	コメダ珈琲店			cafe							coffee_shop	07:00-23:00
+35.01145	135.74238	やよい軒			restaurant							japanese	"Mo-Su,PH 07:00-23:00"
+35.00839	135.74423	フレスコ				supermarket							Mo-Su 09:00-01:00
+35.01085	135.74163	SIZUYA				bakery							"Mo-Su,PH 07:30-21:00"
+35.01042	135.74114	SaSaLa			restaurant							japanese
+35.01094	135.74169	Tawawa				confectionery
+35.01005	135.74134	さんきゅう			restaurant							sushi
+35.00992	135.74139	とんかつ　かつらい			restaurant							japanese
+35.01058	135.74124	ケンタッキーフライドチキン			fast_food							chicken	"Mo-Su,PH 10:00-22:00"
+35.01084	135.74180	セブン-イレブン				convenience
+35.00998	135.74111	チファジャ			restaurant							barbecue
+35.00990	135.74106	李朝園			restaurant							korean
+35.00998	135.74128	無尽蔵			restaurant							noodle;ramen
+35.01197	135.73890	Guesthouse Oumi					guest_house
+35.00856	135.74313	京都三条会商店街					attraction
+35.00858	135.74393	250円弁当元気や			fast_food								Mo-Su 10:00-20:00
+35.00851	135.74392	丼丸(海鮮丼)			restaurant								Mo-Su 10:30-22:30
+35.00847	135.74338	京の焼肉処 弘 千本三条本店			restaurant
+35.00859	135.74377	15時三条スタンド たけ屋			restaurant
+35.01040	135.74282	panscape				bakery							Th-Mo 10:30+
+35.01126	135.74215	Holly’s Caf'e			cafe								"Mo-Su,PH 07:00-23:00"
+35.00861	135.74345	キュウゾウ			restaurant							grill	"Mo-Su 11:30-14:30, 17:00-00:00"
+35.01194	135.74158	二条		二条					station				"Mo-Su,PH 05:25-23:59"
+35.00929	135.74336	アジパイKyoto			restaurant
+35.00807	135.74439	Photo Coffee			cafe
+35.01079	135.74454	喫茶店			cafe
+35.00713	135.74442	Kyoto Ramen Craze			restaurant							ramen	"We-Mo,PH 11:00-15:00,17:00-22:00; Tu,We[1],We[3] off"
+35.01032	135.74282	家系ラーメン　山下醤造			restaurant							ramen	"11:00-14:30,17:00-22:00"
+35.01226	135.74050	大鵬			restaurant							Sichuan
+35.01234	135.74052	マツケン			restaurant							japanese
+35.01228	135.74074	セントラル広場				chemist
+35.01221	135.74127	無印良品				variety_store							10:00-21:00
+35.01096	135.74315	Lion bakery				pastry							"Mo-Su,PH 09:00-17:00"
+35.01178	135.74300	ラーメン魁力屋			fast_food							ramen	11:00-24:00
+35.01093	135.74401	ファルコ薬局			pharmacy								"Mo,Tu,Th,Fr 09:00-19:00; We 09:00-16:30; Sa 09:00-13:00; Su,PH off"
+35.01114	135.74323	鳥貴族			pub
+35.01157	135.74279	Cafe Phalam			cafe
+35.01091	135.74281	Taverna Il Viale			bar								"Mo-We,Fr-Su,PH 11:30-14:30,18:00-23:00; Th off"
+35.01114	135.74319	大阪 満マル			pub								"Mo-Th 14:00-23:30; Fr,PH -1 day 15:00-24:00; Sa 12:00-24:00; Su,PH 12:00-23:00"
+35.01066	135.74118	スターバックス コーヒー BiVi二条店			cafe							coffee_shop
+35.00720	135.74465	デリー			restaurant							indian
+35.00867	135.74133	CA del viare			restaurant							italian
+35.01084	135.74240	一重白彼岸枝垂桜								memorial
+35.01094	135.74172	あづき庵				confectionery
+35.00974	135.74285	調剤薬局 かりん			pharmacy
+35.00847	135.74305	京のお肉処 弘			restaurant	deli
+35.00828	135.74327	TOY’ｓ ＫＵＭＡＭＯＴＯ				toys
+35.00819	135.74338	銀のさら			restaurant							sushi
+35.00868	135.73859	ダイソー				variety_store							Mo-Su 09:30-21:00
+35.00846	135.74442	スバビハニ			restaurant							indian;thai	11:00-22:00	京都市		壬生馬場町	14	4
+35.00839	135.74438	牛大			restaurant							sukiyaki;japanese	"11:30-14:00,17:00-20:30; We off"	京都市		壬生馬場町	14	3
+35.00857	135.74019	おうち酒場 響家			restaurant
+35.01117	135.74791	亀塚								memorial
+35.01104	135.74810	史跡 神泉苑								memorial
+35.01109	135.74820	放生供養								memorial
+35.01124	135.74783	神泉苑 玉垣・橋修復 記念碑								memorial
+35.01119	135.74791	鯉塚								memorial
+35.01208	135.74880	平安京 神泉苑 東端線								memorial
+35.01125	135.74807	神泉苑					attraction
+35.01031	135.74870	二条陣屋					attraction
+35.00858	135.74737	西友				supermarket							Mo-Su 09:00-21:00
+35.00820	135.74667	トロン温泉稲荷湯			public_bath
+35.00857	135.74958	八坂神社 御供社			place_of_worship
+35.01070	135.74879	東坂の京あられ				confectionery
+35.00967	135.74811	蓮光院			place_of_worship
+35.00841	135.74701	panscape				bakery							Th-Mo 10:00+
+35.00746	135.74680	原田薬局			pharmacy
+35.00740	135.74676	日本近代医学発祥の地								memorial
+35.00739	135.74676	平野国臣殉難の地								memorial
+35.00740	135.74678	殉難勤王志士忠霊塔								memorial
+35.00748	135.74621	常吉大明神								memorial
+35.00742	135.74627	日清大明神			place_of_worship					wayside_shrine
+35.00742	135.74625	七石大明神			place_of_worship					wayside_shrine
+35.00742	135.74622	太郎松大明神			place_of_worship					wayside_shrine
+35.00654	135.74884	Handsome Beret				clothes
+35.00668	135.74906	成田電気				electronics
+35.00855	135.74643	中島屋				confectionery
+35.00859	135.74657	寿屋中島薬局			pharmacy
+35.00858	135.74684	まどべ			pub
+35.00859	135.74711	サンドラッグ			pharmacy	chemist							09:00-21:30
+35.00859	135.74507	Rikyu			restaurant							pasta
+35.00843	135.74819	喫茶工房てらまち			cafe							coffee_shop;sandwich;ice_cream;indian;italian	"Mo-Fr 09:00-20:00; Sa,Su 08:00-20:00"	京都市		上瓦町	64	26
+35.01227	135.74626	平安京跡 神泉苑 西端線								memorial
+35.00845	135.74523	あわじ島バーガー やまだ屋			fast_food
+35.00911	135.74783	来迎寺			place_of_worship
+35.00854	135.74774	ギャラリー幹				gift							"11:00-19:00; Tu,We off"	京都市		上瓦町	52	5
+35.00614	135.74567	四条坊門小路跡								memorial
+35.01065	135.74527	Café Seberg			cafe
+35.01110	135.74514	Waku			cafe							coffee_shop	Mo off; Tu-Su 10:00-18:00
+35.01093	135.74509	一番			pub
+35.01091	135.74529	わかくさ薬局			pharmacy
+35.01094	135.74475	スマイル薬局			pharmacy								"Mo-Tu,Th-Fr 09:00-20:00; We 09:00-17:00; Sa 09:00-13:00; Su,PH off"
+35.00623	135.74590	お酒の美術館			bar
+35.01088	135.74781	キムラ				jewelry
+35.01106	135.74744	チロル			cafe								"Mo-Su,PH 08:00-16:00"
+35.01103	135.74908	Jiji			bar
+35.00863	135.74743	セリア				variety_store
+35.00842	135.74758	ファミリーマート				convenience							24/7
+35.01093	135.74514	あきよし			restaurant
+35.00841	135.74655	あいよっ			pub								15:30-24:00	京都市		今新在家西町	3
+35.01315	135.74223	ライフ				supermarket							Mo-Su 09:00-00:00
+35.01320	135.74274	天下一品			restaurant							ramen	"Mo-Su,PH 11:00-02:30"
+35.01845	135.74166	京都千丸しゃかりき			restaurant							noodle;ramen;soba;japanese
+35.01844	135.74153	ローソンストア100				convenience							24/7
+35.01794	135.74279	ローソン				convenience							24/7
+35.01635	135.74415	大宮姫命稲荷大神			place_of_worship
+35.01879	135.73947	とんかつ豚ゴリラ 本店			restaurant							japanese;豚カツ	Mo-Su 11:00-21:30
+35.01748	135.74246	Gate 80					hotel
+35.01813	135.74199	ミニストップ				convenience							24/7
+35.01807	135.74233	Dive			restaurant							japanese
+35.01402	135.74288	Nijo Kikyo-Tei					apartment
+35.01912	135.74278	妙本堂書店				books
+35.01860	135.74276	千丸					hotel
+35.01375	135.74269	平安京大内裏 朱雀門址								memorial
+35.01859	135.74256	小安殿跡								memorial
+35.01844	135.74250	大極殿跡								memorial
+35.01840	135.74209	平安宮朝堂院跡								memorial
+35.01850	135.74033	coneruya				bakery
+35.01851	135.74046	友と共に			restaurant							korean
+35.01882	135.73843	平安宮造酒司跡								memorial
+35.01909	135.73869	福助西陣店			restaurant							japanese
+35.01907	135.74220	大極殿遺址								memorial
+35.01897	135.74253	大極殿遺址道								memorial
+35.01370	135.73940	くっきんぐ えくすぺりめんと 番			restaurant							japanese	"Mo-Sa 11:30-15:00, Mo-Sa 17:00-20:00, Tu,Th,Sa 07:00-11:00"
+35.01500	135.73922	京氷菓つらら			cafe
+35.01833	135.73949	ミヤウチベーカリー				bakery
+35.01873	135.73946	あんず薬局			pharmacy
+35.01909	135.73925	旧館定礎板								memorial
+35.01835	135.73897	千房			restaurant							barbecue
+35.01833	135.73923	うどん 楽洛			restaurant							noodle
+35.01887	135.73843	施薬院協会跡								memorial
+35.01898	135.73826	京都市平安京創生館					attraction
+35.01801	135.74021	史跡 平安宮豊楽殿跡								memorial
+35.01810	135.74009	平安宮跡豊楽院跡								memorial
+35.01829	135.74012	OWL洋菓子店				pastry							"Mo-Sa 10:00-20:00; Su,PH 10:00-19:00"
+35.01852	135.74018	京都つぼ焼芋 紅幸				pastry
+35.01513	135.74240	アーバンホテル京都二条プレミアム					hotel									聚楽廻南町	25	5
+35.01478	135.74308	オレンジ薬局			pharmacy
+35.01415	135.74206	The Residence					hotel
+35.01687	135.74247	あおい薬局			pharmacy
+35.01370	135.73956	Bloom			cafe							coffee_shop
+35.01593	135.73985	Hokora of Bitcoin				gift							Mo-Su 09:00-20:00	Kyoto	Juraku	Mawarinishi-Cho		126-7
+35.01576	135.74130	ぽたり			cafe
+35.01849	135.74063	chouchou				bakery
+35.01584	135.74276	油そば専門店　ムジコ			restaurant							ramen	"Mo-We,Fr-Su 11:30-15:30,18:00-22:00"
+35.01746	135.74248	ダイソー				variety_store							Mo-Su 09:00-21:00
+35.01485	135.74241	Menya Sunsuru			restaurant							ramen
+35.01518	135.74237	Cafe Lavender			cafe
+35.01830	135.73955	モリシタ書店				books
+35.01394	135.74268	きん平			restaurant
+35.01576	135.74108	Chicken village			restaurant
+35.01876	135.73916	ローソン				convenience
+35.01766	135.74248	hotel bolan kyoto					hotel
+35.01663	135.74246	Sanshin				clothes
+35.01724	135.74823	ゲストハウス京都っ子					guest_house						"Mo-Su 07:30-11:00, 16:00-21:00"					783
+35.01348	135.74693	西から見た二条城東南隅櫓の眺め					viewpoint
+35.01748	135.74958	洋服の青山				clothes
+35.01353	135.74972	二の丸御殿		二之丸御殿						castle
+35.01414	135.74782	本丸御殿		本丸御殿						castle
+35.01402	135.74601	旧二条城の石垣								ruins
+35.01318	135.74982	名勝 二條城二之丸庭園								memorial
+35.01315	135.74957	特別名勝 二條城二之丸庭園								memorial
+35.01387	135.74878	此橋車引通へからす								memorial
+35.01768	135.74764	めん馬鹿一代			restaurant							ramen
+35.01521	135.74814	和楽庵 茶房 前田			cafe								09:30-16:00
+35.01542	135.74879	香雲亭		香云亭	restaurant							japanese
+35.01505	135.74930	清流園								memorial
+35.01751	135.74934	旬の味わい椿			restaurant							japanese
+35.01746	135.74915	酒菜石慶			restaurant							japanese
+35.01750	135.74841	Kissa Gobo Gobo			cafe
+35.01492	135.74997	大政奉還百五十周年記念植樹								memorial
+35.01499	135.74884	大政奉還百五十周年記念植樹								memorial
+35.01480	135.74988	大政奉還百五十周年記念植樹								memorial
+35.01800	135.74757	京都うら〜らかハウス					guest_house						24/7
+35.01493	135.74892	北東から見た二条城本丸の城壁と内堀の眺望					viewpoint
+35.01747	135.74886	stope.			restaurant
+35.01776	135.74479	ルーキ				sports
+35.01782	135.74786	Continue					hostel
+35.02482	135.73857	立本寺			place_of_worship
+35.02530	135.74197	愛染寺 (Aizen temple)			place_of_worship
+35.02039	135.73880	西蓮寺			place_of_worship
+35.02484	135.74231	すき家			fast_food							beef_bowl
+35.02528	135.74258	セブン-イレブン				convenience							24/7
+35.02435	135.74260	スーパーフレスコ				supermarket							24/7
+35.02483	135.74257	マクドナルド			fast_food							burger
+35.02121	135.74323	櫻宮神社			place_of_worship								24/7
+35.02510	135.74464	ダイソー				variety_store
+35.02524	135.74037	ココカラファイン			pharmacy
+35.02286	135.74206	Hostel Otro Mundo					guest_house
+35.02459	135.74354	清和園								monument
+35.02174	135.74131	福勝寺			place_of_worship
+35.02146	135.74239	如意輪観世音菩薩			place_of_worship
+35.02530	135.74231	神馬			pub
+35.02566	135.74234	ルチャリブレ				second_hand
+35.02041	135.74056	弘誓寺			place_of_worship
+35.02122	135.74036	光清寺			place_of_worship
+35.01935	135.74276	Kyoto Mo:Mo			restaurant							nepalese	Mo-Su 11:00-22:00
+35.02409	135.74089	常夜燈								memorial
+35.02267	135.74226	Hostel Otro Mundo					hostel
+35.02001	135.74279	Take out restaurant			fast_food
+35.02510	135.74258	京都たこ壱			fast_food
+35.02462	135.74260	ワッツ				variety_store							Mo-Su 10:00-21:00
+35.01924	135.73943	山まる			restaurant							korean
+35.02247	135.74264	ハーモニー　ラーメン			restaurant							ramen
+35.02109	135.74247	脳天喜			restaurant							ramen	"Mo-Fr 11:00-14:30,18:00-22:00; Sa-Su 11:00-22:00"
+35.02276	135.73933	お好み焼き　たつみ			restaurant
+35.02346	135.74813	長者湯			public_bath								We-Mo 15:30-23:30
+35.02539	135.74652	ダックス			pharmacy
+35.02524	135.74765	ライフ				supermarket							Mo-Su 09:00-22:00
+35.02509	135.74494	餃子の王将			restaurant							chinese;gyoza
+35.02492	135.74919	コーヒーショップ たまき 環			cafe
+35.01959	135.74767	京都汉娜宾馆					hotel
+35.02353	135.74930	Cours de calligraphie japonaise					attraction						24/7					582
+35.02495	135.74578	聚楽第								memorial
+35.02141	135.74602	Kokonoe machiya					hotel
+35.02968	135.73968	セブン-イレブン				convenience
+35.03033	135.74456	業務スーパー				supermarket							Mo-Su 09:00-21:00
+35.03118	135.73893	CAFE FROSCH			cafe							asian	"Mo-We,Sa-Su 11:00-17:00"
+35.03102	135.73900	Vertigo			restaurant							italian
+35.03095	135.74015	ひだまり			cafe							asian
+35.02946	135.73824	隈本文次郎商店 文次郎BURGER			cafe							asian
+35.02796	135.74261	コーヒーハウス Sunrise			cafe
+35.02969	135.73919	北野天満宮東参道								memorial
+35.02767	135.74390	浄福寺			place_of_worship
+35.02852	135.73821	Jam Jar			bar							sandwich;international;tea;cake;coffee_shop;american
+35.02990	135.74363	禁裏道場蹟								memorial
+35.02770	135.73948	北野虫除八幡 宝樹寺			place_of_worship
+35.02743	135.73946	清和院			place_of_worship
+35.02730	135.73939	勅願所清和院								memorial
+35.03153	135.73974	山名陸奥太守氏淸之碑								memorial
+35.03137	135.73973	千度石								memorial
+35.03094	135.73978	千本釈迦堂								memorial
+35.03165	135.74004	阿亀多福像								memorial
+35.03001	135.74403	お好み焼き ならびや			restaurant
+35.02575	135.74262	イズミヤ				supermarket
+35.02991	135.74266	セブン-イレブン				convenience							24/7
+35.03018	135.74177	上善寺			place_of_worship
+35.02901	135.73863	ローソン				convenience
+35.02912	135.74002	Kohyo				supermarket
+35.03090	135.74058	Guest House Kioto					guest_house
+35.03199	135.74206	たくみ人形				toys
+35.02989	135.73857	Kamishichiken Futaba			restaurant
+35.02998	135.73841	Matsuhiro-Shōten				variety_store
+35.02646	135.73845	長五郎餅本舗				confectionery
+35.02990	135.74965	京都市立考古資料館					museum
+35.03001	135.74967	京都市考古資料館					museum
+35.03033	135.74899	逃現郷			cafe							coffee_shop
+35.02716	135.74613	智恵光院			place_of_worship
+35.03178	135.74647	本隆寺			place_of_worship
+35.03041	135.74631	首途八幡宮			place_of_worship
+35.02762	135.74885	ラインベック Cafe Rhinebeck 町屋咖啡館			cafe
+35.02990	135.74803	Le Petit Mec			cafe	bakery							08:00-18:00
+35.03009	135.74541	ゲストハウス糸屋		糸屋民宿			hostel							京都市				202
+35.03111	135.74538	かま八老舗				confectionery
+35.02823	135.74546	大文字書店				books							Mo-Su 12:00-02:00
+35.02995	135.74721	ビカシューマハル			restaurant							indian
+35.03029	135.74553	Sushi con il gruppo. Masaggi a 2000			restaurant
+35.03040	135.74705	首途八幡宮								memorial
+35.03014	135.74550	髪惜 地蔵尊			place_of_worship
+35.02972	135.74490	セブン-イレブン				convenience
+35.03004	135.74592	くら寿司			fast_food							sushi
+35.02771	135.74649	橘公園						park
+35.02966	135.74856	古本市場				books							Mo-Su 10:00-23:00
+35.02988	135.74913	AOKI				clothes							"Mo-Su,PH 10:00-20:00"
+35.02866	135.74949	正賢寺			place_of_worship
+35.03153	135.74697	夜泣止松								memorial
+35.03153	135.74702	總本山 本隆寺								memorial
+35.03158	135.74657	不焼寺之記								memorial
+35.03153	135.74650	開創五百年慶讃大法要記念								memorial
+35.03202	135.74672	久遠山學室								memorial
+35.03165	135.74554	本隆寺								memorial
+35.03110	135.74643	本堂/祖師堂 重要文化財								memorial
+35.03109	135.74649	総本山 本隆寺								memorial
+35.03143	135.74652	南門建設南道開通費寄付者名碑								memorial
+35.02675	135.74674	Coffee Perch			cafe
+35.02824	135.74898	Enso Machiya					hotel											573
+35.02968	135.74814	飲茶料理			restaurant							chinese
+35.02985	135.74972	西陣								memorial
+35.02610	135.74903	さいくる			cafe
+35.03751	135.73946	ファミリーマート				convenience							24/7
+35.03435	135.74140	ヤスダ薬局			pharmacy
+35.03402	135.74115	ローソンストア100				convenience							24/7
+35.03449	135.74047	大幸寺			place_of_worship
+35.03432	135.74007	餃子の王将			restaurant							chinese;gyoza
+35.03656	135.74334	エムジー				supermarket							Mo-Su 09:30-21:00
+35.03253	135.74245	キッチンパパ			restaurant							burger	"11:00-14:00, 17:30-20:50"	上京区				591
+35.03695	135.74450	船岡温泉			public_bath								Mo-Sa 15:00-01:00; Su 08:00-01:00	京都市	紫野	南舟岡町	82	1
+35.03345	135.74134	なるかみ			restaurant
+35.03829	135.74457	建勲神社旧本殿 眞御柱跡								memorial
+35.03827	135.74457	大平和敬神								memorial
+35.03840	135.74429	別格官幣 建勲神社								memorial
+35.03841	135.74414	人間五十年･･･								memorial
+35.03879	135.74429	建勲神社参道								memorial
+35.03827	135.74385	史跡 船岡山								memorial
+35.03685	135.74018	Tentation d' Ange				bakery
+35.03484	135.74119	四川ラーメン 大			restaurant							ramen
+35.03460	135.74160	浄光寺			place_of_worship
+35.03519	135.74057	引接寺			place_of_worship
+35.03468	135.74424	称念寺			place_of_worship
+35.03829	135.73892	上品蓮台寺			place_of_worship
+35.03309	135.74217	石像寺			place_of_worship
+35.03387	135.74469	Hostel Sui Kyoto					hostel											732
+35.03615	135.74015	セブン-イレブン				convenience							24/7
+35.03523	135.74078	千本えんま堂　引接寺								memorial
+35.03534	135.74049	梵鐘					artwork			building
+35.03537	135.74036	史跡名勝　普賢像の桜								memorial
+35.03540	135.74025	紫式部供養燈					artwork			building
+35.03304	135.74173	釘抜地蔵尊　石像寺								memorial
+35.03781	135.73980	ながお			restaurant							japanese
+35.03317	135.74184	花ぐるま薬局			pharmacy
+35.03373	135.73918	麺屋 練之助			restaurant
+35.03287	135.74539	織成館(Orinasu-kan)					museum
+35.03730	135.74492	ゲストハウス 月光荘					guest_house
+35.03452	135.74535	ゲストハウス　金魚家					guest_house						Mo-Su 07:00-21:00
+35.03407	135.74817	西陣イノクマカフェ			cafe							japanese	11:30-22:00
+35.03730	135.74874	ココカラファイン			pharmacy
+35.03789	135.74895	大珉			restaurant							chinese
+35.03395	135.74982	レディースホテル西陣					hotel
+35.03395	135.74693	chou chou favori			restaurant
+35.03853	135.74495	建勲神社								memorial
+35.03253	135.74569	天					museum
+35.03511	135.74998	十六羅漢石庭						garden
+35.03614	135.74738	櫟谷七野神社			place_of_worship
+35.03401	135.74891	セブン-イレブン				convenience							24/7
+35.03807	135.74799	かっちゃん			restaurant							japanese	Mo-Su 11:00-20:00
+35.03254	135.74719	てんぐラーメン			restaurant							ramen
+35.03604	135.74651	明司湯			public_bath
+35.03797	135.74866	Little CHIMO				confectionery							Mo-Sa 00:00-24:00
+35.03758	135.74605	サンディ				variety_store							"Mo-Su,PH 10:00-19:30"
+35.03234	135.74628	弘法太師								memorial
+35.03235	135.74644	千度石								memorial
+35.05761	135.67755	いっ福cafe				bakery							"Fr-Su 11:30-16:00, 18:00-21:30"
+35.05989	135.67873	史跡 高山寺境内								memorial
+35.05627	135.70268	沢山									peak
+35.04411	135.71679	Marusho				supermarket
+35.04485	135.71578	やまびこくらぶ					attraction
+35.03914	135.73022	世界遺産　金閣鹿苑寺								memorial
+35.04039	135.72896	白蛇の塚								memorial
+35.04029	135.72960	王寿軒				gift
+35.04018	135.72993	聖護院八ツ橋				gift
+35.04017	135.72996	豆政				gift
+35.04463	135.72982	大文字山									peak
+35.03952	135.72845	金閣					attraction						Mo-Su 09:00-17:00
+35.03891	135.72883	浄蔵貴所塔								memorial
+35.04035	135.73542	エムジー				supermarket
+35.04033	135.73343	カトリック衣笠教会			place_of_worship
+35.04044	135.73578	プリベイル キク				clothes
+35.04074	135.73591	PIZZA-LA			fast_food							pizza
+35.03904	135.73270	Zip Cafe			cafe
+35.03906	135.73272	山信商店				gift
+35.03921	135.73175	定								memorial
+35.05035	135.73123	Aman Kyoto					hotel							京都市	大北山鷲峯町		1
+35.04994	135.73520	柳工房				second_hand
+35.05070	135.73463	トーアスポーツ				sports
+35.04773	135.73461	"ROKU KYOTO, LXR Hotels & Resorts"					hotel							Kyoto			44	1
+35.05352	135.73019	光悦寺			place_of_worship
+35.05462	135.72902	然林房					hotel
+35.05334	135.72813	吟松寺			place_of_worship
+35.05499	135.73015	圓成寺			place_of_worship
+35.05525	135.73283	常照寺			place_of_worship
+35.05257	135.73337	端芳寺			place_of_worship
+35.05445	135.73417	ぱ・たんた			fast_food							savory_pancakes
+35.04515	135.73822	ファミリーマート				convenience							24/7
+35.04324	135.73856	大豊ラーメン			fast_food							noodle;ramen
+35.04237	135.73821	正覺寺			place_of_worship
+35.04334	135.73852	だるま2			pub							japanese
+35.04331	135.73853	インド料理シーマ			restaurant							indian
+35.04337	135.73851	マイフレンド			fast_food							たこ焼き
+35.04308	135.73861	麺屋 あさひ			fast_food							noodle;ramen
+35.04080	135.73931	ふたば書房				books
+35.04220	135.74415	Daitokuji			restaurant
+35.04078	135.74408	建勲神社								memorial
+35.04019	135.74170	応仁永正戦跡 船岡山								memorial
+35.04125	135.74071	麺や笑門			restaurant							ramen	"Mo-Sa 11:30-14:30,18:00-24:00; Su 11:30-14:30"
+35.04509	135.74193	篠屋組								memorial
+35.03969	135.74200	船岡山城								ruins
+35.04014	135.73901	たまや				bakery							Su-Fr 08:00-18:00+
+35.04104	135.74455	Enbi			cafe
+35.04140	135.74238	Hashimoto Coffee			cafe							coffee_shop		京都市	紫野	西野町	31	1
+35.04090	135.74242	みつばち薬局			pharmacy								Mo-Th 09:00-17:00; Fr 09:00-20:30; Sa 09:00-12:30; Su off
+35.04106	135.74443	大こう本店				deli
+35.04055	135.73887	おおさかや			cafe
+35.04115	135.74378	北国園			restaurant							korean
+35.04521	135.74279	あぶり餅 本家 根元 かざりや			cafe
+35.04243	135.74740	CAFE DU MON			cafe							french
+35.04089	135.74793	エムジー				supermarket
+35.04098	135.74849	門前小僧			restaurant							定食
+35.04471	135.74583	Daisen-in Zen Garden					attraction
+35.04085	135.74760	和久傳 おもたせ 大徳寺店			restaurant								Fr-We 10:00-17:00
+35.04240	135.74599	平康頼之塔								memorial
+35.04326	135.74580	石田三成公御墓地								memorial
+35.04433	135.74598	史跡 及 名勝 大仙院庭園								memorial
+35.04419	135.74610	史跡 及 名勝 真珠庵庭園								memorial
+35.04507	135.74669	石州流茶道流祖之墓								memorial
+35.04092	135.74838	セブン-イレブン				convenience							24/7
+35.04136	135.74945	金龍湯			public_bath								We-Mo 15:00-23:00; Th-Su off					京都市北区紫野下石龍町1-3
+35.04384	135.74826	唯明寺			place_of_worship
+35.03979	135.74622	お好み焼き鉄板焼き ジュジュ			pub
+35.04056	135.74780	Bake House Petit France				bakery
+35.03951	135.74888	卯凪			restaurant
+35.04058	135.74988	Mayday			cafe
+35.04938	135.74393	ダックス			pharmacy
+35.05069	135.74134	サンディ				supermarket
+35.05030	135.74135	ドラッグゆたか				chemist
+35.04836	135.74047	ローソンストアー100				convenience
+35.04580	135.73867	ラーメンたんぽぽ			fast_food							noodle;ramen
+35.05132	135.74065	招善寺			place_of_worship
+35.04570	135.73898	らーめん紅			fast_food							noodle;ramen
+35.04594	135.73880	本家かまどや			fast_food							japanese
+35.04869	135.73925	SDA京都教会			place_of_worship
+35.04823	135.74075	BIG☆DIPPER			fast_food							burger
+35.04831	135.74081	いっぱい2			pub							japanese
+35.04837	135.74085	タクミ薬局			pharmacy
+35.04914	135.74099	サプスポ				sports
+35.05113	135.74122	ソニアコーヒー			cafe
+35.04950	135.74113	和			pub							japanese
+35.05016	135.74108	らうめんや			fast_food							noodle;ramen
+35.05090	135.74389	エディオン				electronics
+35.04944	135.74175	にぎり長次郎			fast_food
+35.04539	135.74375	今宮神社								memorial
+35.04866	135.74371	牛若丸誕生井								memorial
+35.04875	135.74381	牛若丸胞衣塚								memorial
+35.04888	135.74145	セカンドストリート				second_hand
+35.05067	135.74107	24 Sweets shop				confectionery							24/7
+35.05034	135.74443	ダイソー				variety_store
+35.04660	135.74872	エディオン				electronics
+35.04604	135.74824	かみとも				supermarket
+35.04798	135.74864	イワイ				shoes
+35.04921	135.74533	みやこ薬局			pharmacy
+35.04960	135.74860	アイハートキムラ				supermarket
+35.04870	135.74839	03スローカフェ			cafe							pasta;dessert
+35.04600	135.74818	キャンドゥ				variety_store
+35.05293	135.74095	チコマート				convenience
+35.05471	135.74079	セブン-イレブン				convenience
+35.05790	135.74432	セブン-イレブン				convenience
+35.05494	135.74097	パンダラーメン屋			fast_food							noodle;ramen
+35.05519	135.74101	パル			cafe
+35.05393	135.74099	日栄軒				confectionery
+35.05589	135.74101	本陣			fast_food							savory_pancakes
+35.05615	135.74033	薬師如来一様庵			place_of_worship
+35.05228	135.73897	若草調剤薬局			pharmacy
+35.05459	135.74124	ダイソー				variety_store
+35.05478	135.74195	一品料理ひでさん			pub							japanese
+35.05710	135.74411	幸せの100円パン職人				bakery
+35.05637	135.74843	コープにしがも				supermarket
+35.05650	135.74814	ミッキー玩具				toys
+35.05450	135.74844	ブックス京都				books
+35.05527	135.74860	ダックス			pharmacy
+35.05686	135.74928	スーパーフレスコ				supermarket
+35.05546	135.74842	中華料理　紅華			restaurant							chinese
+35.05707	135.74813	ほっかほっか亭			fast_food							japanese
+35.05708	135.74713	オーツカ西賀茂薬局			pharmacy
+35.05734	135.74938	ハイライト食堂			restaurant							japanese
+35.05709	135.74705	中華のサカイ			restaurant							chinese
+35.05692	135.74763	中華料理 千龍			restaurant							chinese
+35.05692	135.74715	そばうどん処 みなもと			restaurant							noodle;soba;udon;ramen
+35.05706	135.74808	お好み焼き 万次郎			restaurant							savory_pancakes
+35.05710	135.74846	にしがも ゆう薬局			pharmacy
+35.05706	135.74916	彩心			fast_food							noodle;ramen
+35.05277	135.74829	妃屋			cafe							macrobiotic
+35.05232	135.74876	Stardust			restaurant								Fr-Tu 11:00-18:00
+35.05381	135.74671	喫茶イング			cafe									京都市	紫竹竹殿町		8-1
+35.05276	135.74816	bread house Bamboo				bakery
+35.05907	135.74016	西方寺			place_of_worship
+35.05986	135.74393	かもりゅう			restaurant							japanese
+35.05952	135.74384	厄除弘法大師								memorial
+35.05996	135.74371	厄除弘法大師道								memorial
+35.05995	135.74355	連月尼碑								memorial
+34.96056	135.68152	福西公園						park						京都府京都市西京区大枝北福西町				3丁目3
+34.95916	135.67960	小畑川中央公園						park						京都府京都市西京区大原野東竹の里町				2丁目2他
+34.95977	135.67950	小畑川中央公園						park						京都府京都市西京区大枝北福西町				4丁目5他
+34.96575	135.67511	小畑川中央公園						park						京都府京都市西京区大枝東新林町				3丁目8他
+34.96377	135.67668	小畑川中央公園						park						京都府京都市西京区大原野東境谷町				2丁目6
+34.96392	135.67735	小畑川中央公園						park						京都府京都市西京区大枝北福西町				1丁目1
+34.96207	135.67845	小畑川中央公園						park						京都府京都市西京区大枝北福西町				1丁目10
+34.96180	135.67803	小畑川中央公園						park						京都府京都市西京区大原野東境谷町				2丁目6
+34.96151	135.68434	北福西南児童公園						park						京都府京都市西京区大枝北福西町				2丁目21-8
+34.96326	135.68345	北福西公園						park						京都府京都市西京区大枝北福西町				2丁目30
+34.96496	135.67931	ファミリーマート				convenience
+34.96677	135.67961	セブン-イレブン				convenience							24/7
+34.96682	135.67562	小畑川中央公園						park						京都府京都市西京区大枝東新林町				2丁目16他
+34.96766	135.67617	ローソン				convenience
+34.97168	135.68213	エディオン				electronics
+34.97191	135.68269	つるや				sports
+34.98236	135.67985	御陵公園						park
+34.99226	135.68543	門前とろろそば			restaurant
+34.99233	135.68557	本家とろろ茶屋			restaurant
+34.99153	135.68425	緑翠庵			cafe
+34.99232	135.68360	西芳寺		西芳寺	place_of_worship					heritage
+34.99226	135.68574	柚之茶屋			restaurant
+34.99082	135.68576	十六羅漢の庭						garden
+34.99069	135.68636	衣笠山 地蔵院			place_of_worship
+34.99365	135.68562	茶房 至心庵			restaurant
+34.99368	135.68519	鈴虫寺			place_of_worship
+35.00006	135.68537	拝殿			place_of_worship
+35.00040	135.68486	曲水の庭						garden
+35.00053	135.68452	上古の庭						garden
+35.00041	135.68471	即興之庭						garden
+35.00901	135.68617	嵐山東公園						park
+35.00061	135.68595	蓬莱の庭						garden
+35.01287	135.67776	渡月橋		渡月橋			viewpoint
+35.01131	135.67864	ビジネスホテル嵐山					hotel
+35.01111	135.67870	嵐山西一川公園						park
+35.01107	135.67742	渡月亭					hotel
+35.01137	135.67695	星のや京都 舟待合	虹夕諾雅京都乘船處				hotel
+35.01144	135.67657	櫟谷宗像神社社			place_of_worship
+35.00910	135.67497	嵐山モンキーパークいわたやま		嵐山猴子公園			zoo						Mo-Su 09:00-16:00; Jan 01 off
+35.01118	135.67954	儘			restaurant							pizza		京都市西京区嵐山西一川町				1-5
+35.00802	135.68012	Aoyama's Garden						garden
+35.01169	135.67994	風風の湯			public_bath									京都市西京区嵐山西一川町	嵐山中尾下町
+35.00684	135.68237	ローソン				convenience							24/7					嵐山谷ケ辻子町59
+35.01617	135.67462	天龍寺			place_of_worship					heritage			Mo-Su 08:30-17:00
+35.01414	135.67782	Sweets Cafe Emman Mochi Kyoto Arashiyama			restaurant							dessert		"35-40 Zouro-cho, Sagatenryuji, Ukyo-ku,"
+35.01496	135.67774	ライブラ			cafe
+35.01537	135.67824	駅の足湯			public_bath
+35.01500	135.67705	昇竜苑				department_store								京都市	嵯峨天龍寺門前
+35.01386	135.67677	MUNI KYOTO					hotel
+35.01379	135.67619	福田美術館					museum						Mo-Su 10:00-17:00
+35.01608	135.67570	弁財天			place_of_worship
+35.01580	135.67729	稲			restaurant
+35.01568	135.67735	いわを			restaurant
+35.01777	135.67634	ようじや				cosmetics
+35.01514	135.67491	永明院			place_of_worship
+35.01512	135.67540	等観院			place_of_worship
+35.01504	135.67598	寿寧院			place_of_worship
+35.01526	135.67674	妙智院			place_of_worship
+35.01627	135.67660	三秀院			place_of_worship
+35.01623	135.67490	松巖寺			place_of_worship
+35.01637	135.67541	慈済院			place_of_worship
+35.01622	135.67597	弘源寺			place_of_worship
+35.01696	135.67725	うなぎ屋 廣川			restaurant							japanese	Tu-Su 11:00-22:00
+35.01586	135.67741	なるせ			restaurant							japanese
+35.01676	135.67651	オリックス嵐山荘					hotel
+35.01716	135.67813	嵯峨天竜寺団地公園						park						京都市		嵯峨天龍寺北造路町
+35.01843	135.68047	19世紀ホール					museum
+35.01431	135.68345	大善			restaurant
+35.01784	135.68103	ローソン				convenience
+35.01392	135.68544	斎明神社			place_of_worship
+35.01426	135.68208	矢尾定			restaurant
+35.01615	135.68443	鹿王院			place_of_worship
+35.02271	135.67563	おきな			restaurant							japanese
+35.02293	135.67628	甘春堂　嵯峨野店				confectionery
+35.02058	135.67782	マレンゴ			restaurant							italian	11:30-14:00; Th off	京都市	嵯峨釈迦堂門前瀬戸川町		7	3
+35.02428	135.67874	一休			restaurant		guest_house					sushi
+35.02334	135.67486	竹仙			restaurant
+35.02357	135.67448	清凉寺			place_of_worship													46
+35.01965	135.67632	ほっかほっか亭			fast_food							japanese
+35.02105	135.68259	グルメシティ				supermarket							09:00-21:00
+35.01970	135.68314	若宮神社			place_of_worship
+35.01926	135.67941	ファミリーマート		全家		convenience							24/7
+35.02037	135.68114	ホーム・ステイ・椛 嵐山 京都					hotel
+35.02865	135.67861	心経殿								building
+35.02812	135.67834	宸殿								building
+35.03861	135.68428	往生院			place_of_worship
+35.02865	135.67949	大覚寺			place_of_worship								Mo-Su 09:00-17:00
+34.96036	135.69673	焼肉 なかむら			restaurant							barbecue
+34.96017	135.70975	中久南第二公園						park
+34.96058	135.70616	寺田西公園						park
+34.96010	135.70492	まあ's キッチン				bakery
+34.96055	135.72254	久世ニューリバー公園						park
+34.96005	135.71296	Pansy			cafe
+34.96595	135.69090	北ノ口公園						park
+34.96395	135.69147	Toshi Antiques				variety_store							11:00-19:00
+34.96580	135.69153	永生寺			place_of_worship
+34.96397	135.69556	ファミリーマート				convenience
+34.96510	135.69749	工芸樹			cafe							coffee_shop
+34.96474	135.69749	ココンドール				confectionery
+34.96466	135.69251	天照教			place_of_worship
+34.96095	135.69672	たわらや			restaurant							japanese
+34.96105	135.69670	三原			bar
+34.96388	135.69455	来迎寺 墓地			place_of_worship
+34.96186	135.69460	中条公園						park
+34.96082	135.69397	中海道児童公園						park
+34.96133	135.69421	崇恩寺			place_of_worship
+34.96208	135.69589	昌運寺			place_of_worship
+34.96292	135.69547	物集女 城跡								ruins
+34.96650	135.69089	北ノ口緑地						park
+34.96446	135.69907	ダックス			pharmacy
+34.97052	135.69050	樫原史跡公園						park
+34.96938	135.69032	福成寺			place_of_worship
+34.96899	135.69449	万代				supermarket							09:00-22:00	西京区				樫原比恵田町２２−１
+34.96975	135.69430	新鮮激安市場				supermarket
+34.97222	135.69811	調子公園						park
+34.96860	135.69368	Coffee AMI			cafe
+34.96085	135.70403	洛西口つつじ公園						park
+34.96319	135.70490	カラオケ 佳			pub
+34.96392	135.70137	カッポリエンテ			restaurant							french
+34.96395	135.69940	あじひろ 物集女			restaurant							japanese
+34.96409	135.69938	萬里			restaurant							chinese
+34.96178	135.70508	cocochi					museum
+34.96460	135.70213	ローソン				convenience
+34.96057	135.70599	南八ノ坪公園						park
+34.96305	135.70809	モール棟				mall								京都市		久世高田町	376	1
+34.96239	135.70809	立体駐車場棟			parking	mall
+34.96190	135.70596	洋服の青山				clothes
+34.96534	135.70671	フィットネス棟				mall								京都市		久世高田町	376	1
+34.96504	135.70864	久世高田第一公園						park
+34.96483	135.70565	久世高田第二公園						park
+34.96383	135.70695	フードフォレスト			food_court
+34.96350	135.70836	カジュアルコート			food_court
+34.96443	135.70783	久世高田第三公園						park
+34.96029	135.70542	寺戸八ノ坪児童公園						park
+34.97325	135.70997	シャトレーゼ				confectionery
+34.97331	135.70664	セブン-イレブン				convenience
+34.96212	135.71201	桂川公園						park
+34.96177	135.70554	新鮮激安市場				supermarket
+34.96813	135.70165	梅園公園						park
+34.97468	135.68773	和食さと			restaurant							japanese
+34.97401	135.69052	無量院			place_of_worship
+34.97391	135.69798	北調子児童公園						park
+34.97983	135.69327	ドラッグユタカ			pharmacy
+34.98540	135.69272	ファミリーマート				convenience
+34.98516	135.69557	マクドナルド			fast_food
+34.98372	135.69400	ラーメン横綱			restaurant							noodle
+34.98216	135.69257	ロイヤルホスト			restaurant							japanese;italian;french
+34.97970	135.70410	セブン-イレブン				convenience
+34.97442	135.71065	五社神社			place_of_worship
+34.97457	135.71074	本殿			place_of_worship
+34.97447	135.71073	舞台			place_of_worship
+34.97457	135.71066	宗像神社			place_of_worship
+34.98012	135.70540	ローソン				convenience
+34.98100	135.70084	桂巽児童公園						park
+34.98616	135.70297	桂御所第二公園						park
+34.98406	135.71020	桂離宮								castle
+34.96626	135.71767	じゅうじゅうカルビ			restaurant							barbecue	11:00-23:30	京都市	久世	上久世町	924	1
+34.96234	135.71781	ジャパン				supermarket
+34.96300	135.71728	島津				toys
+34.96095	135.71746	ローソン				convenience
+34.96377	135.71503	Health Beauty drugstore 「ドラッグストーア」				variety_store
+34.96081	135.71285	ファミリーマート				convenience
+34.96191	135.71632	中久幼稚園公園						park
+34.96228	135.71822	久世大藪児童公園						park
+34.96383	135.71905	あっちゃん			restaurant
+34.96035	135.72119	久世大築西公園						park
+34.96071	135.71907	北大薮公園						park
+34.96256	135.71924	ちびっこひろば						park
+34.96743	135.71713	ダイエー				supermarket							08:00-22:00	京都市	久世	上久世町	485
+34.97021	135.71364	下津林中島公園						park
+34.96737	135.71783	松のや			fast_food							fried_food	09:00-23:30	京都市	久世	上久世町	524	1
+34.97186	135.71906	川原口児童公園						park
+34.96077	135.73043	高町児童公園						park
+34.96053	135.73482	ウェストサイド			cafe
+34.96393	135.73184	京都市中央卸売市場第二市場			marketplace
+34.97314	135.72702	丸亀製麺		丸亀製麵	fast_food							noodle
+34.97310	135.73553	政所児童公園						park
+34.96684	135.73067	マツモト				supermarket
+34.97208	135.72644	CoCo壱番屋			fast_food							japanese
+34.97188	135.72700	業務スーパー				supermarket
+34.97116	135.72637	松屋		松屋	fast_food							beef_bowl
+34.97041	135.72631	ローソン				convenience
+34.97223	135.72685	ローソン				convenience
+34.97074	135.72681	やすだ			restaurant
+34.97068	135.72681	ラーメン横綱			fast_food							noodle;ramen
+34.97258	135.73426	西政所児童公園						park
+34.97364	135.71296	ダックス			pharmacy
+34.97402	135.71489	ガスト			restaurant							western;japanese
+34.97348	135.71365	吉匠丸			fast_food							noodle;ramen
+34.97625	135.71612	牛ヶ瀬公園						park
+34.98641	135.71941	ダックス			pharmacy
+34.97870	135.71913	堤外児童公園						park
+34.98278	135.72035	ヤマダデンキ				electronics
+34.98259	135.72369	宮の森公園						park
+34.97594	135.72840	ローソン				convenience
+34.97805	135.73664	カナリヤ				stationery
+34.97800	135.73735	セブン-イレブン				convenience
+34.97543	135.73628	イオン京都洛南ショッピングセンター				mall
+34.97583	135.73200	二葉和洋菓子店				pastry
+34.97341	135.73434	吉祥院天満宮			place_of_worship
+34.97847	135.73565	カトリック九条教会			place_of_worship
+34.98076	135.73799	唐橋西寺公園						park
+34.97726	135.73155	かどや			restaurant							japanese
+34.97791	135.73172	讃岐製麺			restaurant							japanese
+34.98019	135.73153	YouYouパーク西大路						park
+34.98108	135.73826	鎌達稲荷神社			place_of_worship
+34.98526	135.73069	御所の内児童公園						park
+34.98436	135.72830	萩 Coffee & Hamburger			restaurant							burger
+34.98389	135.72582	ダックス			pharmacy
+34.98330	135.72559	万代				supermarket
+34.98391	135.73487	コメダ珈琲店			cafe							coffee_shop
+34.96017	135.74217	行住院			place_of_worship
+34.96006	135.74809	ファミリーマート				convenience
+34.96039	135.74896	セブン-イレブン				convenience
+34.97080	135.75090	上鳥羽公園						park						京都市	上鳥羽仏現寺町
+34.96703	135.74631	ドン・キホーテ				variety_store							24/7
+34.96697	135.74359	島田公園						park						京都市	上鳥羽北島田町			8
+34.96667	135.74067	村山公園						park						京都市	北村山町
+34.96898	135.74569	和食さと			restaurant							japanese
+34.96888	135.74925	ローソン				convenience
+34.97602	135.73930	琵琶塚公園						park					24/7
+34.97888	135.73867	FRESCO				supermarket
+34.97850	135.74068	のぞみ薬局			pharmacy
+34.97852	135.74044	ファミリーマート				convenience
+34.97881	135.74300	辻薬局			pharmacy
+34.97936	135.74266	唐橋羅城門公園						park
+34.97918	135.74260	矢取地蔵堂			place_of_worship
+34.97355	135.74185	ステーキのどん			restaurant							steak	Mo-Sa 11:00-24:00	京都市	上鳥羽南唐戸町			7-1
+34.97363	135.74047	いちばん			restaurant							steak_house	Mo-Sa 11:00-01:00	京都市	吉祥院八反田町			2-8
+34.97505	135.74173	セブン-イレブン				convenience							24/7	京都市	唐橋芦辺町			16-2
+34.97894	135.74489	嘉藤歯科			dentist	books
+34.97894	135.74494	洛南書房			restaurant	books
+34.97896	135.74500	春の日			restaurant
+34.97897	135.74532	かわらや呉服店				clothes
+34.97899	135.74897	サンライズ スイーツ					hotel
+34.98740	135.74621	梅小路公園		梅小路公园				park					24/7	京都市	観喜寺町
+34.98649	135.74271	京都鉄道博物館		京都鐵道博物館			museum						Th-Tu 10:00-16:30; We off; Dec 30-Jan 01 off	京都市	観喜寺町
+34.98119	135.74771	東寺	東寺	东寺	place_of_worship					heritage			Mo-Su 05:00-17:00
+34.98458	135.74523	六孫王神社			place_of_worship								24/7
+34.98201	135.74483	慈照院			place_of_worship
+34.98041	135.74824	有料拝観エリア						park
+34.98165	135.74256	ひので				supermarket
+34.98166	135.74320	KYOTO PEDAL　cycle hotel					hotel
+34.98214	135.74731	宝物館					museum
+34.98214	135.74988	福田寺			place_of_worship
+34.98499	135.74660	八条児童公園						park
+34.98217	135.74911	一会			cafe								11:00-17:00
+34.98299	135.74910	古都や					guest_house
+34.98244	135.74910	東寺うどん			restaurant
+34.98239	135.74908	東寺餅				confectionery							Mo-Su 07:00-19:00					88
+34.98290	135.74910	すし成			restaurant							sushi
+34.98319	135.74777	水子地蔵尊			place_of_worship					wayside_shrine
+34.98511	135.74996	鈴　梅小路					hotel
+34.99097	135.69271	セブン-イレブン				convenience
+34.99015	135.69573	炭火焼 ぜろ			restaurant
+34.99026	135.69563	オカザキ 珈琲館			cafe
+34.98951	135.69669	さくら			restaurant
+34.98701	135.69751	にぎり長次郎			restaurant							sushi
+34.99504	135.69864	上桂公園						park
+35.00031	135.69558	桂川運動公園						park
+34.99653	135.68605	月読神社 本殿			place_of_worship
+34.99107	135.70391	大惣			restaurant							barbecue
+34.99250	135.70567	古本市場				books
+34.99938	135.70807	堤下児童公園						park
+34.99279	135.70318	マツモト				supermarket
+34.99419	135.70248	業務スーパー				supermarket
+34.99679	135.70995	衣手児童公園						park
+35.00073	135.68840	ファミリーマート				convenience
+35.00120	135.69162	大縄児童公園						park
+35.00283	135.68800	松尾公園						park
+35.00386	135.69508	梅宮大社			place_of_worship
+35.00269	135.69970	フレンドマート				supermarket
+35.01195	135.70016	蛇塚古墳								ruins
+35.00899	135.70653	スギ薬局				chemist
+34.99012	135.71555	京都アクアリーナ						park
+34.98914	135.71467	Circle K				convenience
+34.99033	135.71345	西京極児童公園						park
+34.99205	135.71829	セブン-イレブン				convenience
+34.99037	135.72463	南三反田児童公園						park
+34.99105	135.72215	松尾三宮社			place_of_worship
+34.99332	135.71459	西京極総合運動公園						park
+34.99872	135.72470	西院清水公園						park
+34.99353	135.71866	西大丸児童公園						park
+34.99790	135.72514	追分児童公園		追分儿童乐园				park
+34.99811	135.71722	三反田児童公園						park
+34.99618	135.71407	FUKUYA				clothes
+34.99516	135.71297	マルヤマ				supermarket
+34.99547	135.71224	セブン-イレブン				convenience
+34.99386	135.72344	東大丸公園						park
+34.99468	135.71931	セブン-イレブン				convenience
+34.99463	135.72004	ファミリーマート				convenience							24/7
+34.98967	135.72980	ダックス 西七条店			pharmacy
+34.99082	135.72974	ファミリーマート				convenience
+34.98696	135.73712	久保公園						park
+34.99246	135.73256	セブン-イレブン				convenience
+34.98948	135.73640	山田文章堂				stationery
+34.98803	135.73275	くら寿司			fast_food							sushi
+34.99963	135.73389	ライフ				supermarket
+34.99319	135.73444	石ヶ坪公園						park
+34.99753	135.72697	イオンモール 京都五条				mall								京都市		西院追分町25	1
+34.99386	135.72932	名倉公園						park
+34.99570	135.73297	餃子の王将			restaurant							chinese;gyoza
+34.99713	135.73601	ファーマシィ薬局			pharmacy
+34.99396	135.73170	スターバックス			cafe							coffee_shop
+35.00343	135.71644	ローソン				convenience							24/7
+35.00171	135.71630	ファミリーマート				convenience
+35.00443	135.72064	京都ファミリー				mall
+35.00119	135.71928	ワッツ				variety_store							09:00-24:00
+35.00123	135.71928	ワッツ				variety_store
+35.00366	135.72391	鶏谷			restaurant
+35.00588	135.72447	山ノ内赤山公園						park
+35.00432	135.71993	スターバックス			cafe							coffee_shop
+35.00651	135.71778	荒木苗公園						park
+35.01150	135.71464	太秦下刑部公園						park
+35.01053	135.71390	セブン-イレブン				convenience
+35.01114	135.71987	ローソン				convenience							24/7
+35.00663	135.72036	コープ				supermarket
+35.00141	135.72975	ローソン西院春日通店				convenience							24/7
+35.00498	135.72957	西院春日神社			place_of_worship
+35.00393	135.73393	カトリック西院教会			place_of_worship
+35.00444	135.73557	阪急オアシス				supermarket
+35.00338	135.73686	はま寿司			fast_food							sushi	"Mo-Su,PH 11:00-22:30"
+35.00108	135.73614	polyphony			cafe
+35.00375	135.73496	ほっともっと			fast_food
+35.00109	135.73591	御菓子処　小松屋				confectionery
+35.00165	135.73660	豊康龍神			place_of_worship
+35.00331	135.73164	阪急西院駅							station
+35.00268	135.73168	リノホテル					hotel
+35.00773	135.73155	ファミリーマート				convenience
+35.00908	135.73037	三條坊町公園						park
+35.00656	135.72585	セブン-イレブン				convenience
+35.00742	135.72970	セブン-イレブン				convenience
+35.00819	135.73292	ローソン				convenience
+35.01056	135.73630	ひばり			restaurant
+35.01052	135.73630	しまや			restaurant
+35.01065	135.73627	中川電化ショップ				electronics
+35.01070	135.73640	セブン-イレブン				convenience
+35.00975	135.73736	月光稲荷大明神			place_of_worship
+35.01057	135.73462	ファミリーマート				convenience
+35.00840	135.73704	ゲストハウス　亮					hostel
+35.00868	135.73466	北野天満宮御旅所			place_of_worship
+35.01582	135.68893	車折神社			place_of_worship
+35.01417	135.68873	セブン-イレブン				convenience
+35.01409	135.68967	ミニストップ				convenience
+35.01554	135.68701	中通児童公園						park
+35.01471	135.69038	サンドラッグ			pharmacy
+35.01823	135.69793	太秦乾公園						park
+35.01389	135.69406	ユニクロ				clothes
+35.01438	135.69557	ガスト			restaurant							western;japanese
+35.01460	135.69451	ファミリーマート				convenience
+35.01413	135.69430	バンボシュール嵯峨野店			cafe
+35.01391	135.69323	天山の湯			public_bath								"00:00-01:00, 10:00-24:00"
+35.01389	135.69538	セブン-イレブン				convenience
+35.01575	135.69453	eenie			cafe							ケーキ
+35.01566	135.69453	ニシムラヤ				clothes
+35.01626	135.69551	専徳寺			place_of_worship
+35.02753	135.69248	平安郷						garden
+35.02128	135.68945	ファミリーマート		全家便利商店		convenience
+35.02126	135.69051	和食さと			restaurant							japanese
+35.02123	135.69823	ローソン				convenience							24/7
+35.02066	135.69588	万代				supermarket
+35.02074	135.69847	ザ・シューズ				shoes
+35.02124	135.69760	シャトレーゼ				confectionery
+35.01897	135.70418	Maipan				bakery
+35.01898	135.70482	源光寺			place_of_worship
+35.01524	135.70180	たるみやま薬局			pharmacy
+35.01449	135.70433	天下一品			restaurant							ramen
+35.01877	135.70464	Hashigo Cafe Kyoto			cafe								Fr-Tu 11:00-18:00
+35.01806	135.70274	ローソン				convenience
+35.01492	135.70954	ミニストップ				convenience
+35.01845	135.71154	ブックオフ				books							Mo-Su 10:00-22:00
+35.01905	135.70875	業務スーパー				supermarket
+35.01882	135.71078	ダックス			pharmacy
+35.01353	135.70827	うどん 京富			restaurant							noodle;soba;udon;ramen
+35.01437	135.70889	ローソン				convenience							24/7
+35.01757	135.71124	一ノ井公園						park
+35.01922	135.71071	すき家			fast_food							beef_bowl
+35.02598	135.70791	桜のトンネル					attraction
+35.01476	135.70643	広隆寺			place_of_worship
+35.02132	135.70247	マクドナルド			fast_food							burger
+35.02072	135.70339	常盤野児童公園						park
+35.02129	135.69941	キリン堂			pharmacy
+35.02064	135.69899	ファミリーマート				convenience
+35.02128	135.70194	Ikari				supermarket
+35.01965	135.71026	ダイソー				variety_store							"00:00-01:00, 10:00-24:00"
+35.02397	135.71061	キキダウンステアーズベーカリー				bakery
+35.01958	135.70857	セブン-イレブン				convenience
+35.02485	135.70933	HOTEL 宇多野京都別墅					hotel							京都市		宇多野御屋敷町	14
+35.03569	135.69667	クリーンセンター前公園						park
+35.02960	135.70641	了徳寺			place_of_worship
+35.02854	135.70853	船屋秋月 福王子店 (本店)				confectionery
+35.03583	135.70169	妙見宮			place_of_worship
+35.01480	135.71715	ライフ				supermarket
+35.01369	135.71635	お肉のスーパー やまむらや				supermarket
+35.01355	135.71399	セブン-イレブン				convenience
+35.01845	135.71316	和食さと			restaurant							japanese
+35.01487	135.71594	ダックス			pharmacy
+35.01518	135.71577	ファミリーマート				convenience
+35.01554	135.71554	紳士服はるやま				clothes
+35.01864	135.71234	セブン-イレブン				convenience							24/7
+35.01446	135.71343	木島坐天照御魂神社			place_of_worship
+35.01407	135.71907	古本市場				books
+35.01524	135.72346	セブン-イレブン				convenience
+35.01659	135.71804	太秦安井公園						park
+35.02343	135.72022	妙心寺			place_of_worship
+35.02042	135.71847	今宮神社			place_of_worship
+35.01876	135.71871	サンディ				supermarket							10:00-19:30	京都市	花園伊町		41	2
+35.02179	135.71910	退蔵院			place_of_worship
+35.02240	135.71893	天授院			place_of_worship
+35.02334	135.71868	通玄院			place_of_worship
+35.02400	135.71879	大龍院			place_of_worship
+35.02447	135.71884	徳雲院			place_of_worship
+35.02553	135.71957	天球院			place_of_worship
+35.02562	135.72140	光國院			place_of_worship
+35.02543	135.72213	雲祥院			place_of_worship
+35.02395	135.71595	土堂公園						park
+35.02345	135.71803	玉龍院			place_of_worship
+35.02400	135.71806	大法院			place_of_worship
+35.02130	135.72204	花園会館					hotel
+35.02076	135.72097	後藤新助 法衣仏具店				clothes
+35.02070	135.72219	慧照院			place_of_worship
+35.02209	135.72454	艮北児童公園						park
+35.02504	135.72415	鷹司児童公園						park
+35.02127	135.71931	慈雲院			place_of_worship
+35.02295	135.71914	聖澤院			place_of_worship
+35.02333	135.71923	霊雲院			place_of_worship
+35.02503	135.71886	天祥院			place_of_worship
+35.02501	135.71939	寿聖院			place_of_worship
+35.02499	135.71976	金牛院			place_of_worship
+35.02535	135.72062	隣華院			place_of_worship
+35.02477	135.72053	智勝院			place_of_worship
+35.02425	135.72045	麟祥院			place_of_worship
+35.02389	135.72043	大通院			place_of_worship
+35.02276	135.72063	東海庵			place_of_worship
+35.02211	135.72078	衡梅院			place_of_worship
+35.02146	135.72067	龍泉庵			place_of_worship
+35.02188	135.72128	長輿院			place_of_worship
+35.02197	135.72201	養源院			place_of_worship
+35.02256	135.72168	玉鳳院			place_of_worship
+35.02303	135.72248	東林院			place_of_worship
+35.02297	135.72134	大心院			place_of_worship
+35.02326	135.72152	福壽院			place_of_worship
+35.02352	135.72115	雑華院			place_of_worship
+35.02348	135.72171	如是院			place_of_worship
+35.02407	135.72122	海福院			place_of_worship
+35.02419	135.71954	春光院			place_of_worship
+35.02421	135.72161	養徳院			place_of_worship
+35.02422	135.72221	大雄院			place_of_worship
+35.02484	135.72141	蟠桃院			place_of_worship
+35.02476	135.72246	桂春院			place_of_worship
+35.02536	135.72248	長慶院			place_of_worship
+35.01491	135.72606	V・ドラッグ			pharmacy
+35.01836	135.73247	ホテルエクセレンス円町駅前					hotel
+35.01895	135.73696	清蓮寺			place_of_worship
+35.01591	135.73490	イオンスタイル 西ノ京小町				supermarket
+35.01896	135.73050	エディオン				electronics							10:00-19:30
+35.01915	135.72861	阪急オアシス				supermarket							"Mo-Su,PH 09:00-22:00"
+35.02499	135.72705	衣笠温泉(public bath)			public_bath
+35.02507	135.73183	ローソン				convenience
+35.02115	135.73739	浄篤院			place_of_worship
+35.02094	135.73744	自性院			place_of_worship
+35.03098	135.71449	経蔵								building
+35.03121	135.71288	御影堂								building
+35.03029	135.71328	観音堂								building
+35.02975	135.71403	仁和寺			place_of_worship		attraction			heritage			Mar-Nov Mo-Su 09:00-17:00; Dec-Feb Mo-Su 09:00-16:30	京都市	御室大内			33
+35.03024	135.71439	五重塔								building
+35.02925	135.71607	蓮華寺			place_of_worship
+35.03065	135.71484	九所明神			place_of_worship					building
+35.02948	135.71274	遼廓亭								building
+35.03074	135.71390	納経所				gift
+35.03037	135.71293	JAXURY			cafe
+35.02935	135.71352	飛濤亭								building
+35.02958	135.71381	中門								building
+35.02822	135.71380	仁王門								building
+35.02786	135.71411	松風			restaurant							japanese
+35.02787	135.71419	いっぷく茶屋			restaurant							japanese
+35.02780	135.71396	佐近			restaurant							japanese
+35.02804	135.71471	ともしび			restaurant								"Mo 10:30-14:00,17:15-22:00; We-Su 10:30-14:00,17:30-22:00"
+35.02691	135.71403	篝			restaurant									京都市		御室小松野町	25-20
+35.02878	135.71332	南庭						garden
+35.02716	135.71392	かたかた				toys
+35.02983	135.71341	御室桜						garden					Mar-Apr Mo-Su 08:00-17:00; May-Feb off
+35.02932	135.71303	北庭						garden
+35.02891	135.71303	Ninna-ji Goten					attraction
+35.02781	135.71309	京都 御室 花伝抄					hotel							京都市		御室芝橋町	1	4
+35.03215	135.71925	竹林の里			cafe
+35.02824	135.72195	うどん　中村屋			restaurant
+35.03127	135.72398	等持院			place_of_worship
+35.03349	135.71806	龍安寺			place_of_worship		attraction			heritage			Mo-Su 08:00-17:00
+35.03001	135.72502	六請神社			place_of_worship
+35.03235	135.71982	富川				gift
+35.03235	135.71966	衣笠				gift
+35.03439	135.71817	石庭						garden
+35.03363	135.71791	西源院			restaurant							japanese	11:00-17:00
+35.03415	135.71727	パゴダ								memorial
+35.03271	135.71892	バンブー			restaurant							japanese
+35.03271	135.71879	知足庵					guest_house
+35.03283	135.71971	菜の花			restaurant								11:00-15:00
+35.03090	135.72518	真如寺			place_of_worship
+35.03130	135.72743	松原寺			place_of_worship
+35.03161	135.72844	小松原児童公園						park
+35.02619	135.72697	セブン-イレブン				convenience
+35.02614	135.72789	千成餅食堂			restaurant
+35.02624	135.72975	伯楽家常裁			restaurant							chinese
+35.02949	135.72733	櫻谷文庫（旧木島櫻谷家住宅）					attraction
+35.03205	135.73062	ローソン				convenience
+35.03059	135.73562	宝物殿					museum						Jan-Mar Mo-Su 09:00-16:00; Apr-Dec off
+35.02621	135.73741	NORU			cafe
+35.02628	135.73524	手作りパンの店　マイスター				bakery								上京区
+35.02607	135.73505	中西薬局			pharmacy
+35.02609	135.73447	お食事処　いのうえ			restaurant							noodle
+35.02623	135.73445	京つけもの　きたの				deli
+35.02745	135.73580	豊しげ			restaurant							sushi
+35.02787	135.73584	まるき				clothes
+35.02710	135.73545	京都 佛立ミュージアム					museum
+35.02650	135.73399	大将軍八神社			place_of_worship
+35.02961	135.73471	梅苑「花の庭」						park					Feb-Mar Mo-Su 09:00-20:00; Apr-Jan off
+35.03236	135.73251	平野神社			place_of_worship								Mo-Su 06:00-17:00
+35.03959	135.72951	金閣寺		鹿苑寺	place_of_worship					heritage			Mo-Su 09:00-17:00	京都市	金閣寺町		1
+35.03220	135.73117	和食さと			restaurant							japanese
+35.03907	135.73594	紙屋児童公園						park
+35.03840	135.73164	洋食の店 トロンボ			restaurant
+35.03845	135.73165	かんざし屋				gift
+35.03024	135.73487	北野天満宮			place_of_worship								Mo-Su 07:00-17:00
+35.03211	135.73257	桜園					viewpoint				scrub
+35.03456	135.72669	ファミリーマート				convenience							24/7
+35.03370	135.72734	立命館大学国際平和ミュージアム					museum
+35.03817	135.73138	てるてるぼうず			cafe
+35.03831	135.73149	よりみち				gift
+35.03820	135.73141	大のじ			restaurant
+35.03789	135.73119	錦鶴			restaurant							japanese
+35.03764	135.73112	セブン-イレブン				convenience
+35.03375	135.73292	コープきぬがさ				supermarket
+35.03654	135.73532	衣笠児童公園						park
+35.03848	135.73169	ふうみん庵			restaurant							japanese
+35.03851	135.73173	杓文字			restaurant
+35.03785	135.73355	法音寺			place_of_worship
+34.98858	135.74253	京都 梅小路 花伝抄					hotel
+34.98946	135.74232	ホテル Emion 京都					hotel
+34.99233	135.74316	角屋もてなしの文化美術館					museum						Tu-Su 10:00-16:00					32
+34.99244	135.74433	誠の湯			public_bath
+34.98956	135.74329	UMEKOJI COLLABO			restaurant							italian	"Mo-Fr 11:00-15:00, 17:00-22:00; Sa, Su, PH 11:00-22:00"
+34.98800	135.74402	スターバックス			cafe							coffee_shop
+34.98831	135.74448	梅小路皇家公園飯店大浴場			public_bath									京都市	観喜寺町
+34.98756	135.74769	京都水族館					aquarium						10:00-20:00
+34.99281	135.74620	洋品のユカワ				clothes
+34.98691	135.74991	龍岸寺			place_of_worship
+34.98874	135.74943	蛸安			restaurant							japanese
+34.99180	135.74647	鈴 花屋町 朝霧（Rinn Hanayacho Asagiri）					hotel							京都市		二人司町	6	4
+34.99212	135.74873	鈴 突抜					hotel
+34.99281	135.74192	京都市中央卸売市場第一市場			marketplace
+34.99303	135.73901	ミニストップ				convenience							24/7
+34.99159	135.75105	西本願寺		西本願寺	place_of_worship					heritage			Mo-Su 05:30-17:00
+34.99946	135.74395	ライオンズマンション四条大宮ガーデンシティ						park
+34.99821	135.74315	光徳公園						park
+34.99732	135.74237	ドラッグストア ダックス			pharmacy
+34.99727	135.74316	マツモト 五条店				supermarket							Mo-Su 09:00-20:00
+34.99640	135.73852	デイリーヤマザキ				convenience							24/7
+34.99567	135.73990	スシロー		壽司郎	fast_food							sushi
+34.99530	135.74114	京の食文化ミュージアムあじわい館					museum
+34.99576	135.74457	新選組記念館					museum							下京区 (Shimogyo Ward)				8
+34.99335	135.74012	西岸寺r			place_of_worship
+34.99356	135.74302	島原住吉神社			place_of_worship
+34.99332	135.74289	島原住吉神社			place_of_worship
+34.99471	135.74003	京都リサーチパーク東地区中庭						park
+34.99891	135.74301	セブンイレブン				convenience
+34.99592	135.74669	日本ナザレン教団 五条教会			place_of_worship
+34.99415	135.74632	鈴　五条壬生川東					hotel
+34.99683	135.74689	フレスコ				supermarket
+34.99316	135.74561	小坂公園						park
+34.99970	135.74248	壬生やまとの湯			public_bath
+35.00535	135.74398	錦坊城児童公園						park
+35.00401	135.74058	NISSHA印刷歴史館					museum
+35.00184	135.74355	壬生寺			place_of_worship
+35.00172	135.74377	水掛地蔵			place_of_worship
+35.00225	135.74432	京都鶴屋鶴壽庵				confectionery
+35.00330	135.74419	梛神社			place_of_worship
+35.00430	135.74549	坊城児童公園						park
+35.00031	135.74697	セアブラノ神 壬生本店			restaurant								"Th-Tu 11:00-15:00, 18:00-22:00"
+35.00445	135.74669	素食カフェRen			restaurant								"Mo-Su 11:30-15:30, 17:30-20:00"
+35.00161	135.74638	セブン-イレブン				convenience							24/7
+35.00145	135.74768	月輪寺			place_of_worship
+35.01396	135.74851	二条城					attraction			castle			Mo-Su 08:45-17:00
+35.01337	135.74934	二の丸庭園		二之丸庭园				garden
+35.01271	135.74842	桜の園		樱园				garden
+35.01275	135.74110	ウエルシア薬局			pharmacy
+35.01026	135.74121	BiVi				mall
+35.01220	135.74117	コープ				supermarket							09:00-22:00
+35.01211	135.74015	星池公園						park
+35.01071	135.74312	The Royal Park Canvas - Kyoto Nijo					hotel
+35.01111	135.73826	HARESORA			restaurant							noodle
+35.00995	135.74063	凡蔵				confectionery
+35.00979	135.74025	AREA2				clothes
+35.00980	135.74055	RPC			bar
+35.00980	135.74045	green			cafe
+35.00980	135.74050	なかい家			pub
+35.00979	135.74030	ハイ・どうぞ			restaurant							japanese
+35.01004	135.74299	Moxy Kyoto					hotel
+35.00875	135.74303	スギ薬局			pharmacy	chemist							Mo-Su 09:00-23:00
+35.00766	135.74285	Stay SAKURA Kyoto 朱雀大路					hotel
+35.00925	135.74531	ゲストハウス　ろうじ屋　Guesthouse Roujiya					guest_house
+35.00831	135.74858	三条大宮公園						park
+35.01144	135.74813	神泉苑			place_of_worship
+35.01040	135.74652	Matatabi Stay					guest_house
+35.01083	135.74668	No.6 Nijyo					hotel
+35.00754	135.74645	武信稲荷神社			place_of_worship
+35.01555	135.74231	セブン-イレブン				convenience							24/7
+35.01378	135.74224	スギ薬局			pharmacy	chemist							"Mo-Su,PH 09:00-23:00"
+35.01833	135.73859	中華ハウス 天來			restaurant							chinese
+35.01461	135.73920	株式会社田中電器				electronics
+35.01859	135.73971	千本丸太町ゆう薬局			pharmacy
+35.01858	135.73978	鍋焼ロッキー			restaurant							noodle
+35.01859	135.73943	阪神調剤薬局			pharmacy
+35.01865	135.74205	鈴 プレミアム 風雅 北・南（Rinn Premium Fuga）					hotel							京都市	聚楽廻東町		31	10
+35.01894	135.74222	内野児童公園						park
+35.01604	135.74280	ラ・ジェント・ホテル京都二条					hotel
+35.01831	135.73851	ステイサクラ 京都二条四季					hotel
+35.01688	135.73937	SANGOU別館			bar
+35.01482	135.74657	米倉		米仓						building
+35.01664	135.74599	二条公園						park
+35.01349	135.74694	天守閣跡		天守阁遗迹			attraction			ruins
+35.01840	135.74587	セブン-イレブン				convenience							24/7
+35.01469	135.74585	西門								building
+35.01424	135.74773	中庭		中庭				park
+35.01503	135.74800	加茂七石		加茂七石				park
+35.01374	135.74767	本丸庭園		本丸庭院				garden
+35.01525	135.74902	清流園		清流园				garden
+35.01353	135.74693	梅林						garden
+35.01762	135.74826	hotel livemax					hotel
+35.01747	135.74750	鈴 プレミアム 二条城北（Rinn Premium Nijo Castle North）					hotel							京都市	南伊勢屋町		760	4
+35.01717	135.74590	鵺大明神			place_of_worship
+35.01840	135.74542	ドラッグユタカ			pharmacy	chemist							Mo-Su 09:00-24:00
+35.02479	135.74226	花たぬき			restaurant							japanese
+35.02169	135.73904	福寿院			place_of_worship
+35.02425	135.74264	濱長本店				confectionery
+35.02456	135.73966	ローソン				convenience							24/7
+35.02311	135.74132	焼肉　江畑			restaurant							barbecue
+35.02169	135.74218	長遠禅寺			place_of_worship
+35.02241	135.74194	妙徳寺			place_of_worship
+35.02215	135.74197	徳雲寺			place_of_worship
+35.02287	135.74236	立ち呑み BOND			pub									京都市		千本上長者町下ル革堂前之町	117-2
+35.02123	135.74144	玉蔵院			place_of_worship
+35.02144	135.73998	五劫院			place_of_worship
+35.02186	135.74058	華光寺			place_of_worship
+35.02197	135.73977	慈眼寺			place_of_worship
+35.02181	135.74005	本昌寺			place_of_worship
+35.02048	135.73986	祐正寺			place_of_worship
+35.02078	135.73963	地福寺			place_of_worship
+35.02044	135.73907	浄圓寺			place_of_worship
+35.02098	135.73898	大雄寺			place_of_worship
+35.02131	135.73890	極楽寺			place_of_worship
+35.02150	135.73913	観音寺			place_of_worship
+35.01990	135.73902	妙堯寺			place_of_worship
+35.02437	135.74070	報土寺			place_of_worship
+35.02043	135.74786	ゲストハウス月土					guest_house
+35.02161	135.74696	ウエルシア薬局			pharmacy
+35.02372	135.74648	セブン-イレブン				convenience
+35.02283	135.74706	辰巳公園						park
+35.01975	135.74724	中村公園						park
+35.02519	135.74866	ユニクロ				clothes							Mo-Su 11:00-20:00
+35.02513	135.74704	ファミリーマート				convenience							24/7
+35.02513	135.74834	ダイソー				variety_store
+35.02365	135.74692	ピザハット			fast_food							pizza	Mo-Su 11:00-24:00
+35.02517	135.74582	Ryokan					guest_house
+35.02628	135.74273	ローソン				convenience							24/7
+35.03119	135.73853	翔鸞公園						park					24/7
+35.03046	135.74210	千本玉壽軒				confectionery							08:00-18:00
+35.02652	135.73918	スマイリング　まるこし				electronics
+35.02764	135.74654	橘児童公園						park
+35.03055	135.74667	桜井公園						park
+35.02939	135.74866	京ゆば処静家西陣店 Kyō-yuba-dokoro Seike Nishijin			restaurant							japanese
+35.03095	135.74668	鳥岩楼			restaurant
+35.03028	135.74656	ドラッグユタカ			pharmacy	chemist							"Mo-Su,PH 09:00-23:00"
+35.03087	135.74755	イオンスタイル西陣小町				supermarket
+35.03248	135.74901	西陣児童公園						park
+35.03241	135.74645	雨宝院			place_of_worship
+35.03171	135.73979	大報恩寺			place_of_worship
+35.03842	135.74397	建勲神社			place_of_worship
+35.03299	135.74121	瑞雲院			place_of_worship
+35.03488	135.74948	常住院			place_of_worship
+35.03461	135.74943	本妙院			place_of_worship
+35.03426	135.74951	慈詮院			place_of_worship
+35.03758	135.74962	超勝院			place_of_worship
+35.03522	135.74859	ファミリーマート				convenience							24/7
+35.03244	135.74575	岩上神社			place_of_worship
+35.03452	135.75017	妙蓮寺			place_of_worship
+35.03311	135.74739	ライフ				supermarket							"Mo-Su,PH 10:00-21:00"
+35.04142	135.68406	導故院			place_of_worship
+35.06048	135.67778	高山寺			place_of_worship					heritage
+35.03964	135.68866	梅ヶ畑古田町公園						park
+35.04434	135.71651	原谷中央公園						park
+35.04411	135.71433	原谷苑						garden					"Apr, Nov-Dec Mo-Su 09:00-17:00; Jan-Mar, May-Oct off"
+35.04616	135.71935	ファミリーマート				convenience
+35.04548	135.71879	ミニストップ				convenience
+35.04009	135.72983	不動堂茶所				gift
+35.04184	135.73719	楽只児童公園						park
+35.03901	135.73312	ちりめん細工館				gift
+35.03901	135.73307	隣鹿苑				gift
+35.03904	135.73285	おたべ				gift
+35.03900	135.73316	よーじや				gift
+35.03902	135.73295	招喜屋				gift
+35.03896	135.73276	西利				gift
+35.03909	135.73215	やまざき庵			fast_food
+35.05096	135.73239	しょうざん庭園						garden
+35.04320	135.73138	五山送り火					attraction
+35.04772	135.73680	鷹峯児童公園						park
+35.04832	135.73627	セブン-イレブン				convenience							24/7
+35.05141	135.73323	土天井児童公園						park
+35.04710	135.73298	誠心寺			place_of_worship
+35.05432	135.73630	釈迦谷児童公園						park
+35.05427	135.73476	北東児童公園						park
+35.05267	135.73784	八坂神社			place_of_worship
+35.05212	135.73582	フランス料理　ボルドー			restaurant
+35.05385	135.73331	鷹峯第二公園						park
+35.05390	135.73158	遣迎院			place_of_worship
+35.05745	135.73761	駒井萬葉園						garden
+35.05477	135.73179	源光庵			place_of_worship		attraction						Mo-Su 09:00-17:00
+35.04222	135.73909	楽只東児童公園						park
+35.04307	135.73963	孤篷庵			place_of_worship
+35.04158	135.74355	大光院			place_of_worship
+35.04255	135.74338	玉林院			place_of_worship
+35.04211	135.74345	龍光院			place_of_worship
+35.04318	135.74327	高桐院			place_of_worship								Mo-Su 09:00-16:30
+35.04441	135.74149	来光寺			place_of_worship
+35.04422	135.74318	龍翔寺			place_of_worship
+35.04077	135.74033	デイリーカナートイズミヤ				supermarket
+35.04025	135.74388	ドラッグユタカ				chemist
+35.04268	135.74616	山門								building
+35.03921	135.74964	本殿			place_of_worship
+35.04298	135.74799	The Kura Monzen Gallery					gallery
+35.04402	135.74644	方丈								building
+35.04375	135.74643	唐門								building
+35.04351	135.74606	法堂								building
+35.04284	135.74652	大徳寺			place_of_worship
+35.04198	135.74599	一枝担						garden
+35.04220	135.74601	龍吟庭						garden
+35.04211	135.74614	東滴壺						garden
+35.04201	135.74624	滹沱j底						garden
+35.04218	135.74610	龍源院			place_of_worship
+35.04041	135.74787	雲林院			place_of_worship
+35.04182	135.74523	大慈院			place_of_worship
+35.04217	135.74542	瑞峯院			place_of_worship								Mo-Su 10:00-16:30
+35.04248	135.74543	興臨院			place_of_worship								Mo-Su 10:00-16:30
+35.04287	135.74538	正受院			place_of_worship
+35.04409	135.74530	聚光院			place_of_worship
+35.04451	135.74520	如意庵			place_of_worship
+35.04458	135.74582	大仙院			place_of_worship
+35.04460	135.74642	真珠庵			place_of_worship
+35.04152	135.74601	黄梅院			place_of_worship
+35.04139	135.74693	養徳院			place_of_worship
+35.04204	135.74678	徳禅寺			place_of_worship
+35.03938	135.74853	若宮神社			place_of_worship
+35.03940	135.74838	本殿			place_of_worship
+35.03935	135.74837	明神社			place_of_worship
+35.03924	135.74954	三輪明神			place_of_worship
+35.03924	135.74949	玄武稲荷大神			place_of_worship
+35.03914	135.74970	玄武神社			place_of_worship
+35.04101	135.74888	ダックス			pharmacy									京都市	紫野	雲林院町	38番地
+35.05140	135.74502	グルメシティ				supermarket
+35.04576	135.73967	西向寺			place_of_worship
+35.05208	135.74799	久我神社			place_of_worship
+35.04565	135.74111	今宮児童公園						park
+35.04535	135.74279	あぶり餅 一文字屋和輔			cafe
+35.05188	135.74434	ファミリーマート				convenience
+35.04332	135.74496	三玄院			place_of_worship
+35.04342	135.74446	瑞雲軒			place_of_worship
+35.04415	135.74454	総見院			place_of_worship
+35.04479	135.74473	龍泉庵			place_of_worship
+35.04525	135.74527	芳春院			place_of_worship
+35.04569	135.74209	今宮神社			place_of_worship
+35.05042	135.73897	大宮西野山児童公園						park
+35.04895	135.74370	ファミリーマート				convenience							24/7
+35.04783	135.74325	光念寺			place_of_worship
+35.04883	135.74211	生鮮館なかむら				supermarket							09:00-22:00	京都市	紫野東泉堂		1	1
+35.04955	135.74161	セブン-イレブン				convenience
+35.05095	135.74572	大門児童公園						park
+35.05071	135.74921	緑町公園						park
+35.04984	135.74576	常徳寺			place_of_worship
+35.05024	135.74700	貴船神社			place_of_worship
+35.05028	135.74898	京都聖書教会			place_of_worship
+35.05102	135.74537	THE HAMBURGER			fast_food							burger
+35.05334	135.74330	大宮交通公園						park
+35.05228	135.74337	マツモト 北山店				supermarket							09:00-22:00	北区紫竹北栗栖町				5
+35.05502	135.74144	業務スーパー				supermarket
+35.05504	135.74381	ローソン				convenience							00:00-24:00	京都市北区				60
+35.05411	135.74137	スギ薬局				chemist
+35.05779	135.74503	西賀茂児童公園						park
+35.05680	135.75000	ローソンストアー100				convenience
+35.05859	135.74235	大将軍神社			place_of_worship
+35.06085	135.74869	鴨川公園						park
+35.05971	135.74032	鎮守庵公園						park
+35.06010	135.74347	神光院			place_of_worship
+35.06000	135.74817	鹿ノ下公園						park
+35.06202	135.74884	鴨川公園						park
+35.01765	135.67308	嵐山竹林					attraction						24/7
+35.01172	135.68205	河川広場						park
+35.01108	135.68123	嵐山西一川 第二公園						park
+34.96368	135.70795	イオンモール京都桂川				mall								京都市		久世高田町	376	1
+35.00394	135.73032	ジョーシン				electronics							Mo-Su 10:00-20:00	京都市	西院東淳和院町		38
+35.01625	135.70783	東映太秦映画村		东映京都电影城			theme_park							京都市	太秦東蜂岡町			10
+35.02930	135.71459	霊宝館					museum
+35.01894	135.74215	平安宮朝堂院大極殿跡								monument
+35.03934	135.74256	船岡山公園						park
+35.04214	135.73059	カルメル会修道院			place_of_worship									北区大北山鏡石町１−２				京都府京都市

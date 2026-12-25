@@ -1,0 +1,721 @@
+35.75157	140.29783	焼肉 車			restaurant							yakiniku
+35.75954	140.29699	サイゼリヤ			restaurant							italian		成田市		公津の杜四丁目	5	1
+35.75966	140.29385	セブン-イレブン				convenience
+35.75412	140.29759	ウエルシア 成田公津の杜店			pharmacy
+35.75809	140.29837	ワークマン				clothes
+35.75768	140.29835	しゃぶ葉			restaurant							buffet
+35.75709	140.29832	くるまやラーメン			restaurant							ramen
+35.75579	140.29756	セブン-イレブン				convenience
+35.75957	140.29667	ロピア				supermarket
+35.76082	140.29049	記念碑								memorial
+35.76244	140.29108	大袋尋常小学校跡								memorial
+35.76240	140.29530	Birthday				clothes
+35.76615	140.29671	Yac's Drug			pharmacy
+35.76263	140.29586	セブン-イレブン				convenience
+35.76013	140.29680	リンガーハット			restaurant							japanese
+35.75999	140.29686	マクドナルド			fast_food							burger
+35.76048	140.29526	公津の杜							station
+35.76059	140.29536	ファミリーマート				convenience
+35.76327	140.29828	リヨン小麦の杜				bakery							Mo-Su 07:00-19:00	成田市		公津の杜一丁目	24	9
+35.75999	140.29634	ノジマ				electronics
+35.76605	140.29547	Golf5				sports
+35.76441	140.29512	焼肉屋むさし			restaurant
+35.76426	140.29572	La Patisserie de Clementine				bakery
+35.76408	140.29518	とんかつとんQ			restaurant							japanese
+35.76330	140.29613	Cafe Vi-vo			cafe
+35.76303	140.29621	蔵馬			restaurant
+35.76233	140.29665	ローソン				convenience
+35.76911	140.29203	江弁須城址妙見神社								monument
+35.76807	140.29901	マツモトキヨシ			pharmacy
+35.76962	140.29447	皇産霊神社			place_of_worship
+35.76923	140.29857	ほんだらけ 成田店 古書				books
+35.76934	140.29935	Avin Super Drug			pharmacy
+35.76754	140.29728	マツモトキヨシ			pharmacy
+35.76724	140.29827	セブン-イレブン				convenience
+35.77071	140.29735	Geo				variety_store
+35.77062	140.29754	博多 うどん 生そば			restaurant							japanese
+35.77041	140.29782	アベイル				clothes
+35.77020	140.29804	すき家成田江弁須店			fast_food							beef_bowl
+35.76992	140.29842	ケンタッキーフライドチキン			fast_food							chicken
+35.76767	140.29774	Ushi Biyori			restaurant
+35.76891	140.29890	ファミリーマート				convenience
+35.76837	140.29913	マクドナルド 成田ニュータウン店			fast_food							burger
+35.76738	140.29472	江弁須公園						park
+35.76832	140.29534	ひがしの内第三公園						park
+35.76836	140.29713	ひがしの内第三公園						park
+35.76866	140.29932	ステーキハウス モウモウ 成田ニュータウン店			restaurant
+35.77851	140.29237	Tomoni Pain				bakery							Th-Mo 09:00-18:00	成田市		赤坂二丁目	1	5
+35.77643	140.29247	マイスター　クリーニング			pharmacy
+35.77829	140.29009	イオンスタイル				supermarket							Mo-Su 08:00-22:00	成田市		赤坂二丁目	1	10
+35.77801	140.29059	スポーツオーソリティ				sports
+35.77800	140.29126	ドトールコーヒーショップ			cafe							coffee_shop
+35.77829	140.29032	ダイソー				variety_store
+35.77804	140.29034	セカンドストリート				second_hand
+35.77832	140.29102	ABCマート				shoes
+35.77818	140.29033	TSUTAYA				books
+35.77830	140.29055	スターバックス			cafe							coffee_shop
+35.77818	140.29103	サイゼリヤ			restaurant							italian
+35.77392	140.29312	夢庵			restaurant							japanese
+35.79238	140.29066	神宮寺やよい薬局			pharmacy
+35.79858	140.29022	そ處とろじ			restaurant							japanese
+35.79294	140.29003	ミニストップ				convenience
+35.79286	140.29056	眞鍋薬局			pharmacy
+35.79255	140.29104	ワークマン				clothes							Mo-Su 07:00-20:00	成田市		美郷台二丁目	26	15
+35.79699	140.29302	ローソン・スリーエフ				convenience
+35.79955	140.29133	成田湯川							station
+35.75198	140.30525	肉のハナマサ				supermarket
+35.75210	140.30788	Sach Ang					viewpoint
+35.75060	140.31196	ケーズデンキ				electronics
+35.75101	140.30976	ベイシア				supermarket
+35.75003	140.30978	銚子丸			restaurant							sushi
+35.75149	140.30728	幸むら			restaurant
+35.75145	140.30732	やきとりくし平			restaurant
+35.75664	140.30304	トイザらス				toys
+35.75710	140.30432	JOYFUL			restaurant
+35.75685	140.30432	コミュニティストア				convenience
+35.75429	140.30202	中華 十八番			restaurant							chinese
+35.75463	140.30259	ドゥーム			restaurant							indian	"11:00-15:00,17:00-22:30"
+35.75657	140.30343	トライアル				supermarket
+35.75595	140.30188	いきなり！ステーキ			restaurant							steak_house
+35.75590	140.30101	うなぎ処 星山			restaurant							japanese;うなぎ;うどん;そば;ラーメン;定食
+35.75585	140.30111	食堂かねまつ			restaurant							japanese;seafood
+35.75583	140.30117	江戸ッ子寿司			restaurant							sushi
+35.75588	140.30106	中華食堂東魁			restaurant							chinese
+35.75570	140.30145	極あつタワーステーキ			restaurant							steak_house
+35.75539	140.30119	市川フラワーオークションジャパン			marketplace
+35.75746	140.30264	ラーメン山岡家			restaurant							ramen
+35.75635	140.30218	はま寿司			fast_food							sushi
+35.75218	140.31644	セブン-イレブン				convenience
+35.75187	140.31535	飛弾九兵衛			restaurant
+35.75302	140.31655	T's Barbecue			restaurant							barbecue		富里市		七栄	532	279
+35.75462	140.31698	やます				gift
+35.75521	140.31632	ローソン				convenience
+35.76251	140.30481	デニーズ			restaurant							western;japanese
+35.76587	140.30116	セブン-イレブン				convenience
+35.76288	140.30489	なごみの米屋				confectionery							Mo-Su 09:30-19:00	成田市	飯田町	2	61
+35.76122	140.30489	ローソン				convenience
+35.76332	140.29997	セブン-イレブン				convenience
+35.76430	140.30138	大和			restaurant							seafood
+35.76466	140.30169	サラダ館				gift
+35.76587	140.30196	Pizzeria Anima			restaurant
+35.76572	140.30125	Easy Life Care			cafe							coffee_shop
+35.76404	140.30382	みつわ薬局			pharmacy
+35.76378	140.30425	Yac's Drug			pharmacy
+35.76359	140.30467	麦屋はくや			restaurant							chinese
+35.76353	140.30484	辛い屋			restaurant
+35.76429	140.30216	崋の湯									hot_spring
+35.76456	140.30324	タリーズコーヒー			cafe							coffee_shop	Mo-Fr 07:30-18:00				90	1
+35.76958	140.30059	ヨークマート				supermarket							Mo-Su 10:00-22:00
+35.76984	140.30005	モスバーガー			fast_food							burger	"Mo-Fr 09:00-01:00; Sa,Su,PH 08:00-01:00"
+35.76916	140.30032	AOKI				clothes
+35.76848	140.30029	味の民芸			restaurant
+35.76813	140.29980	縁			restaurant							asian
+35.76792	140.30004	ほっかほっか亭			fast_food							japanese
+35.76820	140.30055	ココス			restaurant							western;japanese
+35.76633	140.30191	ほっともっと			fast_food							japanese
+35.77048	140.31234	セブン-イレブン				convenience
+35.76451	140.32098	セブン-イレブン				convenience
+35.76096	140.32007	ファンファーレ				second_hand
+35.76975	140.32105	ミニストップ				convenience
+35.77240	140.32126	焼肉ほてい 苑			restaurant							barbecue
+35.76844	140.32118	まる			restaurant							korean
+35.76863	140.32120	ためき食堂			restaurant
+35.76896	140.32121	長寿庵			restaurant
+35.76892	140.32154	Tea Room				pastry
+35.76906	140.32151	焼肉旬			restaurant
+35.77020	140.32121	港			restaurant							korean
+35.77028	140.32122	Pizza-la			restaurant							pizza
+35.77039	140.32121	食くらうず			restaurant
+35.77028	140.32155	餃子雪松			restaurant
+35.77048	140.32122	ドライクリーニング星			pharmacy
+35.77088	140.32158	そば処御料			restaurant
+35.77134	140.32157	ドライクリーニング毎日			pharmacy
+35.77200	140.32126	きはるカフェ			cafe
+35.77211	140.32176	ローソン				convenience
+35.77227	140.32578	鮮や市や			bar
+35.76260	140.34988	セブン-イレブン				convenience
+35.75126	140.37738	セブン-イレブン				convenience
+35.75068	140.37466	インパレスホテル					hotel
+35.75633	140.36897	セブン-イレブン				convenience
+35.76448	140.36092	ファミリーマート				convenience
+35.75406	140.39951	芝山千代田							station
+35.76359	140.38361	展望デッキ					viewpoint
+35.76409	140.38440	スターバックス		星巴克	cafe							coffee_shop
+35.76425	140.38425	マクドナルド			fast_food							burger
+35.76384	140.38465	スープストックトーキョー			fast_food							soup
+35.76401	140.38332	Virgin Atlantic Lounge			cafe
+35.76363	140.38416	Tatsu			fast_food							japanese
+35.76387	140.38364	京成友膳			restaurant
+35.76260	140.38393	28F					attraction
+35.76428	140.38452	ローソン				convenience
+35.76447	140.38325	スターバックス			cafe							coffee_shop	08:00-21:00
+35.76412	140.38355	セブン-イレブン				convenience							07:30+
+35.76272	140.38401	United Club			bar
+35.76540	140.38599	成田空港		成田机场 第1候机楼					station
+35.76565	140.38515	タリーズコーヒー			cafe							coffee_shop
+35.76598	140.38470	海外おみやげ予約受付				gift
+35.76594	140.38485	銀座LION			pub							international
+35.76371	140.38473	IASSラウンジ			cafe
+35.76151	140.38483	Take-out Sushi			fast_food							japanese
+35.76510	140.38594	成田空港		成田机场 第1候机楼					station
+35.76076	140.38528	Duty Free				department_store
+35.76310	140.38488	サブウェイ			fast_food							sandwich
+35.76331	140.38467	ポケモンセンター				anime							Mo-Su 09:00-20:00
+35.76798	140.38604	成田エアポートレストハウス					hotel
+35.77009	140.38722	東成田							station
+35.77251	140.38972	Observation Deck (South)					viewpoint
+35.77283	140.38732	ドトールコーヒーショップ			cafe							coffee_shop
+35.77259	140.38824	スターバックス			cafe							coffee_shop	07:00-21:30
+35.77280	140.38948	セブン-イレブン				convenience
+35.77155	140.39006	JAL Plaza				convenience
+35.77277	140.38952	改造社書店				books							Mo-Su 07:30-21:00
+35.77266	140.38960	Tully's Coffee			cafe
+35.77851	140.30324	セブン-イレブン				convenience
+35.77691	140.31249	ファミリーマート				convenience							24/7
+35.77816	140.31173	Caravan Hub					hostel
+35.77811	140.31171	Dear Sherry			restaurant							thai
+35.77829	140.31105	Solsa			bar
+35.77800	140.31221	オリジン弁当			fast_food							japanese
+35.77816	140.30986	Avin			pharmacy
+35.77807	140.31019	アシアホテル					hotel
+35.77793	140.31086	カンコー・WEST				clothes							10:00-18:00	成田市	囲護台	2	1	5
+35.77803	140.31208	処方せん受付			pharmacy
+35.77775	140.31159	U-city Hotel					hotel								囲護台	1	1	2
+35.77783	140.31134	連			restaurant
+35.78406	140.31086	Habu shrine			place_of_worship
+35.77670	140.31532	はなの舞			pub
+35.77681	140.31516	ひっぱりだこ			fast_food
+35.77689	140.31510	華屋			cafe							coffee_shop
+35.77717	140.31596	餃子の王将			restaurant							chinese;gyoza
+35.77678	140.31693	ローソン				convenience
+35.77708	140.31571	ドトールコーヒーショップ			cafe							coffee_shop
+35.77694	140.31576	愛夢			restaurant
+35.77718	140.31519	Maxi Cafe			cafe								"Mo-Su 00:00-01:00,17:00-24:00"
+35.77686	140.31515	背脂ラーメン宮本			fast_food							ramen
+35.77784	140.31294	Marond			cafe	bakery							Mo-Su 07:00-21:00	成田市		馬橋	1	13
+35.77757	140.31530	マクドナルド			fast_food							burger	24/7
+35.77785	140.31287	セブン-イレブン				convenience
+35.77653	140.31533	Saint ETOILE				bakery							Mo-Sa 07:00-21:00; Su 08:00-20:00
+35.77729	140.31663	RIMI				clothes
+35.77641	140.31454	白木屋			pub
+35.77792	140.31405	成田							station
+35.77811	140.31491	磯丸水產			restaurant
+35.77868	140.31595	ラーメンばやし			restaurant							japanese
+35.77778	140.31613	江戸ッ子寿司			restaurant
+35.77821	140.31271	宮			pub
+35.77829	140.31501	Hashira Deli & Cafe			cafe							cake;coffee_shop	Tu-Sa 09:30-05:00
+35.77862	140.31857	D51 609					attraction			locomotive
+35.77792	140.31433	NewDays				convenience
+35.77742	140.31412	ファミリーマート				convenience							24/7
+35.77669	140.31772	シェフ菜園			restaurant								Su off
+35.77623	140.31910	Yasai Style			restaurant
+35.77666	140.31775	やまと			restaurant
+35.77643	140.31426	こだわりもん一家			restaurant
+35.77667	140.31537	ファミリーマート				convenience
+35.77698	140.31584	横浜家系ラーメン 花崎家			restaurant							noodle
+35.77710	140.31456	サイゼリヤ			restaurant							italian
+35.77915	140.31377	福城稲荷神社			place_of_worship
+35.77644	140.31552	京成成田							station
+35.77726	140.31504	回高屋			restaurant							chinese;ramen
+35.77788	140.31328	Dan-Ran			restaurant
+35.77787	140.31557	Club Miyabi			restaurant
+35.77800	140.31559	みゆ己薬局			pharmacy
+35.77720	140.31413	マツモトキヨシ				chemist
+35.77854	140.31590	Baan Phu Thai			restaurant							thai
+35.77790	140.31550	七左衛門			restaurant
+35.77712	140.31409	串かつでんがな			restaurant							kushikatsu
+35.77683	140.31440	ローソン				convenience
+35.77429	140.31674	松屋		松屋	fast_food							japanese
+35.77713	140.31567	成田ダイニング			restaurant
+35.77712	140.31579	ほっすぐ			bar
+35.77719	140.31582	大ちゃん			bar
+35.77730	140.31623	拉薩			restaurant
+35.77721	140.31642	好きです　つぼは			restaurant
+35.77737	140.31644	まるから			restaurant
+35.77726	140.31655	しんるう			restaurant							chinese
+35.77736	140.31770	ミートイン成田					hotel
+35.77723	140.31796	Stella			restaurant
+35.77717	140.31788	リッチモンドホテル					hotel
+35.77671	140.31684	アパホテル					hotel
+35.77620	140.31725	山内農場			restaurant
+35.77612	140.31717	Meat Stand			restaurant
+35.77936	140.31626	秋山堂			restaurant
+35.77929	140.31620	大和			bar
+35.77921	140.31596	串の丈			restaurant							chicken
+35.77898	140.31588	しばらく				gift
+35.77899	140.31567	Bar Charmant			bar
+35.77895	140.31587	ヨネダカメラ				electronics
+35.77887	140.31581	Ayuha				jewelry
+35.77879	140.31583	三はし			restaurant							fish
+35.77871	140.31578	秋風			bar
+35.77862	140.31572	成田屋				variety_store
+35.77650	140.31461	魚民			pub
+35.77686	140.31417	マツモトキヨシ			pharmacy
+35.77888	140.31551	東洋			restaurant
+35.77923	140.31479	千福　福一旅館					hotel
+35.77927	140.31481	麺や福ー			restaurant
+35.77913	140.31476	ラーメンボーィズ			restaurant
+35.77841	140.31451	もつ焼　煮込廾			restaurant
+35.77804	140.31493	鳥メロ三代目			restaurant							chicken
+35.77802	140.31495	博多劇場			restaurant
+35.77801	140.31501	大衆馬肉料理			restaurant
+35.77789	140.31531	ひぞらし			restaurant
+35.77807	140.31544	海鮮屋鳥丈			restaurant
+35.77818	140.31551	千離官			restaurant							chinese
+35.77821	140.31553	Sumibi Italian Azzurro520			restaurant							italian
+35.77835	140.31563	サチヤ				clothes
+35.77831	140.31561	成田ゆめ牧場			cafe
+35.77817	140.31585	鶏ごっち			restaurant
+35.77804	140.31600	ほつと			bar
+35.77818	140.31599	焼肉家田中商店			restaurant
+35.77822	140.31593	福の家			restaurant							barbecue
+35.77790	140.31600	あきら			restaurant							gyoza
+35.77782	140.31596	Hanaichi 871			restaurant
+35.77772	140.31611	わてルドチキン			restaurant							chicken
+35.77762	140.31610	琉球むら			restaurant
+35.77736	140.31633	One O One			restaurant
+35.77732	140.31608	よろずや			cafe
+35.77737	140.31585	大衆酒場			bar
+35.77761	140.31584	ひばり			restaurant
+35.77770	140.31564	とり鉄Yakitori			restaurant
+35.77744	140.31518	Oliveto			restaurant							italian
+35.77721	140.31605	だん			restaurant
+35.77709	140.31604	和’S			restaurant
+35.77705	140.31598	だろま			restaurant							barbecue
+35.77720	140.31515	和民			pub
+35.77710	140.31536	Maximo Diner			restaurant
+35.77679	140.31519	はっぴぃ			bar
+35.77789	140.31325	マツモトキヨシ			pharmacy
+35.77791	140.31524	Kurobera Manju				confectionery
+35.77628	140.31744	ローソン				convenience
+35.77678	140.31781	コンフォートホテル					hotel
+35.77694	140.31494	牛⚪︎食堂			restaurant
+35.77364	140.31552	資さんうどん 成田店			restaurant							japanese
+35.77938	140.31482	Asobi Bar Rabbit Nest			pub								Mo-Su 20:00-05:00					８４６一１４
+35.77301	140.32118	International Guesthouse Azure Narita					hostel
+35.77422	140.32000	マツモトキヨシ			pharmacy
+35.77566	140.31953	Stairway Case			restaurant
+35.77444	140.32086	Otokozushi			restaurant							japanese;sushi
+35.77801	140.32166	居酒屋 信長			pub
+35.77743	140.32103	セブン-イレブン				convenience
+35.77797	140.32223	マックスバリュ				supermarket
+35.77934	140.32296	成田パン東町工房				bakery							Fr-We 10:00-17:00	成田市		東町	157	12
+35.77409	140.32483	セブン-イレブン				convenience							24/7
+35.77377	140.32119	ナマステ			restaurant							indian
+35.77381	140.32072	アルト薬局			pharmacy
+35.77454	140.32121	日吉台薬局			pharmacy
+35.77452	140.31984	ヤオコー				supermarket								富里市		日吉台二丁目	1	1
+35.77660	140.32236	民俗村			restaurant
+35.77665	140.32244	Majo			bar
+35.77665	140.32256	あや			bar
+35.77838	140.32427	和み こころ			restaurant
+35.77835	140.32421	熊のや			restaurant
+35.77818	140.32348	ヤマダデンキ				electronics
+35.77798	140.32327	はなまるうどん			restaurant							japanese;udon
+35.77822	140.32233	スーパースポーツゼビオ				sports
+35.77806	140.32285	不二家				confectionery
+35.77969	140.31663	The Barge Inn			pub
+35.78245	140.31599	三橋鷹女の像								monument
+35.78343	140.31670	川豊			restaurant							japanese	Mo-Su 10:00-17:00	成田市	仲町	386
+35.78070	140.31658	Jetlag Club			bar								Mo-Su 15:30-02:00
+35.77959	140.31649	成田江戸ッ子寿司			restaurant									成田市		花崎町	536
+35.78029	140.31606	Narita Sando Guesthouse					hostel
+35.78189	140.31655	Backpackers Fuji					hostel
+35.78172	140.31621	Sandoo Diner			pub
+35.78455	140.31737	駿河屋			restaurant
+35.78457	140.31722	Hishiya inn ひしや旅館					guest_house
+35.78446	140.31782	若松本店					hotel							成田市	本町	355
+35.78442	140.31751	又兵衛				gift
+35.78437	140.31741	Ice cream stand			ice_cream
+35.78421	140.31681	大野屋			restaurant
+35.78404	140.31679	大黒屋旅館					hotel
+35.78392	140.31674	梅屋旅館					guest_house
+35.78372	140.31671	たちばな			restaurant							japanese;sushi
+35.78340	140.31649	木内薬局			pharmacy
+35.78321	140.31632	鰻福亭			restaurant
+35.78311	140.31621	雷神堂成田店				confectionery
+35.77945	140.31628	なるげや陶器				variety_store
+35.78199	140.31619	Pho Le			restaurant							vietnamese
+35.78271	140.31547	みどり薬局			pharmacy
+35.78159	140.31627	鸿福居			restaurant							chinese
+35.78124	140.31649	SHARE's Kitchen			restaurant
+35.78220	140.31583	きょうます				gift
+35.78085	140.31671	Bistro Copain			restaurant							french
+35.78215	140.31608	とらや				second_hand
+35.78223	140.31607	成田柳屋本店				pastry								成田市	上町	560	1
+35.78153	140.31630	Foodland & Market			food_court	yes
+35.78090	140.31637	Chaleureux French			restaurant							french
+35.78252	140.31599	成田ゆめ牧場			ice_cream
+35.78198	140.31613	The Senny's			pub
+35.77965	140.31655	Steak House Narita			restaurant							steak
+35.78102	140.31660	らどんそば			restaurant
+35.78076	140.31675	Sekar Bali				gift
+35.78054	140.31665	ひかたや			restaurant
+35.78047	140.31690	川村ふとん店				gift
+35.78042	140.31694	櫻屋本店				gift
+35.78037	140.31697	たかいし				variety_store
+35.78020	140.31705	加賀屋			restaurant
+35.78026	140.31701	房の駅				variety_store
+35.78013	140.31706	Spingle Move				shoes
+35.78007	140.31689	山田刃物店				variety_store
+35.78000	140.31675	Lion's Den			cafe
+35.77978	140.31689	セブン-イレブン				convenience
+35.77978	140.31676	ひかたや			restaurant
+35.77973	140.31668	Hana			restaurant							italian;spanish
+35.77956	140.31614	小倉商店				variety_store
+35.77940	140.31486	Yochibal			bar
+35.78428	140.31906	田中屋本店				gift
+35.78435	140.31890	田川家			restaurant
+35.78450	140.31888	鍋屋源五右衛門				gift
+35.78453	140.31882	川村佐平治商店				confectionery
+35.78456	140.31873	おみやげ処				gift
+35.78438	140.31883	三目橋				gift
+35.78441	140.31872	米屋洋羹				gift
+35.78456	140.31863	ひぐらし				gift
+35.78443	140.31829	传墅屋			restaurant
+35.78443	140.31839	米屋の洋羹				confectionery
+35.78444	140.31764	ウシマロ工房			cafe
+35.78434	140.31731	成田山一粒丸				confectionery
+35.78426	140.31717	Alamari				clothes
+35.78436	140.31703	江戸久				confectionery
+35.78417	140.31704	和物語				variety_store
+35.78383	140.31695	茶和々				confectionery
+35.78373	140.31693	川村佐平治商店				confectionery
+35.78356	140.31682	近江屋			restaurant							japanese
+35.78350	140.31675	菊屋			restaurant							japanese
+35.78335	140.31662	米屋の洋羹				confectionery
+35.78333	140.31645	さかみち				gift
+35.78328	140.31640	みすまる			restaurant
+35.78318	140.31648	ごま福堂				confectionery
+35.78315	140.31644	京増				confectionery
+35.78312	140.31640	國之家			restaurant
+35.78298	140.31626	兄弟堂				confectionery
+35.78292	140.31620	あまぐり　加藤ちゃん				confectionery
+35.78286	140.31614	林田本店				confectionery
+35.78296	140.31606	藤倉商店				confectionery
+35.78287	140.31597	下田康生堂				confectionery
+35.78281	140.31608	おぐらや				confectionery
+35.78273	140.31589	藤月				confectionery
+35.78271	140.31601	神戸 旅鞉屋				shoes
+35.78309	140.31538	Sakuma				bakery
+35.78266	140.31570	蕎麦萵ふじや			restaurant
+35.78198	140.31597	後藤だんご屋				pastry
+35.78190	140.31615	かめ屋				variety_store
+35.78166	140.31605	甘栗				pastry
+35.78143	140.31614	栗蒸ようかん				pastry
+35.78116	140.31632	だんご榎屋				pastry
+35.78129	140.31621	SHARE's Kitchen			restaurant
+35.77975	140.31638	Kintokino Amataro				confectionery
+35.78011	140.31708	アルカヤ靴店				shoes
+35.78012	140.31547	Teco Teco			restaurant							brazilian
+35.78025	140.31581	Grilled meat 玄			restaurant									成田市
+35.78036	140.32354	フォルクス			restaurant							steak_house	Mo-Su 11:00-20:00
+35.78272	140.32001	なごみの米屋				confectionery
+35.78477	140.32068	らびっと				bakery							"Mo-We, Fr-Sa 07:30-18:00"	成田市		田町	288	2
+35.77998	140.32394	かつや		吉豚屋	fast_food							fried_food	Mo-Su 10:30-23:20	成田市		東町	108	1
+35.78394	140.31953	ゆめ牧場			ice_cream
+35.78397	140.31950	成田ゆめ牧場				confectionery
+35.78408	140.31941	HOUEI COFFEE			cafe	coffee
+35.78411	140.31933	和金				variety_store
+35.78426	140.31913	りなりや				gift
+35.78304	140.32000	太陽				variety_store
+35.78024	140.32286	ザエディスターホテル					hotel							成田市		東町	168	1
+35.77942	140.32397	川豊			restaurant									成田市	東町	113		1
+35.77950	140.32375	つけ麵 天道			restaurant							noodle
+35.78108	140.32410	成田ひがし屋ホテル					hotel
+35.78095	140.32412	和食 はやし			restaurant
+35.78773	140.30849	フレンドリー				confectionery
+35.78901	140.30778	だるま			restaurant							karaage	10:30-21:00
+35.78931	140.30792	士師神社			place_of_worship
+35.78982	140.30919	petite maison				bakery
+35.78903	140.30774	Steak bull			restaurant
+35.78961	140.30862	扇			restaurant							japanese;sushi
+35.79110	140.31110	とまと薬局			pharmacy
+35.79021	140.31112	ハロー美郷台薬局			pharmacy								"Mo-We, Fr, Sa 09:00-19:00"
+35.79578	140.31158	カメリア				bakery							We-Su 08:00-19:00
+35.79368	140.31095	翁			restaurant							japanese
+35.79338	140.31149	やきとり大吉			bar
+35.79652	140.31199	高倉町珈琲			cafe
+35.78823	140.32047	成田山霊光館					museum
+35.78804	140.32202	Scenic Route to AEON Mall					viewpoint
+35.79127	140.32401	とんとん亭			restaurant								Mo-Su 11:30-22:00				411
+35.78777	140.32082	成田山梅園					attraction						24/7
+35.79564	140.31719	カプリチョーザ			restaurant							italian
+35.79555	140.31717	スターバックス			cafe							coffee_shop
+35.79549	140.31752	Yakitori & Oyakodon Hottoya			restaurant
+35.79469	140.31774	洋服の青山				clothes
+35.79420	140.31783	東京靴流通センター				shoes
+35.79600	140.31862	サイゼリヤ			restaurant							italian
+35.79538	140.31425	いち川			restaurant							japanese
+35.79581	140.31730	築地銀だこ			fast_food							takoyaki
+35.79572	140.31729	Halaldosa Biryani			restaurant							indian
+35.79589	140.31731	サーティワンアイスクリーム			ice_cream							ice_cream
+35.79595	140.31479	Ramjisan			restaurant							indian
+35.79417	140.31672	友苑			restaurant							yakiniku
+35.79455	140.31502	CoCo壱番屋			fast_food							japanese
+35.79447	140.31536	くら寿司			fast_food							sushi
+35.79467	140.31715	マツモトキヨシ			pharmacy
+35.79464	140.31740	とんかつ とん膳			restaurant							japanese
+35.79458	140.31816	ビッグボーイ			restaurant							western;japanese
+35.79434	140.31429	セブン-イレブン				convenience							24/7
+35.79605	140.31831	ライトオン				clothes
+35.79615	140.31717	未来屋書店				books
+35.79611	140.31746	ウエルシア薬局			pharmacy
+35.79566	140.31728	マクドナルド			fast_food							burger
+35.79534	140.31816	ノジマ				electronics
+35.79593	140.31803	無印良品				variety_store
+35.79564	140.31769	紅虎餃子房			restaurant							chinese
+35.79557	140.31745	とんかつ和幸			restaurant							tonkatsu
+35.79549	140.31743	銀座惣菜店			restaurant
+35.79594	140.31724	回転寿司みさき			restaurant							sushi
+35.79607	140.31726	しゃぶ葉			restaurant							buffet
+35.79584	140.31722	ゲウチャイ			restaurant							thai
+35.79574	140.31720	ベーカリーレストランサンマルク			restaurant
+35.79603	140.31688	スポーツオーソリティ				sports
+35.79516	140.31891	3COINS				variety_store
+35.79562	140.31811	AZUL by moussy				clothes
+35.79564	140.31788	ブランドショップハピネス				fashion_accessories
+35.79602	140.31766	四六時中			restaurant
+35.79593	140.31764	ブッフェ＆デザートデリシュー			restaurant
+35.79461	140.31864	銚子丸			fast_food							sushi
+35.79541	140.31891	Honeys				clothes
+35.79582	140.31963	タリーズコーヒー			cafe							coffee_shop	Mo-Su 09:00-21:00				24
+35.79335	140.32008	ミニストップ				convenience
+35.79512	140.32015	創造中華 華星			restaurant							chinese
+35.79545	140.32002	Muk Mocabrown				jewelry
+35.79498	140.32038	イオン				supermarket
+35.79500	140.32006	モスバーガー			fast_food							burger
+35.79508	140.31997	ケンタッキーフライドチキン			fast_food							chicken
+35.79438	140.31919	ラーメン山岡家			restaurant							ramen	24/7
+35.79264	140.32543	GU				clothes
+35.79273	140.32393	セブン-イレブン				convenience
+35.79322	140.32433	ユニクロ				clothes
+35.79517	140.31939	バーガーキング			fast_food							burger
+35.79492	140.32020	小僧寿し			fast_food							sushi
+35.79537	140.31962	貢茶		貢茶	cafe							bubble_tea
+35.77397	140.33156	香取神宮			place_of_worship
+35.77919	140.33555	Inari Shrine			place_of_worship
+35.78138	140.32805	セブン-イレブン				convenience
+35.78134	140.32699	AVIN			pharmacy
+35.78304	140.32720	丸源ラーメン			restaurant							ramen
+35.78442	140.32826	すき家			fast_food							beef_bowl
+35.78592	140.32970	Thai City			restaurant							thai
+35.78513	140.32893	ロイヤルホスト			restaurant							japanese;italian;french
+35.78456	140.32832	ココス			restaurant							western;japanese
+35.78449	140.33844	乃どり					hotel
+35.78288	140.33284	インターナショナルガーデンホテル成田	成田國際花園飯店				hotel							成田市	成田市	241		1
+35.78332	140.33255	ミニストップ				convenience
+35.78428	140.35140	ガーデニア			restaurant								11:30-22:00
+35.78438	140.35143	あづま			restaurant							japanese	Tu-Th 17:30-21:30; Fr-Su 17:30-19:30
+35.78443	140.35152	ファミリーマート				convenience							24/7
+35.78352	140.35094	サウナ付き温泉			public_bath								"06:00-11:00,15:00-22:00"
+35.78683	140.32753	保目神社			place_of_worship
+35.79155	140.32677	スシロー		壽司郎	fast_food							sushi
+35.78943	140.33285	Suga Shrine			place_of_worship
+35.79451	140.32887	関源			restaurant							japanese
+35.79499	140.32919	香取神社			place_of_worship
+35.78947	140.34010	Kasuga Shrine			place_of_worship
+35.79718	140.34192	居酒屋 としちゃん			bar
+35.79921	140.31287	大山阿夫利神社			place_of_worship
+35.79924	140.31952	龍金寺			place_of_worship
+35.77562	140.36259	Flight Shop Charlie’s			cafe
+35.77463	140.36191	デイリーヤマザキ				convenience
+35.78131	140.35472	Art Hotel					hotel
+35.78441	140.35360	セブン-イレブン				convenience
+35.78223	140.37765	浅間神社			place_of_worship
+35.78743	140.37140	ファミリーマート				convenience
+35.77911	140.38445	フレッシュネスバーガー			fast_food							burger
+35.77305	140.38377	セブン-イレブン				convenience
+35.77913	140.38396	一天門			restaurant							ramen		成田市	取香		148	1
+35.77506	140.38788	Observation Deck (North)					viewpoint
+35.77320	140.38721	空港第2ビル		成田机场 第2・第3候机楼					station
+35.77466	140.38805	信州そば処 そじ坊			restaurant								Mo-Su 07:00-20:30	成田市
+35.77292	140.38921	RB			restaurant
+35.77340	140.38947	成田国際空港 サクララウンジ（国内線）			bar
+35.77479	140.39087	NRT Beer Night Cafe			cafe							coffee_shop
+35.77437	140.38849	エクセルシオール カフェ			cafe							coffee_shop
+35.77608	140.38705	JAL Plaza				convenience
+35.77312	140.38644	ナインアワーズ					hostel							成田市		古込	1	1
+35.77344	140.38779	吉野家	吉野家	吉野家	fast_food							beef_bowl
+35.77915	140.38481	リンガーハット			restaurant							japanese
+35.77326	140.38735	空港第2ビル		成田机场 第2・第3候机楼					station
+35.77286	140.38740	マツモトキヨシ			pharmacy	chemist
+35.77381	140.38731	セブン-イレブン				convenience
+35.77472	140.38802	Blue Sky			cafe
+35.77852	140.38475	東京食賓館				gift
+35.77413	140.38714	まきば				convenience							08:00-18:00
+35.77379	140.38714	スターバックス			cafe							coffee_shop	07:00-21:30
+35.77367	140.38724	吉野家	吉野家	吉野家	fast_food							beef_bowl
+35.77314	140.38799	ホットハート				variety_store							Mo-Fr 06:00-19:00;Sa-Su 06:00-18:00
+35.77346	140.38774	Drug Box			pharmacy								08:45-17:45
+35.77394	140.38756	ユニクロ				clothes							Mo-Su 09:00-21:00
+35.77358	140.38858	N’s Court			cafe
+35.77381	140.38872	成田空港国際線 JALファーストクラスラウンジ			bar
+35.77350	140.38881	謝朋殿			restaurant							chinese
+35.77325	140.38864	マクドナルド			fast_food							burger		成田市
+35.77337	140.38750	JAPANESE CAPSULE TOY GACHA				toys							24/7
+35.77302	140.38770	礼拝室			place_of_worship
+35.77460	140.38792	とんかついなば和幸			restaurant							japanese		成田市
+35.77482	140.38798	Japanese cuisine restaurant KAMI-HIKOKI			restaurant							japanese;sushi;noodle;curry;ramen	Mo-Su 07:00-20:30	成田市
+35.77479	140.38785	築地すし好		築地壽司好	restaurant							sushi;japanese		成田市
+35.77468	140.38756	廻る元祖寿司			restaurant							sushi;japanese
+35.77463	140.38761	麺処つるはん			restaurant							noodle		成田市
+35.77401	140.38804	スターバックス			cafe							coffee_shop
+35.77297	140.38940	ラ・トック			restaurant							curry	07:30-20:30
+35.77316	140.38922	TOKYO豚骨BASE MADE by 一風堂		東京豚骨BASE　MADE　by　一風堂	restaurant							noodle	09:00-20:30
+35.77341	140.38852	T‘s Tantan Narita Terminal 2			restaurant							ramen
+35.77287	140.38944	Drug Box				chemist							Mo-Su 07:30-22:00
+35.77383	140.38957	牛カツ京都勝牛			restaurant
+35.77417	140.38931	くり田			restaurant
+35.77373	140.38941	うどん たゆたふ			restaurant
+35.77365	140.38920	三本亭			restaurant
+35.77394	140.38897	天ぷら日本橋玉ゐ			restaurant
+35.77367	140.38899	Mi'z Fruit Parlor			cafe
+35.77307	140.38934	タリーズコーヒー			cafe							coffee_shop
+35.77389	140.38856	Kanno Coffee			cafe								07:30-22:00
+35.77382	140.38715	NODOKA			fast_food
+35.77488	140.38809	JAL Plaza				convenience
+35.78443	140.38251	すき家			fast_food							beef_bowl	Mo-Fr 03:00-04:00
+35.78280	140.37947	東麺屋			fast_food							noodle;ramen
+35.78150	140.38396	Toyoko Inn Narita Airport					hotel
+35.78413	140.38141	セブン-イレブン				convenience
+35.78412	140.37940	Hokake Sushi			restaurant							sushi	We-Mo 17:30-22:00
+35.78416	140.37985	ローソン				convenience							24/7
+35.78408	140.37971	Coffee Lounge			cafe								10:00-21:00
+35.78383	140.37931	Sunset Lounge			bar
+35.78385	140.37939	Hanatomo				gift
+35.78429	140.37923	Serena			restaurant							asian
+35.78408	140.37931	Toh Lee			restaurant							chinese
+35.78354	140.38512	ありが豚			fast_food							regional;tonkatsu
+35.78087	140.38623	Jetstar Shop				gift
+35.77671	140.39146	Royal Airport Stand				convenience
+35.78491	140.39322	東峰神社			place_of_worship
+35.78830	140.39595	福島警視殉職之地								memorial
+35.78794	140.39597	森井警部補殉職之地								memorial
+35.78745	140.39599	柏村警部殉職之地								memorial
+35.78661	140.39906	王様のまぐろ食堂			restaurant							seafood
+35.75584	140.30013	関連食品棟			marketplace
+35.76126	140.28982	公津の杜公園						park
+35.76233	140.29665	ローソン成田公津の杜店				convenience
+35.76192	140.29377	しまむら				clothes
+35.76662	140.29507	ひがしの内第一公園						park
+35.77764	140.29120	そよら成田ニュータウン アネックスA棟				mall
+35.77684	140.29059	セブン-イレブン				convenience
+35.77776	140.29210	そよら成田ニュータウン アネックスB棟				mall
+35.77812	140.29064	そよら成田ニュータウン 本館				mall								成田市	赤坂	2	1	10
+35.77552	140.29251	向谷津児童公園						park
+35.77996	140.29118	赤坂公園						park
+35.78207	140.29894	松ノ下公園						park
+35.78372	140.29269	後谷津公園						park
+35.77537	140.29881	加良部台近隣公園						park
+35.79144	140.28936	神宮寺公園						park
+35.75532	140.30115	花卉市場棟			marketplace
+35.75447	140.30394	から好し			restaurant							friture
+35.77025	140.30013	Lidacho Chuo Mall				mall
+35.76274	140.31842	日吉台五丁目公園						park
+35.76390	140.31604	日吉台６丁目公園						park
+35.76856	140.31965	日吉台中央公園						park
+35.77294	140.31293	かりわけ公園						park
+35.77285	140.31884	そり田第一街区公園						park
+35.75659	140.37390	9秒カレー		9秒咖哩	restaurant								Su-Fr 11:00-18:30; Sa off	成田市		本三里塚	1001	698
+35.76693	140.38720	姉妹空港記念公園						park
+35.76711	140.38687	Ｂ滑走路二千メートル化記念公園						park
+35.76095	140.39234	木の根ペンション					hostel
+35.78123	140.30616	中台運動公園						park
+35.77534	140.31571	センターホテル成田					hotel							Narita
+35.77632	140.31463	ホテルウェルコ成田					hotel
+35.77823	140.31543	珈琲庵			cafe
+35.77702	140.31417	スカイタウン成田				mall								成田市		花崎町	828	11
+35.77796	140.32294	Aeon Town				mall
+35.78657	140.32060	成田山公園						park					24/7
+35.77609	140.31914	センターホテル成田2 R51					hotel
+35.77854	140.31905	栗山近隣公園						park
+35.77618	140.31911	センターホテル成田2 R51					hotel
+35.78040	140.31704	石ころ館				jewelry							Mo-Su 09:30-17:30	成田市		上町	547
+35.78175	140.31584	なごみの米屋 總本店				pastry								成田市		上町	500
+35.78242	140.31564	成田山薬師堂			place_of_worship
+35.78186	140.31545	成田羊羹資料館					museum						10:00-16:00	成田市	上町		500
+35.78560	140.32480	永興寺			place_of_worship									成田市	寺台		560
+35.79008	140.31143	殿台公園						park
+35.78830	140.30920	南台公園						park
+35.78720	140.30662	サイゼリヤ			restaurant							italian	11:00-02:00	成田市	郷部	1397
+35.79195	140.31046	スポーツデポ				sports
+35.79098	140.30946	麺場田所商店			restaurant							ramen
+35.79103	140.30881	マツモトキヨシ			pharmacy								09:00-24:00
+35.79070	140.30856	業務スーパー				supermarket							Mo-Su 09:00-21:00
+35.79052	140.30922	ジェーソン				supermarket							10:00-22:00
+35.79030	140.30903	とんでん			restaurant							japanese	11:00-21:30
+35.78914	140.30837	宝島			restaurant								11:00-01:00
+35.78812	140.30716	ナリタヤ				supermarket							10:00-21:00
+35.78748	140.30745	馬車道			restaurant							italian	11:00-24:00
+35.78673	140.30689	茜家			restaurant							western;pasta
+35.78682	140.30632	ローソン				convenience							24/7
+35.78884	140.30662	浅間公園						park
+35.79937	140.30926	大谷津運動公園						park
+35.79232	140.30756	天神台街区公園						park
+35.79478	140.31250	やよい軒			restaurant							japanese
+35.79255	140.31082	ピザハット			fast_food							pizza	11:00-22:00
+35.79457	140.30955	北田街区公園						park						成田市		三郷台三丁目	10	1
+35.79737	140.30790	押畑街区公園						park
+35.79543	140.31233	丸亀製麺		丸亀製麵	fast_food							noodle
+35.79497	140.31201	元気寿司			restaurant							sushi	Mo-Fr 11:00-22:00; Sa-Su 10:30-22:00; PH 10:30-22:00
+35.79436	140.31240	ローソン				convenience							24/7
+35.79406	140.31205	セカンドストリート				second_hand							10:00-22:00
+35.79373	140.31175	ゴルフ・ドゥ				sports							"PH,Mo-Su 11:00-20:00"
+35.79438	140.31145	徳樹庵			restaurant							japanese	11:00-22:00	成田市	美郷台	３丁目	17	3
+35.79421	140.31125	セブン-イレブン				convenience							24/7
+35.79302	140.31064	スターバックス			cafe							coffee_shop	07:00-23:00
+35.78819	140.31850	仏法山薬王寺			place_of_worship
+35.78749	140.32217	成田山書道美術館					museum						Tu-Su 09:00-16:00; Mo off	成田市	成田	640
+35.79171	140.32503	びっくりドンキー			restaurant							burger
+35.79174	140.32482	ガスト			restaurant							western;japanese
+35.79188	140.32271	トップワークス				clothes
+35.79126	140.32532	道とん堀			fast_food							okonomiyaki
+35.79199	140.32353	ブロンコビリー			restaurant							steak_house
+35.79234	140.32282	焼肉屋さかい 千葉成田店			restaurant							steak_house
+35.79238	140.32267	成田大勝軒			restaurant							noodle
+35.79529	140.31854	イオンモール成田				mall								成田市		ウィング土屋	24
+35.79762	140.31870	広沼街区公園						park						成田市	ウィング土屋		２７３
+35.79250	140.32358	すし・創作料理 一幸 成田店			restaurant							japanese
+35.79169	140.32574	どん亭 成田店			restaurant							japanese
+35.79402	140.31617	タイヨー				supermarket
+35.79332	140.31344	大宮神社			place_of_worship									成田市	土屋
+35.79508	140.31284	マクドナルド			fast_food							burger	Mo-Su 10:00-01:00
+35.79552	140.31318	からやま			restaurant							friture	10:30-23:00	成田市	土屋		1189	1
+35.79589	140.31654	ダイソー				variety_store
+35.79590	140.31643	ブックオフ				books
+35.79541	140.32288	ケーズデンキ				electronics
+35.79332	140.32304	MEGAドン・キホーテ				supermarket							24/7
+35.79490	140.32233	土屋吾妻街区公園						park
+35.79349	140.31943	山ノ崎街区公園						park						成田市	土屋		７０１	８
+35.79294	140.32170	吉野家	吉野家	吉野家	fast_food							beef_bowl	05:00-02:00
+35.79281	140.32203	しゃぶしゃぶ温野菜			restaurant							japanese
+35.79294	140.32251	和食処 寛吉			restaurant							sushi
+35.79307	140.32221	牛角			restaurant							barbecue
+35.79307	140.32516	ヤマグチ薬局成田店			pharmacy
+35.79469	140.32370	ヤマダデンキ				electronics
+35.79477	140.32262	そうごう薬局			pharmacy
+35.78592	140.32970	タイシティ			restaurant							thai
+35.78296	140.32802	WonderREX				second_hand
+35.78447	140.35140	ホテルマイステイズプレミア成田					hotel
+35.78142	140.34889	成田ゲートウェイホテル					hotel
+35.78268	140.35109	大山神社			place_of_worship
+35.79352	140.34453	成田さくらの里						park
+35.77622	140.36356	さくらの山						park
+35.78452	140.35341	ヒルトン成田					hotel							成田市		小菅	456
+35.78118	140.35504	成田ビューホテル					hotel
+35.78339	140.35625	セブン-イレブン				convenience
+35.77490	140.37758	ファミリーマート				convenience							Mo-Fr 10:00-18:00; Sa-Su off
+35.77878	140.37304	マロウドインターナショナルホテル成田					hotel							成田市
+35.78708	140.37096	ANAクラウンプラザホテル成田					hotel
+35.77816	140.38122	側高神社			place_of_worship
+35.77805	140.38134	側高神社			place_of_worship
+35.78012	140.38050	成田東武ホテルエアポート					hotel							成田市		取香	320	1
+35.78229	140.38456	東横イン					hotel							成田市	取香			560
+35.78212	140.38423	東横INN成田空港本館					hotel							成田市	取香			560
+35.78420	140.37962	ホテル日航成田		成田日航饭店			hotel							成田市	取香			500
+35.78156	140.38394	東横イン					hotel							成田市	取香			560
+35.78435	140.38508	セブン-イレブン				convenience							24/7
+35.79137	140.39356	成田市公設地方卸売市場			marketplace
+35.78643	140.39766	ローソン				convenience
+35.75968	140.29659	ユアエルム 成田店				mall

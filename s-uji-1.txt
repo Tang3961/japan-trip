@@ -1,0 +1,216 @@
+34.88093	135.80151	V・drug宇治市役所前店			pharmacy	chemist							"Mo-Su,PH 09:00-21:00"
+34.88191	135.80130	フレンドマート・G 宇治市役所前店				supermarket							"Mo-Su,PH 09:00-21:00"
+34.88365	135.80060	ふくとく				confectionery
+34.88391	135.80057	キタムラ文具				stationery
+34.88764	135.80086	add.hostel					hotel
+34.88798	135.80252	焼肉国鶴			restaurant							barbecue
+34.88289	135.80075	黒桜			restaurant							barbecue
+34.89036	135.80155	ファミリーマート				convenience
+34.89041	135.80071	宇治							station
+34.89026	135.80228	喫茶と食事　風の館			cafe							coffee_shop;ice_cream		宇治市	宇治妙楽		154-2
+34.89094	135.80275	宇治第一ホテル					hotel
+34.89180	135.80140	さくら薬局			pharmacy
+34.88843	135.80028	ロバ			restaurant							japanese;french;coffee_shop		宇治市	宇治壱番		83
+34.88941	135.80171	中村藤吉本店			cafe								Mo-Su 11:00-17:00					10
+34.89005	135.80231	清水屋			cafe							coffee_shop;ice_cream		宇治市	宇治壱番		63
+34.88949	135.80158	パティスリーYuji				pastry
+34.89057	135.80330	地鶏家・心			pub									宇治市	宇治妙楽		25
+34.89051	135.80324	舌にお礼を言わせたい　乱			pub									宇治市	宇治妙楽		24-1
+34.88965	135.80354	食堂　山小屋			cafe							diet		宇治市	宇治妙楽		144
+34.89018	135.80249	京都宇治　中村うどん			restaurant							japanese;noodle		宇治市	宇治妙楽		155
+34.89013	135.80240	びすとろD			restaurant							french		宇治市	宇治妙楽		154
+34.88907	135.80240	炭焼き肉と京の野菜 Nico			restaurant							barbecue		宇治市	宇治壱番		59-1
+34.88828	135.80005	旬菜魚庵 はせ川			restaurant							japanese;sushi		宇治市	宇治壱番		85-1
+34.88871	135.80092	ホテルトレンドJR宇治駅前					hotel
+34.88905	135.80101	壱番庵					guest_house
+34.89063	135.80339	MATCHA RE:PUBLIC			cafe
+34.88955	135.80062	ほっかほっか亭				deli
+34.89002	135.80052	宇文字園跡								memorial
+34.89018	135.80184	京菓子處 鼓月				confectionery
+34.89003	135.80158	マロン				pastry
+34.88972	135.80104	金鑫 麻辣湯			restaurant							ramen
+34.89058	135.80305	総本家 大茶萬			cafe							japanese;tea
+34.88764	135.80539	GUEST HOUSE KYOTO UJIGAWA					guest_house
+34.88434	135.81337	槇ノ尾山									peak
+34.88808	135.81277	東禅院			place_of_worship
+34.88688	135.81219	宿木之古蹟								memorial
+34.89410	135.81017	宇治市源氏物語ミュージアム					museum						Tu-Su 09:00-17:00
+34.89250	135.80801	アドリアーナ・ノーヴェ			cafe
+34.89174	135.80896	匠の館			cafe
+34.89206	135.80833	宇治日和			cafe
+34.89169	135.80868	櫟			cafe								Mo-Su 11:00-15:30
+34.89224	135.80530	ABC			cafe
+34.89199	135.80559	RAAK				gift
+34.89197	135.80557	あむざ			restaurant
+34.89100	135.80643	ながの			restaurant
+34.89159	135.80659	中村藤吉			cafe
+34.89107	135.80656	丸吉				confectionery
+34.89184	135.80616	六条庵			fast_food
+34.89118	135.80649	和夢兎				gift
+34.89223	135.80583	夢浮橋之古蹟								memorial
+34.89205	135.80593	宇治川			restaurant
+34.89074	135.80657	川文			restaurant
+34.89188	135.80606	憩和井				confectionery
+34.89155	135.80606	福寿園 茶菓子工房				confectionery
+34.88930	135.80714	竹庵の碑誌								memorial
+34.89228	135.80589	紫式部像					artwork			memorial
+34.89086	135.80649	蓮華茶屋			cafe
+34.89064	135.80694	赤門茶屋			cafe
+34.89193	135.80582	宇治駿河屋				confectionery
+34.89053	135.80999	兎楽の樹					attraction				tree
+34.89458	135.80633	宇治							station
+34.89125	135.80643	能登椽 稲房安兼			cafe								Fr-We 09:00-18:00					11
+34.89072	135.80718	スターバックス			cafe							coffee_shop		宇治市	宇治	蓮華		21-18
+34.89325	135.80696	旧宇治橋三の間					attraction
+34.89136	135.80913	離宮水								memorial
+34.89054	135.80411	中宇治yorin				mall
+34.88834	135.80883	平等院多宝塔跡					attraction
+34.89118	135.80635	お茶のかんばやし平等院表参道店				gift							Mo-Su 09:00-17:00
+34.89054	135.80978	宇治十帖					attraction			memorial
+34.89009	135.80881	宇治川先陣の碑								memorial
+34.89401	135.80738	聖観音菩薩			place_of_worship					building
+34.89069	135.80399	coconi			restaurant							coffee_shop;indian;ice_cream		宇治市	宇治妙楽		16
+34.89056	135.80408	ヴィット・デ・ウィット			restaurant							french		宇治市	宇治妙楽		17-8
+34.89055	135.80399	和旬 Kien 日本料理			restaurant							barbecue		宇治市	宇治妙楽		32
+34.89221	135.80554	宇治町道路元標								memorial
+34.89394	135.80710	大人はズルいと思いませんか？				bakery
+34.88833	135.80565	百度石								memorial
+34.88848	135.80564	「幡」主宰　辻田克巳句碑								memorial
+34.88846	135.80579	百度石								memorial
+34.89398	135.80738	東屋之古蹟								memorial
+34.89390	135.80735	莵道稚郎子皇子御墓 北三町								memorial
+34.89425	135.80771	椎本之古蹟								memorial
+34.89426	135.80771	式内 彼方神社								memorial
+34.89225	135.80591	明治天皇御駐輦之地								memorial
+34.89215	135.80574	環境省認定　かおり風景100選　平等院参道								memorial
+34.88955	135.80832	あじろぎの道								memorial
+34.89106	135.80586	織姫神社			place_of_worship
+34.89119	135.80580	公文水								memorial
+34.89139	135.80640	蛸Ｑ			fast_food							ice_cream
+34.89178	135.80486	京鴨 Kitchen 善			restaurant								"Mo-Su,PH 11:00-18:00, 18:00-21:00"
+34.89094	135.80391	ダイソー				variety_store							09:00-21:00
+34.89304	135.80634	宇治橋					attraction
+34.88963	135.80386	お出汁×ハンバーグ 花びより~宇治古民家ランチ～			restaurant							japanese
+34.89269	135.80775	Uji Riverside Villa					guest_house
+34.88929	135.80427	EHON HOUSE					guest_house
+34.88884	135.80443	OUTSTANDING COFFEE ROASTER			cafe							coffee_shop
+34.88890	135.80562	cafe de 桜			restaurant
+34.89156	135.80510	宇治紅茶館			cafe
+34.89271	135.80614	宇治橋三の間					attraction
+34.89011	135.80629	とり菊			restaurant
+34.89002	135.81059	朝日焼窯芸資料館					museum
+34.89124	135.81070	早蕨								memorial
+34.89283	135.81090	総角								memorial
+34.89294	135.81293	大吉山展望台					viewpoint
+34.89100	135.81574	菟道稚郎皇子之墓								memorial
+34.89287	135.81294	平等院					viewpoint
+34.89293	135.81288	宇治橋					viewpoint
+34.89118	135.81612	朝日山観音								memorial
+34.88812	135.81219	曹洞宗高祖道元禅師初開之道場								memorial
+34.89277	135.81311	歌碑　作者不詳								memorial
+34.89124	135.81464	石積								memorial
+34.89048	135.81063	弘法大師像								memorial
+34.89027	135.81084	恵心僧都説法の遺場碑								memorial
+34.89107	135.81621	朝日山									peak
+34.89232	135.81424	仏徳山									peak
+34.89456	135.81190	日本キリスト教団宇治教会			place_of_worship
+34.89429	135.81059	さわらびの道								memorial
+34.89287	135.81079	さわらびの道								memorial
+34.89285	135.81090	総角之古蹟								memorial
+34.89125	135.81071	早蕨之古蹟								memorial
+34.89183	135.81139	桐原水								memorial
+34.89041	135.81097	白龍大神社			place_of_worship
+34.89909	135.80860	サッカープロショップJ				sports
+34.89915	135.80857	シェ アガタ				confectionery
+34.89479	135.80787	ガスト			restaurant
+34.89871	135.80729	ハッピー六原				supermarket
+34.89841	135.80674	かまどや				deli
+34.89886	135.80634	三室戸							station
+34.89909	135.80606	鳥料理さいとう			pub
+34.89856	135.80623	四川料理三国志			restaurant							chinese
+34.89874	135.80951	喫茶室ファイブ			cafe							coffee_shop
+34.89794	135.80724	ダックス			pharmacy
+34.89799	135.80769	幸栄堂				confectionery
+34.89675	135.80502	史跡 宇治川太閤堤跡								memorial
+34.89696	135.80500	浮舟宮跡								memorial
+34.89721	135.80641	莵道稚郎子尊 宇治墓参道								memorial
+34.89669	135.80528	光る宇治土産集合ショップ				gift
+34.89799	135.80636	すえひろ			restaurant							regional
+34.89782	135.80918	手習之古蹟								memorial
+34.89788	135.80916	手習の杜								memorial
+34.89466	135.80640	平成8年度 経済通産省認定 グッドデザイン施設								memorial
+34.89619	135.80561	志を繋ぐ碑								memorial
+34.89894	135.81157	むら新			restaurant
+34.89860	135.81174	セブン-イレブン				convenience
+34.89526	135.81103	やまもと薬局			pharmacy
+34.89765	135.81155	浮舟亭（お好焼／鉄板焼）			fast_food							japanese
+34.89882	135.81674	西國十番 三室戸寺								memorial
+34.89610	135.81163	蜻蛉之古蹟								memorial
+34.88169	135.82103	天ヶ瀬吊り橋					attraction
+34.88289	135.82396	記憶と和解の碑								memorial
+34.87195	135.80289	山城総合運動公園						park
+34.88015	135.80117	下居神社			place_of_worship
+34.88130	135.80307	折居台第2児童公園						park
+34.88230	135.80087	ローソン				convenience							24/7	宇治市	宇治下居		39	1
+34.88342	135.80123	柳谷観音宇治別院			place_of_worship
+34.89110	135.80361	食品館アプロ				supermarket
+34.88989	135.80043	セブンイレブン				convenience
+34.89217	135.80191	里尻公園						park
+34.88263	135.80512	折居台第3児童公園						park
+34.88566	135.80513	善法公園						park
+34.88565	135.81229	宝蔵神社			place_of_worship
+34.89088	135.81046	宇治神社			place_of_worship
+34.88806	135.80584	中村菓舗				confectionery
+34.89565	135.80554	お茶と宇治のまち歴史公園						park
+34.88870	135.80739	鳳翔館		凤翔馆			museum						Mo-Su 09:00-17:00
+34.89254	135.80484	サイゼリヤ			restaurant							italian	11:00-23:00	宇治市	宇治里尻	77
+34.89163	135.80655	中村藤吉　平等院店				gift
+34.89148	135.80663	中村藤吉　平等院店			cafe								10:00-17:00
+34.89049	135.80754	扇屋			restaurant
+34.89053	135.80730	きくや			cafe
+34.89251	135.80835	ボーダレスハウス京都宇治1					guest_house
+34.89306	135.80797	橋寺放生院			place_of_worship
+34.88869	135.80906	さつまや			restaurant
+34.88898	135.80867	対鳳庵			cafe								Mo-Su 10:00-16:00
+34.88914	135.80869	福寿園 宇治喫茶館			cafe
+34.88848	135.80918	辰己屋			restaurant
+34.88950	135.80754	平等院		平等院	place_of_worship					heritage			Mo-Su 08:45-17:30
+34.88859	135.80772	藤花			cafe							tea	Mo-We off; Th-Su 10:00-16:30
+34.89353	135.80764	函館市場			fast_food							sushi
+34.89301	135.80771	トレベルディ			restaurant
+34.89306	135.80767	しゅばく		酒蕎麥	restaurant							japanese
+34.89310	135.80764	つばめ屋			restaurant
+34.88822	135.80948	鮎宗			restaurant
+34.88816	135.80954	ふくや			restaurant
+34.89180	135.80887	京都府 茶業会議所					museum
+34.89225	135.80847	開運不動尊			place_of_worship
+34.89165	135.80926	末多武利神社			place_of_worship
+34.89062	135.80729	竹林			restaurant							japanese
+34.88851	135.80578	縣神社			place_of_worship
+34.89138	135.80643	ラーメン　田中九商店			restaurant							ramen
+34.89141	135.80564	京うどん　三よしや			restaurant							noodle	Mo-Su 11:00-21:00
+34.89415	135.80972	東内遊園						park
+34.88844	135.80885	よりみち公園						park
+34.89067	135.80561	autumn the bakery				bakery
+34.89062	135.80562	シンコーでんき				electronics
+34.88842	135.80559	幣								memorial
+34.89432	135.80772	式内 彼方神社			place_of_worship
+34.89389	135.81070	川東公園						park
+34.89204	135.81150	宇治上神社			place_of_worship					heritage
+34.88833	135.81030	浮島十三重塔								memorial
+34.89029	135.81115	恵心院			place_of_worship
+34.89123	135.81603	朝日山観音			place_of_worship
+34.89042	135.81357	祠堂殿					museum
+34.89558	135.80827	ローソン				convenience
+34.89746	135.80964	ここやねん			fast_food							savory_pancakes
+34.89939	135.80970	日本ホーリネス教団宇治キリスト教会			place_of_worship
+34.89609	135.80989	フレンドマート				supermarket
+34.89985	135.80790	みむろど第一児童公園						park
+34.89778	135.80768	乃奈加			restaurant							japanese
+34.89659	135.80557	茶づな					museum
+34.89524	135.81465	明星第5公園						park
+34.89576	135.81657	明星第2緑地						park
+34.89932	135.81833	あじさい苑						garden
+34.89976	135.81833	三室戸寺			place_of_worship								Apr 01-Oct 31 Mo-Su 08:30-16:30; Nov 01-Mar 31 Mo-Su 08:30-16:00; Aug 13-Aug 18 off; Dec 29-Dec 31 off
+34.88435	135.81178	生長の家宇治別格本山			place_of_worship
+34.88974	135.80918	京都府立宇治公園						park

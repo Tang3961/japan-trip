@@ -494,7 +494,7 @@ function initMap(){if(map||!window.L)return;
  pale.addTo(map);baseL=pale;map.on('baselayerchange',e=>{baseL=e.layer});L.Popup.mergeOptions({autoPanPaddingTopLeft:[12,112],autoPanPaddingBottomRight:[12,12],maxWidth:270});L.control.layers({'淡色地圖（國土地理院）':pale,'標準地圖（國土地理院）':gsi,'OpenStreetMap':osm},null,{position:'bottomleft'}).addTo(map);
  routeL=L.layerGroup().addTo(map);savedL=L.layerGroup().addTo(map);nearL=L.layerGroup().addTo(map);
  map.on('dragstart',()=>{if(nav)nav.follow=false});map.on('popupopen',e=>{const el=e.popup.getElement(),pc=el.querySelector('.leaflet-popup-content'),nb=pc&&pc.querySelector('b');if(nb&&!pc.querySelector('.pnav')){const b=document.createElement('button');b.type='button';b.className='pnav';b.textContent='🧭 導航';b.style.marginLeft='6px';const ll=e.popup.getLatLng(),nm=nb.textContent.replace(/^\d+\. /,'');b.onclick=()=>openNav({lat:ll.lat,lng:ll.lng,name:nm});pc.appendChild(b)}el.querySelectorAll('[data-pkadd]').forEach(b=>b.onclick=()=>{map.closePopup();openForm(null,pickDraft(PICK[+b.dataset.pkadd]))});el.querySelectorAll('[data-add]').forEach(b=>b.onclick=()=>addFromNear(+b.dataset.add));el.querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>openForm(S.items.find(x=>x.id===b.dataset.e)))});
- drawSaved();locateAll();addMask();drawPicks();map.on('moveend',()=>nearCat?catMove():listPicks());
+ drawSaved();locateAll();addMask();drawPicks();map.on('moveend',()=>{nearCat?catMove():listPicks();warmView()});
 }
 /* 只顯示日本：縮小時把日本以外的區域蓋掉 */
 let maskL=null;
@@ -572,10 +572,13 @@ function ohStatus(s,now){const wk=ohWeek(s);if(!wk)return{st:'na',txt:s?'營業�
  return{st:'off',txt:'資料顯示目前休業'}}
 
 const KW=
-{'拉麵':{n:'ラーメン|らーめん|拉麺|拉麵',c:'ramen'},'壽司':{n:'寿司|鮨|すし|スシ',c:'sushi'},'寿司':{n:'寿司|鮨|すし',c:'sushi'},'燒肉':{n:'焼肉|焼き肉',c:'yakiniku'},'咖啡':{t:'amenity=cafe'},'便利商店':{t:'shop=convenience'},'超商':{t:'shop=convenience'},'超市':{t:'shop=supermarket'},'藥妝':{t:'shop~"^(chemist|pharmacy|cosmetics)$"',n:'ドラッグ|薬局|マツモトキヨシ'},'唐吉訶德':{n:'ドン・キホーテ|ドンキ'},'溫泉':{t:'amenity=public_bath',n:'温泉'},'居酒屋':{c:'izakaya',n:'居酒屋'},'烏龍麵':{c:'udon',n:'うどん|饂飩'},'蕎麥':{c:'soba',n:'そば|蕎麦'},'丼':{n:'丼'},'甜點':{t:'shop~"^(confectionery|pastry)$"',n:'スイーツ|ケーキ|菓子'},'飯店':{t:'tourism~"^(hotel|hostel|guest_house)$"'},'旅館':{t:'tourism~"^(hotel|guest_house)$"',n:'旅館'},'車站':{t:'railway=station'},'神社':{n:'神社|宮'},'寺':{n:'寺'},'UNIQLO':{n:'ユニクロ|UNIQLO'},'百貨':{t:'shop=department_store'},'咖哩':{n:'カレー|CoCo',c:'curry'},'牛丼':{n:'牛丼|吉野家|すき家|松屋'},'麥當勞':{n:'マクドナルド|McDonald'},'星巴克':{n:'スターバックス|Starbucks'}};
+{'全家':{n:'ファミリーマート|FamilyMart'},'羅森':{n:'ローソン|Lawson'},'7-11':{n:'セブン-?イレブン|7-?Eleven'},'711':{n:'セブン-?イレブン|7-?Eleven'},'松本清':{n:'マツモトキヨシ|マツキヨ'},'大國藥妝':{n:'ダイコクドラッグ'},'大創':{n:'ダイソー|DAISO'},'無印':{n:'無印良品|MUJI'},'3COINS':{n:'3COINS|スリーコインズ'},'壽喜燒':{n:'すき焼',c:'sukiyaki'},'天婦羅':{n:'天ぷら|天麩羅|てんぷら',c:'tempura'},'鰻魚':{n:'うなぎ|鰻',c:'unagi'},'大阪燒':{n:'お好み焼',c:'okonomiyaki'},'章魚燒':{n:'たこ焼',c:'takoyaki'},'炸豬排':{n:'とんかつ|豚カツ',c:'tonkatsu'},'拉麵':{n:'ラーメン|らーめん|拉麺|拉麵',c:'ramen'},'壽司':{n:'寿司|鮨|すし|スシ',c:'sushi'},'寿司':{n:'寿司|鮨|すし',c:'sushi'},'燒肉':{n:'焼肉|焼き肉',c:'yakiniku'},'咖啡':{t:'amenity=cafe'},'便利商店':{t:'shop=convenience'},'超商':{t:'shop=convenience'},'超市':{t:'shop=supermarket'},'藥妝':{t:'shop~"^(chemist|pharmacy|cosmetics)$"',n:'ドラッグ|薬局|マツモトキヨシ'},'唐吉訶德':{n:'ドン・キホーテ|ドンキ'},'溫泉':{t:'amenity=public_bath',n:'温泉'},'居酒屋':{c:'izakaya',n:'居酒屋'},'烏龍麵':{c:'udon',n:'うどん|饂飩'},'蕎麥':{c:'soba',n:'そば|蕎麦'},'丼':{n:'丼'},'甜點':{t:'shop~"^(confectionery|pastry)$"',n:'スイーツ|ケーキ|菓子'},'飯店':{t:'tourism~"^(hotel|hostel|guest_house)$"'},'旅館':{t:'tourism~"^(hotel|guest_house)$"',n:'旅館'},'車站':{t:'railway=station'},'神社':{n:'神社|宮'},'寺':{n:'寺'},'UNIQLO':{n:'ユニクロ|UNIQLO'},'百貨':{t:'shop=department_store'},'咖哩':{n:'カレー|CoCo',c:'curry'},'牛丼':{n:'牛丼|吉野家|すき家|松屋'},'麥當勞':{n:'マクドナルド|McDonald'},'星巴克':{n:'スターバックス|Starbucks'}};
 const OPS=['https://overpass.private.coffee/api/interpreter','https://maps.mail.ru/osm/tools/overpass/api/interpreter','https://overpass-api.de/api/interpreter','https://overpass.kumi.systems/api/interpreter'];
-async function overpass(q,ms){const cs=[];try{return await Promise.any(OPS.map(ep=>{const ac=new AbortController();cs.push(ac);const tm=setTimeout(()=>ac.abort(),ms||20000);
- return fetch(ep,{method:'POST',signal:ac.signal,body:'data='+encodeURIComponent(q),headers:{'Content-Type':'application/x-www-form-urlencoded'}}).then(async r=>{clearTimeout(tm);if(!r.ok)throw 0;const x=await r.json();if(!x||!Array.isArray(x.elements))throw 0;return x})}))}catch(e){return null}finally{cs.forEach(c=>c.abort())}}
+let opBest=localStorage.getItem('jp-op');
+/* 先問上次最快的伺服器；失敗或 1.2 秒沒回應，才同時問其他台 */
+async function overpass(q,ms){const cs=[],eps=[...OPS].sort((a,b)=>(b===opBest)-(a===opBest));let go;const gate=new Promise(r=>go=r),tg=setTimeout(go,opBest?1200:0);
+ const one=ep=>{const ac=new AbortController();cs.push(ac);const tm=setTimeout(()=>ac.abort(),ms||20000);return fetch(ep,{method:'POST',signal:ac.signal,body:'data='+encodeURIComponent(q),headers:{'Content-Type':'application/x-www-form-urlencoded'}}).then(async r=>{if(!r.ok)throw 0;const x=await r.json();if(!x||!Array.isArray(x.elements)||(x.remark&&!x.elements.length))throw 0;clearTimeout(tm);opBest=ep;try{localStorage.setItem('jp-op',ep)}catch(e){}return x})};
+ let won=false;try{return await Promise.any(eps.map((ep,i)=>i?gate.then(()=>{if(won)throw 0;return one(ep)}):one(ep).catch(e=>{go();throw e})))}catch(e){return null}finally{won=true;clearTimeout(tg);go();cs.forEach(c=>c.abort())}}
 const rxq=s=>s.replace(/["\\]/g,'').replace(/[.*+?^${}()|[\]]/g,'\\$&');
 const NT={食:['restaurant','cafe'],衣:['clothes','department store'],住:['hotel'],行:['station'],樂:['tourist attraction','museum','park']};
 async function nomArea(q,b){const vb=[b.getWest(),b.getNorth(),b.getEast(),b.getSouth()].map(v=>v.toFixed(5)).join(',');
@@ -605,7 +608,7 @@ async function dlTiles(){if(!map)return;const u0=baseL&&baseL._url;
  $('dlStat').textContent=`完成：已存 ${total-fail} 張地圖${fail?`，${fail} 張失敗`:''}。沒網路時這個範圍（放大到第 ${zMax} 級）也能看。`}
 function hookMap(){
 if(hooked||!map)return;hooked=true;map.on('dragend zoomend',()=>{if(lastQ&&!searching)$('areaBtn').hidden=false})}
-async function searchArea(q){if(!map)return;if(!navigator.onLine){$('stat').textContent='目前沒有網路，無法搜尋店家；行程和下載過的地圖仍可使用。';return}if(nearCat){exitCat();drawPicks()}mapMsg('');lastQ=q;$('areaBtn').textContent='🔄 搜尋這個區域';$('areaBtn').hidden=true;
+async function searchArea(q){if(!map)return;if(!navigator.onLine&&!covered(map.getBounds())){$('stat').textContent='目前沒有網路，無法搜尋店家；行程和下載過的地圖仍可使用。';return}if(nearCat){exitCat();drawPicks()}mapMsg('');lastQ=q;$('areaBtn').textContent='🔄 搜尋這個區域';$('areaBtn').hidden=true;
  if(q.kw&&!q.dish&&(map.getZoom()<13||/(駅|站|市|区|區|町|村|県|府|都|道)$/.test(q.kw))){const p=await geoPlace(q.kw);if(p){map.setView([p.lat,p.lng],16);lastQ=null;$('areaBtn').hidden=true;$('stat').textContent='已移到「'+q.kw+'」。點上方分類或輸入店名，搜尋這附近的店家。';return}}
  if(map.getZoom()<13){$('stat').textContent='範圍太大了，請先放大地圖（或按 📍 回到你的位置）再搜尋。';return}
  const b=map.getBounds();const BB=[b.getSouth(),b.getWest(),b.getNorth(),b.getEast()].map(v=>v.toFixed(5)).join(',');
@@ -616,11 +619,11 @@ async function searchArea(q){if(!map)return;if(!navigator.onLine){$('stat').text
   if(v.n)parts+='nwr('+BB+')[name~"'+v.n+'",i];';if(v.c)parts+='nwr('+BB+')[cuisine~"'+v.c+'",i][name];';if(v.t)parts+='nwr('+BB+')['+v.t+'][name];'}
  const body='[out:json][timeout:25];('+parts+');out center 300;';const label=q.sub?'「'+mapN(q.sub)+'」':'「'+q.kw+'」';
  searching=true;$('stat').textContent='搜尋'+label+'中…';$('near').innerHTML='';
- let fb=false;let j=await overpass(body);if(!j){$('stat').textContent='主要伺服器忙碌，改用備援資料搜尋'+label+'中…';j=await nomArea(q,b);fb=!!j}searching=false;
+ let fb=false;let j=await localKw(q,b);if(!j)j=await overpass(body,18000);if(!j){$('stat').textContent='主要伺服器忙碌，改用備援資料搜尋'+label+'中…';j=await nomArea(q,b);fb=!!j}searching=false;
  if(!j){$('stat').textContent='店家資料伺服器忙碌或沒有網路，請再按一次。';$('areaBtn').hidden=false;return}
  const seen=new Set();lastNear=j.elements.map(e=>{const t=e.tags||{};const lat=e.lat??e.center?.lat,lng=e.lon??e.center?.lon;const d=lat==null?0:distM(la,lo,lat,lng);
   return{name:t['name:zh-Hant']||t['name:zh']||t.name,ja:t.name,sub:subTag(t),cat:classify(t),kind:kindOf(t),addr:addrOf(t),lat,lng,d,hours:t.opening_hours||'',pc:pc(t,d),cui:cuisineTxt(t),fg:foodGroups(t),oh:ohStatus(t.opening_hours)}})
-  .filter(x=>x.lat!=null&&x.name&&(!q.sub||x.sub===q.sub)&&!seen.has(x.name+x.cat)&&seen.add(x.name+x.cat)).sort((a,b)=>a.d-b.d).slice(0,200);
+  .filter(x=>x.lat!=null&&x.name&&(!q.sub||x.sub===q.sub)&&!seen.has(x.name+x.lat.toFixed(3)+x.lng.toFixed(3))&&seen.add(x.name+x.lat.toFixed(3)+x.lng.toFixed(3))).sort((a,b)=>a.d-b.d).slice(0,200);
  if(!lastNear.length&&q.dish){subF='全部';subchips();$('stat').textContent='這附近沒找到「'+q.kw+'」的店家資料。可以拖動地圖到其他城市，再按「搜尋這個區域」。';$('areaBtn').hidden=false;return}
  if(!lastNear.length&&q.kw){const p=await geoPlace(q.kw);if(p){map.setView([p.lat,p.lng],16);lastQ=null;$('areaBtn').hidden=true;nearL.clearLayers();$('stat').textContent='這個範圍沒有'+label+'的店家，已移到地點'+label+'。';return}}
  subF='全部';subchips();
@@ -1119,16 +1122,27 @@ const catOk=p=>(!$('openOnly').checked||p.oh.st==='on')&&(subF==='全部'||p.fg.
 function addCat(l){for(const p of l){const k=p.name+'|'+p.lat.toFixed(4)+'|'+p.lng.toFixed(4);if(catKeys.has(k)||lastNear.length>=4000)continue;catKeys.add(k);lastNear.push(p);if(catOk(p))catDot(p,lastNear.length-1)}}
 function redrawCat(){catL.clearLayers();lastNear.forEach((p,i)=>{if(catOk(p))catDot(p,i)})}
 function catMove(now){if(!nearCat||nav)return;clearTimeout(catT);if(map.getZoom()<zMin()){catSeq++;catState='';listCat();if(now)mapMsg(catN?`${catN} 個${mapN(nearCat)}・放大看更多`:$('stat').textContent);return}
- const b=map.getBounds();if(catBox&&catBox.contains(b)){listCat();return}catState='load';listCat();mapMsg((catAt?'先帶你到'+catAt+'，':'')+'載入'+mapN(nearCat)+'中…',true);catT=setTimeout(loadCat,now===true?0:700)}
-async function loadCat(){if(!nearCat)return;const seq=++catSeq,n=nearCat,b=map.getBounds().pad(.15),label=mapN(n);$('areaBtn').hidden=true;
- const done=(st,msg)=>{catState=st;listCat();if(msg)mapMsg(msg)};if(!navigator.onLine)return done('off','沒有網路，先顯示存好的地點');
- const BB=[b.getSouth(),b.getWest(),b.getNorth(),b.getEast()].map(v=>v.toFixed(5)).join(',');
- let j=await overpass('[out:json][timeout:25];('+OQ[n].replace(/around:R,LA,LO/g,BB)+');out center 1500;',22000),fb=false;if(seq!==catSeq)return;
+ const b=map.getBounds();if(catBox&&catBox.contains(b)){listCat();return}const fast=covered(b)&&areasIn(b).every(a=>areaOk[a[0]]);if(!fast){catState='load';listCat();mapMsg((catAt?'先帶你到'+catAt+'，':'')+'載入'+mapN(nearCat)+'中…',true)}catT=setTimeout(loadCat,now===true?0:covered(b)?60:500)}
+const mkP=(e,s)=>{const t=e.tags;return{name:t['name:zh-Hant']||t['name:zh']||t.name,ja:t.name,sub:s,cat:SB[s].k,kind:kindOf(t),addr:addrOf(t),lat:e.lat,lng:e.lon,d:0,hours:t.opening_hours||'',pc:pc(t,1000),cui:cuisineTxt(t),fg:foodGroups(t),oh:ohStatus(t.opening_hours)}};
+async function loadCat(){if(!nearCat)return;const seq=++catSeq,n=nearCat,v=map.getBounds(),label=mapN(n);$('areaBtn').hidden=true;
+ const done=(st,msg)=>{catState=st;listCat();if(msg)mapMsg(msg)};
+ const put=els=>{const l=[];for(const e of els){const lat=e.lat??e.center?.lat,lon=e.lon??e.center?.lon,tags=e.tags||{};if(lat==null||!(tags.name||tags['name:zh']))continue;const s=e.s||subTag(tags);if(inCat(s))l.push(mkP({lat,lon,tags},s))}addCat(l)};
+ const reset=()=>{lastNear=[];catKeys.clear();catL.clearLayers()};
+ const fin=(st,box)=>{catBox=box;const keep=subF;subchips();subF=keep;catState=st;listCat();mapMsg((catAt?catAt+'：':'')+`${catN} 個${label}`+(catFull?'・再放大更完整':''));catAt=''};
+ /* 1. 程式內建的城市資料 */
+ if(covered(v)){try{const b=[.5,.2].map(k=>v.pad(k)).find(covered)||v;let l=await localEls(b,x=>inCat(x.s));if(seq!==catSeq)return;const c=map.getCenter(),kx=Math.cos(c.lat*Math.PI/180);catFull=false;
+   if(l.length>3000){const D=x=>(x.lat-c.lat)**2+((x.lon-c.lng)*kx)**2;l=l.map(x=>[D(x),x]).sort((a,b)=>a[0]-b[0]).slice(0,3000).map(x=>x[1]);catFull=l.filter(x=>v.contains([x.lat,x.lon])).length>=2990||!v.contains([l[2999].lat,l[2999].lon])}
+   reset();put(l);return fin('ok',l.length>=3000?v.pad(.02):b)}catch(e){if(seq!==catSeq)return}}
+ /* 2. 這支手機查過的範圍 */
+ const hit=await ovGet(n,v);if(seq!==catSeq)return;if(hit){catFull=false;if(lastNear.length>2500)reset();put(hit.elements);return fin('ok',L.latLngBounds([hit.b[0],hit.b[1]],[hit.b[2],hit.b[3]]))}
+ /* 3. 上網查，先顯示已有的部分 */
+ if(areasIn(v).length<=3)try{const l=await localEls(v,x=>inCat(x.s));if(seq!==catSeq)return;if(l.length){put(l.slice(0,3000));listCat()}}catch(e){}
+ if(seq!==catSeq)return;if(!navigator.onLine)return done('off','沒有網路，先顯示存好的地點');
+ const b=v.pad(.25),BB=[b.getSouth(),b.getWest(),b.getNorth(),b.getEast()].map(x=>x.toFixed(5)).join(',');
+ let j=await overpass('[out:json][timeout:25];('+OQ[n].replace(/around:R,LA,LO/g,BB)+');out center qt 1500;',18000),fb=false;if(seq!==catSeq)return;
  if(!j){mapMsg('主要伺服器忙碌，改用備援資料…',true);j=await nomArea({sub:n},b);fb=true;if(seq!==catSeq)return}
  if(!j){$('areaBtn').textContent='🔄 再載入一次';$('areaBtn').hidden=false;return done('fail','店家資料伺服器忙碌，先顯示存好的地點')}
- const l=[];for(const e of j.elements){const t=e.tags||{},lat=e.lat??e.center?.lat,lng=e.lon??e.center?.lon,name=t['name:zh-Hant']||t['name:zh']||t.name;if(lat==null||!name)continue;const s=subTag(t);if(!inCat(s))continue;
-  l.push({name,ja:t.name,sub:s,cat:SB[s].k,kind:kindOf(t),addr:addrOf(t),lat,lng,d:0,hours:t.opening_hours||'',pc:pc(t,1000),cui:cuisineTxt(t),fg:foodGroups(t),oh:ohStatus(t.opening_hours)})}
- catFull=j.elements.length>=1500;addCat(l);catBox=fb||catFull?null:b;if(!catFull&&!fb)catFull=false;const keep=subF;subchips();subF=keep;catState=fb?'fb':'ok';if(fb||catFull)catBox=map.getBounds().pad(.02);listCat();mapMsg((catAt?catAt+'：':'')+`${catN} 個${label}`+(catFull?'・再放大更完整':''));catAt=''}
+ catFull=j.elements.length>=1500;if(lastNear.length>2500)reset();put(j.elements);if(!fb&&!catFull)ovPut(n,b,j.elements);fin(fb?'fb':'ok',fb||catFull?v.pad(.02):b)}
 function listCat(){if(!nearCat||!map)return;const b=map.getBounds(),z=map.getZoom(),c=me&&b.contains([me.lat,me.lng])?me:map.getCenter(),far=z<9,label=mapN(nearCat),low=z<zMin(),D=x=>distM(c.lat,c.lng,x.lat,x.lng),oo=$('openOnly').checked,flt=oo||subF!=='全部';
  const srt=(a,g)=>$('sortSel').value==='n'?a.sort((x,y)=>g(x).name.localeCompare(g(y).name,'ja')):far?a:a.sort((x,y)=>g(x).d0-g(y).d0);
  const its=catItems().filter(x=>b.contains([x.lat,x.lng]));const allP=catPicks();const pk=srt(allP.filter(({p})=>b.contains([p.lat,p.lng])).map(x=>({...x,p:{...x.p,d0:D(x.p)}})),x=>x.p);
@@ -1144,9 +1158,34 @@ function listCat(){if(!nearCat||!map)return;const b=map.getBounds(),z=map.getZoo
  if(nr.length)h+=`<h4 class="nh">地圖上的店家與地點 ${nr.length} 個</h4>`+cut(nr).map(({p,i})=>`<div class="nr" data-i="${i}" tabindex="0">${bdg(SB[p.sub],1)}<div><div class="n">${esc(p.name)}</div><div class="s"><span class="oh ${p.oh.st}">${esc(p.oh.txt)}</span>${esc(p.kind||'')}${p.cui?'・'+esc(p.cui):''}${p.ja&&p.ja!==p.name?'・'+esc(p.ja):''}</div></div><div class="d">${dtxt(p.d)}</div></div>`).join('');
  if(left<=0&&n+its.length>catMax)h+=`<div class="empty"><button type="button" data-catmore="1">再列出 200 個（還有 ${n+its.length-catMax} 個）</button></div>`;
  if(!n&&!its.length&&!low&&catState!=='load')h+=`<div class="empty">${flt?'沒有符合篩選的地點，試著取消「只看現在營業中」。':'這個範圍沒有「'+esc(label)+'」的資料，移動或縮小地圖看看。'}</div>`;
- $('near').innerHTML=h+(low?'':cty)}
+ $('near').innerHTML=h+(low?'':cty)+'<p style="font-size:12px;color:var(--mute);padding:8px 12px;margin:0">店家資料 © OpenStreetMap 貢獻者・主要城市為 2026/12/25 整理</p>'}
 $('mapV').addEventListener('click',e=>{const g=e.target.closest('[data-go],[data-catmore],[data-mine]');if(!g)return;if(g.dataset.catmore){catMax+=200;return listCat()}if(g.dataset.mine){const x=S.items.find(i=>i.id===g.dataset.mine);if(x){map.setView([x.lat,x.lng],Math.max(16,map.getZoom()));$('map').scrollIntoView({block:'nearest'})}return}
  const[la,ln]=g.dataset.go.split(',').map(Number);catMax=200;map.setView([la,ln],Math.max(15,zMin()));$('mapV').scrollTop=0;$('map').scrollIntoView({block:'nearest'})});
+
+/* ===== 加速：主要城市店家資料預先存在程式裡，其他地區查過就記住 ===== */
+const AREA=[["tokyo1",35.62,139.675,35.68,139.75],["tokyo2",35.62,139.75,35.68,139.825],["tokyo3",35.68,139.675,35.74,139.75],["tokyo4",35.68,139.75,35.74,139.825],["yokohama",35.44,139.6,35.48,139.675],["kamakura",35.3,139.475,35.34,139.575],["kawagoe",35.9,139.475,35.94,139.5],["osaka",34.64,135.475,34.72,135.55],["osakabay",34.64,135.425,34.68,135.45],["kyoto1",34.96,135.675,35.06,135.75],["kyoto2",34.96,135.75,35.06,135.8],["uji",34.88,135.8,34.9,135.825],["nara",34.66,135.8,34.7,135.85],["kobe",34.66,135.175,34.72,135.225],["nagoya",35.14,136.875,35.2,136.925],["sapporo",43.04,141.325,43.08,141.375],["otaru",43.18,140.975,43.22,141.025],["hakodate",41.76,140.7,41.8,140.75],["sendai",38.24,140.85,38.28,140.9],["kanazawa",36.54,136.625,36.58,136.675],["takayama",36.12,137.25,36.16,137.275],["hiroshima",34.38,132.45,34.42,132.5],["miyajima",34.28,132.3,34.32,132.35],["fukuoka",33.58,130.375,33.62,130.45],["nagasaki",32.72,129.85,32.78,129.9],["kumamoto",32.78,130.7,32.82,130.725],["naha",26.2,127.65,26.24,127.725],["hakone",35.18,138.97,35.27,139.12],["atami",35.08,139.05,35.12,139.09],["nikko",36.72,139.58,36.78,139.72],["kawaguchi",35.46,138.7,35.53,138.8],["karuizawa",36.32,138.58,36.37,138.66],["matsumoto",36.21,137.94,36.26,138.0],["shizuoka",34.95,138.36,35.0,138.42],["narita",35.75,140.29,35.8,140.4],["toyama",36.68,137.19,36.72,137.24],["shirakawago",36.24,136.88,36.28,136.92],["ise",34.44,136.68,34.52,136.75],["himeji",34.81,134.66,34.85,134.71],["okayama",34.64,133.9,34.68,133.95],["kurashiki",34.58,133.75,34.61,133.79],["matsue",35.44,133.03,35.49,133.09],["takamatsu",34.31,134.02,34.36,134.07],["matsuyama",33.82,132.74,33.86,132.8],["beppu",33.26,131.45,33.34,131.52],["yufuin",33.24,131.33,33.29,131.4],["kagoshima",31.57,130.52,31.62,130.58],["chatan",26.29,127.74,26.34,127.78],["onna",26.4,127.71,26.52,127.88],["ishigaki",24.33,124.14,24.37,124.19],["furano",43.32,142.36,43.36,142.42],["asahikawa",43.75,142.34,43.79,142.39],["noboribetsu",42.48,141.12,42.51,141.16],["odaiba2",35.56,139.72,35.62,139.8]];
+const areaM={},areaOk={};
+const AK=['name','name:zh-Hant','name:zh','amenity','shop','tourism','leisure','railway','historic','natural','cuisine','opening_hours','addr:city','addr:quarter','addr:neighbourhood','addr:block_number','addr:housenumber'];
+function areaGet(id){return areaM[id]||(areaM[id]=fetch('s-'+id+'-1.txt').then(r=>{if(!r.ok)throw 0;return r.text()}).then(x=>{const o=[];for(const l of x.split('\n')){const c=l.split('\t');if(c.length<4)continue;const tags={};for(let i=0;i<AK.length;i++)if(c[i+2])tags[AK[i]]=c[i+2];if(tags.name)o.push({lat:+c[0],lon:+c[1],tags,s:subTag(tags)})}areaOk[id]=1;return o}).catch(e=>{delete areaM[id];throw e}))}
+const areasIn=b=>AREA.filter(a=>a[1]<=b.getNorth()&&a[3]>=b.getSouth()&&a[2]<=b.getEast()&&a[4]>=b.getWest());
+function covered(b){const A=areasIn(b);if(!A.length||A.length>6)return false;const s=b.getSouth(),w=b.getWest(),dy=(b.getNorth()-s)/8,dx=(b.getEast()-w)/8;
+ for(let i=0;i<=8;i++)for(let k=0;k<=8;k++){const y=s+dy*i,x=w+dx*k;if(!A.some(a=>y>=a[1]&&y<=a[3]&&x>=a[2]&&x<=a[4]))return false}return true}
+async function localEls(b,ok){const L0=await Promise.all(areasIn(b).map(a=>areaGet(a[0])));const o=[],s=b.getSouth(),n=b.getNorth(),w=b.getWest(),e=b.getEast();for(const l of L0)for(const x of l)if(x.lat>=s&&x.lat<=n&&x.lon>=w&&x.lon<=e&&ok(x))o.push(x);return o}
+/* 關鍵字比對：和線上搜尋同一套規則 */
+function kwTest(k,v){const esc0=k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),re=new RegExp(esc0+(v.n?'|'+v.n:''),'i'),ce=v.c?new RegExp(v.c,'i'):null,m=v.t&&v.t.match(/^(\w+)(=|~)"?(.*?)"?$/),te=m&&(m[2]==='='?new RegExp('^'+m[3]+'$'):new RegExp(m[3]));
+ return({tags:t})=>re.test(t.name)||re.test(t['name:zh-Hant']||'')||re.test(t['name:zh']||'')||!!(ce&&ce.test(t.cuisine||''))||!!(te&&te.test(t[m[1]]||''))}
+async function localKw(q,b){if(!covered(b))return null;const d=q.kw&&Object.entries(KW).find(([key])=>q.kw.includes(key));try{const l=await localEls(b,q.sub?x=>x.s===q.sub:kwTest(q.kw,d?d[1]:{}));return l.length>=(navigator.onLine?3:0)?{elements:l}:null}catch(e){return null}}
+/* 其他地區：查過的範圍存 30 天，下次直接顯示 */
+let ovI;try{ovI=JSON.parse(localStorage.getItem('jp-ov'))||[]}catch(e){ovI=[]}
+async function ovGet(n,b){const now=Date.now(),h=ovI.find(o=>o.n===n&&now-o.t<2592e6&&o.b[0]<=b.getSouth()&&o.b[1]<=b.getWest()&&o.b[2]>=b.getNorth()&&o.b[3]>=b.getEast());if(!h||!('caches'in window))return null;
+ try{const r=await(await caches.open('ov-v1')).match('ov-'+h.k);return r?{b:h.b,elements:await r.json()}:null}catch(e){return null}}
+async function ovPut(n,b,els){if(!('caches'in window))return;try{const c=await caches.open('ov-v1'),k=Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+ await c.put('ov-'+k,new Response(JSON.stringify(els.map(e=>({lat:e.lat??e.center?.lat,lon:e.lon??e.center?.lon,tags:e.tags})))));ovI.unshift({k,n,b:[b.getSouth(),b.getWest(),b.getNorth(),b.getEast()],t:Date.now()});for(const o of ovI.splice(80))c.delete('ov-'+o.k);localStorage.setItem('jp-ov',JSON.stringify(ovI))}catch(e){}}
+/* 事先把行程城市與目前畫面的資料放進記憶體 */
+const saveNet=()=>{const c=navigator.connection;return!!(c&&(c.saveData||/2g/.test(c.effectiveType||'')))};
+function warm(l){if(!saveNet())l.forEach(a=>areaGet(a[0]).catch(()=>{}))}
+setTimeout(()=>warm(AREA.filter(a=>S.items.some(x=>x.lat!=null&&x.lat>=a[1]&&x.lat<=a[3]&&x.lng>=a[2]&&x.lng<=a[4])).slice(0,8)),2500);
+function warmView(){if(map.getZoom()>=12)warm(areasIn(map.getBounds()).slice(0,4))}
 
 /* ===== 事件 ===== */
 function tab(v){if(v===true)v='map';if(v===false)v='plan';[['plan','tabPlan','planV'],['pick','tabPick','pickV'],['map','tabMap','mapV'],['exp','tabExp','expV'],['chk','tabChk','chkV']].forEach(([k,b,s])=>{$(b).setAttribute('aria-selected',k===v);$(s).hidden=k!==v});if(v==='map'&&map)map.invalidateSize({pan:false});

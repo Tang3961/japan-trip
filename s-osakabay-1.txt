@@ -1,0 +1,465 @@
+34.65194	135.42793	プリアムーリエ号火災事故犠牲者追悼の碑								memorial
+34.65137	135.42835	明治天皇行幸記念碑聖躅								memorial
+34.65106	135.43278	旅籠屋大阪港店					motel
+34.65250	135.43008	ハaハaハa			restaurant
+34.65515	135.42992	天保山ハーバービレッジ					attraction
+34.65579	135.42981	串まる			restaurant
+34.65493	135.42863	スターバックス			cafe							coffee_shop
+34.65517	135.42891	海遊館オフィシャルミュージアムショップ				gift
+34.65506	135.42876	DRINK STAND SEA SAW			fast_food
+34.65520	135.42888	海遊館オフィシャルショップ				gift
+34.65387	135.42965	お菓子ミュージアム天保山					museum
+34.65570	135.42961	スギドラッグ				chemist							Mo-Su 10:00-21:00
+34.65556	135.43010	森野サンプル				gift
+34.65579	135.43001	サーティワンアイスクリーム			ice_cream
+34.65574	135.43008	ミスタードーナツ			fast_food							donut
+34.65571	135.43014	ウェンディーズ・ファーストキッチン			fast_food							friture
+34.65536	135.43002	Mother Moon Cafe			cafe
+34.65549	135.42988	ココス			restaurant							western;japanese
+34.65580	135.42977	オランダ館				gift
+34.65807	135.43271	天保山									peak
+34.65257	135.43025	築港麺工房			restaurant
+34.65804	135.43264	明治天皇行幸記念碑								memorial
+34.65579	135.43034	会津屋		會津屋	fast_food							takoyaki
+34.65247	135.43143	glögg				variety_store	gallery
+34.65290	135.43392	猫処 にゃんすか亭			cafe
+34.65288	135.43389	café イデア			cafe
+34.65393	135.43441	大阪港							station
+34.65537	135.43209	雪花の郷			ice_cream
+34.65528	135.43213	レアトレア				clothes
+34.65490	135.43235	ロマン			cafe
+34.65486	135.43237	春一番			restaurant							ramen	11:00-22:00
+34.65479	135.43242	はや			restaurant							barbecue
+34.65475	135.43240	セブン-イレブン				convenience							24/7
+34.65467	135.43295	9 Borden COFFEE			cafe								"PH,Mo-Su 07:30-18:00"
+34.65450	135.43259	ペキンえん			restaurant							chinese
+34.65444	135.43262	古今			pub
+34.65442	135.43264	SAGARMATHA			restaurant							indian	11:00-23:00
+34.65432	135.43267	コクミン				chemist
+34.65403	135.43286	かどや			restaurant							japanese
+34.65397	135.43287	築港横丁			restaurant
+34.65387	135.43345	ローソン				convenience							24/7
+34.65367	135.43452	ローソンストア100				convenience							24/7
+34.65701	135.43280	天保山跡								monument
+34.65616	135.43045	レゴランド・ディスカバリー・センター大阪		大阪樂高樂園			theme_park
+34.65348	135.43433	Papas			cafe
+34.65336	135.43442	静月				confectionery
+34.65316	135.43423	オオサワ			pub
+34.65404	135.43250	千両寿司			restaurant
+34.65253	135.43411	COFFEE SHOP MARUKA			cafe
+34.65234	135.43367	デイリーヤマザキ				convenience
+34.65403	135.43329	FUJIYA			cafe
+34.65417	135.43321	浅草茶屋 たばねのし				pastry
+34.65406	135.43258	弁天町 番屋			restaurant							noodle
+34.65415	135.43278	居心伝			pub
+34.65388	135.43338	たこ焼ゆかり			fast_food							takoyaki
+34.65453	135.43300	芝苑			pub
+34.65457	135.43298	創作料理　帆			restaurant							japanese
+34.65441	135.43308	オーションビューⅡ			restaurant							omurice
+34.65434	135.43313	麺めん亭			restaurant							noodle
+34.65395	135.43370	ゆうゆう			pub
+34.65571	135.43236	鳥貴族			pub								16:00-23:00
+34.65680	135.43192	ドルチェ				pastry
+34.65683	135.43182	憩			cafe
+34.65359	135.43428	やきとり大吉			pub
+34.65351	135.43496	えっちゃん			restaurant							japanese
+34.65359	135.43490	みずさき薬局				chemist
+34.65365	135.43487	うしお薬局				chemist
+34.65242	135.43132	オムライスの店 レストラン オーションビュー			restaurant
+34.65780	135.43295	西村捨三翁								memorial
+34.65776	135.43288	大阪築港基石								memorial
+34.65707	135.43180	OSAKA WORLD SAIL 83								memorial
+34.65789	135.43260	日中友好の碑 彰往察来								memorial
+34.65774	135.43300	西村捨三翁顕彰碑								memorial
+34.65742	135.43206	樹木記念碑								memorial
+34.65313	135.43503	潜水艦殉難者碑								memorial
+34.65318	135.43513	四国八十八ヶ所お砂踏所								memorial
+34.65315	135.43511	西国三十三所石佛霊場築港高野山								memorial
+34.65315	135.43510	百度石・両面地蔵尊								memorial
+34.65300	135.43526	浪曲塔								memorial
+34.65702	135.43185	天保山公園石碑								memorial
+34.65295	135.43524	鯖大師手引真像					artwork			memorial
+34.65703	135.43305	旧町名継承碑「天保町」								memorial
+34.65312	135.43500	大阪港湾労働殉職者の碑								memorial
+34.65506	135.43200	一平			restaurant							japanese
+34.65520	135.43190	BAR URIZUN			bar
+34.65304	135.43349	白馬			cafe
+34.65291	135.43354	株式会社港文庫				books
+34.65370	135.43143	スリーエイト			cafe
+34.65340	135.43094	つるや			restaurant							japanese
+34.65337	135.43096	泰県			restaurant							chinese
+34.65375	135.43470	P&Pさんこー				electronics
+34.65420	135.43435	ポート			cafe
+34.65567	135.43238	FUN SPACE CAFE			cafe
+34.65563	135.43240	喫茶NON			cafe
+34.65525	135.43264	こばんざめ			restaurant							japanese
+34.65515	135.43269	丹頂			restaurant							ramen
+34.65497	135.43279	もり家			pub
+34.65510	135.43224	大和苑			restaurant							barbecue
+34.65349	135.43433	NITO COFFEE&CRAFT BEER Chikko			cafe
+34.65596	135.43077	ファミリーマート				convenience
+34.65430	135.43315	ほっかほっか亭			fast_food							japanese	10:00-22:00
+34.65437	135.43311	味一			restaurant							korean
+34.65450	135.43293	旧町名継承碑『二条通一〜四丁目』								memorial
+34.65463	135.43295	九九雲			restaurant							ramen
+34.65451	135.43258	サンデリカ			fast_food							juice;lemonade
+34.65500	135.43276	大阪港焼肉 縁			restaurant							barbecue
+34.65521	135.43265	花信風 麻辣湯			restaurant							chinese
+34.65517	135.43267	HASAMUN KURODONY			fast_food							burger
+34.65506	135.43272	Uchi COFFEE			cafe							pizza;pasta
+34.65503	135.43273	えびちゃん			restaurant							japanese
+34.65547	135.43025	ダイソー				variety_store
+34.65585	135.43036	ケンタッキーフライドチキン			fast_food							chicken
+34.65592	135.43071	天保山アニパ					zoo
+34.65640	135.43198	竜宮					guest_house
+34.65649	135.43181	モドキびより			cafe
+34.65669	135.43188	今昔荘 大阪 天保山					guest_house
+34.65673	135.43182	ふるさと			pub
+34.65640	135.43188	グリーンズ		素食Greens	restaurant								Mo-Fr 11:30-14:00
+34.65389	135.43160	紀州			pub								"Mo-We,Fr-Su 16:00-23:00"
+34.65351	135.43155	な・ん・くるないさー			pub
+34.65499	135.43224	MEGALO				clothes
+34.65340	135.43482	Kottee			cafe								"Su-Tu, Th 10:00-18:00; Fr-Sa 10:00-18:00, 20:00-22:00"
+34.65186	135.43708	LA VIE Osaka			restaurant							french
+34.65164	135.43723	AKARENGA STEAK HOUSE			restaurant							steak_house
+34.65654	135.44230	一			pub
+34.65649	135.44233	三拍子			pub
+34.65631	135.44242	入船			restaurant							sushi
+34.65619	135.44090	ローソン				convenience
+34.65753	135.44023	旬彩味処さかえ			restaurant							japanese
+34.65308	135.43720	風水害記念塔								memorial
+34.65373	135.43696	セブン-イレブン				convenience
+34.65358	135.43835	堂島新地拾町								memorial
+34.65359	135.43840	塩魚問屋仲買								memorial
+34.65355	135.43860	うつぼ干鰯								memorial
+34.65326	135.43853	田宮忠蔵翁顕新碑								memorial
+34.65364	135.43855	堂島新地拾町								memorial
+34.65360	135.43843	うつぼ干鰯								memorial
+34.65359	135.43838	北組								memorial
+34.65358	135.43859	塩魚問屋仲買								memorial
+34.65361	135.43857	唐薬問屋								memorial
+34.65363	135.43856	南郷								memorial
+34.65333	135.43814	御由緒								memorial
+34.65359	135.43843	御成婚紀念碑								memorial
+34.65340	135.43869	神前早天修養會								memorial
+34.65418	135.43747	TOMARO					apartment
+34.65554	135.43983	こうせいらーめん			restaurant							ramen
+34.65704	135.44165	中野印舗				stationery
+34.65665	135.44060	フクオカ電機				electronics
+34.65432	135.43788	34 BAKERY & CAFE				bakery							We-Su 07:00-18:00
+34.65372	135.44403	紫留美亜			cafe
+34.65293	135.44630	珈琲館夢蘭			cafe
+34.65684	135.44684	喜たこ			fast_food
+34.65824	135.44620	讃都巣			cafe
+34.65712	135.44468	大阪王将			restaurant							japanese;chinese
+34.65812	135.44414	興隆閣			restaurant							chinese
+34.65730	135.44383	木曽谷			restaurant							japanese
+34.65440	135.44442	越智			pub
+34.65464	135.44744	願行寺			place_of_worship
+34.65403	135.44672	よしの			pub
+34.65635	135.44525	壽薬局				chemist
+34.65471	135.44452	てぃーだ			pub
+34.65504	135.44466	やぐらや			restaurant
+34.65518	135.44438	かどや			restaurant							barbecue
+34.66277	135.42963	ユニバーサルホテルグローレ					apartment
+34.66218	135.42887	桜島パークサイド・ハウス OSAKA BAY					guest_house
+34.66225	135.42795	白浪龍神大神								memorial
+34.66212	135.43226	桜島							station
+34.66526	135.43559	スペース・ファンタジー・ザ・ライド					attraction
+34.66413	135.43339	フォーティセカンド・ストリート・スタジオ ～グリーティング・ギャラリー～					attraction
+34.66437	135.43387	フィネガンズ・バー＆グリル			restaurant
+34.66502	135.43447	スタジオ・スターズ・レストラン			restaurant
+34.66509	135.43085	ディスカバリー・レストラン			restaurant
+34.66468	135.43092	フォッシル・フュエルズ			cafe
+34.66467	135.43040	ジュラシック・アウトフィッターズ				gift
+34.66440	135.43063	ジュラシック・パーク・ザ・ライド		侏儸紀公園 - 乘船遊			attraction
+34.66425	135.43142	ロンバーズ・ランディング			restaurant
+34.66410	135.43189	ワーフカフェ			cafe
+34.66410	135.43210	Happiness Cafe			restaurant
+34.66380	135.43181	The Dragon's Pearl			restaurant							chinese
+34.66374	135.43239	Sweet Surrender				gift
+34.66354	135.43230	ミニオンズ・ポップ・ショップ				gift
+34.66338	135.43230	Fun Store				gift
+34.66415	135.43298	"ルイズ N.Y, ピザパーラー"			restaurant							pizza;pasta
+34.66401	135.43287	SAIDO			restaurant							japanese
+34.66406	135.43477	ユニバーサル・スタジオ・スーベニア				gift
+34.66306	135.43237	Despicable Me: Minion Mayhem		迷你兵團調皮百厭乘車遊			attraction
+34.66501	135.43489	スペース・ファンタジー・ステーション				gift
+34.66230	135.43396	セブン-イレブン				convenience								大阪市	桜島		511	2
+34.66334	135.43265	ミニオン・ハチャメチャ・アイス					attraction
+34.66214	135.43108	ローソン				convenience
+34.66384	135.43227	Villain-Con International					attraction
+34.66536	135.43000	ロストワールド・レストラン			restaurant
+34.66806	135.43010	Pit Stop Popcorn / ピットストップ・ポップコーン			restaurant
+34.66818	135.43004	Mario Motors / マリオ・モーターズ				gift
+34.66794	135.42980	とりかえせゴールデンキノコ！クッパJr. ファイナルバトル					attraction
+34.66805	135.42992	マリオカート ～クッパの挑戦状～					attraction
+34.66778	135.43009	ノコノコ・POWブロックパンチ					attraction
+34.66816	135.43635	Hard Rock Cafe			restaurant							american	11:00-23:00
+34.66622	135.43169	ジョーズ					attraction
+34.66748	135.43141	ホグワーツ特急のフォト・オポチュニティ					attraction
+34.66819	135.43176	ハリーポッター・アンド・ザ・フォービドゥン・ジャーニー		哈利波特禁忌之旅			attraction
+34.66579	135.43343	Mel's Drive-In			fast_food
+34.66659	135.43285	Snoopy's Backlot Café			restaurant
+34.66585	135.43276	パークサイド・グリル			restaurant							stake
+34.66593	135.43259	アズーラ・ディ・カプリ			restaurant							pizza
+34.66616	135.43207	アミティ・アイスクリーム			ice_cream
+34.66564	135.43184	ボードウォーク・スナック			restaurant							pizza
+34.66572	135.43134	アミティ・ランディング・レストラン			restaurant							sandwich
+34.66596	135.43512	シネマ 4-D ストア				gift
+34.66622	135.43476	ビバリーヒルズ・ブランジェリー			cafe
+34.66622	135.43441	ピーナッツ・コーナーストア				gift
+34.66623	135.43456	キャラクターズ・フォーユー				gift
+34.66624	135.43415	イッツ・ソー・フラッフィ！				gift
+34.66623	135.43399	スタジオスタイル				gift
+34.66601	135.43363	Hello Kitty Design Studio / Hollywood Boutique Backlot				gift												6500
+34.66620	135.43340	ユニバーサル・スタジオ・セレクト				gift
+34.66661	135.43472	カリフォルニア・コンフェクショナリー				gift
+34.66679	135.43488	ロデオドライブ・スーベニア				gift
+34.66692	135.43490	ビバリーヒルズ・ギフト				gift
+34.66666	135.43529	ユニバーサル・スタジオ・ストア				gift
+34.66681	135.43219	スヌーピー・スタジオ・ストア				gift
+34.66675	135.43258	フライング・スヌーピー					attraction
+34.66696	135.43294	ハローキティのカップケーキ・ドリーム					attraction
+34.66745	135.43296	ビッグバードのビッグトップ・サーカス					attraction
+34.66753	135.43324	エルモのリトル・ドライブ					attraction
+34.66580	135.43122	アミティ・アイランド・ギフト				gift
+34.66727	135.43267	ハローキティのリボン・コレクション					attraction
+34.66736	135.43355	モッピーのバルーン・トリップ					attraction
+34.66721	135.43336	エルモのゴーゴー・スケートボード					attraction
+34.66730	135.43414	セサミのビッグ・ドライブ					attraction
+34.66730	135.43373	ウォーターガーデン					attraction
+34.66757	135.43367	クッキーモンスター・スライド					attraction
+34.66750	135.43359	アビーのマジカル・ツリー					attraction
+34.66791	135.43302	ビッグバードのビッグ・ネスト					attraction
+34.66806	135.43304	モッピーのラッキー・ダンス・パーティ					attraction
+34.66820	135.43314	エルモのバブル・バブル					attraction
+34.66816	135.43352	グローバーのコンストラクション・カンパニー					attraction
+34.66803	135.43345	アビーのマジカル・パーティ					attraction
+34.66788	135.43342	バートとアーニーのワンダー・ザ・シー					attraction
+34.66721	135.43311	Hello Kitty's Ribbon Boutique				gift
+34.66707	135.43305	Hello Kitty's Cupcake Shop			cafe
+34.66735	135.43570	スタジオギフト・イースト				gift
+34.66733	135.43479	スタジオギフト・ウエスト				gift							"Mo-Su,PH 14:00-21:00"
+34.66703	135.43531	バックロット・アクセサリー				gift
+34.66845	135.43171	ホグワーツ・キャッスル・ウォーク					attraction
+34.66890	135.43182	フィルチの没収品店				gift
+34.66748	135.43124	ゾンコの「いたずら専門店」				gift
+34.66760	135.43125	ハニーデュークス				gift
+34.66779	135.43117	三本の箒			restaurant
+34.66786	135.43129	ホッグズ・ヘッド・パブ			restaurant
+34.66810	135.43157	オリバンダーの店				gift
+34.66802	135.43157	ワイズエーカー魔法洋品店				gift
+34.66785	135.43165	グラドラグス魔法ファッション店				gift
+34.66783	135.43158	ふくろう便＆ふくろう小屋				gift
+34.66780	135.43164	ダービシュ・アンド・バングス				gift
+34.66720	135.43375	アーニーのラバーダッキー・レース					attraction
+34.66603	135.43189	ハンギング・シャーク					attraction
+34.66617	135.43387	Schwabs Pharmacy			cafe
+34.66788	135.43020	Kinopio's Cafe / キノピオ・カフェ			restaurant							マリオ・バーガー;ルイージ・バーガー;大魔王クッパ・ハンバーグステーキ;フィッシュボーン白身魚のムニエル
+34.66817	135.43044	ヨッシー・スナック・アイランド			restaurant
+34.66793	135.43052	1UP Factory / ワンナップ・ファクトリー				gift
+34.66802	135.43030	Yoshi's Adventure / ヨッシー・アドベンチャー					attraction
+34.66819	135.43668	モスバーガー			fast_food							burger	Mo-Fr 08:30-22:00
+34.66814	135.43658	スシロー		壽司郎	fast_food							sushi	"Mo-Fr 11:00-23:00; Sa-Su,PH 10:30-23:00"
+34.66811	135.43636	Rock Shop				fashion_accessories
+34.66824	135.43657	串屋物語			restaurant							japanese
+34.66820	135.43636	Red Lobster			restaurant							seafood
+34.66828	135.43652	nolboo			restaurant
+34.66831	135.43666	がんこ			restaurant							japanese
+34.66553	135.43047	Jurassic Park Gate / ジュラシッ ク パーク ゲート					attraction
+34.66584	135.43197	ドリンクカート（ボードウォーク・スナック横）			fast_food
+34.66874	135.43064	ドンキーコング・カントリー					attraction
+34.66845	135.43076	Funky's Fly'n'Buy / ファンキーコングのフライ・アンド・バイ				gift
+34.66568	135.43345	1958 Ford Edsel					attraction			vehicle
+34.66569	135.43341	1958 Chevrolet Impala Sport Coupe					attraction			vehicle
+34.66580	135.43331	1955 Chevrolet 150					attraction			vehicle
+34.66583	135.43332	1951 Mercury Coupe					attraction			vehicle
+34.66586	135.43336	1956 Ford Thunderbird					attraction			vehicle
+34.66588	135.43504	Universal Cool Japan 2026				gift
+34.66624	135.43516	Jujustu Snacks			fast_food
+34.66772	135.43016	クリボー・クルクルクランク					attraction
+34.66763	135.43028	コインスロットマシン					attraction
+34.66613	135.43378	The Darkroom			cafe													6646
+34.66616	135.43257	ユニバーサルワンダーランド前フードカート			fast_food							チュリトス
+34.66624	135.43278	ユニバーサルワンダーランド横ポップコーンカート			fast_food							ポップコーン
+34.65873	135.44758	ほっかほっか亭			fast_food							japanese
+34.65876	135.44762	得正カレー			restaurant							curry
+34.66010	135.44955	濱			restaurant
+34.65907	135.44831	ファミリーマート				convenience
+34.66086	135.44881	朝潮橋							station
+34.66261	135.44832	さかいでんき				electronics
+34.66307	135.44876	ゴトウ				supermarket
+34.66284	135.44892	朝日湯			public_bath
+34.66507	135.44825	ナカニシ薬局				chemist
+34.66060	135.44470	デザートプレイスシキサイ				confectionery							Mo-Su 11:00-18:00
+34.65963	135.44959	イキミ薬局			pharmacy											三先二丁目	13	25
+34.65896	135.44807	たこやき風風			fast_food
+34.66794	135.43868	ユニバーサルシティ	環球城	环球城					station
+34.66813	135.43806	ローソン				convenience
+34.66854	135.43754	TAKOPA			food_court							takoyaki	Mo-Su 11:00-22:00
+34.66793	135.43694	Wolfgang Puck Pizza Bar			restaurant
+34.66811	135.43754	タリーズコーヒー			cafe							coffee_shop
+34.66822	135.43853	神座			restaurant							ramen
+34.66799	135.43834	スターバックス			cafe							coffee_shop
+34.66775	135.43679	ローソン				convenience							24/7
+34.66829	135.43860	サイゼリヤ			restaurant							italian	09:30-23:00	大阪市	島屋	6	2	82
+34.66808	135.43864	セブン-イレブン				convenience
+34.66833	135.43739	マクドナルド			fast_food							burger	06:30-22:00
+34.66847	135.43718	ホテル近鉄ユニバーサル・シティ					hotel
+34.66826	135.43698	FUN FUN			fast_food							japanese	09:00-22:00
+34.66821	135.43698	ポップコーンパパ				confectionery							09:00-22:00
+34.66839	135.43768	Universal Studios Store				gift							08:00-22:00
+34.66859	135.43769	マツモトキヨシ			pharmacy								10:00-22:00
+34.66869	135.43756	ローソン				convenience
+34.66839	135.43741	551 蓬莱			fast_food							chinese	10:00-22:00
+34.66823	135.43681	牛カツ京都勝牛			restaurant							japanese	Mo-Fr 10:00-23:00
+34.66828	135.43718	Little Osaka				gift							10:00-22:00
+34.66823	135.43714	MOMI&TOY’S			fast_food							juice	10:00-22:00
+34.66827	135.43706	umum good burritos!			restaurant							american
+34.66801	135.43726	貢茶		貢茶	cafe							bubble_tea
+34.66844	135.43742	好			restaurant							chinese
+34.66845	135.43794	サンマルクカフェ			cafe							coffee_shop	07:00-22:30
+34.66787	135.43678	SHAKE SHACK			fast_food
+34.66844	135.43815	Gap				clothes
+34.66849	135.43746	杵屋麦丸			restaurant
+34.66857	135.43750	ネネチキン			restaurant
+34.66828	135.43853	びっくりドンキー			restaurant							burger
+34.66838	135.43826	e-smile mart				clothes
+34.66822	135.43707	ユニバーサル・スタイル・ストア				fashion_accessories
+34.66817	135.43677	Bistro 309 Avenue			restaurant
+34.66833	135.43680	しのぶ庵			restaurant							japanese
+34.66839	135.43765	鎌倉パスタ			restaurant							italian
+34.66846	135.43766	Fujin Raijin RA-MEN			restaurant							noodle
+34.66840	135.43775	Kobe Motomachi Doria			restaurant
+34.66849	135.43787	ポムの樹			restaurant
+34.66842	135.43829	Bubba Gump Shrimp Company			restaurant							seafood
+34.66848	135.43819	Moana Kitchen			restaurant
+34.66862	135.43747	Shabu sai			restaurant							japanese
+34.66856	135.43744	いなば和幸			restaurant							japanese
+34.66868	135.43760	Yakiniku Karubi Champ			restaurant
+34.66856	135.43782	Fugetsu USA			restaurant							japanese
+34.66852	135.43790	Gottie's Beef			restaurant
+34.66840	135.43729	イーポック			restaurant
+34.66840	135.43729	大戸屋ごはん処			restaurant							japanese
+34.66854	135.43774	21時にアイス			ice_cream
+34.66851	135.43747	会津屋			restaurant							japanese
+34.66857	135.43748	道頓堀くくる			restaurant							japanese
+34.66860	135.43751	甲賀流			restaurant							japanese
+34.66864	135.43756	あべのたこやき　やまちゃん			restaurant							japanese
+34.66863	135.43764	たこ焼　十八番			restaurant							japanese
+34.66865	135.43769	たこ焼き玉屋			restaurant							japanese
+34.66794	135.43748	アーカラ			restaurant
+34.66776	135.43720	ザ パーク フロント ホテル アット ユニバーサル・スタジオ・ジャパン					hotel
+34.67531	135.44298	J-Hoppers					hostel
+34.67720	135.44299	本真寺			place_of_worship
+34.67655	135.44205	泰県			restaurant
+34.67646	135.44212	焼き肉 かも川			restaurant
+34.67705	135.44140	やっこ			restaurant							japanese
+34.67702	135.44146	肉食酒場 はらぺこピエトリン			pub								"Mo-Sa 11:30-14:00,17:00-22:00; Su off; PH 17:00-22:00"
+34.67704	135.44161	一笑閣			restaurant							chinese
+34.67634	135.44007	ファミリーマート				convenience							24/7
+34.67242	135.44217	ファミリーマート				convenience
+34.67303	135.44322	西成線列車脱線火災事故慰霊碑								memorial
+34.67611	135.44233	鳴門屋食堂			restaurant							japanese
+34.67621	135.44101	ファミリーマート				convenience							24/7
+34.67362	135.44402	安治川口							station
+34.67527	135.44541	居酒屋 夢咲亭2号店			bar
+34.67382	135.44410	セブン-イレブン				convenience
+34.67593	135.44607	重修桜堤碑								memorial
+34.67828	135.44510	本家かまどや			fast_food							japanese	Mo-Sa 09:00-21:00; Su 09:00-14:00
+34.67435	135.44761	ひなたの湯　大阪ユニバーサルベイサイド			public_bath
+34.67823	135.44401	ニュー丹波			pub
+34.67995	135.44984	焼肉屋みや牛			restaurant							barbecue
+34.64205	135.43639	港大橋臨海緑地						park
+34.65596	135.43016	天保山マーケットプレース		天保山市場街		mall							Mo-Su 11:00-20:00	港区 (Minato Ward)				1-1-10
+34.65323	135.42943	ホテルシーガルてんぽーざん大阪		天保山海鷗酒店			hotel
+34.65375	135.42939	大阪文化館・天保山					museum
+34.65748	135.43255	天保山公園						park
+34.65553	135.43154	熊カフェ			cafe								Tu-Su 12:00-19:00
+34.65620	135.43097	天保山大観覧車					attraction
+34.65509	135.43610	OSAKA PORT HOTEL L'ESPOIR					hotel
+34.65337	135.43377	ファミリーマート				convenience							24/7
+34.65340	135.43401	PortHOUSE					guest_house
+34.65336	135.43394	萬集楼			restaurant							chinese
+34.65399	135.43337	すき家			fast_food							beef_bowl	04:00-03:00
+34.65301	135.43500	築港高野山 釈迦院			place_of_worship
+34.65324	135.43504	善光寺			place_of_worship
+34.65395	135.43158	Spring Star					guest_house
+34.65388	135.43182	励明園					hotel
+34.65433	135.43229	スーパーナショナル				supermarket							09:00-21:45
+34.65409	135.43237	ビーハイブ			restaurant
+34.65339	135.43139	GUEST HOUSE Rice					guest_house
+34.65356	135.43178	旅館冨久家					hotel
+34.65323	135.43161	セブン-イレブン				convenience							24/7
+34.65319	135.43513	四国八十八ヶ所お砂踏所								memorial
+34.64974	135.44177	第一突堤臨港緑地						park
+34.65110	135.43808	海岸通ギャラリー・CASO					gallery
+34.65137	135.44781	路アシス広場						park
+34.65227	135.44756	八幡屋南公園						park
+34.66073	135.44630	八幡屋公園						park
+34.65548	135.44128	港晴南公園						park
+34.65319	135.43753	築港南公園						park
+34.65724	135.44004	港晴北公園						park
+34.65598	135.44247	天然温泉テルメ竜宮			public_bath								"Mo-We, Fr, Sa 15:00-23:00; Su 08:00-23:00"
+34.65335	135.43826	港住吉神社			place_of_worship
+34.65474	135.44068	港晴福祉館			restaurant								"Mo-Fr 06:30-14:00; Sa-Su,PH off"
+34.65661	135.44022	ファミリーマート				convenience
+34.65526	135.43703	焼く鳥屋			pub
+34.65314	135.43751	明治丗七八年戦没出征軍馬記念銅像								memorial
+34.65711	135.44760	入舟公園						park
+34.65429	135.44665	入舟南公園						park
+34.65857	135.44727	吉野家	吉野家	吉野家	fast_food							beef_bowl
+34.65839	135.44685	ロイヤルホスト			restaurant							japanese;italian;french
+34.65827	135.44445	セブン-イレブン				convenience							24/7
+34.65450	135.44448	稲荷温泉			public_bath
+34.65731	135.44500	ファミリーマート				convenience
+34.65682	135.44642	ナショナル				supermarket
+34.65417	135.44776	安養寺			place_of_worship
+34.65273	135.44482	ディスカウント ドラッグコスモス				chemist
+34.66229	135.42804	白浪大神鴉宮神社御旅所北港桜島神社			place_of_worship
+34.66263	135.42933	ヤマザキYショップ桜島青石店				convenience
+34.66182	135.42883	お食事処「よし田」			restaurant
+34.66493	135.42798	ローソン				convenience
+34.66159	135.42827	桜島公園						park
+34.66303	135.42947	セブン-イレブン				convenience
+34.66503	135.43439	スタジオ・スターズ・レストラン			restaurant
+34.66243	135.43458	ラ・ジェント・ホテル大阪ベイ					hotel
+34.66444	135.43437	Gramercy Park						park
+34.66129	135.43273	リーベルホテル大阪					hotel
+34.66285	135.43508	ローソン 此花桜島一丁目				convenience
+34.66467	135.43536	桜島北公園						park
+34.66860	135.43620	島屋西公園						park
+34.66562	135.43253	Central Park						park
+34.66664	135.42977	Water World					attraction
+34.66441	135.43002	Jurassic Park					attraction
+34.66689	135.43271	Hello Kitty's Corner Café			cafe
+34.66869	135.43166	ホグワーツ城								castle
+34.65917	135.44189	港晴東公園						park
+34.66108	135.44266	安治川１号港湾労働者休憩所			restaurant
+34.66259	135.44947	ファミリーマート				convenience
+34.65915	135.44931	セブン-イレブン				convenience
+34.66619	135.44949	石田公園						park
+34.66129	135.44979	ライフ				supermarket
+34.67206	135.44232	安治川口北公園						park
+34.66610	135.43789	ホテル ユニバーサル ポート					hotel
+34.66783	135.43798	ホテル京阪ユニバーサル・タワー		京阪環球影城塔樓飯店			hotel
+34.67037	135.44095	島屋南公園						park
+34.66708	135.43894	ホテル ユニバーサル ポート ヴィータ		環球影城維塔港酒店			hotel							大阪市	島屋	6	1	16
+34.66876	135.43791	オリエンタルホテル ユニバーサル・シティ		環球影城東方酒店			hotel							大阪市	島屋	6	2	78
+34.66651	135.44892	セブン-イレブン				convenience
+34.65692	135.44987	湊屋住吉神社			place_of_worship
+34.67318	135.43074	北港運河公園						park
+34.67634	135.44145	産土神社			place_of_worship
+34.67392	135.44600	恩貴島公園						park
+34.67522	135.44570	恩貴島緑地						park
+34.67658	135.44347	島屋公園						park
+34.67609	135.44509	島屋コミュニティ広場						park
+34.67757	135.44393	ファミリーマート				convenience							24/7
+34.67784	135.44317	ファミリーマート				convenience							24/7	大阪市		島屋一丁目	1	19
+34.67548	135.44316	シンプルハートホテル大阪					hotel
+34.65488	135.42892	海遊館					aquarium						Mo-Su 10:00-20:00
+34.65414	135.43785	BANDE HOTEL TENPOZAN					hotel
+34.66574	135.43260	ユニバーサル・スタジオ・ジャパン	日本環球影城	日本环球影城			theme_park							大阪市		桜島二丁目	1	33
+34.66843	135.43016	Super Nintendo World / スーパー・ニンテンドー・ワールド					attraction
+34.66891	135.43051	Donkey Kong Country / スーパードンキーコング					attraction

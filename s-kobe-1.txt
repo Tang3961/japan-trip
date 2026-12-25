@@ -1,0 +1,2614 @@
+34.66406	135.17514	兵庫津ミュージアム					museum
+34.67149	135.17597	セブン-イレブン				convenience
+34.67093	135.17644	ファミリーマート				convenience
+34.66615	135.17588	中央市場前							station
+34.66826	135.17563	妓王妓女塔								memorial
+34.66822	135.17562	花鳥のそろへば 春のくるゝかな								memorial
+34.66821	135.17561	築島寺								memorial
+34.66615	135.17614	ニューラーメンショップ オリジン			restaurant							ramen
+34.67176	135.17576	兵庫大神宮								memorial
+34.67171	135.17616	七宮神社社務所竣工記念								memorial
+34.67163	135.17570	百度石								memorial
+34.67157	135.17568	七宮神社								memorial
+34.67170	135.17621	縣社 七宮神社								memorial
+34.66481	135.21261	市民広場		市民广场					station
+34.66414	135.21266	キッチン・プラネット			restaurant
+34.67066	135.20202	"Monument ""Unloader"""								memorial
+34.66897	135.21011	みなとじま							station
+34.66930	135.21075	ダイエー グルメシティ				supermarket
+34.67055	135.21042	トーホーストア				supermarket
+34.66657	135.21063	華苑			restaurant							chinese
+34.66691	135.21101	ローソン				convenience
+34.66970	135.20946	ファミリーマート				convenience
+34.66821	135.21387	点心居酒屋 Q包			pub
+34.66807	135.21356	地鶏亭 こにし			pub
+34.66466	135.21699	南公園							station
+34.66428	135.21854	Ikea Cafe			restaurant
+34.66251	135.22003	Mao Cafe			cafe								Mo-Su 11:00-18:30
+34.66104	135.22271	ファミリーマート				convenience
+34.66946	135.21714	中埠頭							station
+34.66863	135.21589	ASICS Museum					museum						Tu-Sa 10:00-17:00	Kobe	Minatojima-Nakamachi 7-chome		1	1
+34.66940	135.21757	ほっかほっか亭			fast_food							japanese	09:00-21:00
+34.66831	135.21414	チャイニーズダイニング チリケン			restaurant							chinese
+34.67799	135.17965	ローソン				convenience
+34.67511	135.17850	ファミリーマート				convenience
+34.67819	135.17715	らーめん会			restaurant
+34.67709	135.17609	ファミリーマート				convenience
+34.67765	135.17728	和食堂 さく			restaurant
+34.67613	135.17535	一心			restaurant							sushi
+34.67595	135.17514	ふんどし			pub
+34.67619	135.17510	スギ薬局			pharmacy
+34.67831	135.17752	魚河岸屋			pub
+34.67518	135.17615	本町公園						park					24/7	神戸市	本町	2丁目	3-38
+34.67717	135.17680	海月食堂			restaurant							chinese
+34.67817	135.17661	だるま堂薬局			pharmacy
+34.67744	135.17740	神起			fast_food							noodle;ramen
+34.67772	135.17728	フアン			cafe							coffee_shop
+34.67779	135.17755	優翔			pub
+34.67785	135.17756	汐の風			pub
+34.67794	135.17759	れんが家			pub
+34.67790	135.17758	Woo			pub							korean
+34.67817	135.17768	踊屋			restaurant							barbecue
+34.67790	135.17680	さくら薬局			pharmacy
+34.67758	135.17683	和彩キッチン 直			pub											相生町四丁目	7	16
+34.67735	135.17650	ミカド			cafe
+34.67723	135.17666	まつむら			pub
+34.67698	135.17638	満園			restaurant							chinese
+34.67541	135.17532	alto			pub
+34.67719	135.17730	ダイニング小麦			restaurant
+34.67713	135.17729	生そば 芯			restaurant							soba
+34.67551	135.17729	セブン-イレブン				convenience
+34.67526	135.17732	酒場オムロ			pub
+34.67598	135.17843	餃子の満州亭			restaurant							gyoza
+34.67730	135.17755	くいにきいや			pub
+34.67834	135.17702	珠のれん			pub
+34.67352	135.17689	平經俊之墳								memorial
+34.67353	135.17669	鎮守稲荷神社			place_of_worship
+34.67633	135.17792	燗+vino			bar
+34.67629	135.17790	洋食の藤			restaurant
+34.67745	135.17758	秀蘭			bar
+34.67745	135.17760	Zen			bar
+34.67405	135.17640	la vie de H			cafe
+34.67398	135.17510	魚銀			restaurant
+34.67348	135.17686	百度石								memorial
+34.67799	135.17785	とり丸			pub
+34.67712	135.17750	三角堂			restaurant							japanese
+34.67606	135.17550	八喜為			pub
+34.67604	135.17553	酒月			pub
+34.67789	135.18224	モズライト カフェ			cafe
+34.67791	135.18343	神戸煉瓦倉庫 HARBOR STORES				mall
+34.67824	135.18188	キロストア				clothes
+34.67782	135.18341	NAGASAWA神戸煉瓦倉庫店				stationery
+34.67782	135.18353	Cafe restaurant RED BRICK1898			cafe
+34.67807	135.18348	the old spaghetti factory			restaurant							pasta	"Mo-Fr 11:00-15:00, 17:00-21:00; Sa-Su 11:00-21:00"
+34.67810	135.18330	Goodays Department			cafe
+34.67742	135.18317	8時間労働発祥の地の碑								memorial
+34.68069	135.17589	湊川神社宝物殿					museum
+34.68047	135.17770	ファミリーマート				convenience							24/7
+34.68131	135.17708	ファミリーマート				convenience
+34.68266	135.17987	MIXPLUS BAKERY				bakery							"Mo-Fr 08:00-22:00; We off; Sa,Su 10:00-20:00"
+34.68353	135.18003	ココカラファイン			pharmacy
+34.67930	135.17840	ドトールコーヒーショップ			cafe							coffee_shop		神戸市		相生町三丁目	1	2
+34.67929	135.17828	神戸							station
+34.67999	135.17559	高速神戸							station
+34.68074	135.17641	湊川神社								memorial
+34.68099	135.17615	従是楠公石碑道								memorial
+34.68100	135.17657	嗚呼忠臣楠子之墓								memorial
+34.68099	135.17661	史蹟 楠木正成墓碑								memorial
+34.68143	135.17570	百度石								memorial
+34.67888	135.18039	ハーバーセンター				mall
+34.67962	135.17766	オーエスドラッグ			pharmacy								Mo-Su 10:00-19:45
+34.67931	135.17830	ミスタードーナツ			fast_food							donut	"Mo-Fr 07:00-21:00; Sa-Su,PH 08:00-21:00"
+34.67925	135.17807	コーヨー				supermarket
+34.68050	135.17851	大垣書店				books
+34.68025	135.17850	スタンダードプロダクツ				variety_store
+34.68028	135.17832	マツモトキヨシ				chemist
+34.68008	135.17827	成城石井				supermarket
+34.67956	135.17806	神戸フードテラス			food_court
+34.67911	135.17820	ビエラ神戸				mall
+34.68013	135.17839	プリコ神戸				mall
+34.67992	135.17821	セブン-イレブン				convenience							"Mo-Su,PH 06:30-23:30"
+34.67993	135.17810	スターバックス			cafe							coffee_shop	Mo-Fr 07:00-22:00; Sa 08:00-22:00
+34.67968	135.18080	万葉倶楽部			public_bath
+34.67872	135.17975	神戸マリオットホテル					hotel							神戸市		東川崎町1丁目	3	5
+34.68094	135.17937	セブン-イレブン				convenience
+34.67970	135.17907	デュオこうべ浜の手				mall
+34.67888	135.18075	ファミリーマート				convenience
+34.68090	135.17503	Pasto				bakery
+34.67955	135.18094	プロメナ神戸フードコート			food_court
+34.67851	135.18031	神戸ハーバーランド					attraction
+34.67860	135.18053	サイゼリヤ			restaurant							italian	11:00-23:00	神戸市		東川崎町一丁目	3	3
+34.67861	135.18015	しまむら				clothes							10:00-20:00	神戸市		東川崎町一丁目	3	3
+34.68422	135.17825	公楽			restaurant							soba;japanese;noodles	Mo-Fr 11:00-16:00			北長狭通八丁目	8	11
+34.68409	135.17882	西元町コロッケ			fast_food							friture;japanese	Mo-Su 10:00-22:00			北長狭通七丁目	3	4
+34.68487	135.17887	ティールーム ココ			cafe
+34.68353	135.17940	創作料理 がんばり屋			restaurant
+34.68369	135.17937	セブン-イレブン 神戸西元町店				convenience							24/7
+34.68400	135.17912	大輪田			restaurant
+34.68452	135.17773	パン工房 えびす				bakery
+34.68482	135.17723	呉服中井				clothes
+34.68383	135.17925	みわ寿司			restaurant
+34.68449	135.17836	サツマ薬局 総本店			pharmacy
+34.68393	135.17915	牛のマークのえびすや			restaurant
+34.68419	135.17833	フレンド			cafe
+34.68399	135.17866	近江亭 華			restaurant
+34.68449	135.17777	ふみつき。			restaurant							japanese
+34.68436	135.17844	喫茶室 きっさこ			cafe
+34.68387	135.17868	Store Pukui				clothes
+34.68348	135.17843	酒之灘屋			bar
+34.68354	135.17830	炭火七輪焼肉 糸桜			restaurant
+34.68435	135.17778	純			restaurant
+34.68415	135.17573	大野商店				supermarket
+34.68471	135.17586	報恩寺			place_of_worship
+34.68069	135.17803	串かつの店　あらきや			pub
+34.68076	135.17797	福満園			restaurant							chinese
+34.68336	135.17995	明治維新開港当時関門跡								memorial
+34.68293	135.17969	兵庫縣里程元標								memorial
+34.67852	135.17758	小だるま			pub
+34.68044	135.17696	希望軒			restaurant							noodle	"Mo-Su,PH 11:30-01:00"
+34.68048	135.17703	宮本むなし			restaurant								24/7
+34.68132	135.17728	すき家			fast_food							beef_bowl
+34.67900	135.17889	ハーバーランド	海港園地	海港园地					station
+34.68418	135.17985	西元町							station
+34.68009	135.17525	天ぷら・立ち呑み 國			pub							tenpura
+34.68021	135.17738	コーヒーショップ コウベ			cafe							coffee_shop
+34.68028	135.17742	出雲食堂			restaurant
+34.68060	135.17762	Centurion Hotel Grand					hotel
+34.68188	135.17627	喫茶たか			cafe
+34.68463	135.17808	ジョイエール				supermarket
+34.68474	135.17630	Cafe Terrace OK			cafe
+34.68099	135.17782	咖哩館			restaurant							curry
+34.68170	135.17646	海蓮丸			restaurant							sushi
+34.68194	135.17806	ナマステ ガネーシャ マハル			restaurant							indian
+34.68187	135.17798	農業高校レストラン			restaurant
+34.68194	135.17725	幸屋			fast_food							noodle
+34.68222	135.17647	RICKY			cafe
+34.68245	135.17696	ヤクエイ橘調剤薬局			pharmacy
+34.68306	135.17780	SAY YAN			restaurant							chinese
+34.68307	135.17783	藤			cafe
+34.68368	135.17673	喫茶Port			cafe
+34.67851	135.17710	珈琲館			cafe							coffee_shop	Mo-Fr 07:00-18:00; Sa 11:00-17:00	神戸市		相生町4丁目	4	17
+34.68419	135.17744	出雲大社神戸分祠			place_of_worship
+34.67965	135.17563	セブン-イレブン				convenience
+34.67855	135.17792	エキマエスタンド			pub
+34.67862	135.17794	ズドコノン			pub
+34.68327	135.17811	茶茶			cafe							coffee_shop
+34.68039	135.17515	コンフィチュール・カジュー神戸				deli
+34.68036	135.17510	ケシパールスタンド			cafe							coffee_shop
+34.68047	135.17501	お好焼 ふじ			restaurant
+34.68079	135.17513	ふるもと珈琲店			cafe							coffee_shop	Mo-Fr 08:30-18:30; Sa 09:00-18:30; PH 09:00-18:30	神戸市		多聞通4丁目	4	11
+34.68478	135.17731	オカダ食品 食事処			restaurant							barbecue
+34.68458	135.17765	KR食堂			restaurant							asian
+34.68159	135.17763	八角			restaurant							chinese
+34.67956	135.17713	デュオこうべ山の手				mall
+34.68009	135.17910	ホリーズカフェ			cafe
+34.68492	135.17553	POLA大倉山				cosmetics
+34.68207	135.17793	天理教 兵庫中央分教会			place_of_worship
+34.68053	135.17770	鳥貴族			bar
+34.67997	135.17505	レストラン アオイ			restaurant							french
+34.68138	135.17855	神戸麦酒			restaurant
+34.68117	135.17844	PIZZA & TAPAS ZZINO			restaurant							italian
+34.68231	135.17788	10/1			pub
+34.67936	135.17913	EXCELSIOR CAFFE			cafe							coffee_shop	Mo-Fr 07:00-21:00; Sa-Su 07:30-21:00; PH 08:00-21:00
+34.67938	135.17914	マクドナルド			fast_food							burger
+34.67966	135.17889	キャンドゥ				variety_store
+34.67938	135.17896	ココカラファイン			pharmacy
+34.67964	135.17584	SKホテル神戸駅前					hotel
+34.67864	135.17723	おいでんか			pub							yakitori
+34.68205	135.17969	倭			restaurant							udon
+34.68106	135.17999	神戸ホテルジュラク					hotel
+34.68248	135.17971	CoCo壱番屋			restaurant							curry;japanese
+34.68269	135.17989	本家かまどや			fast_food							japanese
+34.67944	135.17834	セブン-イレブン				convenience
+34.67993	135.17847	ユニクロ				clothes
+34.68079	135.17771	吉鳥			pub							yakitori
+34.67971	135.17514	ハンバーグステーキ			restaurant
+34.67997	135.17674	日日是 神戸 段			pub
+34.68469	135.17528	日露戦没記念燈								memorial
+34.68454	135.17537	百度石								memorial
+34.68460	135.17541	櫻樹寄進銘								memorial
+34.68463	135.17513	再建記念								memorial
+34.68466	135.17541	祭事歴								memorial
+34.68466	135.17545	八宮神社								memorial
+34.68477	135.17560	照山ゴム印店				stationery
+34.68483	135.17503	村社 八宮神社								memorial
+34.67937	135.17753	三宮一貫楼			fast_food							chinese
+34.67965	135.17809	吉野家	吉野家	吉野家	fast_food							beef_bowl
+34.67956	135.17704	和牛の郷キッチン			restaurant
+34.68003	135.17517	Tea & Snack YALE			cafe
+34.67934	135.18500	びっくりドンキー			restaurant							burger
+34.67948	135.18475	ブラジリアーノ			restaurant
+34.68490	135.18239	ローソン				convenience
+34.67947	135.18221	サンクス				convenience
+34.68016	135.18407	Snoopy Town Shop				gift
+34.68006	135.18399	しゃぽーるーじゅ			restaurant
+34.67968	135.18473	エッグスンシングス			cafe							crepe
+34.67921	135.18161	ユニクロ				clothes
+34.68009	135.18255	H＆M				clothes
+34.68032	135.18394	Butter			restaurant							pancake
+34.68036	135.18291	Global Work				clothes
+34.67909	135.18254	Gap				clothes
+34.67959	135.18196	Zara				clothes
+34.67929	135.18184	Dipper Dan			fast_food							crepe
+34.67930	135.18170	トイザらス				toys
+34.68023	135.18278	ソフマップ				electronics							11:00-20:00	神戸市		東川崎町一丁目	7	2
+34.68492	135.18341	アンダーグラウンドベーカリー				bakery							"Tu, Th, Sa 11:00-12:00"			栄町通五丁目	1	1
+34.67844	135.18228	カルメニ				mall
+34.67915	135.18158	ファミリーマート				convenience
+34.68461	135.18395	健民ダイニング			restaurant
+34.68262	135.18120	ローソン				convenience
+34.68462	135.18217	ほっともっと			fast_food							japanese
+34.68423	135.18181	米処 穂			fast_food							japanese
+34.67934	135.18237	スターバックス			cafe							coffee_shop
+34.67947	135.18298	コムサイズム				clothes
+34.67970	135.18479	Egg’n Things			cafe
+34.68041	135.18451	The Oyster Bar Kobe			restaurant
+34.67987	135.18474	Real Dining Cafe			cafe
+34.68008	135.18464	スターバックス			cafe							coffee_shop
+34.68024	135.18458	Fishderman's Market			restaurant
+34.68214	135.18351	ダイソー				variety_store
+34.67979	135.18409	ルーマニア料理 Conte			restaurant							european	Mo-Su 11:00-21:00	神戸市	東川崎町	1丁目
+34.68645	135.18040	ファミリーマート				convenience							24/7
+34.68520	135.17716	おおもりめしのこふじ			restaurant
+34.68507	135.17887	洋食の朝日			restaurant							curry;friture;japanese	Mo-Fr 11:00-15:00			下山手通八丁目	7	7
+34.68767	135.17881	ライフ				supermarket
+34.68894	135.17991	ケーキハウス フォンテーヌブロー				confectionery							We-Mo 10:00-21:00			花隈町	33	12
+34.68879	135.17997	洋食ますだ			restaurant							friture;japanese;curry;grill	"Mo-Sa 11:30-15:00, 17:30-20:00"			花隈町	33	12
+34.68936	135.17976	丼丸 県庁前店			fast_food							japanese;sushi;fish	Mo-Su 11:00-21:00			下山手通六丁目	3	9
+34.68722	135.17703	寿司 伊賀富			restaurant							sushi;friture;japanese;noodles;fish	Mo-Su 11:00-19:30			下山手通八丁目	20	11
+34.68929	135.17914	マルシェ			restaurant							friture;japanese;curry	Mo-Sa 11:30-15:00			下山手通六丁目	4	6
+34.69029	135.18098	丸高中華そば神戸二宮 県庁前店			restaurant							ramen;chinese	"Mo-Sa 11:00-16:00,17:00-21:00; Su off"			下山手通六丁目	2	6
+34.69043	135.18033	クアトロ			restaurant							friture;japanese;italian;grill	"Tu-Sa 11:30-15:00, 17:30-22:00; Su 11:30-15:00"			元町通三丁目	12	3
+34.68690	135.17782	関西グロサリー ノバンノ			restaurant
+34.68601	135.17737	コーヒーショップ マルコ			cafe							coffee_shop
+34.68620	135.17820	光麟			restaurant							chinese
+34.68541	135.17776	ひととき			bar
+34.68540	135.17828	幸福そば			restaurant
+34.68545	135.17845	正念寺			place_of_worship
+34.68527	135.17926	満月			restaurant							barbecue
+34.68538	135.17941	トラットリア ステラ			restaurant
+34.68506	135.17924	Tea Room BON			cafe
+34.68712	135.17969	こやま			cafe
+34.68562	135.17836	山手教会			place_of_worship
+34.68744	135.18109	珈琲 利休庵			cafe
+34.68661	135.17934	誓願寺			place_of_worship
+34.68596	135.18077	元町ちから餅 ロイヤル花隈店			restaurant
+34.68638	135.18015	つかさ湯			public_bath
+34.68798	135.17794	トーホーストア 下山手店				supermarket
+34.68709	135.17702	Bar 江戸			pub
+34.68811	135.18086	ビストロ・ド・プロバンス			restaurant
+34.68831	135.18101	花くま 辨慶			restaurant
+34.69016	135.18084	茶房ナイル			cafe
+34.69046	135.18032	佐藤商店				bakery
+34.69086	135.18060	地蔵堂			place_of_worship
+34.68876	135.17857	本家かまどや 下山手店			restaurant
+34.68941	135.17868	カフェ ド バロン			cafe
+34.68964	135.17885	ヴォーングスト			restaurant
+34.68898	135.18001	セブン-イレブン 神戸花隈店				convenience							24/7
+34.68799	135.17928	本寿寺			place_of_worship
+34.68946	135.17891	華園			restaurant
+34.69002	135.17841	大願寺			place_of_worship
+34.69008	135.17871	カフェ リヒト			cafe
+34.68883	135.17974	中国料理 双えん			restaurant
+34.68952	135.17985	ルナ			cafe
+34.68497	135.17705	LOCOYA			pub
+34.68495	135.17707	大井商店				deli
+34.68523	135.17732	Atelier Argento				jewelry
+34.68546	135.17658	炭火焼肉 食心坊			restaurant
+34.68583	135.17695	ザ・ケーブルロースタリー			cafe
+34.68510	135.17692	からあげ専門店 鶏笑 宇治川店			fast_food
+34.68747	135.17974	はっとり薬局			pharmacy
+34.68565	135.18025	すいらて			cafe							coffee_shop
+34.68540	135.17984	Pizzeria Famiglia			restaurant							pizza
+34.68983	135.18033	小泉八雲旧居跡								memorial
+34.68494	135.17698	芸夢			cafe
+34.68503	135.17735	アルカ薬局			pharmacy
+34.68523	135.17918	日本茶カフェ やわやわ			cafe							tea
+34.68513	135.17954	cafe yom pan			cafe
+34.68516	135.17952	みんと			restaurant
+34.68507	135.17941	Ini.kobe					hostel
+34.68512	135.17936	ラトローブ			cafe
+34.68599	135.18716	神戸華僑歴史博物館					museum
+34.68804	135.18713	上海餃子			restaurant							chinese
+34.68678	135.18175	ローソン				convenience							24/7
+34.68552	135.18312	ファミリーマート				convenience							24/7	神戸市		元町通5丁目	1	1
+34.68689	135.18457	ローソン				convenience
+34.68590	135.18532	セブン-イレブン				convenience
+34.68802	135.18626	本高砂屋				confectionery
+34.68782	135.18584	Shoe Fantasy				shoes
+34.68797	135.18574	PAUL				bakery							Mo-Su 10:00-19:00			元町通三丁目	9	8
+34.68794	135.18607	凮月堂				confectionery
+34.68790	135.18556	KALDI				supermarket
+34.68762	135.18549	ココカラファイン			pharmacy
+34.68740	135.18506	セブン-イレブン				convenience							24/7
+34.68751	135.18522	Regal Shoes				shoes
+34.68603	135.18268	神戸牛ヘンリー亭			restaurant							steak_house	11:00-22:00
+34.68603	135.18261	WINDWARD			cafe							cake
+34.68599	135.18255	オムレツとシチューの店スターシップ			restaurant
+34.68554	135.18164	はた珈琲店			cafe
+34.68528	135.18162	讃也			restaurant							japanese
+34.68822	135.18623	珈琲館たちばな			cafe
+34.68840	135.18665	カフェドクリエ			cafe
+34.68868	135.18765	にしむら珈琲店			cafe
+34.68797	135.18269	東郷井								memorial
+34.68799	135.18267	花隈城址								memorial
+34.68957	135.18715	元町							station					神戸市
+34.68610	135.18113	花隈							station
+34.69002	135.18699	Pink Weed Café			restaurant
+34.68880	135.18749	cat cafe nyanny			cafe
+34.68796	135.18702	きょうざ大學			restaurant
+34.69016	135.18745	gallery ARCA & atelier seed				variety_store
+34.68911	135.18737	サイゼリヤ			restaurant							italian	11:00-00:00	神戸市		元町通二丁目	8	14
+34.68882	135.18364	アカリ			bar							japanese;fine_dining;international;seafood;grill	Tu-Su 17:00-23:00			北長狭通五丁目	7	19
+34.68741	135.18423	元町通り3丁目			restaurant							curry	"Mo-Th, Sa 11:30-19:00; Fr 11:30-15:00"			元町通三丁目	11	10
+34.68664	135.18470	神戸中華 うえばやし			restaurant							chinese	"We-Mo 11:30-14:00, 17:30-22:00"			栄町通三丁目	6	15
+34.68660	135.18473	プロローグ			cafe							friture;japanese;breakfast;pasta;curry	Mo-Su 09:00-18:00			栄町通三丁目	6	14
+34.68598	135.18543	エストエスト			restaurant							italian;italian_pizza;french;pasta;fish;seafood	"Tu-Su 11:30-14:30, 17:30-21:30"			栄町通三丁目	2	8
+34.68584	135.18479	定食の店 きよし			restaurant							curry;fish;chicken;japanese;friture	Mo-Sa 11:00-14:00			海岸通四丁目	4	10
+34.68563	135.18453	ビストロ 卓			restaurant							italian;french;pasta	"Tu-Su 12:00-14:30, 17:30-21:30"			海岸通四丁目	4	5
+34.68505	135.18354	ソース			restaurant							italian_pizza;italian	"Mo-Fr 11:00-15:00, 18:00-22:00; Sa-Su 11:00-16:00, 18:00-22:00"			栄町通五丁目	1	1
+34.68774	135.18408	パティスリー アキト			cafe							cake;coffee_shop	We-Mo 10:00-19:00			元町通三丁目	17	6
+34.68744	135.18421	南インド家庭料理 インダスレイ			restaurant							indian;curry	"Mo-Tu, Th-Sa 11:00-15:00, 17:00-21:00; Su 11:00-17:00"			元町通三丁目	11	10
+34.68702	135.18468	青葉 元町店			restaurant							fish	Tu-Su 11:00-19:30			元町通三丁目	8	10
+34.68615	135.18533	ココシカ			cafe							cake;coffee_shop	We-Su 10:00-19:00			栄町通三丁目	2	16
+34.68557	135.18440	炭火焼肉 味一			restaurant							korean;grill	Tu-Su 09:00-22:30			海岸通四丁目	5	1
+34.68766	135.18401	花隈劉家荘			restaurant							chinese	"We-Su 11:30-15:00, 17:30-20:30; Mo 11:30-15:00"			元町通三丁目	17	5
+34.68936	135.18240	サヴォイ オマージュ			pub								Mo-Sa 16:00-00:00			下山手通五丁目	8	14
+34.68814	135.18404	来々亭			restaurant							chinese;ramen	Tu-Su 11:00-19:00			元町高架通	2	181
+34.68752	135.18435	くま食堂			restaurant							friture;japanese;curry	"Mo-Su 11:30-15:30, 18:00-21:30"			元町通三丁目	11	12
+34.68790	135.18541	ハング ジュニア			restaurant							italian;italian_pizza;grill;sausage;german;pizza;japanese;pasta	"Fr-We 11:00-15:00, 17:00-22:00"			元町通三丁目	10	19
+34.68741	135.18584	ぼんてん			restaurant							chinese	Tu-Su 13:00-20:00			元町通三丁目	4	2
+34.68578	135.18216	元祖豚饅頭 老祥紀			fast_food							chinese	Th-Tu 10:00-18:00			元町通五丁目	4	16
+34.68681	135.18334	とんかつ太郎			restaurant							friture;japanese	"Th-Tu 11:00-15:00, 17:00-20:00"			元町通四丁目	6	1
+34.68760	135.18709	鶴のひとこえ			restaurant							japanese;fish;friture	Mo-Sa 17:30-23:00			栄町通二丁目	9	4
+34.68870	135.18618	徳島ラーメン 麺王 神戸元町店			restaurant							ramen;local;regional	Mo-Sa 11:00-02:00; Su 11:00-00:00			元町通三丁目	12	39
+34.68768	135.18706	洋食屋 双平			restaurant							friture;japanese;local	Th-Tu 11:00-17:30			栄町通二丁目	9	4
+34.68823	135.18543	グリル ロッグキャビン			restaurant							friture;japanese;grill	"Tu-Su 11:30-14:00, 17:00-19:00"			元町通三丁目	12	10
+34.68740	135.18648	志奈乃 元町店			restaurant							soba;friture;japanese	Mo-Su 11:00-20:00			元町通三丁目	1	18
+34.68873	135.18498	レンセイ製菓				confectionery							Mo-Su 09:00-18:00			元町高架通	3	160
+34.68676	135.18212	もっこす 花隈店			restaurant							ramen	Tu-Su 11:00-17:00			元町高架通	3	216
+34.68780	135.18420	洋食 ゲンジ			restaurant							friture;japanese;grill;curry	"We-Mo 11:30-15:00, 17:00-21:00"			元町通三丁目	17	8
+34.68689	135.18345	ビストロ・ル・ネコクマヤ			restaurant							french;japanese;italian	Mo-Sa 17:00-22:00			元町通四丁目	3	13
+34.68767	135.18708	檜垣			restaurant							sushi;japanese	Fr-We 10:00-19:00			栄町通二丁目	9	4
+34.68794	135.18485	麺屋 天孫降臨 元町店			restaurant							ramen	"Mo-Fr 11:00-15:00, 17:00-22:00; Sa-Su 11:00-22:00"			元町通三丁目	15	1
+34.68787	135.18766	元祖 ぎょうざ苑			restaurant							chinese	"Tu-Su 11:45-15:00, 17:00-20:30"
+34.68843	135.18744	元町サントス			cafe							coffee_shop;cake;sandwich;pasta;breakfast	Mo-Su 08:00-19:00
+34.68667	135.18365	味香園			restaurant							chinese	"Mo-Tu, Th-Fr 11:00-15:00, 17:00-20:30; Sa-Su 11:00-20:30"			元町通四丁目	1	10
+34.68555	135.18255	グリル ミヤコ			restaurant							friture;japanese;french;curry;seafood;grill	"Sa-Th 11:30-14:00, 17:30-20:00"			元町通五丁目	3	5
+34.68916	135.18625	淡水軒			restaurant							ramen;chinese	"Mo-Tu, Th-Fr 12:00-14:00, 17:00-22:30; Sa-Su 12:00-20:00"			元町高架通	2	138
+34.68893	135.18682	四興楼			restaurant							chinese	Th-Tu 10:30-20:30			元町通二丁目	9	1
+34.68809	135.18687	うな重			restaurant							japanese;fish	Tu-Su 11:00-19:00			栄町通二丁目	5	14
+34.68765	135.18699	田舎そば みゆき 栄町店			restaurant							soba;curry;friture;japanese	Mo-Su 11:00-20:30			栄町通二丁目	10	10
+34.68737	135.18702	アンジー			cafe							savory_pancakes;coffee_shop;pancake	Tu-Su 11:00-19:00			栄町通二丁目	7	4
+34.68675	135.18480	喰らうどん			restaurant							noodles;friture	Fr-We 11:30-15:00			栄町通三丁目	6	17
+34.68743	135.18576	倭			restaurant							noodles;japanese;friture	"Mo-Tu, Th-Sa 11:00-20:00; Su, We 11:00-17:00"			元町通三丁目	4	5
+34.68925	135.18623	えきそば JR元町店			fast_food							soba	Mo-Fr 10:00-20:00; Sa-Su 09:00-19:00			元町高架通	1	100
+34.68761	135.18605	華楽園			restaurant							vietnamese;chinese	"We-Mo 11:30-15:00, 17:00-21:00"			元町通三丁目	3	5
+34.68894	135.18687	大豊			fast_food							soba;noodles	Mo-Su 06:30-20:00			元町通二丁目	9	1
+34.68616	135.18411	レードル			restaurant							curry;grill	Tu-Su 11:30-20:30			元町通四丁目	1	6
+34.68628	135.18680	Monter au plus haut du ciel				pastry
+34.68643	135.18677	meet me					hotel
+34.68577	135.18443	罠 トラッポーラ			restaurant							pizza;pasta;italian
+34.68742	135.18148	ふぐよし			restaurant
+34.68722	135.18210	からあげ 青春ど真ん中			restaurant
+34.68748	135.18157	きむら			cafe
+34.68739	135.18229	かつのみせ 菱の家			restaurant
+34.68787	135.18174	阪本呉服店				clothes
+34.68714	135.18175	お好み焼き田			restaurant
+34.68808	135.18157	花隈オフィス			cafe
+34.68840	135.18228	あいご			restaurant
+34.68872	135.18260	花隈 佐々木			restaurant
+34.68927	135.18323	煉瓦屋			restaurant
+34.69047	135.18291	メルメルカフェ			cafe
+34.68827	135.18127	のんでこー屋			bar
+34.68980	135.18350	薫庵			restaurant
+34.69053	135.18302	ドミノ・ピザ 兵庫県庁前店			restaurant
+34.68889	135.18167	アトリエうた				clothes
+34.68897	135.18181	花隈亭			restaurant
+34.68870	135.18211	花隈厳島神社			place_of_worship
+34.68865	135.18245	ミルキーアンジェ				clothes
+34.68862	135.18320	Curry味善			restaurant
+34.68900	135.18279	古書ノーボ				books
+34.68857	135.18232	ヨコタパール				jewelry
+34.69017	135.18211	アールティー 神戸下山手県庁前店			restaurant
+34.68952	135.18322	みやこ調剤薬局			pharmacy
+34.69023	135.18209	淡路			restaurant
+34.69043	135.18200	セブン-イレブン				convenience							24/7
+34.68953	135.18136	マンドリルカレー			restaurant
+34.69040	135.18220	The Cafe			cafe
+34.68964	135.18131	ルミネ				cosmetics
+34.69020	135.18168	ロイヤルホスト 下山手店			restaurant
+34.68509	135.18192	元町ケーキ				confectionery
+34.68612	135.18139	Louie Louie			restaurant							burger		神戸市		元町高架通	3	234
+34.68910	135.18733	松屋			fast_food							japanese
+34.68860	135.18743	コメダ珈琲店			cafe							coffee_shop
+34.68829	135.18637	観音屋			cafe
+34.68864	135.18647	なか卯			fast_food							udon
+34.68851	135.18663	こだわり屋			pub
+34.68843	135.18632	Bistro&Cafe MARUO			restaurant
+34.68864	135.18703	酒ノーケル			pub
+34.68847	135.18629	松屋			pub
+34.68885	135.18707	立呑み処 世界長			pub
+34.68865	135.18621	セブン-イレブン				convenience
+34.68884	135.18703	串焼き 丸栄			pub
+34.68832	135.18638	お好み焼き 凡			restaurant
+34.68882	135.18699	Hyoe’s			bar
+34.68845	135.18758	文具 サワタニ				stationery
+34.68880	135.18692	酒房 まつむら			pub
+34.68878	135.18685	カタギリ			pub
+34.68850	135.18658	ZUTTO			pub
+34.69101	135.18399	県庁前							station
+34.68563	135.18354	みなと元町							station
+34.68936	135.18741	元町							station
+34.68795	135.18649	Holly’s Cafe			cafe
+34.68915	135.18506	ローソン				convenience
+34.68916	135.18398	元町いちご薬局			pharmacy
+34.68933	135.18668	セブンイレブン　ハートインJR元町駅西口店				convenience
+34.68576	135.18489	純			cafe							coffee_shop
+34.68548	135.18427	School Bus Kobe			cafe							coffee_shop
+34.68536	135.18432	ラン			cafe
+34.68549	135.18293	念仏宗無量壽寺神戸別院			place_of_worship
+34.68667	135.18527	ローソンストア100				convenience
+34.68609	135.18459	ダンカン				clothes
+34.68771	135.18145	金光教 神戸教会			place_of_worship
+34.68775	135.18134	花隈城天守閣之趾								memorial
+34.68749	135.18116	ココ靴屋				shoes
+34.68848	135.18651	幸龍苑			restaurant							noodle
+34.68866	135.18637	都そば			fast_food							noodle
+34.68865	135.18588	八島食堂			restaurant							japanese
+34.68815	135.18469	居酒屋を			pub
+34.68774	135.18699	広州菜館			restaurant							chinese
+34.68761	135.18692	Dining Bar Arri			restaurant							cafe_and_bar
+34.68779	135.18730	福龍菜館			restaurant							chinese
+34.68741	135.18686	うみねこ堂書林				books
+34.68799	135.18753	朋榮			fast_food
+34.68787	135.18710	とき珈琲店			cafe
+34.68786	135.18705	華鳳			restaurant							chinese
+34.68800	135.18762	鹿鳴荘			restaurant							chinese
+34.68791	135.18722	神戸コロッケ			fast_food
+34.68796	135.18742	まめや			cafe
+34.68801	135.18766	友好飯店			restaurant							chinese
+34.68798	135.18749	銘記			fast_food
+34.68779	135.18673	東紫縁			restaurant							chinese
+34.68785	135.18695	台湾菜館			restaurant							chinese
+34.68778	135.18713	しゅみ			cafe
+34.68789	135.18760	蝶屋					gallery
+34.68769	135.18684	皇蘭			restaurant							chinese
+34.68770	135.18690	庖鼎苑			restaurant							chinese
+34.68775	135.18707	飲茶香港			restaurant							chinese
+34.69133	135.18627	香港食館			restaurant							chinese	Tu-Su
+34.68810	135.18579	古本の読尊				books
+34.69006	135.18669	Thallo			restaurant								11:30-22:00
+34.69023	135.18661	590&Co.				stationery							Th-Fr 18:00-22:00; Sa-Su 13:00-19:00; Mo-We off
+34.68960	135.18390	不動明王								memorial
+34.68589	135.18661	戦没した船と海員の資料館					museum
+34.68753	135.18495	放香堂珈琲			cafe							coffee_shop	"Mo-Su,PH 09:00-18:00"
+34.68564	135.18492	Roy			ice_cream
+34.68927	135.18565	兵庫県立第二工業学校発祥の地								memorial
+34.69111	135.18198	弁財天 芸能塚								memorial
+34.68777	135.18452	香美園			restaurant							chinese
+34.68846	135.18592	QUATTRO			restaurant							steak_house
+34.69104	135.18177	CAFE GARDEN			restaurant
+34.69008	135.18537	神戸小学校発祥の地								memorial
+34.68927	135.18570	兵庫縣立第四神戶中學校 發祥乃地								memorial
+34.68877	135.18614	お酒の美術館			bar
+34.68797	135.18669	スマイルホテル神戸元町					hotel
+34.69103	135.18189	百度石								memorial
+34.69099	135.18190	四宮神社								memorial
+34.69051	135.18196	あじさい薬局				chemist
+34.68861	135.18324	野菜庵 スガハラ			restaurant							japanese
+34.68951	135.18489	ペンアンドメッセージ				stationery							"Mo-Tu, Th-Fr 11:00-19:00; Sa-Su, PH 10:00-19:00; We off"
+34.68791	135.18704	小華園			restaurant							chinese;ramen
+34.68937	135.18210	「東郷井」石碑跡								memorial
+34.69123	135.18641	7Stock			bar
+34.69146	135.18612	COLORS			cafe
+34.69148	135.18610	Gorilla Crepe			cafe
+34.68746	135.18703	Jazz&Coffee M&M			cafe
+34.68763	135.18474	喜楽亭 う～ちゃん			pub							seafood
+34.68760	135.18476	喫茶ポエム			cafe
+34.69764	135.18050	諏訪山									peak
+34.69718	135.18077	ヴィーナスブリッジ					viewpoint
+34.69642	135.17989	諏訪神社			place_of_worship
+34.69435	135.18006	諏訪神社								memorial
+34.69316	135.18036	ブリエ				bakery							Tu-Sa 08:00-18:00			山本通五丁目	5	18
+34.69321	135.17570	相生湯			public_bath
+34.69342	135.17729	Mercure			cafe
+34.69334	135.17687	アノヒアノトキ			cafe
+34.69319	135.17780	膳彩や			restaurant
+34.69323	135.17824	山荷葉			restaurant
+34.69163	135.17869	お好み味ちゃん			restaurant
+34.69290	135.17550	焼肉 喜多屋			restaurant
+34.69321	135.17750	お好み焼き・鉄板焼 さかえ			restaurant
+34.69302	135.18043	TN			restaurant
+34.69285	135.18051	ちょ好み焼			restaurant
+34.69225	135.17599	ドラッグストア サーバ 中央再度筋店			pharmacy
+34.69246	135.17561	麗王			fast_food
+34.69326	135.17777	らぁめんたろう 山手大学前店			restaurant
+34.69150	135.18013	Cafe & Bar Liberty			cafe
+34.69280	135.17952	善照寺			place_of_worship
+34.69250	135.18045	Mirabelle			restaurant
+34.69569	135.18032	金星観測記念碑								memorial
+34.69749	135.18062	愛の鍵モニュメント								monument
+34.69447	135.18029	杏杏			restaurant							chinese	"Mo off; Tu-Th,Su 09:00-13:30; Fr-Sa 09:00-13:30,18:00-22:00"
+34.69239	135.18730	セブン-イレブン				convenience
+34.69377	135.18389	薩摩道場			restaurant							japanese
+34.69669	135.18650	東天閣			restaurant							chinese
+34.69616	135.18726	ファミリーマート 神戸トアロード店				convenience							24/7
+34.69347	135.18619	けとばし屋チャンピオン			restaurant
+34.69366	135.18745	Kimoto (紀茂登)			restaurant							japanese
+34.69559	135.18592	Kollëre			cafe									神戸市		山本通三丁目	8	12
+34.69593	135.18687	ラヴニュー				confectionery
+34.69386	135.18419	スパーク			cafe								We-Su 10:00-17:00
+34.69414	135.18610	コープこうべ				supermarket
+34.69243	135.18333	ロイン 県庁店			restaurant
+34.69216	135.18298	バーンタイマーケット			restaurant
+34.69397	135.18324	ときどき			restaurant							sushi
+34.69319	135.18404	ジョーク			cafe
+34.69416	135.18449	Ca sento			restaurant							spanish
+34.69380	135.18460	ひょうご共済会館					hotel
+34.69420	135.18543	すし久			restaurant
+34.69475	135.18610	居酒屋 呑人			bar
+34.69494	135.18601	すこやか薬局 中山手通店			pharmacy								"Mo-Tu,Th-Fr 09:00-13:00,14:30-19:00; We,Sa 09:00-13:00; Su off"
+34.69511	135.18551	Natural & Organic Cafe RISE			restaurant
+34.69552	135.18565	吉田米穀店				supermarket
+34.69590	135.18677	アズーリ			restaurant							pizza
+34.69629	135.18690	chez rose			restaurant							フレンチ;french
+34.69682	135.18659	イグレックプリュス ホテル ブティック				confectionery
+34.69694	135.18690	ダイニング イグレック			restaurant
+34.69741	135.18624	H.R.ヒギンス			cafe
+34.69622	135.18320	ローソン				convenience							24/7
+34.69599	135.18286	ハートスフードクリエーツ			restaurant
+34.69318	135.18433	あさの			restaurant
+34.69334	135.18463	つくねや まいど			restaurant
+34.69689	135.18692	レストラン アッシュ			restaurant
+34.69728	135.18633	カトレア				clothes
+34.69406	135.18456	玄斎			restaurant
+34.69546	135.18617	ボアフロッテ			restaurant
+34.69707	135.18643	土屋鞄製造所 神戸店				variety_store							"PH,We-Mo 11:00-18:00"
+34.69366	135.18544	ラッセホール					hotel
+34.69426	135.18628	鉄板酒家 かえで			restaurant
+34.69481	135.18591	ビストロ レクレ コウベ			restaurant
+34.69485	135.18589	Cake Sky Walker			cafe
+34.69555	135.18612	デコパージュ				jewelry
+34.69603	135.18704	カファレル北野			cafe
+34.69301	135.18451	光明地蔵			place_of_worship
+34.69408	135.18438	comedor ESTELA			restaurant							spanish
+34.69452	135.18620	つばきや				confectionery
+34.69432	135.18557	こまつ			bar
+34.69154	135.18746	ボンゴレ			restaurant							seafood
+34.69345	135.18749	ラーメン 三七十家			restaurant							noodle
+34.69185	135.18728	三徳			pub
+34.69202	135.18752	御影 ダンケ			cafe							coffee_shop
+34.69156	135.18749	酒商 熊澤			bar
+34.69158	135.18563	ファミリーマート				convenience
+34.69553	135.18726	Ju-c-100%			ice_cream
+34.69551	135.18721	皇蘭				deli
+34.69565	135.18754	MASH UP KOBE				clothes
+34.69720	135.18641	マリーナ			cafe
+34.69602	135.18736	KOBE SHAWARMA			fast_food							kebab
+34.69583	135.18747	L'AVENUE BIS			ice_cream
+34.69250	135.18676	来来食堂			restaurant							chinese
+34.69326	135.18680	群愛飯店　本店			restaurant							chinese
+34.69281	135.18696	炭火焼ダイニング紀州屋			pub
+34.69198	135.18717	博多やきとり　かわ屋			pub
+34.69195	135.18719	百味大厨			restaurant							chinese
+34.69551	135.18603	あき山			restaurant							korean	"Th,We[2] off"
+34.69500	135.18587	一平			restaurant							japanese
+34.69482	135.18605	ゆみん家			pub
+34.69171	135.18339	大アジア主義 講演会の地								memorial
+34.69595	135.18737	kn gallery				boutique
+34.69625	135.18752	口乃里			restaurant							japanese
+34.69631	135.18763	マディーナマート			restaurant							asian
+34.69369	135.18552	ダイニングユイット8番地			restaurant
+34.69696	135.18698	神戸北野ホテル					hotel
+34.69379	135.18669	大家好			restaurant							chinese
+34.69236	135.18660	ラーメンステーションRS神戸元町			restaurant							ramen
+34.69226	135.18729	島本			restaurant							sushi
+34.69184	135.18763	わさびと魚			pub
+34.69269	135.18741	肉の入江			restaurant							barbecue
+34.69263	135.18722	味道園			restaurant							korean
+34.69188	135.18760	clotho			cafe
+34.69245	135.18760	Holy Grand			cafe
+34.69191	135.18625	しがらき亭			pub
+34.69311	135.18609	ゆうしょう			restaurant
+34.69176	135.18592	長崎ちゃんぽん			restaurant
+34.69535	135.18600	ぶれいく			restaurant							barbecue
+34.69197	135.18659	創作料理　吉膳			restaurant							japanese
+34.69197	135.18756	LIBERO			restaurant							italian
+34.69163	135.18744	pagot			restaurant
+34.69261	135.18579	天四川			restaurant							chinese
+34.69276	135.18612	GuRa			restaurant
+34.69300	135.18608	シー・エル山手薬局			pharmacy
+34.69242	135.18578	翠			pub
+34.69254	135.18582	月や			pub
+34.69325	135.18650	en			bar
+34.69152	135.18608	CoCoHe			cafe
+34.69159	135.18601	香港食館			restaurant							chinese
+34.69169	135.18596	Parfait			restaurant
+34.69666	135.18536	愛愛ブックス				books
+34.69334	135.18485	Tim ma ma			restaurant							chinese
+34.68295	135.18845	神戸海洋博物館					museum						"Mo-Su,PH 10:00-18:00"	神戸市		波止場町	2	2
+34.68162	135.18850	スターバックス		星巴克	cafe							coffee_shop
+34.68292	135.18803	カワサキワールド					museum						"Mo-Su,PH 10:00-18:00"
+34.67966	135.18888	神戸メリケンパークオリエンタルホテル					hotel
+34.68149	135.18947	神戸港移民船乗船記念碑								monument
+34.68153	135.19348	神戸みなと温泉 蓮			public_bath
+34.67943	135.18905	サンタモニカの風			restaurant							buffet	"Mo-Su11:30-15:00,17:00-21:00"
+34.68338	135.19356	トゥーストゥースマート フードホール＆ナイトフェス			food_court
+34.68324	135.19361	アトア					aquarium
+34.68170	135.19353	神戸みなと温泉 蓮					hotel
+34.68399	135.19873	デイリーヤマザキ				convenience
+34.68382	135.19879	ピアハウス・オアシス			restaurant
+34.68254	135.19582	Fuchheim				bakery
+34.68211	135.19570	淡路屋のおもうつぼ			restaurant
+34.67239	135.20540	ファミリーマート				convenience
+34.67331	135.20748	中公園							station
+34.68138	135.20229	ポートターミナル							station
+34.68822	135.19413	神戸らんぷミュージフム					museum
+34.68995	135.19173	ケーニヒス クローネ			cafe							german
+34.69052	135.19146	にじゆら神戸店				gift
+34.69106	135.18916	セブン-イレブン				convenience
+34.68875	135.18840	ファミリーマート				convenience
+34.69033	135.18782	ファミリーマート				convenience
+34.69147	135.19161	ダイコクドラッグ		ダイコクドラック大國藥妝	pharmacy
+34.68641	135.19075	梅の花			restaurant
+34.69113	135.19215	ジュンク堂書店				books							Mo-Su 10:00-21:00
+34.69055	135.19322	洋服の青山				clothes
+34.69064	135.18822	松屋			fast_food							japanese	24/7
+34.69078	135.18813	かりん			cafe
+34.69059	135.18830	勝男			bar
+34.69051	135.18827	海鮮丼の駅前			fast_food
+34.68972	135.18896	ガスト			restaurant							western;japanese
+34.68948	135.18994	R&Bホテル神戸					hotel
+34.68926	135.19290	KOKO HOTEL 神戸三宮					hotel											63
+34.68816	135.18941	神戸元町東急REIホテル					hotel
+34.69106	135.19080	希望軒			restaurant
+34.68861	135.18844	ドトールコーヒーショップ			cafe							coffee_shop		神戸市		元町通一丁目	6	12
+34.68900	135.18936	ユニクロ				clothes
+34.68870	135.18913	ユーハイム				confectionery
+34.68973	135.18936	ドトールコーヒーショップ			cafe							coffee_shop	07:30-22:00	神戸市		三宮町三丁目	7	4
+34.68872	135.18921	マツモトキヨシ			pharmacy
+34.68850	135.18785	Couleur Varie				shoes
+34.68887	135.18894	サンマルクカフェ			cafe							coffee_shop
+34.68965	135.18945	スターバックス			cafe							coffee_shop
+34.69104	135.19352	ドトールコーヒーショップ			cafe							coffee_shop	"Mo-Sa 07:30-21:00; Su,PH 08:00-21:00"	兵庫県神戸市中央区		三宮町一丁目	3	15
+34.68973	135.18872	モスバーガー&カフェ			fast_food							burger		神戸市		元町通一丁目	13	15
+34.69059	135.19046	ドンク				bakery
+34.68886	135.18779	赤萬餃子 元町店			restaurant
+34.68889	135.18787	瓢たん 元町本店			restaurant
+34.68857	135.18833	オーエスドラッグ元町店			pharmacy								Mo-Su 09:30-19:15
+34.69021	135.19037	BAL				department_store
+34.69136	135.19277	ナガサワ文具センター				stationery
+34.69137	135.19341	たこ燒たちばな			restaurant
+34.69059	135.19229	パティスリートゥーストゥース			cafe							cake	Mo-Su 11:00-20:30
+34.68956	135.18909	イスズベーカリー				bakery							Mo-Su 08:00-21:00
+34.68998	135.19007	sujata			cafe
+34.69000	135.18946	英国屋			cafe
+34.69005	135.19024	Nicolai Bergman			cafe
+34.69042	135.19148	Mother Moon Cafe			cafe
+34.69035	135.19102	水野			restaurant
+34.68995	135.18973	PAL				confectionery
+34.68967	135.18901	マクドナルド			fast_food							burger
+34.69033	135.19092	MIU				confectionery
+34.69007	135.19076	Alberta Alberto			restaurant
+34.69048	135.19116	Cafe Scala			cafe
+34.69110	135.18982	JiJi Cupcake				confectionery
+34.69023	135.18980	MUSICA			cafe
+34.69009	135.19039	Jessy's coffee shop			cafe
+34.69113	135.18988	亀井堂				confectionery
+34.69054	135.19112	UNICORN			cafe
+34.69031	135.19025	R.J.Cafe			cafe
+34.69110	135.19305	HARBS				confectionery
+34.69081	135.19179	カフェギャラリー ゆめや			cafe
+34.69137	135.19377	BonTon			cafe
+34.69111	135.19322	SWEETS PARADISE				confectionery
+34.68995	135.18995	YIDAKI CAFE			cafe
+34.69130	135.19298	幸せのパンケーキ				confectionery
+34.68940	135.19058	神戸ドールミュージアム					museum						10:00-18:00			三宮町三丁目	1	17
+34.68841	135.18924	神戸牛鉄板焼き 大地			restaurant
+34.69108	135.18827	ローソンストア100				convenience
+34.69145	135.18871	小籠大王			restaurant
+34.69131	135.18831	RAVO Bake COFFEE			cafe
+34.68650	135.18767	AIDA with CAFE			cafe
+34.68969	135.19048	mahisa			cafe
+34.68988	135.19169	ケーニヒスクローネ神戸					hotel
+34.68710	135.19248	旧神戸外国人居留地 下水渠								memorial
+34.68707	135.19231	旧神戸居留地十五番館								memorial
+34.68717	135.19115	Valentino				clothes
+34.68751	135.19080	Giorgio Armani				clothes
+34.68736	135.19114	Miu Miu				clothes
+34.68783	135.19117	Bottega Veneta				bag										明石町		30
+34.68876	135.19013	Dolce & Gabbana				clothes
+34.68689	135.19079	Dior				clothes
+34.68796	135.19244	Prada				clothes
+34.68798	135.19269	Louis Vuitton				clothes
+34.68819	135.19275	Diesel				clothes
+34.69107	135.19180	サイゼリヤ			restaurant							italian	10:00-23:00	神戸市	三宮町	2	10	7
+34.68945	135.19091	CHATROIS				confectionery
+34.69040	135.19112	FLOWERSTALK LONDON				variety_store
+34.69040	135.19108	ジロー			restaurant
+34.69080	135.19183	PASTANA			restaurant
+34.68905	135.18919	カルド			restaurant							italian_pizza	"Tu-Su 11:30-14:00, 17:00-23:00"
+34.68915	135.18929	とんかつ武蔵			restaurant							friture;japanese	"Mo-Tu, Th-Fr 11:00-20:00; Sa-Su 11:00-20:30"
+34.68911	135.18810	玉五郎 神戸元町店			restaurant							ramen	Mo-Su 11:00-23:00
+34.68838	135.19038	ポールボキューズ 大丸神戸店				bakery							Mo-Su 10:00-20:00
+34.68842	135.18856	うなぎ横丁			restaurant							fish;japanese	Mo-Sa 11:00-21:30
+34.68914	135.18910	エビアンコーヒー			cafe							coffee_shop;sandwich	"Mo-Tu, Th-Sa 08:30-18:30; Su 09:00-18:00"
+34.68825	135.18823	老祥記			fast_food							chinese	Tu-Su 10:00-18:30			栄町通二丁目	1	14
+34.68929	135.18915	神戸元町別館牡丹園			restaurant							chinese	"Th-Tu 11:00-14:30, 17:00-21:00"			元町通一丁目	11	3
+34.68829	135.18823	曹家包子館			fast_food							chinese	We-Mo 10:00-18:30
+34.68966	135.18892	赤萬 元町店			fast_food							chinese	"Mo-Tu, Th-Fr 14:00-20:00; Sa-Su 13:00-20:00"
+34.68881	135.19090	カフェラ 大丸神戸店			cafe							coffee_shop;cake	Mo-Su 09:45-21:00
+34.68828	135.18830	サンセール			restaurant							grill;friture;japanese	"We-Mo 11:30-14:30, 17:00-20:00"
+34.68832	135.18841	シュタット ホイリゲ 葡萄舎			bar							heuriger;sausage;german;austrian	Mo 11:30-22:00; We-Su 11:30-22:00
+34.68810	135.18888	林商店				variety_store							We-Mo 09:00-19:30
+34.68872	135.18806	うどん 京屋			restaurant							soba;noodles;japanese;friture	Th-Tu 11:00-19:30
+34.69010	135.18971	たちばな			fast_food							regional;local;japanese	Mo-Su 11:00-19:30
+34.69137	135.19169	かつ丼吉兵衞 三宮本店			restaurant							friture;japanese	Mo-Su 10:30-19:00
+34.68954	135.18835	東光			restaurant							chinese	"Th-Tu 11:30-14:30, 17:00-20:30"
+34.68980	135.19194	ル・レストラン・マロニエ			restaurant							french	"Tu-Su 11:30-15:30, 18:00-22:30"
+34.69132	135.19168	ことこと			restaurant							friture;japanese	Su-Fr 11:30-18:30
+34.69108	135.19100	洋食HAYASHI			restaurant							friture;japanese;pasta;grill;curry	"Mo-Fr 11:30-15:00, 17:30-22:00; Sa 11:30-22:00; Su 11:30-17:00"
+34.68850	135.18864	エストローヤル 南京町本店			fast_food							cake	Tu-Su 11:00-19:00
+34.69064	135.19103	丸萬			restaurant							chinese;ramen	Th-Tu 11:00-19:00
+34.68988	135.18927	三宮一貫楼			restaurant
+34.69138	135.19154	本家かつめし亭			restaurant							regional	11:00-20:00			三宮町二丁目	11	1
+34.68721	135.19030	Blue Bottle Coffee			cafe							coffee_shop
+34.68977	135.19066	ファミリーマート				convenience										三宮町三丁目	2	1
+34.68858	135.19377	KOBEとんぼ玉ミュージアム					museum
+34.68945	135.19115	大砲								memorial
+34.68875	135.19176	Vivienne Westwood RED LABEL				clothes
+34.68704	135.19352	外国人居留地・ジャーデン・マセソン商会跡（区画No83）								memorial
+34.68781	135.19244	UGG				shoes
+34.68975	135.19122	三宮神社								memorial
+34.68710	135.19219	稲荷大明神			place_of_worship
+34.68944	135.19121	三宮神社								memorial
+34.68611	135.19011	旧居留地海岸通								memorial
+34.68707	135.19216	外国人居留地時代の標柱								memorial
+34.68567	135.19347	神戸電信発祥の地								memorial
+34.68791	135.19245	Burberry				clothes
+34.68869	135.19176	Jimmy Choo				shoes
+34.68942	135.19114	神戸事件発生地								memorial
+34.68791	135.19246	Burberry				clothes
+34.68967	135.19116	芳烈平朽								memorial
+34.68947	135.19120	從是河原兄弟塚								memorial
+34.68715	135.19133	NEW ROUGH RARE			restaurant
+34.68972	135.19118	從是河原兄弟塚								memorial
+34.68948	135.19121	大典記念奉献								memorial
+34.69041	135.18807	かつ丼 吉兵衛			restaurant
+34.68979	135.18891	餃子の店 瓢箪 元町店			restaurant							chinese	Mo-Su 11:00-20:30
+34.68799	135.18878	北京飯店			restaurant							chinese
+34.68908	135.18913	金時食堂			restaurant
+34.68914	135.18916	JAZZ喫茶 jamjam			cafe
+34.69009	135.18849	DELI CAFE			cafe
+34.69046	135.18879	Tully’s			cafe							coffee_shop
+34.68909	135.18853	阪神調剤薬局			pharmacy
+34.69010	135.18923	松のや			restaurant
+34.68965	135.18903	ガスト			restaurant							western;japanese	"Mo-Su,PH 07:00-23:00"
+34.68959	135.19058	旧居留地・大丸前							station
+34.68982	135.18888	賀正軒			fast_food							beef_bowl
+34.68948	135.18915	セブン-イレブン				convenience
+34.69117	135.18777	満園			restaurant							chinese
+34.69116	135.18774	いごっそう			pub
+34.69056	135.18892	元町豊丸			pub
+34.68883	135.18863	元町時計店				watches
+34.68930	135.18934	神戸ファーマシー			pharmacy
+34.69140	135.18875	新愛園			restaurant							chinese
+34.69105	135.18908	香港茶楼			restaurant							chinese
+34.68896	135.18939	イグレッグ ベガ			restaurant
+34.69124	135.18812	楽関記			restaurant							chinese
+34.68770	135.19298	オリエンタルホテル					hotel
+34.68957	135.18974	"OK, BUT FIRST"			cafe
+34.68952	135.19082	kamine				watches										三宮町三丁目	1	22
+34.68962	135.18773	第一旭神戸ラーメン			restaurant
+34.68824	135.18946	エクセルシオール カフェ			cafe							coffee_shop
+34.68795	135.18948	スターバックス			cafe
+34.69100	135.19179	ニトリデコホーム				variety_store
+34.69104	135.19177	ブックオフ				books							10:00-20:00	神戸市	三宮町	2	10	7
+34.68959	135.19332	GINZA Global Style				clothes
+34.68849	135.19369	ファミリーマート				convenience							24/7
+34.68932	135.19373	RIMOWA				bag							"Mo-Su,PH 11:00-20:00"
+34.68899	135.19369	SATURDAYS NEW YORK CITY			cafe								Mo-Su 11:00-19:00
+34.69026	135.19380	THE  SUIT COMPANY				clothes							"Mo-Su,PH 10:30-20:30"
+34.69108	135.19175	ダイソー				variety_store							10:00-20:00	神戸市	三宮町	2	10	7
+34.68971	135.19052	Open air 神戸元町店			pub								"Mo-Th 11:30-22:30, Fr-Sa 11:30-23:00, Su 11:30-22:00"	神戸市		三宮町三丁目	2	2
+34.69094	135.19334	ローソン				convenience							"PH,Mo-Su 00:00-24:00"
+34.68817	135.18824	東栄酒家			restaurant							chinese	"Mo-Fr 11:30-15:00,17:00-21:30; Sa 11:30-15:00,16:30-21:30; Su 11:30-15:30, 16:30-21:30; We off; PH 11:30-15:30, 16:30-21:30"	神戸市		元町通一丁目	3	6
+34.68801	135.18852	龍郷			restaurant							chinese
+34.68804	135.18865	YUNYUN			restaurant							chinese
+34.68969	135.18863	CoCo壱番屋			fast_food							curry
+34.68832	135.18898	京華楼			restaurant							chinese
+34.68812	135.18832	楽園			fast_food
+34.68841	135.18941	神戸milk			fast_food							dessert	09:30-19:00
+34.68817	135.18844	民生			restaurant							chinese
+34.68820	135.18870	天獅堂			fast_food
+34.68808	135.18792	ぎょうざ坊			restaurant							chinese
+34.68821	135.18831	昌園			restaurant							chinese
+34.68814	135.18797	香港点心菜館			fast_food							chinese
+34.68810	135.18795	吉祥吉			fast_food							steak_house
+34.68803	135.18831	笑龍			fast_food
+34.68809	135.18883	荟華源			restaurant							chinese
+34.68846	135.18805	伊藤グリル			restaurant
+34.68801	135.18822	台灣小龍湯包			fast_food
+34.68756	135.18823	LOTUS CALIFORNIA				clothes
+34.68817	135.18910	百年麻婆			restaurant							chinese
+34.68797	135.18798	鳥利			fast_food
+34.68798	135.18819	堂記號			fast_food
+34.68820	135.18916	青龍			restaurant							chinese
+34.68816	135.18895	燕江南			fast_food
+34.68804	135.18858	ミキヤ			fast_food
+34.68774	135.18816	俺たちカレー部｡			restaurant
+34.68793	135.18788	愛京本館 兆記			restaurant							chinese
+34.68801	135.18819	鮫麺屋			fast_food							noodle
+34.68809	135.18875	ブリキトタン			cafe							dessert
+34.68817	135.18904	嘉鴻			restaurant							chinese
+34.68790	135.18816	栄吉			fast_food
+34.68768	135.18819	you EMERALD				jewelry
+34.68776	135.18820	のび〜るトルコアイス			ice_cream
+34.68838	135.18793	蓮			restaurant							chinese
+34.68759	135.18805	OASIS			cafe
+34.68854	135.18807	マツモトキヨシ			pharmacy
+34.68849	135.18792	casa San Sakae				clothes
+34.68840	135.18809	洋食屋アシェット			restaurant
+34.68833	135.18794	猪八戒			fast_food
+34.68820	135.19387	Columbia				clothes
+34.68792	135.18889	ORInAS			cafe
+34.68923	135.19372	HONMA				sports
+34.69120	135.19104	餃子屋 満園 三宮店（2号店）			restaurant							chinese	Mo-Su 17:00-00:00					１１−１
+34.68895	135.19277	Bar & Bistro 64			restaurant
+34.69071	135.18857	Kobe Beef やまと (7F)			restaurant
+34.68967	135.18978	ベジバーガー元町バロム			fast_food							burger
+34.69140	135.19305	Sekuwa Station			restaurant							indian
+34.68992	135.19188	神戸牛 八座和			restaurant							barbecue
+34.68932	135.19040	BonbonROCKett				pastry										三宮町三丁目	1	16
+34.68971	135.19191	カラス			restaurant							indian
+34.68967	135.19177	コーヒーポット			cafe
+34.69036	135.19286	The Kitchen Salvatore Cuomo			restaurant
+34.68910	135.19004	菊屋				deli
+34.69063	135.19243	Bistrot UESHIMA			restaurant
+34.69067	135.19243	鶏ごて王　総本店			restaurant
+34.69069	135.19259	CAFFE PASCUCCI			cafe
+34.68933	135.19087	Dick Bruna TABLE			restaurant
+34.68972	135.19188	とよの本舗			restaurant							japanese
+34.68936	135.19050	SHOKO BAR			bar
+34.68937	135.19050	香港甜品店 甜蜜蜜			restaurant							chinese
+34.69058	135.18809	神戸醤油系ラーメン			restaurant							ramen
+34.69055	135.18824	豊味園			restaurant							chinese
+34.68913	135.18890	きりん寺　神戸総本店			restaurant							ramen
+34.68968	135.18873	丸銀　総本店			restaurant							ramen
+34.69031	135.18845	セブンイレブン				convenience
+34.69047	135.18815	どうまい			restaurant							barbecue
+34.68716	135.19241	Salon15 TOOTH TOOTH			cafe
+34.69043	135.19119	寿し うを勢 総本店			restaurant
+34.69045	135.19126	PERFECT BEER KITCHEN			restaurant
+34.69104	135.19207	バーガーキング			fast_food							burger
+34.69136	135.18973	ファミリーマート				convenience
+34.69136	135.18973	焼肉ホルモンたけ田			restaurant							barbecue
+34.68800	135.19122	Balenciaga				clothes
+34.68803	135.19080	Brunello Cucinelli				clothes
+34.68801	135.19065	Celine				clothes
+34.68780	135.19034	ファミリア				clothes										西町		33-2
+34.68792	135.18991	セブン-イレブン				convenience
+34.68849	135.18948	かなうた				pastry
+34.68831	135.19084	Hermes				clothes
+34.68921	135.19326	A.P.C				clothes							"Mo-Su,PH 11:00-20:00"
+34.68916	135.19253	BEAMS GOLF				sports
+34.69102	135.19267	春秋			cafe
+34.69078	135.19041	アインズ＆トルペ				chemist
+34.68917	135.18832	點心 佳園			restaurant							chinese
+34.68882	135.18790	中華そば つたや			restaurant							ramen
+34.69077	135.19039	SOCCER SHOP KAMO				sports
+34.68914	135.18817	岩崎塾元町店			restaurant							barbecue
+34.69029	135.18954	カメックス				clothes
+34.69034	135.18963	Sakura style				clothes
+34.68892	135.18933	丸太や				clothes
+34.68998	135.18915	東京油組総本店 神戸元町店			restaurant							ramen
+34.68899	135.18854	ごて王 元町駅南店			restaurant
+34.69085	135.19075	ファミリーマート センタープラザ西店				convenience
+34.68849	135.18911	Scoop			cafe
+34.68845	135.18932	あれこれ			restaurant							japanese
+34.68642	135.19109	ゴルフ5 プレステージ				sports
+34.69014	135.19140	アシックスウォーキング				shoes
+34.69026	135.19249	ASICS Kobe				shoes
+34.69142	135.19205	真っ赤ならーめんとまこ			restaurant							ramen	11:00-21:30
+34.69119	135.18879	青葉			restaurant							chinese
+34.69091	135.18780	ハナサククレープ				pastry
+34.69036	135.18769	おぼや			restaurant
+34.68850	135.18778	Mixue		蜜雪冰城	cafe							ice_cream;bubble_tea	Mo-Su 10:00-21:00	神戸市	元町通	2丁目	19
+34.69094	135.19083	神戸 丸高中華そば			restaurant							ramen	11:00-20:00
+34.68680	135.18952	セブン-イレブン				convenience
+34.69145	135.19212	ラー麺ずんどう屋			restaurant							ramen	10:00-21:00
+34.69146	135.19217	金蘭			restaurant							chinese
+34.69148	135.19164	ダイコクドラッグ				chemist
+34.69144	135.19165	THE VISSEL				sports
+34.69137	135.19168	おたからや				second_hand
+34.69039	135.18894	Smile Kebab			fast_food							kebab
+34.69127	135.19733	Joshin 三宮1番館				electronics							"Mo-Su,PH 10:00-20:00"
+34.69149	135.19673	英国屋			cafe
+34.68991	135.19817	セブン-イレブン				convenience
+34.69044	135.19918	ファミリーマート				convenience
+34.69141	135.19454	フレッシュネスバーガー			fast_food							burger
+34.68791	135.19755	ローソン				convenience							24/7
+34.68753	135.19672	1.17希望の灯り								memorial
+34.68902	135.19601	阪神大震災の記憶								memorial
+34.68703	135.20034	神戸港駅の記憶								monument
+34.69083	135.19747	じゃんばら				electronics
+34.69044	135.19786	ジャパン			pharmacy
+34.68949	135.19620	日本マラソン発祥の地								memorial
+34.68802	135.19749	ロイン			restaurant
+34.69124	135.19836	ファミリーマート				convenience
+34.69083	135.19978	ホテルサンルートソプラ神戸					hotel
+34.68747	135.19587	ボウリング発祥の地								memorial
+34.68744	135.19589	アレクサンダー　キャメロン　シムの顕彰碑								memorial
+34.68942	135.19946	貿易センター							station
+34.69016	135.19476	ローソン				convenience							24/7
+34.69121	135.19501	アシックスストア神戸				shoes							"PH,Mo-Su 11:00-19:00"
+34.68890	135.19605	明日の手型								memorial
+34.68896	135.19647	マリーゴールド								memorial
+34.68894	135.19648	ペチュニア								memorial
+34.68899	135.19645	梅								memorial
+34.68745	135.19602	復興のシンボル・オリーブの記念樹								memorial	tree
+34.68628	135.19437	神戸税関発祥の地								memorial
+34.68738	135.19589	記念植樹　神戸市・マルセイユ市姉妹都市　提携55周年								memorial
+34.68736	135.19701	COSMIC ELEMENTS								memorial
+34.68892	135.19649	アジサイ								memorial
+34.68889	135.19650	サルビア								memorial
+34.68887	135.19651	コスモス								memorial
+34.68884	135.19653	パンジー								memorial
+34.68879	135.19656	スズラン、キク								memorial
+34.68876	135.19658	ゼラニウム								memorial
+34.68873	135.19659	撫子								memorial
+34.68763	135.19486	(株)近藤商店跡地（旧居留地108番地）								memorial
+34.68882	135.19654	アジサイ								memorial
+34.68899	135.19929	ファミリーマート				convenience
+34.68691	135.20059	神戸震災復興記念公園								memorial
+34.69096	135.19440	TOMORROWLAND				clothes
+34.69006	135.19685	リッチョドーロ			ice_cream
+34.68794	135.19468	WELEDA				chemist
+34.68792	135.19478	パタゴニア神戸				outdoor
+34.68819	135.19476	モンベル				outdoor
+34.68937	135.19703	Coffee Temple			cafe							coffee_shop
+34.68786	135.19518	ファミリーマート				convenience							24/7
+34.68912	135.19674	困っている道祖神								memorial
+34.68830	135.19720	歩く鉄								memorial
+34.69003	135.19764	ダンカン				clothes
+34.68861	135.19702	マスクA								memorial
+34.68891	135.19440	Request			bar
+34.69063	135.19474	神戸外国人居留地跡								memorial
+34.69043	135.19458	セブン-イレブン				convenience
+34.68994	135.19747	東横INN					hotel
+34.69003	135.19668	ころんぼ			cafe
+34.69126	135.19616	propella			restaurant
+34.68639	135.19714	KAWASAKIへの道（瞑想のための彫刻）								memorial
+34.68637	135.19750	ひらくとひろがる								memorial
+34.68778	135.19668	皇后陛下御歌								memorial
+34.68743	135.19723	虹の石								memorial
+34.68767	135.19588	日本近代洋服発祥の地記念彫刻								memorial
+34.68840	135.19657	かのうばし								memorial
+34.68653	135.19735	神戸、シアトル姉妹都市提携記念								memorial
+34.68857	135.19658	スペ－スアイ					artwork			memorial
+34.68764	135.19589	日本近代洋服発祥の地記念彫刻								memorial
+34.69116	135.19492	SHANKAR			restaurant							indian
+34.69508	135.19409	なか卯			fast_food							udon
+34.69686	135.19224	ローソン				convenience
+34.69683	135.19364	ローソン				convenience
+34.69587	135.19053	ファミリーマート				convenience
+34.69355	135.19132	ローソン				convenience
+34.69607	135.18996	ローソン				convenience
+34.69495	135.19156	ローソン				convenience
+34.69301	135.18908	ローソン				convenience
+34.69219	135.19416	ユニクロ				clothes							11:00-21:00
+34.69211	135.19407	マクドナルド			fast_food							burger	"PH,Mo-Su 07:00-23:00"
+34.69192	135.19417	サンマルクカフェ			cafe							coffee_shop	"PH,Mo-Su 07:00-22:00"
+34.69170	135.19200	ファミリーマート				convenience							24/7
+34.69151	135.19163	地球屋				shoes
+34.69246	135.18912	ヘラバラウンジ			bar
+34.69304	135.18919	Varit			bar
+34.69418	135.19020	チキンジョージ			bar
+34.69543	135.19406	花ホテル					hotel
+34.69462	135.18975	ホテルモントレ アマリー					hotel
+34.69548	135.18898	RADIA			cafe
+34.69621	135.19113	みなと軒			fast_food
+34.69605	135.19084	なか卯			fast_food							udon
+34.69666	135.19194	本家かまどや			fast_food							japanese
+34.69781	135.19138	cafe.shuu			cafe
+34.69369	135.18959	ヘブンズドア ジョジョBar			bar
+34.69444	135.18879	CUCIN 野菜とパン				bakery
+34.69405	135.18990	chicken-market			restaurant
+34.69558	135.19362	セブン-イレブン				convenience
+34.69260	135.19174	セブン-イレブン				convenience
+34.69335	135.19086	セブン-イレブン				convenience
+34.69281	135.19409	ファミリーマート				convenience							24/7
+34.69464	135.19285	北向地蔵			place_of_worship
+34.69300	135.19118	ファミリーマート				convenience							24/7
+34.69303	135.19081	スターバックス			cafe							coffee_shop
+34.69308	135.19095	星乃珈琲店		星乃珈琲店	cafe							coffee_shop
+34.69345	135.19185	ファミリーマート				convenience							24/7
+34.69415	135.18991	ブラザーズ			restaurant
+34.69342	135.18886	野菜とさかな Delicacafebar			restaurant
+34.69422	135.19144	楡の樹			restaurant
+34.69679	135.19095	ソール エ フレール			restaurant
+34.69789	135.19301	皇君菜館			restaurant							chinese
+34.69162	135.19339	Lush				cosmetics
+34.69316	135.19286	神戸三宮							station
+34.69521	135.19406	ドトールコーヒーショップ			cafe							coffee_shop		神戸市		布引町四丁目	2	2-12
+34.69261	135.19234	ドトールコーヒーショップ三宮駅前店 ピアザKobe			cafe							coffee_shop	"Mo-Fr,Su 07:00-22:00; Sa 07:00-22:30"	兵庫県神戸市中央区		北長狭通一丁目		30
+34.69572	135.19222	鮨大			restaurant							sushi
+34.69390	135.19244	三宮							station
+34.69300	135.19213	Steakland Kobe			restaurant								Mo-Su 11:00-22:00
+34.69151	135.19230	Porta Mari			restaurant
+34.69230	135.19304	しんぱち食堂			restaurant								08:00-23:00
+34.69467	135.19351	マクドナルド			fast_food							burger
+34.69461	135.19340	つるやゴルフ				sports
+34.69289	135.18844	Wanto burger			fast_food							burger
+34.69652	135.19080	西村コーヒー			restaurant
+34.69775	135.19214	廣重牛丼		廣重牛丼	restaurant
+34.69683	135.18908	Hotel Times 8B					hotel
+34.69668	135.18871	Pizza Mon Dor			fast_food
+34.69488	135.18858	Pizza House Pinocchio			restaurant							pizza
+34.69661	135.18823	Matsushita			restaurant							french
+34.69536	135.18772	Starbucks			cafe							coffee_shop
+34.69252	135.19034	YAkitori＆CRAFT BEER HOP STAND			bar								Mo-Sa 17:00-00:00; Su 12:00-22:00
+34.69414	135.19250	神戶牛燒肉 石田屋 Hanare			restaurant
+34.69326	135.19160	鉄板ダイ二ング法貴			restaurant
+34.69208	135.19096	赤萬餃子 三宮店			restaurant
+34.69253	135.19168	茜屋珈琲店			cafe
+34.69249	135.19160	鳴門鯛燒本舖阪急三宮前店				confectionery							11:00-23:00
+34.69189	135.19408	スギドラッグ			pharmacy
+34.69570	135.19241	北野坂 奧			restaurant
+34.69156	135.19246	ボークス神戸ショールーム				toys										三宮町一丁目	9	1
+34.69195	135.19353	丸亀製麺		丸亀製麵	restaurant							noodle	10:00-21:00
+34.69311	135.19110	モーリヤ			restaurant							steak_house	Mo-Su 11:00-21:00	神戸市		下山手通二丁目	1	17
+34.69200	135.19367	サンドラッグ		Sun drug	pharmacy
+34.69223	135.19150	Tonkatsuhichibei(とんかつ七兵衛 三宮店)			restaurant
+34.69188	135.18834	ハハハ クレープ				confectionery
+34.69183	135.18822	nomadika			cafe
+34.69158	135.18909	Cafe Mamounia			cafe
+34.69205	135.18878	一粒万倍				confectionery
+34.69214	135.18881	ドラート				gift
+34.69245	135.18940	ア・ラ・カンパーニュ				confectionery
+34.69153	135.18886	ペルシャ料理PARS CUISINE			restaurant							persian
+34.69207	135.19156	香港 パッフル				confectionery
+34.69242	135.18862	awj			cafe
+34.69242	135.19139	イスズベーカリー				bakery
+34.69201	135.19157	撻				confectionery
+34.69194	135.18887	モダナークファームカフェ			cafe
+34.69207	135.18936	MOKUBA'S TAVERN			cafe
+34.69165	135.18891	cafe Mamounia				confectionery
+34.69473	135.19373	上島珈琲店			cafe							coffee_shop
+34.69325	135.19260	MOCHICREAM				pastry
+34.69240	135.19030	パブリック バル パチーノ			bar
+34.69554	135.19146	Bar Le Bateau			bar
+34.69613	135.19156	くつろぎどころ和			restaurant							japanese
+34.69651	135.19059	施家菜			restaurant							chinese
+34.69546	135.19250	鉄板焼牛とろ			restaurant							japanese;barbecue
+34.69285	135.19037	神戸サウナ&スパ			public_bath
+34.69164	135.19272	メロンブックス				books							12:00-20:30	神戸市		三宮町一丁目	9	1
+34.69165	135.19246	アニメイトカフェ			cafe								10:00-20:00	神戸市		三宮町一丁目	9	1
+34.69290	135.19041	サーティワンアイスクリーム			ice_cream
+34.69713	135.19047	リストランテ ハナタニ			restaurant
+34.69315	135.19195	バーンタイ			restaurant
+34.69617	135.19251	きたやま			restaurant
+34.69662	135.19265	Collage			bar
+34.69228	135.19354	とんかつ ながた園			restaurant							friture;japanese	11:00-20:30
+34.69223	135.19297	いっとっ亭			restaurant							curry	Mo-Su 11:00-19:00
+34.69242	135.19328	COM VIET NAM			restaurant							vietnamese	"Th-Tu 12:00-15:00, 17:30-21:00"
+34.69155	135.19210	長田本庄軒 三宮センタープラザ			restaurant							noodles;japanese;local
+34.69234	135.19311	どんぶりころころ			restaurant							friture;japanese;chicken	Mo-Su 11:00-20:00
+34.69186	135.19273	サヴォイ			restaurant							curry	Tu-Su 11:00-19:00
+34.69161	135.19223	天ぷらまきの センタープラザ			restaurant							friture;japanese;fish
+34.69394	135.19106	官幣中社生田神社								memorial
+34.69507	135.19087	包丁塚								memorial
+34.69445	135.19090	百度石								memorial
+34.69444	135.19088	生田森								memorial
+34.69404	135.19106	酒神 松尾神社								memorial
+34.69404	135.19104	灘五郷酒造の発祥地								memorial
+34.69529	135.19024	ふるさとの歴史きはめて百年の 歩みを語る杜の老樹に　白鳳								memorial
+34.69513	135.19075	史蹟 生田森								memorial
+34.69442	135.19074	勅願所								memorial
+34.69457	135.19060	初暦めくれば月日流れそむ								memorial
+34.69465	135.19056	復興を 称へて長き 御慶かな								memorial
+34.69487	135.19038	生田神社震災復興記念碑								memorial
+34.69490	135.19013	紫峡と智壽子の句碑								memorial
+34.69503	135.19034	生田之森								memorial
+34.69515	135.19017	生田の森								memorial
+34.69530	135.19026	かまぼこの発祥地								memorial
+34.69325	135.19136	ダイコクドラッグ			pharmacy
+34.69397	135.19220	ラー麺ずんどう屋			restaurant							ramen
+34.69505	135.19155	酒ぶね 天			bar								Mo-Sa 17:00-23:00
+34.69757	135.19020	Pâtisserie Grégory Collet				pastry							Th-Tu 10:30-19:30
+34.69291	135.19190	ステーキランド神戸館			restaurant
+34.69268	135.19178	セブン-イレブン				convenience
+34.69281	135.19151	一蘭		一蘭拉麵	restaurant							ramen	Mo-Su 10:00-04:00
+34.69359	135.19202	明賢荘			restaurant							chinese	"11:00-15:00,17:00-22:00"
+34.69397	135.19117	大関			pub								Mo-Su 16:00-23:00
+34.69299	135.19313	茶々			bar											北長狭通一丁目	31	12
+34.69349	135.18767	オモニ			restaurant							asian
+34.69368	135.18799	洋食 フェリーチェカルネ			restaurant
+34.69286	135.18831	みや珈琲店			cafe							coffee_shop
+34.69189	135.19065	ジュエリーショービ				jewelry
+34.69253	135.18797	ニューロード			cafe
+34.69281	135.18792	鴻華園			restaurant							chinese
+34.69171	135.18898	Knot				watches
+34.69400	135.19294	ケルン				bakery
+34.69313	135.18823	天風珈琲			cafe
+34.69231	135.19133	鶴亀八番			pub
+34.69154	135.18992	ラーメンたろう			restaurant							noodle
+34.69227	135.18920	2nd Street				clothes
+34.69375	135.18864	TOR ROAD STEAK AOYAMA			restaurant							steak_house
+34.69317	135.18975	ドン・キホーテ				variety_store							24/7	神戸市		下山手通二丁目	12	3
+34.69173	135.18794	モトマチ喫茶			cafe
+34.69290	135.19204	コメダ珈琲店			cafe							coffee_shop
+34.69272	135.19215	Kobe ニューワールド			cafe
+34.69420	135.18905	神戸基督教改革宗長老会			place_of_worship
+34.69380	135.19035	アパホテル					hotel
+34.69401	135.18856	セブン-イレブン				convenience
+34.69402	135.18983	焼肉 びいどろ			restaurant
+34.69344	135.19269	ダイコクドラッグ			pharmacy
+34.69398	135.19317	にしむら珈琲店			cafe
+34.69392	135.19311	ケンタッキーフライドチキン			fast_food							chicken
+34.69389	135.19309	バーガーキング			fast_food							burger
+34.69352	135.19320	スターバックス			cafe
+34.69372	135.19280	猟師すし にぎTARO			pub							sushi				北長狭通一丁目	3	14
+34.69375	135.19280	かっちゃん			pub
+34.69369	135.19281	三宮産直市場			pub							seafood
+34.69356	135.19284	磯丸水産			pub
+34.69367	135.19275	とりひろ			pub
+34.69172	135.19030	がんこ寿司			restaurant
+34.69168	135.19353	ムラサキスポーツ				sports
+34.69166	135.19370	GU				clothes
+34.69242	135.19201	トミーズ				bakery							Mo-Su 08:00-20:00					1-31-35
+34.69160	135.19334	あかつき書房				books
+34.69220	135.19280	セブン-イレブン				convenience							"PH,Mo-Su 07:00-24:00"
+34.69577	135.18927	キッチンキング			restaurant							oriental	"Tu-Su 11:00-15:00, 17:30-22:00; Mo 00:00-24:00"			中山手通二丁目	20	9
+34.69275	135.19229	澎澎				pastry							10:00-21:00
+34.69276	135.19233	CACAO SAMPAKA			cafe
+34.69270	135.19238	サーティワン			ice_cream								11:00-23:00
+34.69262	135.19272	ファミリーマート				convenience							24/7
+34.69249	135.19248	じゃんぱら　三宮駅前店				second_hand							Mo-Su 11:30-20:00					1-30-26
+34.69261	135.19154	台湾タンパオ				deli
+34.69240	135.19197	明洞お母さん			restaurant							korean
+34.69272	135.19245	ファミリーマート				convenience
+34.69417	135.19319	都そば			fast_food							noodle
+34.69417	135.19255	オスロコーヒー			cafe
+34.69473	135.19216	Yakiniku Juju			restaurant
+34.69249	135.19162	神戸豚骨らーめん賀正軒			restaurant							ramen	11:00-04:00
+34.69392	135.19351	レムプラス神戸三宮		雷姆精品神戶三宮飯店			hotel
+34.69621	135.19022	Hack Bar			bar								Fr-Su 18:00-23:00
+34.69685	135.18987	HYOE'S BURGERS AND FRIES			restaurant							burger
+34.69224	135.19065	街屋			pub
+34.69219	135.19065	屋根裏カレー306			restaurant							indian
+34.69241	135.19117	ひょうご五国ワールド			pub
+34.69351	135.19124	焼肉ライク			restaurant							japanese	09:00-23:00
+34.69325	135.19138	しゃぶしゃぶ　温野菜			restaurant							japanese
+34.69314	135.19332	チエちゃん			pub
+34.69326	135.19320	珉珉			restaurant
+34.69316	135.19329	三ノ宮 高架下市場			pub
+34.69642	135.18884	Al-Hilal Halal Ramen			restaurant							ramen
+34.69381	135.19374	ファミリーマート				convenience
+34.69357	135.19375	551蓬莱				deli
+34.69210	135.19400	ABCマート				shoes
+34.69203	135.19385	靴下屋				clothes
+34.69185	135.19397	LACOSTE				clothes
+34.69180	135.19385	LABI				electronics							10:00-21:00
+34.69216	135.19395	マクドナルド			fast_food							burger	10:00-22:00
+34.69191	135.19294	マツモトキヨシ			pharmacy
+34.69184	135.19278	食ぱんの店 春夏＋秋冬				bakery
+34.69188	135.19274	牛カツ専門店 京都勝牛			restaurant
+34.69207	135.19295	お好み焼・焼そば ハクサン			fast_food
+34.69272	135.19266	長野屋			restaurant							noodle	11:25-16:00
+34.69273	135.19245	108抹茶茶廊			cafe								11:00-23:00
+34.69355	135.19252	金八			pub
+34.69307	135.19098	神戸牛すてーき Ishida. 生田新道店			restaurant							steak_house
+34.69349	135.19275	えびすハウス				variety_store
+34.69321	135.19349	いのうえ			pub
+34.69318	135.19345	三宮駅前書店				books
+34.69248	135.19124	とよいち			pub
+34.69238	135.19080	ENG			pub
+34.69219	135.19055	ごしま			restaurant							sushi
+34.69216	135.19048	スタンド コロモ			pub
+34.69215	135.19046	バルストロバー			pub
+34.69205	135.19065	餃子屋			restaurant							chinese
+34.69421	135.19205	シュイガンゴー			restaurant
+34.69228	135.19049	ボロスタ			pub
+34.69310	135.19183	立ち食い一切れ焼肉松田			restaurant
+34.69247	135.19101	餃子屋赤星			restaurant							chinese
+34.69252	135.19136	鰻ななお			restaurant							japanese
+34.69249	135.19108	てこいち			pub
+34.69246	135.19092	たか鳥			pub
+34.69246	135.19101	Cbugalug			bar
+34.69227	135.19099	船宗			pub
+34.69236	135.19097	源平			restaurant							japanese
+34.69230	135.19084	お加虎			restaurant							barbecue
+34.69228	135.19101	とりあん			pub
+34.69488	135.19191	立ち呑み京都商会			bar
+34.69222	135.19061	ENG2			pub
+34.69461	135.19129	いしころ			bar
+34.69230	135.19063	串ばる			pub
+34.69410	135.19305	◯de▽			restaurant							ramen
+34.69281	135.19157	モーリヤ			restaurant							steak_house	Mo-Su 11:00-21:00	神戸市		北長狭通一丁目	9	9
+34.69282	135.19151	ロイヤルモーリヤ			restaurant							steak_house	Mo-Su 11:00-21:00	神戸市		北長狭通一丁目	9	9
+34.69287	135.19149	KOBE BEEF DINING モーリヤ			restaurant							steak_house	"Mo-Fr 11:00-15:00,17:00-21:00; Sa-Su 11:00-21:00"	神戸市		北長狭通一丁目	9	10
+34.69268	135.19153	モーリヤ			restaurant							steak_house	Mo-Su 11:00-21:00	神戸市		北長狭通一丁目	9	8
+34.69162	135.18958	Mocking bird			cafe
+34.69260	135.19357	太平閣			restaurant							chinese
+34.69171	135.19370	ドン・キホーテ				variety_store
+34.69174	135.19378	pepeolio			cafe							pasta
+34.69183	135.19383	カフェ・ド・クリエ			cafe							coffee_shop
+34.69182	135.19393	ドン・キホーテ				department_store							Mo-Su 10:00-21:00	神戸市		三宮町一丁目	5番	26号
+34.69282	135.19291	Liu's Bar			pub													1-30-15
+34.69285	135.19288	Coffee & Curry Niko			restaurant							indian						1-30-16
+34.69275	135.19285	立ち呑み すぎの			pub													1-30-20
+34.69299	135.19148	いきなり！ステーキ			restaurant							steak_house	11:00-22:30
+34.69226	135.19174	2Brothers Pizza			restaurant							pizza	Mo-Su 11:00-22:00					1-31-39
+34.69347	135.19178	薄利多賣半兵ヱ 神戸三ノ宮東急ハンズ前店			restaurant
+34.69193	135.18990	鮨マニシ			restaurant							japanese
+34.69195	135.18970	山下酒店			restaurant
+34.69338	135.19213	港町ブルース			restaurant
+34.69234	135.18947	憩			restaurant
+34.69366	135.18965	炭火焼鳥酒場 だんご本店			restaurant
+34.69398	135.18947	酒と飯のひら井 生田坂店			restaurant
+34.69423	135.18949	KOBE WHISKY BAR			restaurant
+34.69318	135.19166	テッパン飯店 バク			restaurant
+34.69620	135.18906	JESUS PIZZA			fast_food							pizza	Mo-Su 11:30-22:00
+34.69271	135.18892	キヨリト			pub
+34.69272	135.18898	神戸クラス			restaurant							korean
+34.69271	135.18889	神戸ぼっかけ屋やまう			restaurant
+34.69758	135.19363	かえり			restaurant							ramen
+34.69776	135.19164	BENGAL KOBE			restaurant
+34.69318	135.19308	ごん太			pub
+34.69201	135.19249	METRO RAMEN			restaurant							ramen
+34.69659	135.19272	Martini			bar
+34.69767	135.19210	味加味			restaurant
+34.69664	135.19292	とまと			restaurant
+34.69593	135.18919	神戸グロサーズ神戸本店				supermarket							Mo-Su 10:00-18:00					19-2
+34.69383	135.19276	自家製太麺 ドカ盛 マッチョ			restaurant							ramen
+34.69784	135.19155	THE KAZAN ROO			bar							tiki	Tu-Sa 18:00-00:00
+34.69425	135.19194	Affinity			bar
+34.69392	135.19287	土佐清水ワールド			pub
+34.69595	135.19149	真ん中			pub
+34.69464	135.19287	八部兎原両郡界生田								memorial
+34.69675	135.18894	HOTEL HONJIN					hotel
+34.69731	135.18972	北野BURN			restaurant							barbecue
+34.69633	135.18768	ブラセリア　ボンド			restaurant							italian
+34.69794	135.19105	ChocolatRepublic麗				pastry
+34.69316	135.18903	香港点心楼			restaurant							chinese
+34.69328	135.18896	プロマート				supermarket
+34.69548	135.19420	JEWELRY MOMO				jewelry
+34.69315	135.18900	石焼ハンバーグ＆ステーキ Hamburg			restaurant
+34.69350	135.18881	瀧川薬局				chemist
+34.69428	135.18807	懐石料理 三木			restaurant							japanese
+34.69646	135.18795	gri・gri			bar
+34.69648	135.18797	中華料理 燕京			restaurant							chinese
+34.69650	135.18803	軽食 スカーレット			restaurant
+34.69669	135.18842	Naan Inn			restaurant							asian
+34.69689	135.18917	おんじき			restaurant							japanese
+34.69690	135.18922	Bar SWING			bar
+34.69706	135.18954	麤皮			restaurant							steak_house
+34.69753	135.19005	Bar Pick up			bar
+34.69768	135.19047	フェリース北野				jewelry
+34.69780	135.19066	Pick up			bar
+34.69181	135.18978	神戸赤ふじ			restaurant
+34.69196	135.18969	観音山フルーツパーラー			cafe
+34.69208	135.18962	TOR ROAD DELICATESSEN				deli
+34.69212	135.18958	大長今			restaurant							barbecue
+34.69218	135.18956	maxim				clothes
+34.69240	135.18942	TARUKOYA			cafe
+34.69248	135.18938	Rajkumari			cafe
+34.69522	135.19070	手水舎一棟								memorial
+34.69490	135.19016	令和3年境内整備・植樹事業寄進者御芳名								memorial
+34.69492	135.19015	伊藤園お〜いお茶　わたしの街に未来の桜を育てよう								memorial
+34.69458	135.19096	初明かり より万象の 始まれる　伸一路								memorial
+34.69489	135.19097	奉祝 第六十一回 神宮式年還宮 皇太子殿下御成婚								memorial
+34.69505	135.19087	庖丁塚建立奉納者芳名								memorial
+34.69513	135.19072	生田森育成事業記念碑								memorial
+34.69525	135.19068	手水鉢								memorial
+34.69422	135.19057	宮城道雄音楽碑								memorial
+34.69450	135.19102	上田秋成句碑								memorial
+34.69450	135.19103	顕彰椙元紋太								memorial
+34.69450	135.19104	よく稼ぐ夫婦にもあるひと休み								memorial
+34.69450	135.19104	句碑建立記念献木 ふおうすと川御社								memorial
+34.69396	135.19105	奉納　藤本陽樹園　藤本憲一								memorial
+34.69399	135.19079	奉納　三恵海運株式会社　レスリング班								memorial
+34.69398	135.19077	奉納　三恵海運株式会社　社員一同								memorial
+34.69401	135.19087	奉納　三恵海運株式会社　代表取締役　高田　肇								memorial
+34.69400	135.19085	大海神社の由緒								memorial
+34.69520	135.19077	社殿東側石王垣建設世話人芳名								memorial
+34.69449	135.19100	御大典奉祝記念植樹								memorial
+34.69528	135.19023	神戸史談会創立百周年記念								memorial
+34.69714	135.19298	Capsule Hotel Kobe Sannomiya					hotel
+34.69262	135.19063	Kobe Beef			restaurant
+34.69597	135.19293	とけいや			restaurant							すき焼き;しゃぶしゃぶ
+34.69606	135.19224	ラーメンたろう 三宮本店			restaurant							noodle;ramen
+34.69402	135.19232	三宮薬品			pharmacy
+34.69370	135.19236	一風堂		一風堂	restaurant							ramen	11:00-23:00
+34.69740	135.19152	ソネ			bar								17:00-23:00
+34.69332	135.19259	神座			restaurant							ramen
+34.69183	135.18942	中国酒家 トアロード店			restaurant							chinese
+34.69620	135.18790	神戸モスク			place_of_worship
+34.69648	135.18973	神戸ロバアタ商會			bar
+34.69759	135.18996	BENIR				shoes
+34.69779	135.18987	ラグナ・ザ・バー			bar
+34.69781	135.18907	Le Passage Pour2			restaurant							french
+34.69777	135.19062	クチヅケイルバール			restaurant							italian
+34.69787	135.19037	珈琲ハウス・プラハ			cafe
+34.69800	135.19113	料和 大道			restaurant							japanese
+34.69349	135.18853	おかざき食堂			pub
+34.69174	135.19287	力丸			restaurant							sushi	11:00-21:00
+34.69183	135.19281	一天一面			restaurant							chinese;ramen	Mo-Fr 11:00-21:00
+34.69189	135.19277	カルビ丼スン豆腐 三肉屋			restaurant								11:00-21:00
+34.69197	135.19273	まめ菊			restaurant							japanese;おでん
+34.69200	135.19272	鳴門庵			restaurant							そば	"11:45-14:30,17:30-19:30"
+34.69209	135.19266	ALOK			restaurant							indian	11:00-22:00
+34.69205	135.19258	ポノキオ			cafe								10:30-20:00
+34.69203	135.19254	ぼんてん			restaurant							ぎょうざ
+34.69247	135.18768	太田家			restaurant							barbecue
+34.69247	135.18768	SHARA			bar
+34.69208	135.18813	一角			pub
+34.69222	135.18802	親愛			restaurant							chinese
+34.69154	135.18786	ふくおか屋			restaurant							barbecue
+34.69514	135.19142	ドロップ			cafe
+34.69281	135.18808	光明堂				jewelry
+34.69284	135.18816	Flat			pub
+34.69325	135.19004	クワンチャイ			restaurant							thai
+34.69253	135.18909	Ripple			cafe
+34.69313	135.19112	勝男			pub
+34.69283	135.18956	花月庵			restaurant							udon
+34.69314	135.18959	Binita			restaurant							indian
+34.69293	135.19012	A-1			restaurant
+34.69301	135.19068	円山飯店			restaurant							chinese
+34.69322	135.19018	三ノ宮1923			restaurant
+34.69510	135.19143	愛愛			restaurant							chinese
+34.69489	135.19136	おぱや			restaurant							korean
+34.69534	135.19109	神戸光うどん			restaurant
+34.69465	135.19144	十五夜			restaurant
+34.69666	135.19190	龍虎			restaurant							ramen
+34.69545	135.18976	スギ薬局				chemist
+34.69732	135.19217	島おでんMIKE			pub
+34.69633	135.19135	The Old England			restaurant
+34.69705	135.19177	MONTE BRANCO			cafe
+34.69583	135.18958	萬寿殿			restaurant							chinese
+34.69786	135.19291	麺蔵			restaurant							ramen
+34.69495	135.18880	ニューワールド			pub
+34.69567	135.18931	山笠			restaurant							ramen
+34.69685	135.19223	ASHIOTO			bar
+34.69215	135.18782	紅宝石			restaurant							chinese
+34.69221	135.18816	おく村			restaurant							japanese	"Mo-Tu,Fr-Su 11:30-14:30,18:00-24:00; We off; Th 18:00-24:00"
+34.69436	135.19293	大衆酒場ひとめぼれ			pub
+34.69449	135.19314	セカンドストリート				second_hand
+34.69513	135.19288	ポアール			bar
+34.69520	135.19286	焼肉 神戸牛丸			restaurant							barbecue
+34.69625	135.19121	こすもす			cafe
+34.69593	135.19233	神戸牛みやび			restaurant							barbecue
+34.69563	135.19240	横浜家系ラーメン			restaurant							ramen
+34.69558	135.19244	三藤			restaurant							ramen
+34.69176	135.18845	もろみ家			pub
+34.69155	135.18850	オレギョ			pub
+34.69397	135.18889	TOWAITO			bar
+34.69152	135.18794	くいな			pub
+34.69206	135.18767	ideal			bar
+34.69179	135.18799	タスカルアジア食堂			restaurant
+34.69415	135.18935	ちゃき			pub
+34.69397	135.18921	ハチマン			pub
+34.69342	135.18923	お田			pub
+34.69475	135.18897	けとばし屋チャンピオン			restaurant							barbecue
+34.69247	135.18878	彩ダイニング			restaurant							steak_house
+34.69252	135.18875	AZZURRO			restaurant							italian
+34.69707	135.19027	Nyu's bar			bar
+34.69664	135.18836	DenPaSar			bar
+34.69690	135.19028	7-Eleven				convenience
+34.69548	135.19407	7-Eleven				convenience
+34.69313	135.19167	宇宙と描いてsakabaとよむ 草本店			pub
+34.69307	135.19174	いわし屋			pub							seafood
+34.69317	135.19178	のんちゃん			pub							yakitori
+34.69451	135.19262	万葉牛 肉寿司 侍			restaurant							japanese;sushi;fine_dining	Mo-Su 11:00-21:00	兵庫県神戸市中央区	北長狭通	北長狭通一丁目	20	-7 鈴木ビル1階
+34.69326	135.19200	ごっち			pub
+34.69227	135.19210	アイスdeナイト			ice_cream								Mo-Fr 12:00-00:00; Sa-Su 11:00-00:00					1 Chome-30-33
+34.69623	135.19220	Kobe Beef Miyabi Kitanozaka			restaurant
+34.69225	135.19205	立ち呑みスタンドサンジ 2nd			pub
+34.69222	135.19200	立ち呑みるうちゃん			pub
+34.69401	135.19227	三宮ラーメン			restaurant							ramen
+34.69403	135.19219	ワインと天ぷら NINO			restaurant
+34.69425	135.19223	井の万			restaurant							barbecue
+34.69422	135.19210	味鱒			pub
+34.69372	135.19272	蛸匠			fast_food							fish_and_chips
+34.69372	135.19268	森した			bar
+34.69370	135.19263	焼肉やっちゃん			restaurant							barbecue
+34.69371	135.19245	鉾			restaurant							barbecue
+34.69543	135.19160	こいこい寿司			restaurant							sushi
+34.69541	135.19156	お好み焼き つや			restaurant
+34.69538	135.19143	王子餃子			restaurant							chinese
+34.69528	135.19152	人生の楽園			restaurant							barbecue
+34.69535	135.19132	鉄板焼 和			restaurant
+34.69530	135.19113	SAINT-GERMAN			bar
+34.69534	135.19115	たこ焼き 松むら			fast_food
+34.69593	135.19069	豊味園			restaurant							chinese
+34.69618	135.19024	やまかん亭			restaurant							barbecue
+34.69614	135.19016	瑞麟			restaurant							chinese
+34.69642	135.19308	Live Bar Alfie			bar
+34.69191	135.19248	Sabo Voice			cafe
+34.69655	135.19059	ANTIDOTE			bar
+34.69361	135.19352	ローソン				convenience
+34.69332	135.19404	UCC Cafe Plaza			cafe								08:00-21:00
+34.69328	135.19388	伍魚福オツマミドコロ				deli
+34.69185	135.19266	リユース相談本舗 神戸三宮店				second_hand								神戸市		三宮町一丁目	9-1	センタープラザ 1階
+34.69490	135.18869	REGINA ROMANTICO				clothes
+34.69225	135.19327	ギョーザ専門店イチロー			restaurant							chinese
+34.69426	135.19378	おにぎり家一粒			fast_food
+34.69425	135.19375	dans marché				bakery
+34.69419	135.19360	阪急OASIS				supermarket
+34.69425	135.19339	デイリーヤマザキ				convenience
+34.69377	135.19370	COLOR FiELD				cosmetics
+34.69387	135.19344	AP by Americanphamacy			pharmacy								10:00-22:30
+34.69414	135.19328	マツモトキヨシ				chemist							10:00-22:00
+34.69408	135.19301	にしむら珈琲店			cafe							coffee_shop
+34.69428	135.19277	すき家			fast_food							beef_bowl	04:00-03:00
+34.69398	135.19294	鳥貴族			pub
+34.69397	135.19285	三豊麺			restaurant							ramen
+34.69392	135.19209	靴専科				shoes
+34.69347	135.19191	金魚			pub
+34.69361	135.19139	セブン-イレブン				convenience
+34.69321	135.19142	HUB			pub
+34.69208	135.19347	Del Papa			restaurant							italian	Tu-Su 11:00-21:00
+34.69208	135.19396	コクミン				chemist
+34.69216	135.19391	Holly's Café			cafe							coffee_shop	10:00-21:00
+34.69221	135.19389	ケンタッキーフライドチキン			fast_food							chicken	10:00-21:00
+34.69170	135.19197	グリル金プラ			restaurant								"Tu-Su 11:30-16:00; Fr[2,4] off"
+34.69167	135.19280	大戸屋		大戶屋	restaurant							japanese	11:00-22:00
+34.69176	135.19256	ステーキ屋ケンちゃん			restaurant							steak_house
+34.69173	135.19303	Lin原石館				jewelry
+34.69202	135.19330	白家功夫拉麺			restaurant							chinese
+34.69201	135.19326	とんかつ花む			restaurant							japanese
+34.69198	135.19321	LIEN ETERNAL			cafe
+34.69203	135.19334	亀井堂			restaurant							japanese
+34.69190	135.19343	しゃぶ乃家			restaurant							japanese
+34.69188	135.19336	三豊麺			restaurant							ramen	11:00-21:00
+34.69185	135.19330	まるしげ				confectionery
+34.69183	135.19323	四季愛菜			restaurant							japanese	11:00-21:00
+34.69181	135.19318	豚めし家			restaurant							japanese
+34.69179	135.19313	たちばな			restaurant							japanese
+34.69178	135.19307	きんとん			restaurant							japanese
+34.69206	135.19341	どうとんぼり神座			restaurant							ramen
+34.69197	135.19360	酒房灘			restaurant							japanese
+34.69271	135.19155	磯丸水産			pub								"Mo-Th,Su 11:00-05:00; Fr-Sa, PH -1 day 00:00-24:00"
+34.69211	135.19354	Boulangerie				bakery							10:00-20:00
+34.69200	135.19367	ナポちゃん食堂			restaurant							italian	11:00-21:00
+34.69193	135.19369	ORGANIC PLAZA				supermarket
+34.69223	135.19357	ベトナム料理ホイアン			restaurant							vietnamese
+34.69231	135.19370	神戸吉豊			restaurant							japanese
+34.69235	135.19367	中華料理雲井亭			restaurant							chinese
+34.69239	135.19348	やみつき亭ご縁家			restaurant							japanese	"Mo-We,Fr-Su 11:30-16:00,17:30-20:00"
+34.69234	135.19339	まるお食堂			restaurant
+34.69231	135.19333	長田タンク筋			restaurant							japanese
+34.69225	135.19304	どんぶり＆ダイニングはなちゃん			restaurant							japanese
+34.69226	135.19309	My Tho			restaurant							vietnamese
+34.69232	135.19313	Rare休憩所			cafe
+34.69240	135.19322	安部え			restaurant							barbecue
+34.69245	135.19334	中華料理熊猫厨房			restaurant							chinese
+34.69247	135.19342	森のなかまたち			restaurant
+34.69221	135.19291	ENISHI			restaurant
+34.69219	135.19286	curly 83			restaurant							curry
+34.69217	135.19282	炭火焼ひなどり			pub
+34.69217	135.19304	キムラ味道園			restaurant							steak_house	Tu-Sa 11:30-15:00
+34.69221	135.19315	餃子屋紅葉園			restaurant							chinese	"We-Fr 15:00-22:00; Sa-Su 11:30-15:00,17:00-22:00"
+34.69193	135.19240	どん底			cafe
+34.69189	135.19246	珈琲潮			cafe
+34.69183	135.19260	Lion			cafe								11:30-17:00
+34.69184	135.19264	正			restaurant							chinese	11:00-15:30
+34.69185	135.19270	土佐			restaurant							japanese
+34.69199	135.19305	百味園			restaurant							chinese
+34.69202	135.19304	神戸牛かつ亭			restaurant							japanese
+34.69206	135.19301	鳥光			restaurant							japanese
+34.69181	135.19232	お食事処丸亀			restaurant							japanese
+34.69179	135.19221	肉のエサカ			restaurant							steak_house	11:00-21:00
+34.69170	135.19232	カレーの店ぷりずむ			restaurant							curry
+34.69174	135.19242	神戸亭			cafe								09:50-19:30
+34.69167	135.19227	ぼっかけの拓			restaurant
+34.69166	135.19221	沖縄料理本くるくる			restaurant
+34.69172	135.19207	一品保			restaurant							ramen	"Mo-Tu,Th-Fr 11:30-14:30,17:30-20:00; Sa-Su,PH 11:30-15:30; Sa[1] off"
+34.69161	135.19210	才谷梅太郎			restaurant
+34.69166	135.19193	ボナパルトブルー			restaurant							french
+34.69157	135.19206	Lin				fashion_accessories
+34.69158	135.19194	神戸牛吉祥吉			restaurant							steak_house
+34.69428	135.19380	SWEETS BOX				pastry
+34.69154	135.19237	ALISHA			restaurant							asian	"Mo-Fr 11:00-15:00,17:00-22:00; Sa-Su 11:00-22:00"
+34.69155	135.19242	phiten				outdoor							"Mo-Sa 11:00-20:00; Su,PH 11:00-19:00"
+34.69176	135.19262	博多ラーメン			restaurant							ramen
+34.69178	135.19273	えびらそば			restaurant							japanese;soba
+34.69180	135.19277	ナンハウスおだん			restaurant							indian
+34.69162	135.19232	神戸浪漫			restaurant								"Tu-Th,Sa-Su 11:00-15:00,17:00-20:00; Fr 11:00-15:00"
+34.69152	135.19163	Holly's Café			cafe							coffee_shop	07:00-23:00	神戸市		三宮町二丁目	11	1
+34.69198	135.19156	KOBE KEBAB			fast_food							kebab
+34.69222	135.19174	梨子麺堂			restaurant							ramen
+34.69258	135.19120	スシロー		壽司郎	fast_food							sushi
+34.69272	135.19125	RESTAURANT MON			restaurant
+34.69169	135.19028	Live music BAR BAQUERATTA			bar								Mo-Su 19:00-00:00	兵庫県神戸市中央区		北長狭通二丁目	5-	1
+34.69514	135.19259	鉄板焼yucra			restaurant							鉄板焼	Mo-Sa 18:00-22:00	神戸市	中山手通	1丁目	8-18	互陽ビル301
+34.69327	135.19139	ハイボールと肴　しゅわり			pub
+34.69302	135.19844	ダイワロイネットホテル					hotel							神戸市		御幸通5丁目	1	6
+34.69242	135.19651	ブランジェリー　コム　シノワ				bakery
+34.69199	135.19680	スターバックス			cafe							coffee_shop	"Su-Th 07:00-22:00; Fr,Sa 07:00-22:30"
+34.69185	135.19775	ファミリーマート				convenience
+34.69196	135.19809	Tapas			cafe
+34.69166	135.19603	マクドナルド			fast_food							burger	24/7	神戸市		磯上通八丁目	1	19
+34.69332	135.19729	デイリーヤマザキ				convenience
+34.69296	135.19840	ファミリーマート				convenience
+34.69243	135.19445	ドトールコーヒーショップ			cafe							coffee_shop		神戸市		三宮町一丁目	7	27
+34.69230	135.19456	セブンイレブン				convenience							Mo-Su 06:30-23:30
+34.69157	135.19598	和民			pub
+34.69170	135.19661	とんかつがんこ			restaurant
+34.69722	135.19769	太陽と虎			bar
+34.69711	135.20077	マージービート			bar
+34.69777	135.19834	108			bar
+34.69602	135.19450	ともえ					hotel
+34.69358	135.19807	アパホテル 神戸三宮					hotel
+34.69205	135.20015	ホテル1-2-3神戸					hotel
+34.69449	135.19673	神戸三宮東急REIホテル					hotel
+34.69316	135.19459	cafe comfort			cafe							cake
+34.69439	135.19667	ローソン				convenience
+34.69565	135.19673	セブン-イレブン				convenience
+34.69766	135.20061	セブン-イレブン				convenience
+34.69655	135.19445	セブン-イレブン				convenience
+34.69778	135.19766	セブン-イレブン				convenience
+34.69339	135.19468	北海ラーメン			restaurant							noodle	"Mo,Tu,We[1-2,4-5],Th,Fr 11:00-22:00; PH off"
+34.69232	135.19747	丸亀製麺		丸亀製麵	restaurant							noodle
+34.69612	135.20037	ローソン				convenience
+34.69222	135.19545	Lush				cosmetics
+34.69438	135.19468	ドトールコーヒーショップＪＲ三宮東口店			cafe							coffee_shop		神戸市		琴ノ緒町五丁目	1	304
+34.69183	135.19535	ドトールコーヒーショップ			cafe							coffee_shop		神戸市		三宮町一丁目	10	1
+34.69486	135.19509	三ノ宮							station
+34.69366	135.19543	神戸三宮							station
+34.69456	135.19522	三宮							station
+34.69176	135.19591	三宮・花時計前							station
+34.69573	135.19650	えびす			restaurant							sushi
+34.69466	135.19550	上島珈琲店			cafe
+34.69536	135.19664	クリオロ カフェ			cafe								We-Mo
+34.69526	135.19632	都そば			fast_food
+34.69510	135.19434	にしむら珈琲 三宮店			cafe
+34.69341	135.19787	カフェ ケシパール			cafe
+34.69541	135.19617	たこ庵			restaurant
+34.69442	135.19479	マネケン		鬆餅早上10點到晚上9點		pastry
+34.69205	135.19577	トゥーストゥースガーデンレストラン			restaurant
+34.69218	135.19575	スターバックス			cafe							coffee_shop
+34.69202	135.19683	Dammi			cafe
+34.69196	135.19563	マザームーンカフェ			cafe
+34.69216	135.19656	Nescafe				confectionery
+34.69532	135.19479	サイゼリヤ			restaurant							italian	"Mo-Th 10:00-23:00; Fr-Su,PH 11:00-24:00"	神戸市		琴ノ緒町五丁目	3	2
+34.69161	135.19600	サイゼリヤ			restaurant							italian	10:00-23:00	神戸市		磯上通八丁目	1	19
+34.69515	135.19626	スターバックス			cafe							coffee_shop
+34.69597	135.19647	神源（神戸牛）			restaurant
+34.69597	135.19551	ファミリーマート				convenience
+34.69202	135.20004	神户1-2-3酒店					apartment
+34.69366	135.19723	おみわ大明神			place_of_worship
+34.69195	135.19497	たもん庵			fast_food
+34.69779	135.19653	セブン-イレブン				convenience
+34.69607	135.19729	カツ丼 吉兵衛			fast_food
+34.69492	135.19650	イオンフードスタイル				supermarket
+34.69522	135.19620	Dipper Dan Crepe			cafe							crepe
+34.69543	135.19616	権太呂すし			restaurant							sushi
+34.69625	135.19765	阪急オアシス				supermarket
+34.69536	135.19653	雲井亭			restaurant							chinese
+34.69575	135.19707	土佐清水ワールド			pub
+34.69557	135.19658	吉野家			fast_food							beef_bowl
+34.69554	135.19655	鳥貴族			pub
+34.69591	135.19738	松のや			fast_food
+34.69539	135.19659	すき家			fast_food							beef_bowl
+34.69596	135.19734	餃子の王将			restaurant							chinese;gyoza
+34.69541	135.19665	丼丼亭			fast_food
+34.69614	135.19515	神戸カプセルホテルセキ					hotel
+34.69599	135.19561	ラーメン希望軒			restaurant							noodle
+34.69266	135.19774	セブン-イレブン				convenience
+34.69602	135.19470	aarti アールティ			restaurant							indian	11:00-21:30
+34.69637	135.19741	Hotel Villa Fontaine Kobe Sannomiya					hotel
+34.69522	135.19568	ZA・KO・BA			pub
+34.69168	135.20048	いち膳			pub							japanese
+34.69576	135.19571	天一軒			restaurant							ramen
+34.69591	135.19592	第一旭 神戸ラーメン			restaurant							ramen
+34.69353	135.19571	う福			restaurant
+34.69531	135.19519	義経			pub
+34.69464	135.19605	マザームーンカフェ			cafe
+34.69179	135.20027	ジャルディーノ リンシエメ			restaurant
+34.69183	135.20024	Hottto Mottto				deli
+34.69464	135.19707	ブレンザホテル					hotel
+34.69506	135.19643	ジュンク堂書店				books								神戸市
+34.69673	135.19440	ビンビン			restaurant
+34.69672	135.19462	港町MOTHER			restaurant
+34.69689	135.19566	餃子の王将			restaurant							chinese;gyoza
+34.69716	135.19580	ショウちゃん			pub
+34.69687	135.19599	味楽			restaurant							korean
+34.69297	135.19807	海老元			pub
+34.69292	135.19795	済州島			restaurant							korean
+34.69270	135.19855	CoCo壱番屋			fast_food							japanese
+34.69243	135.19871	馬具専門店中江物産				sports
+34.69203	135.19832	黒十			pub
+34.69682	135.19602	焼肉道場　てっちゃん			restaurant							barbecue
+34.69568	135.19488	どんがめ 三宮総本店			pub
+34.69194	135.19816	分福			restaurant
+34.69305	135.19952	セブン-イレブン				convenience
+34.69330	135.19931	順			restaurant							sushi
+34.69551	135.19806	Comfort HOTEL					hotel
+34.69563	135.19794	魚べい			restaurant							sushi
+34.69572	135.19783	光大家			restaurant							ramen
+34.69567	135.19563	みんなのやきとり			pub
+34.69562	135.19572	おうみや			pub
+34.69686	135.19604	けー坊			restaurant
+34.69186	135.19650	鹿角巷			restaurant
+34.69284	135.19823	NAVEL OVEN				bakery
+34.69620	135.19811	セブン-イレブン				convenience
+34.69607	135.19819	モスバーガー			fast_food							burger	10:00-20:00
+34.69784	135.19591	ASAHIYA				supermarket
+34.69801	135.19564	熱砂			cafe
+34.69757	135.19466	Minato Hutte			bar
+34.69584	135.19435	たから			restaurant
+34.69539	135.19432	味兵衛			pub
+34.69671	135.19454	地魚屋台とっつぁん			pub
+34.69794	135.19585	ASAHIYA				supermarket
+34.69526	135.19433	エキマエスタンド			pub
+34.69710	135.19440	BUMBU Kitchen			restaurant
+34.69683	135.19439	懐			pub
+34.69762	135.19477	焼肉牛男			restaurant							barbecue
+34.69764	135.19551	ぐるり			restaurant							korean
+34.69777	135.19541	食処・飲処 久美子			pub
+34.69765	135.19483	韓国料理 全州			restaurant							korean
+34.69756	135.19488	パーラー アットホーム			cafe
+34.69761	135.19473	Guesthouse＆BAR Minato Hütte					guest_house
+34.69756	135.19458	ふじまる			pub
+34.69756	135.19450	珈琲庵 るぴなす			cafe
+34.69700	135.19439	Bio Wine Last 20 cents			bar
+34.69696	135.19439	焼肉 丸萬			restaurant							barbecue
+34.69614	135.19437	お好み焼き・鉄板焼き てつ			restaurant							japanese
+34.69616	135.19437	宴處 心意気			pub
+34.69588	135.19435	LIQUR&SNACK HALF TIME			bar
+34.69802	135.19573	だんだん			pub
+34.69803	135.19574	Mule BAR			bar
+34.69420	135.20064	神戸味縁			restaurant							chinese
+34.69405	135.19737	マクドナルド			fast_food							burger
+34.69439	135.19437	セブン-イレブン				convenience
+34.69280	135.19812	trattoria LAPPOLA			restaurant							italian
+34.69252	135.19819	ハンバーグだいふく				deli
+34.69306	135.19750	ボーラーズ				sports
+34.69359	135.19713	おくまん			pub
+34.69393	135.19784	BISTRO Martin			restaurant
+34.69388	135.19783	魚や　どんぶり次郎			pub
+34.69383	135.19784	スタンド169			pub
+34.69378	135.19790	Yショップカフェ			restaurant
+34.69334	135.19819	Bonap!			cafe
+34.69537	135.19474	三呑み屋			pub
+34.69305	135.19467	サブウェイ			fast_food							sandwich
+34.69267	135.19471	無印良品				variety_store
+34.69258	135.19474	サーティワンアイスクリーム			ice_cream
+34.69311	135.19463	上島珈琲店			cafe							coffee_shop
+34.69336	135.19427	3COINS				variety_store
+34.69341	135.19427	BIO-RAL				deli
+34.69354	135.19503	神戸一貫楼			fast_food							chinese
+34.69362	135.19520	ローソン				convenience
+34.68975	135.20673	神戸港港島トンネル旧料金所跡								monument
+34.68752	135.20125	しあわせ運べるように								memorial
+34.68984	135.20240	つるやゴルフ				sports
+34.69710	135.20078	バックビート			bar
+34.69711	135.20077	トップテンクラブ			bar
+34.69494	135.20194	東横イン神戸三宮1					hotel
+34.69440	135.20143	神戸三宮ユニオンホテル					hotel
+34.69415	135.20684	ファミリーマート				convenience
+34.69577	135.20144	洋服の青山				clothes
+34.69591	135.20342	明輝園			restaurant							chinese
+34.69581	135.20322	コーナー			cafe
+34.69624	135.20385	こだま			cafe
+34.69659	135.20505	酒処きたの			pub
+34.69173	135.20103	表彰状								memorial
+34.69175	135.20100	顕彰状								memorial
+34.69734	135.20082	セブン-イレブン				convenience
+34.69448	135.20085	珠海酒家			restaurant							chinese
+34.69454	135.20103	ヒマラヤンジャバ			restaurant							ネパール料理
+34.69451	135.20096	Bistro RED BRICK			restaurant
+34.69584	135.20804	ファミリーマート				convenience
+34.69599	135.21117	印象としての風景								memorial
+34.70229	135.17717	増善友楽清吟								memorial
+34.70328	135.18039	市章山									peak
+34.70183	135.17973	錨山									peak
+34.69952	135.18646	北野青龍神社・三森稲荷神社			place_of_worship
+34.70622	135.18298	堂徳山									peak
+34.71698	135.17844	Tairyū-ji Temple 大龍寺			place_of_worship
+34.71702	135.17821	奥の院大師道入口								memorial
+34.71624	135.17838	西國三十三観音								memorial
+34.71605	135.17859	登山 健康の基								memorial
+34.71602	135.17856	毎日登山 壹萬回塔								memorial
+34.71611	135.17991	重要文化財 菩薩立像								memorial
+34.71615	135.17987	別格本山 再度山大龍寺								memorial
+34.71565	135.17869	再度谷道								memorial
+34.71864	135.17802	再度山									peak
+34.71773	135.17779	弘法大師自作亀石								memorial
+34.71840	135.17812	大杉大天狗 御神霊碑								memorial
+34.71796	135.17803	貴姫大御神								memorial
+34.71840	135.17813	天狗								memorial
+34.69903	135.19371	スーパーホテル神戸					hotel
+34.70085	135.18937	ザ・テディベアミュージアム					museum
+34.69910	135.19377	ファミリーマート				convenience
+34.70136	135.19000	クレープ あんどれ			ice_cream
+34.69806	135.19161	Waqqoku			restaurant
+34.70126	135.18973	北野 異人館街					attraction
+34.70062	135.19003	風見鶏本铺		风见鸡本铺		convenience
+34.69833	135.19109	Nishimura Coffee			cafe
+34.70096	135.19084	神戸トリックアート 不思議な領事館					museum
+34.69887	135.18941	Bivere			cafe
+34.69967	135.18884	April fool				gift
+34.70159	135.19253	Divertire			cafe
+34.69978	135.19346	Bread & Boozy Makers				bakery
+34.69838	135.19038	神戸北野 旭屋精肉店			restaurant							japanese
+34.69859	135.19125	ダイニングソシアル			restaurant
+34.69931	135.19056	雅羅倶			restaurant							steak_house	"Mo-Tu,Th-Su 11:30-15:00,17:30-21:00; We off"
+34.69859	135.19269	まるも			pub
+34.69858	135.19272	Lu PUB			bar
+34.69851	135.19250	アリズハラールキッチン			restaurant							asian
+34.69862	135.19291	のわのわカフェ			cafe
+34.69855	135.19227	から嶋			pub
+34.69815	135.19145	KINOSHITA PEARL				jewelry
+34.69875	135.19412	イスズベーカリー				bakery
+34.69848	135.19373	まちかど中華 ヤッチャイ			restaurant							chinese
+34.69872	135.19415	イスズベーカリー				bakery
+34.69874	135.19412	イスズベーカリー				bakery
+34.69830	135.19211	キヨリト食堂			restaurant								16:00-23:00
+34.69829	135.19175	トレ			bar
+34.69825	135.19166	wine dining [TeN-TeN]			restaurant
+34.69874	135.19332	KOBE HONKY TONK			bar
+34.69853	135.19344	BAR 岩田			bar
+34.69848	135.19343	あわびや			restaurant							japanese
+34.69878	135.19344	お好み焼き おときち			restaurant							japanese
+34.69873	135.19359	ｂar ｃiccia			restaurant							italian
+34.69874	135.19354	鳥舎 せいごろりん			pub
+34.69858	135.19354	満吉食堂			restaurant
+34.69843	135.19238	北野はなさ㐂			restaurant
+34.69854	135.19259	不動坂菊地			restaurant							japanese
+34.69864	135.19218	百度石								memorial
+34.69861	135.19217	一宮神社								memorial
+34.69836	135.19219	RICHESSE			restaurant
+34.69851	135.19225	一宮神社								memorial
+34.69824	135.19161	ゆたか			restaurant							japanese
+34.69830	135.19171	きっしゅや			restaurant
+34.69832	135.19175	Traiteur Les Vignes			restaurant
+34.69829	135.19207	宗家			restaurant							chinese
+34.69835	135.18954	クスム本場家庭料理			restaurant							indian
+34.69853	135.18944	北野スキャンダル			bar
+34.69808	135.18990	CAFE & BAR まどゐ			cafe
+34.69818	135.19118	すえひろ 北野店			restaurant							udon;soba
+34.70223	135.19298	レストラン北野クラブ			restaurant							french
+34.70200	135.19282	TOAST			restaurant
+34.70015	135.19215	寿志 城助			restaurant							sushi
+34.70029	135.19298	ホテル北野プラザ六甲荘					hotel
+34.70017	135.19289	RIO COFFEE神戸北野店			cafe
+34.70015	135.19394	グリーンヒルホテル アーバン					hotel
+34.70004	135.18930	バグワン・マハビールスワミ・ジェイン寺院			place_of_worship
+34.69983	135.18899	北野たこ平			fast_food							たこ焼き
+34.69985	135.19028	スターバックス			cafe							coffee_shop
+34.69996	135.19028	KOBE Beef-YAMAGEN			fast_food
+34.70003	135.19023	神戸異人館屋			fast_food
+34.69948	135.19025	ローソン				convenience
+34.69966	135.19100	北野菱花			cafe
+34.69913	135.18967	日本料理 波勢			restaurant							japanese
+34.69902	135.18944	ガネーシャガル 北野店			restaurant							indian
+34.69919	135.19064	ケイクスタンド			cafe
+34.69922	135.19092	カフェ ・ド・パリ			restaurant							french
+34.69885	135.19117	ダルビッシュ コート					museum
+34.69837	135.19033	ルセット			restaurant							french
+34.70002	135.18807	浄福寺			place_of_worship
+34.69866	135.18890	多田			restaurant							お好み焼き
+34.70092	135.19109	六甲牧場カフェ		神户六甲牧场（北野本店）	cafe
+34.69966	135.19344	collapsing			bar
+34.70029	135.19357	pagot			restaurant
+34.70020	135.18954	La Terrace Kitano			restaurant							french
+34.70161	135.19073	Walkie			cafe								Mo-Su 11:00-17:00
+34.69829	135.19142	Flore					gallery
+34.69868	135.19121	Farmstand				supermarket
+34.69912	135.18912	Shinji Masuda				bag
+34.70135	135.19206	Penheur			cafe
+34.70139	135.19206	La Bottega			restaurant							italian
+34.70133	135.19207	Cafe de Cyan			cafe
+34.69858	135.19897	スタークラブ			bar
+34.70141	135.19488	セブン-イレブン				convenience
+34.70443	135.19619	ファミリーマート				convenience							24/7
+34.70448	135.19512	グルメシティ				supermarket
+34.70264	135.19941	ローソン				convenience							24/7
+34.70450	135.19638	白木屋			pub
+34.70363	135.19519	ローソン				convenience							24/7
+34.70410	135.19661	ラーメン三九			restaurant							noodle;ramen
+34.70411	135.19670	吉野家		吉野家	fast_food							beef_bowl
+34.70162	135.19640	ローソン				convenience
+34.70119	135.19973	東福寺			place_of_worship
+34.70378	135.19465	The Street Food			restaurant
+34.70395	135.19679	syesaburo			pub
+34.70256	135.19571	Cottoli				variety_store
+34.70336	135.20075	あっちゃん			bar
+34.70286	135.19933	子宝の樹					viewpoint
+34.70314	135.20021	梅苑酒家			restaurant
+34.70366	135.19987	神戸聖ぺテロ教会			place_of_worship
+34.70274	135.19964	兵庫ハラールレストラン			restaurant
+34.70355	135.19470	il Quadrifoglio				shoes
+34.70402	135.19664	瑞相			bar
+34.70252	135.19907	G線				confectionery
+34.70294	135.20020	fun mart annex				clothes
+34.70380	135.19523	本家かまどや 新神戸店			restaurant
+34.70324	135.19488	ポコ			cafe
+34.70233	135.19564	東極楽寺			place_of_worship
+34.69924	135.19426	ユニゾイン神戸三宮					hotel
+34.69908	135.19505	ホテルピエナ神戸					hotel
+34.69859	135.19492	丸高中華そば			restaurant							ramen
+34.69873	135.19428	ローソン				convenience
+34.69886	135.19460	あちち			pub
+34.69852	135.19610	伐折羅			restaurant							barbecue
+34.69884	135.19455	Kobeの味方				second_hand
+34.69913	135.19683	稲荷神社			place_of_worship
+34.69824	135.19626	布引薬局			pharmacy
+34.69902	135.19678	二宮神社			place_of_worship
+34.69935	135.19574	セブン			cafe
+34.69929	135.19563	二宮中央薬局			pharmacy
+34.70050	135.19936	一中のくすのき								memorial
+34.69839	135.19596	そば処 港庵			restaurant							soba
+34.69827	135.19624	フヂヤ時計店				watches
+34.69809	135.19613	焼肉 二宮			restaurant							barbecue
+34.69811	135.19592	ひまわりcosmetics				cosmetics
+34.69808	135.19583	2no HOME&PARK					guest_house
+34.69805	135.19526	手打信州そば 長野屋			restaurant							soba
+34.69893	135.19676	御幸石								memorial
+34.69918	135.19698	天在諸神								memorial
+34.69917	135.19689	椋白龍社			place_of_worship
+34.69851	135.19691	玉垣石建設記念								memorial
+34.69868	135.19684	葺屋荘総鎮守 二宮神社								memorial
+34.69869	135.19686	百度石								memorial
+34.70440	135.19544	ナマステ タージマハル			restaurant							indian
+34.70449	135.19616	アルカ薬局			pharmacy
+34.70439	135.19571	珈琲屋OB			cafe
+34.70851	135.19402	鼓瀧								memorial
+34.70937	135.19356	涙石								memorial
+34.70929	135.19398	雄滝茶屋 百周年記念碑								memorial
+34.70910	135.18774	城山									peak
+34.70471	135.19567	新神戸							station
+34.70474	135.19517	ANA クラウンプラザ神戸					hotel							Kobe
+34.70975	135.19453	みはらし展望台					viewpoint
+34.70709	135.19881	ファミリーマート				convenience							24/7
+34.70472	135.19551	神戸たん熊 北店			restaurant
+34.70710	135.19587	滝山城跡								memorial
+34.70705	135.19585	景勝 布引の滝								memorial
+34.70974	135.19439	未来への手紙								memorial
+34.70649	135.19562	新神戸							station					Kobe
+34.70641	135.19559	Entrée marché				deli							06:30-21:30
+34.70681	135.19623	Deli Cafe			cafe									神戸市		加納町一丁目	3	1
+34.70653	135.19580	Estación Café			cafe								07:00-21:00
+34.70765	135.19946	プティ・フルール 新神戸シフォンケーキ				confectionery
+34.70702	135.19823	Kids Playroom Cafe Cenarl			cafe
+34.70782	135.20035	カフェ花			cafe
+34.70780	135.19967	日本キリスト教会 神戸布引教会			place_of_worship
+34.70484	135.19758	トースター			cafe
+34.70761	135.19986	コープミニ 熊内				convenience
+34.70613	135.19762	ベルティエ			cafe
+34.70584	135.19785	MmeKIKI				confectionery
+34.70494	135.19832	アイベスト				electronics
+34.70765	135.19878	法西寺			place_of_worship
+34.70693	135.20065	クラフトコーヒー			cafe
+34.70698	135.19855	但			restaurant
+34.70489	135.19810	カフェ・レストラン 528			cafe
+34.70727	135.19904	ステーキ津の田 新神戸店			restaurant
+34.70797	135.20012	ローソン				convenience							24/7
+34.70481	135.19556	Namaste Taj Mahal			restaurant							indian
+34.70302	135.20536	春日野道							station
+34.70134	135.20252	ローソン				convenience							24/7
+34.70106	135.20272	Murai-Maruiti-Sengyoten				supermarket
+34.70177	135.20221	大陸			restaurant							chinese
+34.70397	135.20101	柳筋薬局			pharmacy
+34.70308	135.20656	コープミニ春日野道				supermarket
+34.70429	135.20618	セブン-イレブン				convenience							24/7
+34.70286	135.20428	セブン-イレブン				convenience							24/7
+34.70376	135.20276	民生 東店			restaurant							chinese
+34.70288	135.20703	珈琲館			cafe							coffee_shop
+34.70321	135.20403	シャディサラダ館 神戸春日野道店				gift
+34.70306	135.20408	萩商店			bar
+34.70275	135.20347	なな月			bar
+34.70256	135.20210	ピッツェリア アロッコ			restaurant							pizza	Tu-Su 11:00-20:00	神戸市		国香通四丁目	3	8
+34.70272	135.20243	照善寺			place_of_worship
+34.70375	135.20351	ベイカーストリート			cafe
+34.70403	135.20366	一楽			restaurant
+34.70330	135.20500	Coffee Kobeya			cafe
+34.70354	135.20533	焼鶏家 笑人			bar
+34.70299	135.20432	チュバン			restaurant
+34.70297	135.20447	ピンキーリング			pub
+34.70269	135.20398	居酒屋 一品			bar
+34.70414	135.20411	あぐ楽食愛歌夢館			pub
+34.70383	135.20483	西方寺			place_of_worship
+34.70381	135.20297	真光寺			place_of_worship
+34.70436	135.20320	椿苑			restaurant							chinese
+34.70364	135.20180	お好み焼き 若松			restaurant
+34.70369	135.20380	神戸福音教会			place_of_worship
+34.70388	135.20607	マツモトキヨシ			pharmacy
+34.70204	135.20214	富士			cafe
+34.70071	135.20168	エーデル			cafe
+34.70385	135.20597	主水			restaurant
+34.70410	135.20619	和永堂				toys
+34.70336	135.20099	Hyogo Halal Shop				supermarket
+34.70354	135.20099	カフェ ジジ			restaurant
+34.70315	135.20116	光輪寺			place_of_worship
+34.70079	135.20185	和田			restaurant
+34.70391	135.20604	Cafe & Bar Thunderbird			cafe
+34.70106	135.20230	お好み焼 わかな			restaurant
+34.70099	135.20129	ワールドナッツ				confectionery
+34.70404	135.20629	広島屋菓子舗				confectionery
+34.70460	135.20572	Hawaiian Kombucha			cafe
+34.70245	135.20083	世紀珈琲館			cafe
+34.70233	135.20197	マトヤ薬局			pharmacy
+34.70155	135.20267	とし子			pub
+34.70249	135.20124	エクシード美美				cosmetics
+34.70139	135.20306	一の宮ベーカリー				bakery
+34.69996	135.20346	マエダベーカリー				bakery
+34.69993	135.20348	三宅天ぷら店				deli
+34.69863	135.20402	ファミリーマート				convenience
+34.69930	135.20387	meets				variety_store
+34.69988	135.20350	大公かまぽこ				deli
+34.69910	135.20382	秋本商店				deli
+34.69992	135.20334	佐竹豆腐店				deli
+34.70015	135.20335	オリンピック製麺所				deli
+34.70059	135.20313	希天家				deli
+34.70046	135.20254	丸八蒲鉾				deli
+34.69887	135.20410	福盛商店				deli
+34.70389	135.20342	Patisserie Takumi				confectionery							Tu-Sa 10:00-18:00	神戸市		神若通三丁目	3	20
+34.69907	135.20573	ローソン				convenience
+34.69894	135.20600	キリン堂			pharmacy
+34.70258	135.20196	奥村豆腐店			marketplace
+34.69933	135.20368	たこ焼き やまや			restaurant
+34.70285	135.20184	ドルチェ コーヒー			cafe							coffee_shop	"Th,Sa,Su 09:00-20:00"	神戸市		神若通五丁目	2	30
+34.70445	135.20315	よりみち			pub
+34.70409	135.20661	焼肉 丁羅			restaurant							barbecue
+34.70407	135.20656	串カツ 石田屋			pub
+34.70405	135.20650	庭鳥			pub							chicken
+34.70402	135.20643	ベイク カフェ リエビト			cafe
+34.69896	135.20680	ファミリーマート				convenience							24/7
+34.69982	135.20903	セブン-イレブン				convenience
+34.70104	135.21365	すき家			fast_food							beef_bowl	Mo-Su 04:00-03:00					2-5-19
+34.70324	135.20892	上筒井公園						park						神戸市
+34.69906	135.20835	春日野道							station
+34.70070	135.20968	ローソン				convenience
+34.70091	135.20809	ぴらにやカフェ			cafe
+34.70446	135.20769	スタンド ココペリ			bar
+34.70438	135.20745	いこい薬局			pharmacy
+34.69960	135.21109	MEGA ドン・キホーテ				variety_store							Mo-Su 08:30-05:00					3-2-23
+34.70694	135.20584	らぁめんたろう新神戸店			restaurant							noodle
+34.70467	135.20567	バンベール				bakery
+34.71049	135.20588	ドン			cafe
+34.70881	135.20670	本妙院			place_of_worship
+34.70926	135.20588	妙覚寺			place_of_worship
+34.70738	135.20634	ローソン				convenience							24/7
+34.70657	135.20724	聖徳院			place_of_worship
+34.71080	135.20621	サンミ調剤薬局			pharmacy
+34.70941	135.20565	カフェ 和			cafe
+34.70710	135.20651	いろり			restaurant
+34.70567	135.20528	南国キッチン 次郎			restaurant
+34.70690	135.20224	そば切り 山親爺			restaurant
+34.70667	135.20217	瀧勝寺			place_of_worship
+34.70896	135.20392	キッチン工房			cafe
+34.70833	135.20155	龍鳳院			place_of_worship
+34.70854	135.20239	ローソン				convenience							24/7
+34.70621	135.20474	コスメティックひろや				cosmetics
+34.70638	135.20485	とん平			restaurant
+34.70473	135.20552	神戸ピッコロ				confectionery
+34.70478	135.20497	荒熊稲荷神社			place_of_worship
+34.70648	135.20459	アイガー洋菓子店				confectionery
+34.70584	135.20122	ノーベル薬局			pharmacy
+34.70617	135.20303	山ちゃん			restaurant
+34.70830	135.20252	雑貨店 絵夢				variety_store
+34.70958	135.20623	ラベンダー薬局			pharmacy
+34.71046	135.20241	泉隆寺			place_of_worship
+34.70720	135.20568	エイコー薬局			pharmacy
+34.70670	135.20252	One Plus One				variety_store
+34.70869	135.20384	ルミエール				jewelry
+34.71040	135.20264	史蹟 若菜の里阯								memorial
+34.71056	135.20270	中尾大神宮神社								memorial
+34.70563	135.20147	ミニマムKOBE			cafe
+34.70513	135.20200	コミュニティサロン＆カフェバー みつる			cafe
+34.70562	135.20142	ふわこっぺ				bakery							Tu-Su 10:00-18:00	神戸市		熊内橋通四丁目	3	13
+34.70497	135.20291	三杉屋旗塚店				supermarket							09:00-21:45
+34.70561	135.20829	ローソン				convenience
+34.70865	135.21322	パンダカフェ			restaurant
+34.70914	135.21321	神戸文学館					museum						"Mo-Tu,Th-Fr 10:00-18:00; We off; Sa-Su,PH 09:00-17:00; Dec 28-Jan 04 off || ""水曜日が祝日のときはその翌日に休館"""
+34.70888	135.21283	Crape de Fufu			cafe
+34.71066	135.20833	二滝そぱ			restaurant
+34.70887	135.21253	たこ焼き さと			fast_food
+34.70871	135.21217	サンミ調剤薬局 王子店			pharmacy
+34.71089	135.20872	パティスリー アルレット				confectionery
+34.71049	135.20850	ポルタユ				shoes
+34.71025	135.20779	米粉パン ルリ				bakery
+34.70773	135.20775	阪神調剤薬局 灘東店			pharmacy
+34.70759	135.20861	みなみ			bar
+34.70643	135.20752	晴美			restaurant
+34.70719	135.20755	遥船寺			place_of_worship
+34.70888	135.21269	鉄板食堂 マッキー			restaurant
+34.70791	135.20988	セブン-イレブン				convenience
+34.70530	135.21069	和風創作料理 彩			restaurant							japanese
+34.71141	135.19012	布引 五本松堰堤								memorial
+34.71481	135.19224	テラス					viewpoint
+34.71455	135.19177	誓いの鐘					attraction
+34.71283	135.19186	オープンカフェ			cafe
+34.71685	135.19025	世継山									peak
+34.71718	135.19125	展望プラザ					viewpoint
+34.71145	135.20450	光徳寺			place_of_worship
+34.71158	135.20309	神戸茶寮 薫雲庵			restaurant
+34.71248	135.20205	ジョワリッシュ			cafe
+34.71177	135.20470	歓喜寺			place_of_worship
+34.71506	135.21315	眞照寺			place_of_worship
+34.67313	135.21451	ローソン				convenience
+34.67364	135.21463	北埠頭							station
+34.69803	135.21493	鎮魂の碑								memorial
+34.69924	135.21675	ローソン				convenience							24/7
+34.69880	135.21566	JICAプラザ					museum						11:00-18:00
+34.69854	135.21583	JICA関西食堂			restaurant								"11:30-14:00,17:30-21:00"					1-5-2
+34.69929	135.21461	ロピア				supermarket							Mo-Su 10:00-20:00					2-2-2
+34.69984	135.21450	キャンドゥ				department_store							Mo-Su 10:00-21:00	神戸市		脇浜海岸通二丁目	2	2-2-2
+34.69963	135.21389	二ノーバルコーヒー			cafe								Mo-Su 10:00-21:00	神戸市		脇浜海岸通二丁目	2	2-2-2
+34.70360	135.21702	ファミリーマート				convenience							24/7
+34.70415	135.21721	セブン-イレブン				convenience							24/7
+34.70234	135.21812	ロイヤルホスト			restaurant							japanese;italian;french
+34.70122	135.21414	サイゼリヤ			restaurant							italian	11:00-02:00	神戸市		脇浜町二丁目	5	24
+34.70113	135.21408	マクドナルド			fast_food							burger	24/7					2-5-23
+34.70392	135.21695	LeeKoh			cafe
+34.70278	135.21427	RD+				pastry
+34.70440	135.21674	下町かっぽう つくし			bar
+34.70431	135.21672	ラーメン まぜそば ENISHI			restaurant
+34.70419	135.21693	Bar 76			pub
+34.70349	135.21600	アトリエ ミニョネット				confectionery
+34.70359	135.21631	焼鳥 正人屋 岩屋店			restaurant
+34.70363	135.21646	立飲みスタンドバル なかき			bar
+34.70352	135.21616	生蕎麦 つるよし			restaurant
+34.70393	135.21571	酒亭 ひろ			bar
+34.70447	135.21775	ビリヤード岩屋					attraction
+34.70432	135.21815	手羽唐 一歩			restaurant
+34.70366	135.21729	岩屋肉劇場			restaurant
+34.70371	135.21744	たまいち			bar
+34.70350	135.21959	寳林寺			place_of_worship
+34.70293	135.21831	壱屋			restaurant
+34.70287	135.21632	栄食堂			restaurant
+34.70326	135.21711	ほっかほっか亭			fast_food							japanese
+34.70334	135.21693	SORA			restaurant
+34.70311	135.21720	ダイニングさくら			restaurant
+34.70274	135.21552	A-プライス				supermarket							Mo-Su 09:30-18:30
+34.70431	135.21713	三豊麺 灘店			restaurant
+34.70448	135.21684	Nata				jewelry
+34.70458	135.21786	たじま屋 灘店			restaurant
+34.70433	135.21939	コーヒーハウス アスペン			cafe
+34.70372	135.21938	神戸フィラデルフィア教会			place_of_worship
+34.70340	135.21964	龍泉寺			place_of_worship
+34.70317	135.21788	神戸吉兆 BBプラザ店			restaurant
+34.70318	135.21755	アルカ岩屋調剤薬局			pharmacy
+34.70341	135.21706	ONIGRI ICHIGO 灘店			restaurant
+34.70336	135.21718	庵			bar
+34.70316	135.21513	ラーメンからや 岩屋店			restaurant
+34.70185	135.21621	みつみ食堂			restaurant
+34.70152	135.21876	グルメシティ				supermarket							Mo-Su 06:00-25:00					2-3
+34.70400	135.21580	洋食SAEKI			restaurant
+34.70299	135.21778	BBプラザ美術館					museum
+34.70325	135.21526	Totori			restaurant
+34.70337	135.21483	楽天屋			bar
+34.70293	135.21459	セブン-イレブン				convenience							24/7
+34.70276	135.21714	福は家			restaurant
+34.70348	135.21683	横綱			restaurant
+34.70193	135.21638	植野商店			bar
+34.70253	135.21594	たこ福			fast_food
+34.69874	135.21821	Rokumei saryu			restaurant
+34.70271	135.21646	さぬきうどん さかえ			restaurant							noodle
+34.70419	135.21830	岩屋							station
+34.69899	135.21870	ROUND POINT			cafe
+34.69900	135.21697	Hygeia			restaurant
+34.69835	135.21521	MUSEUM shop				gift
+34.69831	135.21521	LOHAS café KOBE			cafe								11:30-14:30
+34.70400	135.21745	ミュージアムロード命名記念植樹								memorial
+34.70424	135.21740	TODOMARU			restaurant							ramen
+34.69894	135.21448	マクドナルド			fast_food							burger;coffee_shop	Mo-Su 06:30-22:00					2-2-2
+34.70367	135.22201	ローソン				convenience
+34.70842	135.21846	ファミリーマート				convenience
+34.70630	135.21556	ローソン				convenience							24/7
+34.71018	135.21847	王子公園							station
+34.70584	135.21618	灘							station
+34.70472	135.21702	ファミリーマート				convenience							24/7
+34.70580	135.21640	DELI CALFE			cafe
+34.70943	135.21868	日の出食堂			restaurant
+34.70933	135.21848	韓丼亭			restaurant
+34.70964	135.21913	喫茶ブイ			restaurant
+34.71034	135.21885	Pizzeria RICCA			restaurant
+34.71079	135.21920	マンドリルカレー			restaurant							curry
+34.71087	135.21927	神戸齋藤珈琲店				pastry
+34.71040	135.21919	結				bakery
+34.71029	135.21898	炭火焼鳥 とりまる			restaurant
+34.70938	135.21920	法隆寺			place_of_worship
+34.70998	135.21856	天天			restaurant
+34.71006	135.21910	炭火焼鳥 畑屋			restaurant
+34.71058	135.21954	コーヨー調剤薬局			pharmacy								"Mo-We,Fr 09:00-19:00; Th 09:00-17:00; Sa 09:00-13:00; Su,PH off"
+34.71091	135.21897	ローソン				convenience
+34.70981	135.21949	萩原珈琲			cafe
+34.71090	135.22009	よつば薬局			pharmacy
+34.70890	135.21834	アイビー薬局			pharmacy
+34.71000	135.21989	ロイヤルホスト			restaurant							japanese;italian;french
+34.70987	135.21845	カラピンチャ			restaurant
+34.70992	135.21851	プラザスポーツ				sports
+34.70990	135.21831	カタカムナ			pub
+34.71066	135.21909	マルトヨ薬局			pharmacy
+34.71017	135.21904	ちき家 2号店			restaurant
+34.71044	135.21976	本泉寺			place_of_worship
+34.71083	135.21993	蒸し料理 ひのき			restaurant
+34.70969	135.21838	Buci boccheno			restaurant
+34.71026	135.21948	TONCOPAN			restaurant
+34.71107	135.22036	Dining Bar to to			restaurant
+34.71101	135.21995	あいずあい				variety_store
+34.70907	135.21740	PARTENZA				confectionery
+34.70832	135.21897	若竹			restaurant							sushi
+34.70819	135.21864	ぽこの森			cafe
+34.70699	135.21626	ぐりん・どあ 灘店			restaurant
+34.70708	135.21602	MCコレクション				confectionery
+34.70685	135.21606	たまいち			bar
+34.70754	135.21741	伊万栄			restaurant
+34.70706	135.21710	居酒屋たまいち			bar
+34.70900	135.21668	珠家の工房				confectionery
+34.70898	135.21634	鉄板焼焼屋			restaurant
+34.70835	135.21580	たまいち喫茶室			cafe
+34.70799	135.21596	やぐら			bar
+34.70861	135.21551	おにぎり専門店 ころころ			restaurant
+34.70810	135.21560	本革子ども靴 コルソイタリア				shoes
+34.70789	135.21555	妙本寺			place_of_worship
+34.70750	135.21565	レマン				bakery
+34.70697	135.21517	Aquarium BB				variety_store
+34.70703	135.21441	まんぷく			restaurant
+34.70696	135.21427	珈琲エルタ			cafe								"Mo,We,Fr 07:00-17:00; Th 07:00-14:00; Tu,Sa-Su off"
+34.70870	135.21463	王子神社			place_of_worship
+34.70900	135.21764	甲南武道具 神戸店				sports
+34.70788	135.21683	萬家					hostel
+34.70650	135.21545	次郎長鮨			restaurant
+34.70589	135.21638	セブン-イレブン				convenience
+34.70745	135.21698	ハンドメイド 灘店				confectionery
+34.70772	135.21578	クレープ サンク				confectionery
+34.70732	135.21546	キタミ屋			restaurant
+34.70668	135.21478	焼肉どころ 頂			restaurant
+34.70712	135.21477	ハンドメイド 本部				confectionery
+34.71095	135.21982	セブン-イレブン				convenience							24/7
+34.70914	135.21783	セブン-イレブン				convenience							24/7
+34.70890	135.21758	文福			restaurant
+34.70795	135.21774	まるも珈琲店			cafe
+34.70765	135.21666	源光寺			place_of_worship
+34.70756	135.21640	ワールドエンズ・ガーデン				books							11:00-20:00
+34.70665	135.21607	クランテーブル			cafe
+34.70696	135.21711	かどや			bar
+34.70866	135.21578	日本キリスト教団 主恩教会			place_of_worship
+34.70828	135.21554	沙羅の木			cafe
+34.70761	135.21574	老青記			restaurant
+34.70727	135.21407	神香園			restaurant
+34.70761	135.21443	金剛福寺			place_of_worship
+34.70675	135.21631	旬吉			restaurant
+34.70747	135.21723	フクロウパン				bakery
+34.70579	135.21449	割塚古墳					viewpoint
+34.70572	135.21605	デリカフェ・エクスプレス JR灘駅			cafe
+34.70551	135.21586	ココカラファイン 灘駅前店			pharmacy
+34.70508	135.21621	喫茶みやのぶ			cafe
+34.70494	135.21659	まさや焼鳥			restaurant
+34.70486	135.21634	つばさ薬局			pharmacy
+34.70501	135.21611	焼肉泗苑			restaurant
+34.70514	135.21927	小料理けい子			restaurant
+34.70490	135.21857	合弗			restaurant
+34.70520	135.21948	備長炭火焼鳥 鷹々			restaurant
+34.70504	135.22020	田			restaurant
+34.70468	135.21956	からさき			restaurant
+34.70499	135.21595	とど			restaurant
+34.71075	135.21915	ぽーと			restaurant							chinese
+34.71063	135.21958	CHARMANT Cafe			cafe								"Mo,Su 11:00-18:00; We-Sa 11:00-19:00; Tu off"
+34.70912	135.21707	パルテンツァ			cafe							cake
+34.70579	135.21628	モスバーガー			fast_food							burger
+34.70560	135.21680	や台ずし			restaurant							sushi
+34.70549	135.21684	希望軒			restaurant							ramen
+34.70862	135.22499	摩耶							station
+34.70849	135.22043	法台寺			place_of_worship
+34.70649	135.22303	沙蘭辺 たかばし店			restaurant
+34.70562	135.22066	エルボリン			restaurant
+34.70755	135.22437	敬覚寺			place_of_worship
+34.70569	135.22090	味の店			restaurant
+34.70613	135.22235	スポーツセーラー				sports
+34.70970	135.22172	さくら堂薬局			pharmacy
+34.71022	135.22310	中村薬局			pharmacy
+34.70605	135.22402	第五兵庫楼 西灘店			restaurant
+34.70607	135.22280	クリエイト			pharmacy
+34.70842	135.22287	セブン-イレブン				convenience							24/7
+34.70914	135.22281	稗田水神社			place_of_worship
+34.71007	135.22265	アダン			pub
+34.71108	135.22104	おもちゃの友遊				toys
+34.71114	135.22048	めん処 なにわ			restaurant
+34.70682	135.22404	まるやすラーメン			restaurant
+34.71104	135.22421	バルボア			cafe
+34.70584	135.22467	西灘							station
+34.70485	135.22331	記念碑								memorial
+34.70499	135.22469	セブン-イレブン				convenience
+34.71695	135.21755	そば処 田舎屋			restaurant							noodle
+34.71557	135.21632	実相寺			place_of_worship
+34.71512	135.21511	光徳寺			place_of_worship
+34.71242	135.21773	法泉寺			place_of_worship
+34.71142	135.22007	光顕寺			place_of_worship
+34.71195	135.21966	"Nim,cafe"			cafe
+34.71157	135.21926	串カツ MORIKe			restaurant
+34.71334	135.21752	たぶち文具店				stationery
+34.71610	135.21800	岡女			restaurant
+34.71589	135.21820	観音寺薬局			pharmacy
+34.71599	135.21832	黒毛和牛焼肉 さはら			restaurant
+34.71640	135.21649	カフェ ジャンティ			cafe
+34.71639	135.21864	Shin's Burger			restaurant
+34.71707	135.21952	カフェ カンパーニュ			cafe
+34.71330	135.21543	Cafe de 佛蘭西			cafe
+34.71433	135.21651	雅堂				variety_store
+34.71612	135.21522	神戸精養軒 本店			restaurant
+34.71581	135.21807	茜堂			bar
+34.71623	135.21816	倉本真珠				jewelry
+34.71644	135.21589	岡田商店				stationery
+34.71767	135.21987	灘ひかり薬局			pharmacy
+34.71416	135.21896	フォレストベーカリー				bakery
+34.71422	135.22029	西灘キリスト教会			place_of_worship
+34.71375	135.22020	六甲厨房			restaurant
+34.71372	135.21861	あいおい			pub
+34.71333	135.22039	居酒屋 清			pub
+34.71346	135.22031	てまり			pub
+34.71262	135.22044	koku			cafe
+34.71285	135.22063	みしま薬局 中原店			pharmacy
+34.71269	135.22053	ごはんや ルリカケス			restaurant
+34.71277	135.22079	柏屋			restaurant
+34.71287	135.22075	大天狗寿司			restaurant
+34.71217	135.22368	ローソン				convenience							24/7
+34.71220	135.22221	めしや 宮本むなし 阪急王子公園駅前			restaurant
+34.71233	135.22233	スギ薬局 水道筋店			pharmacy
+34.71216	135.22249	さぬき麺道			restaurant
+34.71179	135.22186	スーパーマルハチ 王子公園店				supermarket
+34.71160	135.22159	焼肉小鉄 王子公園店			restaurant
+34.71195	135.22179	喫茶ドニエ			cafe
+34.71202	135.22192	タマヤ 水道筋店				confectionery
+34.71186	135.22138	寿し源			restaurant
+34.71190	135.22148	みっきー食堂			restaurant
+34.71213	135.22120	塩焼専門店 やきとり鳥悟			restaurant
+34.71222	135.22380	神戸ラーメン 第一旭 水道筋店			restaurant
+34.71202	135.22224	かわばた 本店			fast_food
+34.71238	135.22273	しろかね珈琲店			cafe
+34.71231	135.22248	ノルド 水道筋店				clothes
+34.71160	135.22177	ル・プリュ 水道筋店				variety_store
+34.71204	135.22126	たまてばこ			restaurant
+34.71220	135.22128	グランパ			restaurant
+34.71230	135.22216	カフェテラス			cafe
+34.71289	135.22134	喫茶くらいし			cafe
+34.71284	135.22143	ランバン				clothes
+34.71245	135.22096	とりひげ 王子公園本店			restaurant
+34.71245	135.22077	醇			bar
+34.71240	135.22073	ふわり			restaurant
+34.71235	135.22067	とりひげ 王子公園支店			restaurant
+34.71226	135.22093	千疋屋			restaurant
+34.71161	135.22094	アカシダコ ヒノキ			fast_food
+34.71148	135.22109	大阪王将 王子公園店			restaurant
+34.71140	135.22090	旬魚旬菜 むらおか			restaurant
+34.71149	135.22077	pez & verdura MAIRO			restaurant
+34.71183	135.22157	セビル・ロウ				clothes
+34.71130	135.22093	キテレツ			bar
+34.71141	135.22064	エトワール			cafe
+34.71118	135.22327	ぶたまんや			restaurant
+34.71232	135.22290	ゑみや洋服店				clothes
+34.71208	135.22243	なひた 水道筋店				shoes
+34.71161	135.22110	フライングフロッグ コウベABC				clothes
+34.71125	135.22128	Lifestyle Shop Sowelu			cafe
+34.71225	135.22206	洋菓子店 レーヴァンデユース				confectionery
+34.71177	135.22123	PuTELLA			restaurant
+34.71201	135.22105	博多もつ鍋 一級			restaurant
+34.71174	135.22089	お好み焼き としや			restaurant
+34.71135	135.22055	シバサクティ			restaurant
+34.71229	135.22186	あかちゃ家			restaurant
+34.71356	135.22437	エニシバ			bar
+34.71415	135.22407	高田屋旭店			bar
+34.71366	135.22234	弘法寺			place_of_worship
+34.71308	135.22311	木漏れ日かふぇ			cafe
+34.71267	135.22300	水出しコーヒー あんご			cafe
+34.71262	135.22385	赤玉スポーツ				sports
+34.71287	135.22377	マルキーズキムラヤ				bakery
+34.71301	135.22411	GARBO				clothes
+34.71358	135.22424	中華料昇竜				deli
+34.71412	135.22178	ほていDo				bakery
+34.71403	135.22205	百足屋			restaurant
+34.71347	135.22146	知里			pub
+34.71336	135.22136	スナックでんえん			pub
+34.71330	135.22131	Nomu			pub
+34.71323	135.22125	松乃			restaurant
+34.71378	135.22435	100円均一ショップ まぶ家				variety_store
+34.71446	135.22389	喫茶テン			cafe
+34.71163	135.22486	石鍋らーめん			restaurant
+34.71364	135.22428	お好み焼き あき			restaurant
+34.71363	135.22450	スズヤ文具店				stationery
+34.71371	135.22312	Largo			restaurant
+34.71345	135.22307	幸福堂				confectionery
+34.71344	135.22215	味廣			restaurant
+34.71375	135.22220	FATRA			cafe
+34.71280	135.22333	さかえや洋品店				clothes
+34.71244	135.22308	ココカラファイン ドラッグストア ライフォート水道筋店			pharmacy
+34.71273	135.22372	じゃんぼ總本店 水道筋商店街店			restaurant
+34.71311	135.22396	オタフクデパートメント				clothes
+34.71331	135.22447	エビヤ メンズショップ				clothes
+34.71299	135.22337	カフェラーナ			cafe
+34.71393	135.22188	ローソン				convenience							24/7
+34.71320	135.22047	tapioka bubble bar			cafe
+34.71253	135.22327	えびす 水道筋店			restaurant
+34.71342	135.22441	美吉堂本舗				confectionery
+34.71330	135.22412	とうないそうざい店			restaurant
+34.71250	135.22360	庭鳥			restaurant
+34.71279	135.22356	フレッシュフィールド				supermarket
+34.71362	135.22467	ハンドレッドタイムス			cafe
+34.71258	135.22277	シンワ薬局 水道筋店			pharmacy
+34.71318	135.22469	うどん な也			restaurant
+34.71307	135.22424	パンジー			cafe
+34.71346	135.22416	萬須屋				clothes
+34.71347	135.22424	百万両			bar
+34.71389	135.22322	俺の店			bar
+34.71333	135.22196	ビーバー			cafe
+34.71350	135.22237	あなご屋 韋駄天			restaurant
+34.71291	135.22390	カフェ・ド・ギオン			cafe
+34.71333	135.22400	神戸ストンプ			pub
+34.71458	135.22128	菊一			restaurant
+34.71475	135.22126	サンブックス				books
+34.71468	135.22177	窯焼きピッツァのお店 ブルキアーロ			restaurant
+34.71535	135.22367	餃子のギョ			restaurant
+34.71555	135.22319	猫の屋おでん			restaurant
+34.71727	135.22349	日本福音ルーテル神戸東教会			place_of_worship
+34.71768	135.22491	平五郎稲荷神社			place_of_worship
+34.71471	135.22211	高室院			place_of_worship
+34.71518	135.22328	妙貞寺			place_of_worship
+34.71552	135.22373	日の出屋生菓子店				confectionery
+34.71608	135.22310	くすのき調剤薬局			pharmacy
+34.71434	135.22096	ペガサス西灘薬局			pharmacy
+34.71527	135.22123	喫茶ぼっこ			cafe
+34.71610	135.22462	サロンきまぐれ			cafe
+34.71333	135.22421	たけちょう				deli
+34.71323	135.22422	藤原商店				deli
+34.71278	135.22247	サンコー堂薬局			pharmacy
+34.71242	135.22269	串かつ 一燈園			pub
+34.71343	135.22387	韓国料理jinan			restaurant							asian
+34.71311	135.22320	中国菜 膳房			restaurant							chinese
+34.71963	135.21619	咲			cafe
+34.71852	135.21981	海蔵寺			place_of_worship
+34.71859	135.21953	河内国魂神社			place_of_worship
+34.71830	135.21955	五毛天神社			place_of_worship
+34.71955	135.21602	山徳			restaurant
+34.71968	135.21659	光善寺			place_of_worship
+34.71993	135.21610	摩耶ケーブル							station
+34.71788	135.22045	BAGERA				variety_store
+34.71848	135.22158	畑薬局			pharmacy
+34.71893	135.22201	むさし			restaurant
+34.66574	135.17439	イオンモール神戸南				mall								神戸市		中之島二丁目	1	1
+34.67166	135.17588	七宮神社			place_of_worship
+34.66840	135.17557	来迎寺			place_of_worship
+34.67131	135.17547	御食事処・定食 宮前			restaurant
+34.66381	135.20688	ローソン 神戸港島一丁目店				convenience
+34.66116	135.20907	デイリーヤマザキ				convenience
+34.66886	135.20205	ポーアイしおさい公園						park
+34.66523	135.21385	神戸ポートピアホテル					hotel							神戸市		港島中町六丁目	10	1
+34.66726	135.21230	アリストンホテル神戸					hotel
+34.66757	135.21341	幸福の科学 神戸正心館			place_of_worship
+34.66166	135.21654	中央緑地		中央绿地				park
+34.66354	135.22120	ローソン				convenience
+34.66516	135.21691	UCCコーヒー博物館					museum							神戸市		港島中町六丁目	6	2
+34.66760	135.21609	ホテルパールシティ神戸					hotel
+34.67069	135.21697	ファミリーマート				convenience
+34.67779	135.17681	神戸シティガーデンズホテル					hotel									相生町四丁目	7	18
+34.67797	135.17577	ローソン				convenience
+34.67685	135.17602	東横イン					hotel
+34.67546	135.17592	新開地南公園						park					Mo-Su 08:00-17:00	神戸市		新開地六丁目	3
+34.67419	135.17613	佐比江公園						park
+34.67385	135.17606	猿田彦神社			place_of_worship
+34.67713	135.18180	ハーバーランド公園						park
+34.68374	135.18822	ホテルオークラ神戸					hotel
+34.68492	135.18541	神戸ポートタワーホテル					hotel
+34.68324	135.18833	メリケンパーク						park
+34.68482	135.18149	走水神社			place_of_worship
+34.68470	135.17528	八宮神社			place_of_worship
+34.68497	135.17922	北七自治会市民公園						park
+34.68131	135.17631	楠本稲荷神社			place_of_worship
+34.67911	135.17512	ライフ				supermarket
+34.68201	135.17657	生長の家 兵庫県教化部			place_of_worship
+34.68016	135.17496	救世軍神戸小隊会館			place_of_worship
+34.68123	135.17881	D51 1072					attraction			locomotive
+34.68124	135.17882	D51広場						park
+34.68470	135.17778	ホワイト			cafe
+34.67954	135.18267	Umie South Mall				mall								神戸市		東川崎町一丁目	7	2
+34.68263	135.18672	神戸ポートタワー		神戶塔			viewpoint							神戸市		波止場町	5	5
+34.68263	135.18419	ホテル ラ・スイート神戸ハーバーランド					hotel
+34.67982	135.18220	Umie North Mall				mall								神戸市		東川崎町一丁目	7	2
+34.67966	135.18448	モザイク				mall
+34.68329	135.18377	Ride Me			cafe
+34.68641	135.17330	大倉山公園						park
+34.68601	135.18014	本願寺神戸別院 (モダン寺)			place_of_worship
+34.68654	135.17780	下山手公園						park
+34.68521	135.17761	南宇治川小公園						park
+34.68944	135.17801	関帝廟			place_of_worship
+34.68926	135.18089	日本基督教団神戸教会			place_of_worship
+34.68783	135.18685	上海飯店			restaurant							chinese
+34.68804	135.18297	花隈公園						park
+34.69075	135.18235	神戸聖ミカエル教会			place_of_worship
+34.68774	135.18677	西安門					attraction
+34.69117	135.18188	四宮神社			place_of_worship
+34.69259	135.18176	相楽園		相乐园				garden
+34.68799	135.18808	南京町		南京町			attraction							神戸市
+34.69164	135.18479	日本基督教団神戸栄光教会			place_of_worship
+34.68756	135.18783	ドーミーイン神戸元町					hotel							神戸市		栄町通二丁目	5	1
+34.69274	135.18119	旧相楽園会館					attraction
+34.69320	135.18759	トア公園						park
+34.69088	135.18089	崇教真光			place_of_worship											中山手通六丁目	1	6
+34.69754	135.17986	ジャンカルド			restaurant									神戸市
+34.69755	135.18030	ビーナス・テラス						park
+34.69550	135.18036	金星台						park
+34.69403	135.17581	神戸市水の科学博物館					museum
+34.69339	135.17837	デイリーヤマザキ 神戸山手大学前店				convenience							24/7
+34.69192	135.18637	金光教 山手教会			place_of_worship
+34.69708	135.18548	光尊寺			place_of_worship
+34.69212	135.18141	船屋形					attraction
+34.69214	135.18178	浣心亭					attraction
+34.69308	135.18159	旧ハッサム住宅					attraction
+34.69326	135.18191	旧小寺家厩舎					attraction
+34.68108	135.19343	新港第1突堤緑地						park
+34.68275	135.19454	新港第１・２突堤親水緑地						park
+34.68383	135.19013	神戸港震災メモリアルパーク						park		memorial
+34.68131	135.19611	新港第２突堤緑地						park
+34.68000	135.19633	TOTTEI PARK						park
+34.67689	135.20440	ポートアイランド北公園						park
+34.67386	135.20841	中公園						park
+34.67357	135.21024	ローソン				convenience
+34.68867	135.19042	大丸 神戸店				department_store								神戸市		明石町	40
+34.68728	135.19293	神戸市立博物館					museum
+34.68822	135.19313	ホテルヴィアマーレ神戸					hotel							神戸市		京町	67-2
+34.69102	135.19307	クレフィ三宮				mall								神戸市		三宮町一丁目	4	3
+34.68578	135.19063	港公園						park
+34.69084	135.18788	日精			restaurant							japanese
+34.68980	135.18976	ポロラルフローレン				clothes
+34.68838	135.18911	廣記商行				supermarket
+34.68789	135.18883	神戸なでしこ屋					hostel
+34.68951	135.18848	神戸プラザホテル					hotel							神戸市
+34.68808	135.18775	四川菜館			restaurant							chinese
+34.68960	135.19118	三宮神社			place_of_worship
+34.69055	135.19006	カンデオホテル					hotel
+34.68788	135.18775	神戸君悦飯店			restaurant							chinese
+34.68766	135.19669	東遊園地						park					24/7
+34.68753	135.19792	創価学会			place_of_worship									神戸市
+34.68717	135.19814	創価学会			place_of_worship									神戸市
+34.69006	135.19713	小野八幡神社			place_of_worship
+34.68507	135.19890	cafe			cafe
+34.68655	135.19723	花時計広場						garden					24/7
+34.68747	135.19703	阪神・淡路大震災　慰霊と復興のモニュメント								monument
+34.68962	135.19965	阿含宗神戸道場			place_of_worship
+34.68695	135.20024	神戸震災復興記念公園		神户震后重建纪念公园				park
+34.69155	135.19917	磯上公園						park
+34.69246	135.19413	丸井				department_store								神戸市		三宮町一丁目	7	2
+34.69174	135.19239	センタープラザ				mall								神戸市		三宮町一丁目	9	1
+34.69120	135.19117	センタープラザ西館				mall								神戸市		三宮町二丁目	11	1
+34.68963	135.19414	神戸ルミナスホテル三宮					hotel
+34.69156	135.18824	三四公園						park
+34.69807	135.18858	山本通小公園						park
+34.69215	135.19328	さんプラザ				mall								神戸市		三宮町一丁目	8	1
+34.69321	135.18931	神仙閣			restaurant							chinese
+34.69638	135.19280	北上ホテル					hotel							神戸市		加納町四丁目	8	19
+34.69299	135.19059	ファミリーマート				convenience
+34.69369	135.18995	ホテルモントレ神戸		蒙特利（西出口三）			hotel
+34.69332	135.19017	ザ・ビー神戸					hotel									下山手通二丁目	11	15
+34.69452	135.19168	Bell			bar
+34.69553	135.19203	金山園			restaurant							chinese
+34.69481	135.19139	Azabu Bar			bar
+34.69546	135.19173	すぎなか			restaurant							regional
+34.69587	135.19076	ホテルSUI神戸三宮					hotel							神戸市		中山手通二丁目	1	20
+34.69559	135.19082	Daiichi Grand Hotel					hotel
+34.69560	135.19177	一夜一夜			restaurant							regional
+34.69750	135.19080	カトリック神戸中央教会			place_of_worship
+34.69477	135.19049	生田神社			place_of_worship
+34.69506	135.19653	サンシティ				mall
+34.69298	135.19537	神戸阪急				department_store
+34.69539	135.19882	サンサイドホテル					hotel
+34.69581	135.19684	相鉄フレッサイン					hotel
+34.69643	135.19497	大円寺			place_of_worship
+34.68801	135.20401	デイリーヤマザキ				convenience
+34.69364	135.20474	HATゆめ公園						park					24/7
+34.69673	135.20563	専称寺			place_of_worship
+34.69567	135.21326	HATなぎさの湯			public_bath
+34.69731	135.21228	阪神調剤薬局神戸日赤前店			pharmacy
+34.69516	135.20901	脇浜海岸通公園						park
+34.69933	135.18713	関西ユダヤ教団			place_of_worship
+34.71401	135.17693	ヴィラージュ再度谷			restaurant							french
+34.71393	135.17696	珈琲はなれや			cafe
+34.71755	135.18687	桜茶屋			cafe
+34.71506	135.18766	紅葉の茶屋			cafe
+34.70295	135.19069	うろこの家					attraction			manor
+34.70241	135.19080	ウィーン・オーストリアの家					museum
+34.70193	135.19194	サッスーン邸					attraction			manor
+34.70092	135.19059	パラスティン邸					attraction			manor
+34.70090	135.19153	ベンの家					attraction			manor
+34.70116	135.19121	ラインの館					attraction			manor
+34.70137	135.19036	レイン邸					attraction			manor
+34.70086	135.19133	洋館長屋					attraction			manor
+34.70310	135.19136	北野外国人倶楽部					attraction			manor
+34.70192	135.19035	北野東洋館					attraction			manor
+34.70234	135.19057	デンマーク館					attraction			manor
+34.70303	135.19103	山手八番館					attraction			manor
+34.70127	135.19156	神戸北野美術館					museum
+34.70093	135.19088	旧パナマ領事館					attraction			manor
+34.70316	135.19160	旧中国領事館					attraction			manor
+34.69944	135.19130	神戸バプテスト教会			place_of_worship
+34.70099	135.18926	萌黄の館					attraction			manor
+34.70138	135.18950	風見鶏の館		神戶市風見雞館			attraction			manor				神戸市		北野町三丁目	13	3
+34.70222	135.19066	香りの家オランダ館					attraction			manor
+34.70240	135.19214	イタリア館					museum
+34.70075	135.19118	英国館					attraction			manor
+34.70312	135.19150	坂の上の異人館					attraction			manor
+34.70179	135.18959	北野天満神社			place_of_worship
+34.70165	135.19126	Paradis Kitano			restaurant
+34.70290	135.19056	うろこ家美術館					museum
+34.70298	135.19086	ティファニーの休日			cafe
+34.69916	135.19355	グリル末松			restaurant							grill
+34.69880	135.19214	一宮神社			place_of_worship
+34.70076	135.19518	フロインドリーブ				bakery
+34.69825	135.19585	二宮温泉			public_bath
+34.70044	135.19710	二宮公園						park
+34.70247	135.19630	生田町公園						park
+34.70220	135.19408	グリーンヒルホテル 神戸					hotel
+34.70913	135.19383	おんたき茶屋			cafe							japanese
+34.70972	135.19545	徳光院			place_of_worship
+34.70919	135.19848	熊内八幡神社			place_of_worship
+34.70683	135.19742	竹中大工道具館					museum
+34.70304	135.20236	神若公園						park
+34.70070	135.20321	業務スーパー				supermarket
+34.69855	135.20526	吾妻公園						park
+34.69861	135.21265	ヤマダ電機				electronics
+34.70353	135.20973	万代				supermarket							08:00-23:30
+34.69853	135.20841	ライフ				supermarket							Mo-Su 09:30-24:00					1-1-23
+34.69895	135.20898	くら寿司			fast_food							sushi	Mo-Su 11:00-00:00
+34.70645	135.21393	王子南公園						park
+34.69949	135.21423	ブルメールHAT神戸				mall							Mo-Su 10:00-21:00					2-2-2
+34.71077	135.21412	神戸市立王子動物園		神戶市立王子動物園			zoo							神戸市
+34.70856	135.21397	原田の森ギャラリー					museum
+34.70849	135.21386	兵庫県立美術館 王子分館					museum
+34.70468	135.20644	大日公園						park
+34.71087	135.20451	霊法会			place_of_worship
+34.71099	135.21524	王子公園						park
+34.70730	135.20382	野崎公園						park
+34.70595	135.20604	春日野公園						park
+34.70969	135.20464	霊法会			place_of_worship
+34.70997	135.20537	霊法会			place_of_worship
+34.70820	135.20236	神戸市文書館					museum
+34.70519	135.20095	セブンスデーアドベンチスト教団 神戸キリスト教会			place_of_worship
+34.70587	135.20841	西谷公園						park
+34.70823	135.20907	上筒井小公園						park
+34.70849	135.21339	横尾忠則現代美術館					museum
+34.70658	135.21070	宮本公園						park
+34.70714	135.21044	筒井八幡神社			place_of_worship
+34.71757	135.19154	ローズシンフォニーガーデン						garden
+34.71469	135.19138	滝のパティオ						garden
+34.71436	135.19122	オリエンタルガーデン						garden
+34.71537	135.19156	四季の庭						garden
+34.71617	135.19168	家庭菜園ポタジェ						garden
+34.71484	135.19212	カフェラウンジ			cafe
+34.71651	135.19184	ハーブミュージアム						garden
+34.71591	135.19142	ラベンダー園						garden
+34.71312	135.19178	風の丘フラワー園						garden
+34.71197	135.19796	雷聲寺			place_of_worship
+34.71509	135.19194	神戸布引ハーブ公園		神戶布引香草園				garden					"Dec 01-Mar 19 Mo-Su 10:00-17:00; Mar 20-Jul 19 Mo-Fr 10:00-17:00, Sa-Su 10:00-20:30; Jul 07-Aug 31 Mo-Su 10:00-20:30; Sep 01-Nov 30 Mo-Fr 10:00-17:00, Sa-Su 10:00-20:30"
+34.71238	135.20729	上春日野公園						park
+34.71719	135.21341	天理教 兵庫教務支庁			place_of_worship
+34.67393	135.21518	セブン-イレブン				convenience
+34.69832	135.21498	人と防災未来センター					museum						Tu-Su 09:30-17:30; Mo off	神戸市		脇浜海岸通一丁目	5	2
+34.69923	135.21815	兵庫県立美術館					museum
+34.70251	135.21470	キリン堂				chemist							Mo-Su 09:00-21:45					11
+34.70099	135.21494	脇浜 南宮宇佐八幡神社			place_of_worship
+34.70332	135.21881	敏馬神社			place_of_worship
+34.70232	135.22470	西郷川河口公園						park
+34.70000	135.22162	摩耶海岸通公園						park
+34.70489	135.22284	岩屋公園						park
+34.71064	135.22301	稗田公園						park
+34.71186	135.21899	創価学会			place_of_worship
+34.71994	135.21583	みのおか公園						park
+34.71860	135.21952	河内国魂神社			place_of_worship
+34.71909	135.22127	灘教会			place_of_worship
+34.71871	135.22264	コープミニ (CO-OP Mini) 摩耶				supermarket							09:00-22:00
+34.20942	132.96072	山陽新幹線		山阳新干线					station
+34.66311	135.21540	南公園		南公园				park
+34.66612	135.21844	バンドー神戸青少年科学館					museum
+34.68155	135.17553	湊川神社			place_of_worship									神戸市		多聞通三丁目	1	1
+34.69726	135.21550	なぎさ公園						park
+34.68790	135.18128	福徳寺			place_of_worship
+34.68822	135.18812	南京町広場					attraction
+34.70397	135.19777	生田川公園						park
+34.71063	135.20290	中尾大神宮神社			place_of_worship
+34.71281	135.21624	青谷川公園						park
+34.71300	135.21786	福住公園						park

@@ -1,0 +1,731 @@
+35.90091	139.47598	ファミリーマート				convenience
+35.90349	139.48895	浅間神社			place_of_worship
+35.90225	139.48785	とんでん			restaurant
+35.90303	139.48744	居酒屋ちょっと			pub
+35.90188	139.49097	セブン-イレブン				convenience							24/7
+35.90417	139.47983	ヤオコー 川越西口店				supermarket
+35.90463	139.47991	モスバーガー			fast_food							burger
+35.90466	139.47997	タリーズコーヒー ウニクス川越店			cafe							coffee_shop	Mo-Su 09:00-21:00					１丁目 １７一１
+35.90452	139.48003	T's Books				books
+35.90409	139.47998	ノジマ				electronics
+35.90459	139.47997	サーティワンアイスクリーム			ice_cream							ice_cream
+35.90453	139.48000	ポポラマーマ			restaurant							italian
+35.90422	139.48021	スギ薬局			pharmacy
+35.90441	139.48012	ダイソー				variety_store
+35.90416	139.47975	エムアイプラザ				fashion_accessories
+35.90803	139.47634	セブン-イレブン				convenience
+35.90609	139.48610	妙善寺			place_of_worship
+35.90705	139.48345	ファミリーマート				convenience							Mo-Su 06:00-23:00	川越市		脇田町	24	9
+35.90917	139.48257	add-lush				clothes
+35.90922	139.48260	サカエ				bag
+35.90928	139.48260	セブン-イレブン				convenience							24/7
+35.90560	139.48150	タリーズコーヒー セレクト Ｕ＿ＰＬＡＣＥ川越駅西口店			cafe							coffee_shop	Mo-Su 08:00-20:00					８一１
+35.90924	139.48516	石井スポーツ				sports
+35.90924	139.48268	焼肉和民			pub
+35.90943	139.48259	来々軒			restaurant							noodle;ramen
+35.90983	139.48267	Crystal Joy				clothes
+35.90953	139.48264	tutu anna				clothes
+35.90977	139.48276	うりずんの風			pub
+35.91017	139.48271	お化粧や ながさか				cosmetics
+35.91021	139.48272	お菓子のすがや				confectionery
+35.90963	139.48276	さくら水産			pub
+35.90948	139.48263	カトリーヌ				clothes
+35.90976	139.48267	ココナッツワールド				clothes
+35.90962	139.48266	サンドラッグ			pharmacy
+35.90969	139.48267	ドトールコーヒーショップ			cafe							coffee_shop
+35.90967	139.48250	スタイルモンスター				cosmetics
+35.90946	139.48245	富士そば			fast_food							soba
+35.91021	139.48254	万鱗亭			fast_food							sushi
+35.91001	139.48269	DOD				clothes
+35.91011	139.48270	サンクロワ				clothes
+35.91006	139.48269	夢倉庫				second_hand
+35.90877	139.48357	Oyster & Wine Kitchen K			restaurant								Mo-Fr 12:00-14:00; Sa 11:30-15:00; PH closed
+35.90876	139.48207	TreFacStyle				clothes
+35.90902	139.48240	ASBee				shoes
+35.90861	139.48435	くしよし			pub
+35.91029	139.48458	シンプルサイモン			pub
+35.90837	139.48440	居酒屋ビッグ(大)川越駅前店			pub
+35.90853	139.48426	屋台武者虎			pub
+35.90969	139.48210	メガガンジャ			fast_food							noodle;ramen
+35.90801	139.48441	ローソン				convenience							24/7
+35.90845	139.48124	ローソン				convenience
+35.90530	139.48079	ローソン				convenience
+35.90731	139.48174	ローソン				convenience							24/7
+35.90693	139.48152	日高屋			restaurant							noodle;ramen
+35.90565	139.48615	イルカ薬局			pharmacy
+35.90839	139.48289	ミスタードーナツ			fast_food							donut		川越市		脇田町	105
+35.90872	139.48657	善龍			restaurant							ramen
+35.90778	139.48109	まぐろラーメン大門			restaurant							ramen
+35.90621	139.48212	ステーキハウス磐梯			restaurant							steak_house
+35.90604	139.48229	松のや			restaurant							japanese	"Mo-Su,PH 05:00-02:00"
+35.90853	139.48166	たくの海			restaurant								"Tu-Su 17:00-24:00; Mo,We-Su 00:00-02:00; PH closed"
+35.90765	139.48151	B&D Sports Pro Shop				sports
+35.90826	139.48105	雄飛堂薬局			pharmacy								Mo-Fr 09:00-18:00; Sa 09:00-15:00; PH closed
+35.90904	139.48272	らしんばん				anime							10:00-20:00	川越市		脇田町4	2
+35.90905	139.48280	アニメイト				anime							10:00-20:00	川越市		脇田町4	2	6
+35.90731	139.48371	バーミヤン			restaurant							chinese
+35.90724	139.48379	サイゼリヤ			restaurant							italian
+35.90738	139.48378	ケンタッキーフライドチキン			fast_food							chicken	Mo-Su 10:00-21:00
+35.90728	139.48365	マクドナルド			fast_food							burger
+35.90693	139.48257	スターバックス			cafe							coffee_shop	"Mo-Su,PH 07:00-22:00"
+35.90690	139.48260	倉式珈琲店			cafe
+35.90795	139.48316	無印良品				variety_store								川越市		脇田町	105
+35.90905	139.48240	鳥貴族			pub
+35.90915	139.48242	丸亀製麺		丸亀製麵	fast_food							noodle
+35.90964	139.48249	アゴが落ちた				bakery
+35.90978	139.48237	元気			restaurant
+35.90977	139.48251	海鮮三崎港			restaurant							sushi
+35.90979	139.48251	てんや			fast_food							fries	"Mo-Su,PH 11:00-21:00"
+35.90981	139.48249	海や			pub
+35.90990	139.48251	CREATE				chemist
+35.91002	139.48254	吉野屋				shoes
+35.91008	139.48255	MODE OFF				clothes
+35.91019	139.48256	磯丸水産			pub
+35.90569	139.48259	ガスト			restaurant
+35.90569	139.48224	精文堂				books
+35.90805	139.48156	やよい軒			restaurant							japanese	Mo-Su 10:00-24:00; PH closed
+35.90699	139.48295	川越	川越						station
+35.90708	139.48329	川越	川越						station
+35.90709	139.48274	NewDays				convenience
+35.90863	139.48286	ロッテリア			fast_food							burger
+35.90847	139.48282	エクセルシオール カフェ			cafe							coffee_shop
+35.90853	139.48297	貢茶		貢茶	cafe							bubble_tea
+35.90640	139.48278	ドトールコーヒーショップ			cafe							coffee_shop
+35.90894	139.48194	茶余飯後			cafe							bubble_tea
+35.90909	139.48180	五葉			restaurant							noodle
+35.90720	139.48494	ステーキハウス磐梯			restaurant							steak_house
+35.90729	139.48588	大昌園			restaurant
+35.90704	139.48499	上海酒家			restaurant							chinese
+35.90844	139.48297	Itarian Tomato Cafe Jr.			restaurant							italian
+35.90902	139.48297	ドン・キホーテ				variety_store							24/7
+35.90666	139.48282	松屋		松屋	fast_food							beef_bowl
+35.90759	139.48301	大戸屋		大戶屋	restaurant							japanese	"Mo-Su,PH 10:00-22:00"
+35.90739	139.48307	イタリアンダイニングDONA			restaurant							italian	"Mo-Su,PH 11:00-22:00"
+35.90722	139.48275	ロフト				variety_store
+35.90722	139.48279	成城石井				supermarket							Mo-Su 08:00-22:00
+35.90914	139.48177	基			restaurant							japanese
+35.90988	139.48268	MACA PRESSSO			cafe
+35.91002	139.48308	青龍			restaurant							chinese
+35.91009	139.48346	MOANA			cafe
+35.91036	139.48285	CONA			restaurant							italian
+35.90952	139.48370	あおば薬局			pharmacy									川越市		脇田町	15	17
+35.90578	139.48135	東武ホテル					hotel
+35.90745	139.48428	東武ストア				supermarket
+35.90801	139.48462	銀だこ			pub
+35.90599	139.48140	マクドナルド			fast_food							burger
+35.90592	139.48138	マクドナルド			fast_food							burger
+35.90800	139.48091	ぎょうざの満洲			restaurant							chinese;gyoza		川越市		脇田本町	15	19
+35.90588	139.48117	セブン-イレブン				convenience
+35.90701	139.48398	ココカラファイン			pharmacy								Mo-Su 10:00-21:00
+35.90882	139.48370	ファミリーマート				convenience							24/7
+35.90730	139.48322	スターバックス			cafe							coffee_shop	"Mo-Su,PH 07:00-22:00"
+35.90883	139.48561	Rays GyM 川越店			cafe							プロテイン	10:00-23:00	川越市	菅原町		24-5	KonomiGobankan101
+35.90486	139.48264	セブン-イレブン				convenience							24/7	川越市	脇田本町		5	12
+35.90744	139.48207	ウエルシア薬局			pharmacy								Mo-Su 08:00-22:00	川越市	脇田本町		16	51F
+35.90862	139.48284	サンマルクカフェ			cafe							coffee_shop
+35.90706	139.48337	Tutu Anna				clothes
+35.90590	139.48124	glincoffee			cafe							coffee_shop		川越市	脇田本町	8	1
+35.90638	139.48378	文殊			restaurant							udon;soba
+35.90825	139.48302	ひとくち茶屋			fast_food							takoyaki;taiyaki
+35.90822	139.48315	サーティワンアイスクリーム			ice_cream								Mo-Su 10:00-21:30
+35.90725	139.48336	アンダーグラウンドラーメン			restaurant							ramen	"Mo-Su,PH 10:30-22:00"
+35.90689	139.48320	NewDays				convenience
+35.90686	139.48317	いろり庵きらく			fast_food							soba;japanese
+35.91013	139.48183	コラプサー ジャズバー			bar
+35.90853	139.48168	LUCKRUSH			pub							japanese	"Mo-We 18:00-03:00; Th 18:00-01:00; Fr-Sa 12:00-15:00, 18:00-02:00"					１２一３
+35.91468	139.47740	SHOT BAR MOON			bar
+35.91453	139.47728	やきとんぼたん			fast_food							pork
+35.91433	139.47716	マツモトキヨシ			pharmacy
+35.91442	139.47780	六軒町一丁目商店			pub
+35.91446	139.47772	笠置そば			fast_food							noodle;soba;udon
+35.91407	139.47902	若松屋			pub							pork
+35.91447	139.47762	茂木薬局			pharmacy
+35.91442	139.47739	くらづくり本舗				confectionery
+35.91422	139.47759	ファミリーマート				convenience
+35.91683	139.47722	Benino			restaurant							italian
+35.91688	139.47717	ランマイ			restaurant							thai
+35.91599	139.47713	カリカ			restaurant							indian
+35.91599	139.47717	時代屋			pub
+35.91429	139.47749	やきとり大将			pub
+35.91431	139.47752	味いちもんめ			pub
+35.91698	139.47785	鈴木薬局			pharmacy
+35.91114	139.47814	ベルク				supermarket
+35.91085	139.48021	ときわスポーツ				sports
+35.91461	139.47768	六軒町バルMISMO			pub
+35.91464	139.47754	焼肉ホルモンたけ田			restaurant							barbecue
+35.91367	139.47840	メープル			restaurant							regional
+35.91601	139.47675	ファミリーマート				convenience
+35.91396	139.47725	川越市	川越市						station
+35.91441	139.47591	麺処 はなぶさ			restaurant							ramen
+35.91657	139.47777	丹徳庭園枯山水庭園						garden
+35.91324	139.47912	カレー食堂 ぽか羅			restaurant							curry
+35.91414	139.47940	はな甚			restaurant							japanese
+35.91445	139.47809	スナック雫			pub
+35.91618	139.48309	てんこもりラーメン			restaurant
+35.91400	139.48294	すき家			fast_food							beef_bowl	Mo-Su 04:00-03:00	川越市		新富町一丁目	19	4
+35.91549	139.48554	ファミリーマート				convenience							24/7
+35.91065	139.48422	Upper East Side			restaurant
+35.91588	139.48313	居酒屋大吉			pub
+35.91656	139.48206	萬来			restaurant							chinese
+35.91633	139.48311	BoutiqueBen				clothes
+35.91315	139.48351	ナオス薬局			pharmacy
+35.91164	139.48266	ASBee				shoes
+35.91157	139.48266	パイングローブ				shoes
+35.91174	139.48290	着物すずのき				clothes
+35.91570	139.48236	ヒノデ薬局			pharmacy
+35.91527	139.48253	ホワイト餃子			fast_food							noodle;ramen
+35.91565	139.48233	炙や			restaurant							barbecue
+35.91072	139.48259	きもの つるや				clothes
+35.91066	139.48259	ツツミ				jewelry
+35.91157	139.48287	アストリア				clothes
+35.91142	139.48286	オーエスドラッグ			pharmacy
+35.91108	139.48282	クレアーズ				clothes
+35.91189	139.48265	R Baker			cafe	bakery
+35.91189	139.48235	ソフマップ				electronics							10:30-20:00	川越市		新富町2	11	1
+35.91211	139.48295	鳴門鯛焼本舗　川越クレアモール店			fast_food							japanese	10:00-22:00	川越市	新富町	二丁目	10	7
+35.91149	139.48287	ファミリーマート				convenience
+35.91164	139.48288	三ツ矢堂製麺			fast_food
+35.91114	139.48283	日高屋			fast_food							noodle
+35.91174	139.48234	紀伊国屋書店				books
+35.91087	139.48290	黒豚共和国ひびき			pub								17:00-24:00
+35.91077	139.48280	3COINS				variety_store
+35.91304	139.48307	キムラヤ				stationery
+35.91302	139.48324	マクドナルド			fast_food							burger	Mo-Su 07:00-22:00
+35.91337	139.48310	ABCマート				shoes
+35.91350	139.48310	イタリアン・トマト カフェジュニア			cafe								08:00-21:00
+35.91344	139.48309	Luna Earth				clothes
+35.91379	139.48312	フジクラカバン店				bag
+35.91356	139.48309	ベビー・子供服 JOJO				clothes
+35.91362	139.48311	ベルミラン				clothes
+35.91386	139.48312	笹寿司			restaurant							sushi
+35.91406	139.48314	松屋菓子店				confectionery
+35.91428	139.48316	マスコ				clothes
+35.91471	139.48322	伝説のすた丼屋			fast_food
+35.91466	139.48322	文明堂				bakery
+35.91418	139.48315	横浜天下鳥			pub
+35.91445	139.48320	笑笑			pub
+35.91492	139.48323	市の屋飯店			restaurant							chinese
+35.91511	139.48325	東京チカラめし			fast_food							beef_bowl
+35.91507	139.48257	頑者			fast_food							noodle;ramen
+35.91477	139.48299	BIG TIME				clothes
+35.91525	139.48306	川越のけいちゃん			pub
+35.91486	139.48304	磯丸水産			pub
+35.91518	139.48306	竹蔵			pub
+35.91512	139.48306	餃子の王将			restaurant							chinese;gyoza	Tu-Sa 11:00-21:30; PH off
+35.91443	139.48300	ぎょうざの満洲			restaurant							chinese;gyoza
+35.91439	139.48300	ナカザワ				clothes
+35.91451	139.48302	和みとり			pub
+35.91395	139.48294	東京靴流通センター				shoes
+35.91421	139.48299	おぎの				cosmetics
+35.91432	139.48299	目利きの銀次			pub
+35.91340	139.48196	ばぁ〜ぐ ば〜ぐ			restaurant
+35.91327	139.48286	くらづくり本舗				confectionery
+35.91464	139.48250	ファミリーマート				convenience
+35.91378	139.48169	松屋		松屋	fast_food							beef_bowl	24/7
+35.91159	139.48403	ひびき				deli
+35.91208	139.48420	ファミリーマート				convenience							24/7
+35.91367	139.48317	猫家			cafe								11:00-20:00
+35.91286	139.48147	川越大勝軒			fast_food
+35.91087	139.48256	ボボラマーマ			restaurant
+35.91458	139.48104	ローソン				convenience
+35.91148	139.48050	スーラボ			cafe	toys
+35.91131	139.48459	厄割桃								memorial
+35.91116	139.48449	ぐち聞きさま								memorial
+35.91409	139.48125	本川越							station
+35.91381	139.48254	天下一品			restaurant							ramen
+35.91053	139.48321	CM2 office			restaurant							italian
+35.91060	139.48351	MEGATON PUNCH			restaurant							korean
+35.91407	139.48150	スターバックス			cafe							coffee_shop
+35.91581	139.48064	大（ビッグ）			pub
+35.91577	139.48063	大漁閣			pub
+35.91572	139.48062	鶏ジロー			pub
+35.91702	139.48347	あかりや			restaurant
+35.91057	139.48380	焼きそば居酒屋どーも			restaurant							japanese	Mo-Fr 17:00-24:00; Sa-Su 12:00-24:00
+35.91233	139.48190	ファミリーマート				convenience
+35.91077	139.48419	PLATTO KUWA			restaurant							italian
+35.91176	139.48402	シンラ			restaurant							japanese
+35.91236	139.48176	もみじ香			pub
+35.91245	139.48176	蒙古タンメン中本川越			fast_food							ramen
+35.91233	139.48212	隣太郎			fast_food							ramen
+35.91233	139.48220	金太郎			restaurant							japanese
+35.91233	139.48230	山田食堂			restaurant							japanese
+35.91245	139.48231	BISTRO PATISSER			restaurant
+35.91244	139.48239	いろは			pub
+35.91231	139.48259	珈琲館			cafe							coffee_shop
+35.91119	139.48204	小江戸の肉バル 蔵や			restaurant
+35.91227	139.48278	月島もんじゃ たまとや			fast_food
+35.91260	139.48279	マツモトキヨシ				chemist							Mo-Su 09:00-21:30
+35.91227	139.48295	gashacoco				toys
+35.91694	139.48244	CAFE MATILDA			fast_food
+35.91696	139.48245	LAPHUTER			fast_food
+35.91414	139.48043	煮込みにしだ場			pub							izakaya
+35.91413	139.48054	居酒屋ビッグ			pub							izakaya
+35.91814	139.47895	セブン-イレブン				convenience
+35.91728	139.47922	カトリック川越教会			place_of_worship
+35.91794	139.47914	港町食堂			restaurant							japanese
+35.91784	139.47546	三峰神社			place_of_worship
+35.92104	139.47538	まるみ			restaurant							noodle;ramen
+35.91798	139.47545	大阪十三鉄板焼き かしわぎ			restaurant							japanese
+35.91833	139.47597	トビバコ			bar
+35.92160	139.48093	鴉山稲荷神社			place_of_worship
+35.92132	139.48501	佐久間旅館					hotel
+35.91756	139.48370	いわた				confectionery
+35.92122	139.48299	山崎美術館					museum
+35.92353	139.48282	茶和々				confectionery
+35.92339	139.48274	深善美術表具店				gift
+35.92268	139.48254	Sunny Side Terrace				gift
+35.92268	139.48247	Tipsy Cat			pub
+35.92224	139.48268	かすや				clothes
+35.92285	139.48272	かつおぶし 中市本店				deli
+35.92268	139.48260	きものリサイクル 有左				second_hand
+35.92267	139.48228	ととり			restaurant
+35.92164	139.48265	やきとり 大松			fast_food							pork
+35.92267	139.48240	ゆり			bar
+35.92141	139.48264	エレバート (ELEVATO)			cafe								Th-Tu 11:00-17:30	川越市		仲町	6	4
+35.92238	139.48258	呉服 かんだ				clothes
+35.92122	139.48239	フジヤ				clothes
+35.92120	139.48258	マツザキスポーツ				sports
+35.92191	139.48255	天あさ			restaurant							noodle;soba;japanese
+35.92260	139.48207	山屋			restaurant							japanese
+35.92267	139.48234	愛ちゃん			restaurant
+35.92203	139.48268	浪漫茶房 右門			cafe
+35.92143	139.48255	風凛			restaurant							japanese
+35.92337	139.48299	とうふ処近長商店			fast_food
+35.92322	139.48299	服部民族資料館					museum
+35.92313	139.48297	ミリオン電機				electronics
+35.92292	139.48296	甘味かすが			cafe
+35.92308	139.48298	三鈴				clothes
+35.92215	139.48288	あとり絵				clothes
+35.92247	139.48290	くらづくり本舗				confectionery
+35.92167	139.48283	イシイの甘栗				confectionery
+35.92207	139.48285	郷土ぐるめ開運亭			cafe
+35.92133	139.48281	龜屋				confectionery
+35.92308	139.48276	龜屋榮泉				confectionery						japanese
+35.92319	139.48258	陶路子			cafe
+35.92318	139.48218	三峰神社			place_of_worship
+35.92324	139.48222	雪塚神社			place_of_worship
+35.92324	139.48271	はるり銀花			cafe
+35.92103	139.48262	まめ屋				deli
+35.92323	139.48276	やまわ				gift
+35.92100	139.48302	武蔵漬物				deli
+35.91889	139.48297	松郷沿革之記								memorial
+35.91921	139.48329	銭洗い弁天			place_of_worship
+35.92337	139.48357	とりせい			restaurant
+35.91935	139.48550	うなぎ割烹 いちのや			restaurant							japanese
+35.92072	139.48576	玉鉉ラーメン			restaurant							noodle
+35.91728	139.48366	ブックオフ				books
+35.91757	139.48331	ローソンストア100				convenience							24/7
+35.91717	139.48358	ホテル三光;川越湯遊ランド			public_bath		hotel
+35.91763	139.48335	かなめや				confectionery
+35.92123	139.48227	コメダ珈琲店			cafe							coffee_shop	07:00-23:00
+35.92100	139.48321	テイク松定				stationery
+35.92050	139.48352	はんこや利剣堂				stationery
+35.92087	139.48321	真南風			restaurant							regional
+35.92066	139.48326	うなぎ 小川菊			restaurant							japanese	"Mo-Fr 11:00-14:00, 16:30-19:30; Sa-Su 10:40-18:00"
+35.92065	139.48350	加賀屋				cosmetics
+35.92061	139.48324	伊勢亀本店				clothes
+35.92049	139.48332	麺屋 きたじま			restaurant							japanese;ramen
+35.92033	139.48335	川越陣力屋			restaurant							japanese
+35.92029	139.48336	ルゥルゥ				clothes
+35.92016	139.48337	ウッドベイカーズ				bakery
+35.91986	139.48348	シマノコーヒー 大正館			cafe								Mo-Su 08:00-18:30	川越市		連雀町	13	7
+35.91980	139.48351	謙受堂				books
+35.91970	139.48353	大野屋				clothes
+35.91961	139.48378	NAKAZAWA				clothes
+35.91952	139.48381	トミオカ				shoes
+35.91931	139.48358	なんでむん			restaurant							steak_house
+35.91925	139.48357	大谷印鋪				stationery
+35.91920	139.48359	アリス				clothes
+35.91916	139.48356	アカシヤ				clothes
+35.91889	139.48374	川越書道				stationery
+35.91946	139.48324	まことや			cafe
+35.91795	139.48357	マルエツ				supermarket							24/7
+35.92041	139.48351	あさひ堂				confectionery
+35.91947	139.48290	麺屋 Nami			restaurant							ramen
+35.91955	139.48416	ルンビニ食堂			restaurant							indian
+35.92077	139.48219	川越堂タルト			cafe
+35.92347	139.48462	武蔵野うどん MINATO			restaurant							udon
+35.91979	139.48268	小日向			restaurant							japanese
+35.92141	139.48158	Pancake man			cafe							pancake	11:00-18:00
+35.92128	139.48118	セブン-イレブン				convenience
+35.92166	139.48161	Underground ramen			restaurant							ramen
+35.92074	139.48624	guesthouse ちゃぶだい			cafe
+35.91956	139.48287	Café 1G			cafe								"Mo-Fr 11:00-18:00, Sa-Su 10:00-18:00"
+35.92355	139.48337	川越小唄								memorial
+35.91908	139.48311	むすびの庭			place_of_worship
+35.91922	139.48325	大鷲神社			place_of_worship
+35.92114	139.48535	川越キリスト教会			place_of_worship
+35.92221	139.48482	旧 江戸町								memorial
+35.91934	139.48582	スパイスキッチン			restaurant							sri_lankan
+35.91828	139.48284	マヤアジアキッチン			restaurant							asian
+35.92181	139.48497	百足屋			cafe
+35.92103	139.48202	ビストロ岡田			restaurant							french
+35.92017	139.48417	復原展示室					museum
+35.92073	139.48632	川越ゲストハウス　ちゃぶだい					guest_house
+35.91731	139.48276	Tomarigi coffee			cafe							coffee_shop	Fr-We 07:30-18:00
+35.92354	139.48293	川越一番街商店街 - 蔵造りの街					attraction
+35.92352	139.48405	小江戸おさつ庵				pastry
+35.92300	139.48389	薬局トレマ				chemist
+35.92337	139.48364	日乃本帆布				bag
+35.92337	139.48407	餃子菜館 大八			restaurant							chinese
+35.91974	139.48422	小江戸カントリーファームキッチン			restaurant
+35.91966	139.48391	くらうど			restaurant							noodle
+35.92344	139.48281	本の店 太陽堂				books
+35.92337	139.48281	cocoro				confectionery
+35.92356	139.48304	花小路				gift
+35.91861	139.48250	ムーンてらす			fast_food
+35.91884	139.48269	蛇の目			restaurant							japanese
+35.91958	139.48268	土麦			restaurant							japanese
+35.91963	139.48268	時の鐘薬局			pharmacy
+35.92063	139.48511	小川藤			restaurant							japanese
+35.92057	139.48385	珈琲稲荷神社			place_of_worship
+35.92088	139.48556	CAFE&SPACE NANAWATA			cafe							coffee_shop;pasta
+35.92014	139.48338	UNI skateboard shop				sports
+35.92298	139.48273	Snoopy Villege Kawagoe				gift
+35.92126	139.48264	蒟蒻しゃぼん				cosmetics
+35.92087	139.48263	呉服笠間				clothes
+35.92094	139.48263	川越紅茶館 Coeur a coeur			cafe							tea
+35.92035	139.48209	スナックれん			bar
+35.92071	139.48286	フルーツ大福 弁財天				pastry
+35.92044	139.48263	大黒屋食堂			restaurant							japanese
+35.91999	139.48268	きものや沙羅				clothes
+35.92040	139.48283	黄門そば			fast_food							ramen
+35.92050	139.48263	平澤屋			restaurant							japanese
+35.92261	139.48271	そば寿庵			restaurant							soba
+35.92255	139.48294	CLOCK KITCHIN			fast_food
+35.92230	139.48270	うなぎ傳米			restaurant							unagi
+35.92198	139.48244	トルコバザール				gift
+35.92191	139.48234	トルコバザールカフェ			cafe
+35.92183	139.48266	Kashichi				confectionery
+35.92190	139.48267	KAWAGOE CHEESE CAKE				confectionery
+35.92295	139.48322	SAIWAICHO ROMAN			restaurant							japanese
+35.92313	139.48305	cafe Crescent			cafe
+35.92039	139.48249	和小物キット専門店 京屋				clothes
+35.92034	139.48210	ハブ スナック居酒屋 れん				deli
+35.92071	139.48286	フルーツ大福 弁才天				confectionery
+35.92037	139.48243	美鈴			restaurant							japanese
+35.92044	139.48282	屋台風 支那そば屋さん			restaurant							ramen
+35.92230	139.48271	うなぎ 傳米			restaurant
+35.92233	139.48287	ぽ				fashion_accessories
+35.92239	139.48287	玉屋				fashion_accessories
+35.92213	139.48306	リボン專門店 COEDO RIBBON				clothes							"Mo, Th, Sa 11:00-17:00; Su 11:00-16:00"
+35.92253	139.48311	Azzurri koedo			restaurant							italian
+35.92154	139.48292	鍛冶町公園						park
+35.92212	139.48286	和傘屋 川越 北斎グラフィック				fashion_accessories
+35.92293	139.48321	SAIWAICHO ROMAN			restaurant
+35.92290	139.48306	Rosenburg			cafe							sandwich	Mo-Su 10:00-18:00
+35.92617	139.47994	本応寺			place_of_worship
+35.92800	139.47740	がってん寿司			fast_food							sushi
+35.92642	139.47557	cafe discuss			cafe
+35.92545	139.47531	麺屋旬			restaurant							ramen
+35.92867	139.48462	東明寺			place_of_worship
+35.92752	139.48626	セブン-イレブン				convenience							24/7
+35.92698	139.48240	広済寺			place_of_worship
+35.93009	139.48366	妙義神社			place_of_worship
+35.92967	139.48321	真行寺			place_of_worship
+35.92438	139.48248	川越まつり会館					museum							川越市		元町二丁目	1	10
+35.92371	139.48285	川越市蔵造り資料館					museum						closed
+35.92462	139.48290	蘭山記念美術館					museum
+35.92514	139.48322	林檎堂				confectionery
+35.92492	139.48322	カニヤ本店				jewelry
+35.92454	139.48295	えぷろん亭			restaurant							Japanese_Potato	11:30-14:30
+35.92484	139.48320	cafe de COCO			cafe
+35.92420	139.48290	唐麺			restaurant							noodle;ramen
+35.92414	139.48289	亀屋				bakery						Japanese_Mochi
+35.92471	139.48320	創作ちりめん布遊舎				convenience
+35.92396	139.48288	木のアトリエ				gift
+35.92438	139.48314	金笛しょうゆ				deli
+35.92459	139.48315	ハム・ソーセージ工房 ミオ・カザロ			restaurant
+35.92365	139.48284	新井武平商店（ヤマブ）				confectionery
+35.92359	139.48283	亀屋				confectionery
+35.92433	139.48313	杉養蜂園				deli
+35.92426	139.48313	VANITOY BAGEL			cafe
+35.92427	139.48313	VANITOY BAGEL				bakery
+35.92377	139.48306	千円ショップ 夢蔵人				convenience
+35.92384	139.48304	古美術 まちかん				convenience
+35.92359	139.48304	豆吉本舗				confectionery
+35.92399	139.48234	はるりKINUPO				clothes
+35.92399	139.48218	小江戸coffee豆蔵			cafe
+35.92911	139.48353	新羅ガーデン			restaurant							barbecue
+35.92442	139.48506	旅館松村屋					hotel
+35.92410	139.48167	うなっ子			restaurant							fish
+35.92500	139.48161	江戸屋				confectionery
+35.92619	139.48137	大蓮寺			place_of_worship
+35.92964	139.48223	マミーマート				supermarket
+35.92485	139.48524	Burger Cafe HonoHono			restaurant							burger
+35.92792	139.48323	ミルキーウェイブ			restaurant
+35.92493	139.48301	長峰園　和方庵			cafe
+35.92447	139.48439	Hatsuneya Garden			restaurant
+35.92467	139.48505	小江戸川越元町テラス			ice_cream
+35.92377	139.48337	青面金剛								memorial
+35.92368	139.48340	金比羅宮								memorial
+35.92447	139.48417	神祠一新記								memorial
+35.92524	139.48056	懐中石								memorial
+35.92524	139.48061	改築落成之碑								memorial
+35.92408	139.48476	モダン亭太陽軒			restaurant
+35.92490	139.48549	太田道灌公像								memorial
+35.92485	139.48547	川越城大手門跡								memorial
+35.92584	139.48121	高澤不動尊			place_of_worship
+35.92453	139.48172	川越ベーカリー 樂樂				bakery							Mo-Su 07:30-17:00
+35.92455	139.48160	サンドイッチパーラー　樂樂			cafe
+35.92439	139.48170	ほくほく				confectionery
+35.92432	139.48171	浜ちゃん			fast_food
+35.92446	139.48133	右門				confectionery
+35.92456	139.48130	玉力				confectionery
+35.92450	139.48127	松本製菓				confectionery
+35.92454	139.48115	よしおかYA				confectionery
+35.92460	139.48120	彩香				confectionery
+35.92464	139.48100	松陸				confectionery
+35.92479	139.48108	手づくり煎餅				confectionery
+35.92483	139.48108	かわしま屋				confectionery
+35.92494	139.48100	うなぎ 大穀			restaurant
+35.92496	139.48100	右門				confectionery
+35.92493	139.48108	稲葉屋本舗				confectionery
+35.92505	139.48108	吉仁製菓				confectionery
+35.92507	139.48098	蔵門				confectionery
+35.92502	139.48143	池田屋本店				confectionery
+35.92500	139.48135	岡野屋			restaurant
+35.92505	139.48115	越後屋本舗				confectionery
+35.92430	139.48360	ソバ悠々庵			restaurant							soba	Fr-We 11:30-18:00
+35.92915	139.48262	小久保神明神社			place_of_worship
+35.92384	139.48424	あぶり珈琲			cafe								10:00-16:00
+35.92493	139.48526	大手前			fast_food
+35.92441	139.48380	幸すし			restaurant							sushi
+35.92466	139.48511	glin coffee			cafe
+35.92461	139.48112	菓子屋横町					attraction
+35.92460	139.48467	すき亭 吉寅			restaurant							japanese
+35.92468	139.48498	和牛ひつまぶし うし川			restaurant							japanese
+35.92391	139.48424	COEDO TRADISH CURRY			restaurant							curry
+35.92380	139.48408	大玉や				pastry
+35.92544	139.48345	ロートレック			bar
+35.92487	139.48160	極生ぷりん専門店 にこ田				confectionery
+35.92374	139.48305	みっふぃー蔵のきっちん＆べーかりー 川越店				bakery
+35.92469	139.48616	コーヒーショップ レポ			cafe
+35.92738	139.48413	LITTLE EDO CAFE			fast_food
+35.92515	139.48322	林檎堂				deli
+35.92812	139.48387	稲荷守			place_of_worship
+35.90467	139.49165	仙波愛宕神社			place_of_worship
+35.90936	139.48870	セブン-イレブン				convenience							24/7
+35.91576	139.48765	麺やてつ			restaurant							noodle
+35.91198	139.48815	玉屋				clothes
+35.91148	139.49164	麺屋 誉			restaurant							ramen
+35.91144	139.49159	TAKERU COFFEE			cafe
+35.91142	139.49155	ぴぃあんどぴぃ				pastry
+35.91139	139.49153	小料理 ぽんた			restaurant							japanese
+35.91135	139.49146	純			pub
+35.91669	139.48996	CAFE ANDON			cafe
+35.91506	139.49436	三変稲荷神社			place_of_worship
+35.91503	139.49433	三変稲荷神社古墳								ruins
+35.91472	139.49648	龍池弁財天			place_of_worship
+35.91365	139.49954	肉の万世 川越店			restaurant							steak_house
+35.91403	139.49568	ローソン				convenience							24/7
+35.91193	139.49669	ベンリストアえびすや				convenience
+35.91619	139.49919	セブン-イレブン				convenience							24/7
+35.91583	139.49715	ベルク				supermarket
+35.91292	139.49425	ニコリ				bakery							Tu-Sa 10:00-18:00
+35.91584	139.49995	かっぱ寿司			fast_food							sushi
+35.91724	139.48935	歴代住職墓所								memorial
+35.92308	139.49069	富士見櫓跡								memorial
+35.92228	139.48917	みどりや			fast_food							noodle
+35.92190	139.48916	前川製餡所				confectionery
+35.91992	139.48713	鎮守稲荷神社			place_of_worship
+35.92051	139.49068	浮島公園						park
+35.92320	139.49088	伊藤開山霊神								memorial
+35.92271	139.49059	川越城富士見櫓跡								memorial
+35.92271	139.49041	川越城田曲輪門跡								memorial
+35.92300	139.48900	川越城南大手門跡								memorial
+35.92345	139.48735	剣道道場 川越明信館跡								memorial
+35.91794	139.49026	天海大僧正								memorial
+35.91795	139.49020	白山権現			place_of_worship
+35.91774	139.49041	紋蔵庵				confectionery
+35.91755	139.49108	仙芳仙人塚								memorial
+35.91948	139.48721	福田屋書店				books
+35.91847	139.48935	亀屋				confectionery
+35.91866	139.48959	茶そば寿庵			restaurant							soba
+35.91881	139.48948	山村学園発祥の地								memorial
+35.91927	139.48738	くらづくり本舗				confectionery
+35.91967	139.48839	Taverna del Sole			restaurant							italian
+35.91799	139.48848	徳川家光公誕生の間					attraction
+35.91813	139.48862	春日局化粧の間					attraction
+35.92073	139.48824	小料理あた美			pub
+35.92061	139.48788	フレンチ&ワイン Nature			restaurant							french
+35.91857	139.49454	はすみ (hasumi)			restaurant							noodle;soba
+35.92470	139.48816	川越城中ノ堀跡								ruins
+35.92423	139.49246	三芳野神社			place_of_worship								24/7	川越市		郭町二丁目	25	11
+35.92756	139.48855	氷川神社			place_of_worship
+35.92450	139.49150	川越城本丸御殿					museum
+35.92713	139.48968	パンダ			restaurant							chinese	11:00-14:30; 17:00-23:30
+35.92850	139.48904	ヤオコー川越美術館					gallery
+35.92666	139.49319	CoCo壱番屋			fast_food							japanese
+35.92567	139.49212	川越城蓮池門跡								memorial
+35.92421	139.49203	小峰商店				confectionery
+35.92791	139.48862	川越市北部土地改良記念碑								memorial
+35.92470	139.49189	初雁武徳殿								memorial
+35.92467	139.49191	小江戸川越 山吹の里								memorial
+35.92437	139.49169	県指定 川越城本丸御殿								memorial
+35.92534	139.49071	埼玉県川越商業高等学校開校の地								memorial
+35.92517	139.49150	川越城本丸門跡								memorial
+35.92394	139.49237	川越城七不思議								memorial
+35.92393	139.49231	わらべ唄発祥の所								memorial
+35.92491	139.49167	川越城本丸門跡								memorial
+35.92866	139.49186	いきなりステーキ			restaurant							steak_house
+35.92493	139.49405	ジョリーパスタ			restaurant							pasta
+35.93043	139.47889	ファミリーマート				convenience
+35.93499	139.47974	スギ薬局			pharmacy
+35.93480	139.47985	ダイソー				variety_store
+35.93450	139.47971	パシオス				clothes
+35.93629	139.47823	バーミヤン			restaurant							chinese
+35.93590	139.47869	ウェルパーク			pharmacy
+35.93461	139.47988	ヤオコー				supermarket							"Mo-Su,PH 09:00-21:45"
+35.93027	139.48032	ハードオフ				second_hand								川越市		神明町
+35.93039	139.48089	カルビ大将			restaurant							barbecue
+35.93259	139.48305	うな吉			restaurant							japanese
+35.93182	139.48050	ウエルシア薬局			pharmacy									川越市		神明町	12	5
+35.93027	139.48040	ホビーオフ				second_hand								川越市		神明町
+35.93027	139.48050	オフハウス				second_hand								川越市		神明町
+35.93946	139.47839	ファミリーマート				convenience
+35.93703	139.48470	激安王				books
+35.93744	139.48439	ブコウスキー			restaurant							burger
+35.90417	139.47993	UNICUS川越				mall
+35.90369	139.48336	ヤオコーみんなの広場						park
+35.90311	139.47858	雀ノ森氷川神社			place_of_worship
+35.90180	139.48006	七輪房			restaurant							barbecue
+35.90272	139.47660	ラーメン二郎 川越店			fast_food							ramen;jiro	"Tu-Su 11:00-14:00,18:00-21:00; Th off"	川越市	旭町			1-4-15
+35.89983	139.47789	ベルク				supermarket
+35.90072	139.48112	餃子食坊やまと 川越店			restaurant							chinese;italian	Mo-Su 11:00-20:00	川越市		新宿町5	1	17
+35.90458	139.49259	仙波河岸史跡公園						park
+35.90188	139.49098	セブン-イレブン				convenience
+35.90264	139.49396	滝の下公園						park
+35.90550	139.47924	脇田本町公園						park
+35.90771	139.47646	デニーズ			restaurant							western;japanese
+35.90775	139.47682	銚子丸			restaurant							sushi
+35.90494	139.48011	ダナパニ			restaurant							indian
+35.90829	139.48308	アトレ川越				mall								川越市		脇田町	105
+35.90730	139.48404	川越マイン				mall								川越市	脇田町	脇田町	103
+35.90624	139.48621	菅原神社			place_of_worship
+35.90775	139.48437	三角広場						park
+35.90580	139.48125	U_PLACE				mall								川越市	脇田本町		8-1
+35.90833	139.48233	川越駅東口ポケットパーク						park
+35.90495	139.48313	ウエルシア薬局			pharmacy								Mo-Su 08:00-24:00	川越市	脇田本町		5	12
+35.91056	139.48291	クレアパーク						park
+35.91471	139.47687	ローソン				convenience
+35.91685	139.47721	カワモク本部事務所棟（旧六軒町郵便局）								building				川越市	田町		5	1
+35.91672	139.47748	丹徳庭園母屋								building				川越市	六軒町	一丁目	8	2
+35.91663	139.47758	丹徳庭園はなれ			events_venue					building				川越市	六軒町	一丁目	8	2
+35.91661	139.47762	丹徳庭園					attraction							川越市	六軒町	一丁目	8	2
+35.91621	139.48377	小江戸蔵里				mall							Mo-Su 10:00-18:00
+35.91125	139.48468	川越八幡宮			place_of_worship								24/7	川越市		南通町	19	1
+35.91258	139.48357	丸広百貨店				department_store
+35.91181	139.48248	アネックスA館				mall
+35.91119	139.48180	金子増太郎			pub
+35.91118	139.48458	民部稲荷神社			place_of_worship
+35.91283	139.48335	民部稲荷			place_of_worship
+35.91282	139.48227	西雲寺			place_of_worship
+35.91356	139.48416	セブン-イレブン				convenience
+35.91366	139.48136	川越プリンスホテル					hotel							川越市	新富町	1	22
+35.91191	139.48113	Super Hotel Saitama Kawagoe					hotel							川越市	新富町	二丁目	31	5
+35.91619	139.48589	通町公園						park
+35.91808	139.48012	小さなココア屋さん　ここ和			cafe								Sa-Su 12:00-18:00
+35.91744	139.47939	六塚稲荷神社			place_of_worship
+35.92007	139.47657	妙昌寺			place_of_worship
+35.92184	139.47685	十念寺			place_of_worship
+35.92129	139.47819	妙養寺			place_of_worship
+35.92179	139.47816	栄林寺			place_of_worship
+35.92142	139.47497	セブン-イレブン				convenience							24/7	川越市	月吉町		21	1
+35.92334	139.48349	小江戸釜めし 鳥清			restaurant							japanese
+35.92093	139.48382	コープ				supermarket
+35.91719	139.48316	居酒屋はる菜			pub
+35.92289	139.48363	glin coffee			cafe							coffee		川越市		幸町	14	9
+35.92007	139.48433	旧栄養食配給所								building
+35.91994	139.48439	cafe Crescent -ICHIBA-			fast_food							coffee_shop
+35.91853	139.48380	デイリーホテル小江戸川越店					hotel
+35.91868	139.48221	本阿弥稲荷			place_of_worship
+35.92014	139.48205	きょうのごはん　ゆるりCafe			cafe
+35.91766	139.48465	出世稲荷			place_of_worship
+35.92317	139.48198	長喜院			place_of_worship
+35.92213	139.48327	法善寺			place_of_worship
+35.91939	139.48206	蓮馨寺			place_of_worship
+35.91901	139.48324	熊野神社			place_of_worship									川越市		連雀町	17	1
+35.92176	139.48436	旧山崎家別邸						park
+35.92261	139.48098	行傅寺			place_of_worship
+35.92145	139.48315	鍛冶町広場						park
+35.92359	139.48391	スターバックス			cafe							coffee_shop	Mo-Su 08:00-20:00
+35.92387	139.48087	養寿院			place_of_worship
+35.92459	139.48025	見立寺			place_of_worship
+35.92430	139.47610	こどもの城公園						park
+35.92393	139.47848	赤間川公園						park
+35.92577	139.47563	北京			restaurant							chinese
+35.92567	139.47889	セブン-イレブン				convenience							24/7	川越市	石原町	1丁目	5	1
+35.92915	139.47762	サンドラッグ				chemist								川越市		石原町二丁目	54	2
+35.92474	139.48133	菓子屋横町					attraction
+35.92679	139.48110	濯紫公園						park
+35.92408	139.48477	太陽軒								building
+35.92528	139.48053	六塚稲荷神社			place_of_worship
+35.92370	139.48330	薬師神社			place_of_worship
+35.92373	139.48325	ときのかねひろば						park
+35.92445	139.48416	本町稲荷神社			place_of_worship
+35.92431	139.48381	しあわせ稲荷			place_of_worship
+35.92563	139.48290	ファミリーマート				convenience
+35.90591	139.49198	氷川神社			place_of_worship
+35.90855	139.48848	ウエルシア薬局			pharmacy
+35.90803	139.49427	天然寺			place_of_worship
+35.90964	139.49503	長徳寺（川越観音）			place_of_worship
+35.91780	139.48899	喜多院			place_of_worship								Mo-Su 09:00-16:00
+35.91662	139.48976	仙波東照宮			place_of_worship
+35.91696	139.49008	葵庭園						garden
+35.91051	139.49186	川越複音自由教会			place_of_worship
+35.91405	139.49058	光西寺			place_of_worship
+35.91485	139.49040	中院			place_of_worship
+35.91601	139.49103	南院遺跡								building
+35.91208	139.49602	公園						park						川越市
+35.91750	139.48901	慈恵堂			place_of_worship
+35.91798	139.48881	庫裏								building
+35.91724	139.48955	慈眼堂			place_of_worship
+35.91813	139.49063	仙波日枝神社			place_of_worship
+35.91793	139.48933	多宝塔			place_of_worship
+35.92081	139.49097	浮島稲荷神社			place_of_worship
+35.91769	139.48850	紅葉山庭園						garden
+35.91783	139.48973	太子堂			place_of_worship
+35.91801	139.48985	五百羅漢								memorial
+35.91932	139.48884	成田山川越別院			place_of_worship
+35.91772	139.48905	大黒天			place_of_worship
+35.91801	139.48854	客殿								building
+35.91814	139.48864	書院								building
+35.91849	139.49718	洋服の青山				clothes
+35.92308	139.49547	ゴルフ5				sports
+35.92640	139.49330	万代書店 川越店				second_hand							24/7
+35.92698	139.49324	万代書店 川越店				second_hand							24/7
+35.92470	139.49290	初雁公園						park
+35.92727	139.48999	氷川桜パーク						park
+35.92435	139.49143	川越城								castle
+35.92448	139.48822	川越城中ノ堀跡								ruins
+35.92749	139.49169	業務スーパー				supermarket
+35.92696	139.49242	松屋		松屋	fast_food							beef_bowl
+35.92742	139.49259	らーめん とんとら			restaurant							ramen
+35.92855	139.49174	らあめん花月嵐 川越バイパス店			restaurant							ramen
+35.92635	139.49289	アゲラー本舗からあげ屋			fast_food
+35.92777	139.49237	ゴルフつるや				sports
+35.92570	139.49083	川越市立美術館					museum						Tu-Su 09:00-17:00
+35.92583	139.49153	川越市立博物館					museum
+35.92700	139.48896	川越市慰霊塔								memorial
+35.92616	139.49420	あぐれっしゅ川越				supermarket							09:30-18:00
+35.92661	139.49928	ローソン				convenience							24/7
+35.92415	139.49459	セカンドストリート				second_hand
+35.92435	139.49447	マハラジャ			restaurant							curry
+35.93229	139.47960	AOKI				clothes
+35.93233	139.48470	宮元町公園						park
+35.93269	139.48324	ステーキのどん			restaurant							steak
+35.93325	139.48321	セブン-イレブン				convenience							24/7
+35.93505	139.48606	ロイヤルホスト			restaurant							japanese;italian;french
+35.93298	139.48275	しまむら				clothes
+35.93365	139.48419	ワークマンプラス				clothes
+35.93504	139.48675	ステーキ宮			restaurant							steak
+35.93775	139.47769	山田うどん			restaurant							japanese;udon
+35.93699	139.47576	宿粒八幡神社			place_of_worship
+35.93704	139.47576	宿粒八幡神社			place_of_worship
+35.93753	139.48378	ユニクロ				clothes
+35.93953	139.48325	ローソン				convenience
+35.93380	139.48709	初かり亭			restaurant							japanese
+35.93194	139.48861	日高屋			fast_food							noodle
+35.93066	139.49025	ヤマダ電機 テックランド New川越店				electronics							10:00-21:00
+35.91803	139.48869	江戸城の遺構					museum

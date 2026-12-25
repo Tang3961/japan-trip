@@ -1,0 +1,233 @@
+24.33994	124.15019	石垣島きたうち牧場 浜崎本店			restaurant
+24.33790	124.14918	Kuwachii			restaurant
+24.34268	124.15105	友利ストアー			fast_food							japanese
+24.33856	124.14861	東横イン					hotel							石垣市		浜崎町三丁目	2	12
+24.34091	124.14875	てっぱんあたく			restaurant
+24.34088	124.14929	ペンションニュー浜乃荘					guest_house							石垣市		浜崎町二丁目	4	11
+24.34003	124.14968	郷土料理 しゃち			restaurant							regional
+24.33990	124.15009	島宿月桃屋					hotel							石垣市		浜崎町二丁目	3	24
+24.33968	124.14985	燒肉龍球			restaurant							barbecue
+24.34214	124.15104	ファミリーマート				convenience							Mo-Su 06:00-24:00	石垣市		浜崎町二丁目	6	19
+24.34255	124.15132	レストラン花茶屋			restaurant							buffet
+24.34827	124.14729	マックスバリュ				supermarket							24/7	石垣市		新栄町	75	27
+24.34979	124.14617	具志堅用高記念館					museum						Mo-Su 09:00-17:00	石垣市		新川	2376	1
+24.34783	124.14531	新川漁港			marketplace
+24.34810	124.14730	ケンタッキーフライドチキン			fast_food							chicken	Mo-Su 11:00-21:00	石垣市		新栄町	75	27
+24.34816	124.14740	サンキ				clothes							Mo-Su 10:00-19:00	石垣市		新栄町	75	27
+24.35356	124.14150	ファミリーマート				convenience
+24.34994	124.14584	新川食堂			restaurant
+24.35254	124.14892	ファミリーマート石垣新川シード店				convenience							24/7					沖縄県石垣市字新川４３９番１
+24.35257	124.14904	ファミリーマート				convenience
+24.36156	124.14272	担たん亭			restaurant							regional
+24.33401	124.15972	先島ビジネスホテル					hotel							石垣市		八島町一丁目	6	5
+24.33489	124.16019	ドラッグイレブン			pharmacy								Mo-Su 10:00-00:00	石垣市		八島町一丁目	9	5
+24.33499	124.15998	ファミリーマート				convenience							24/7	石垣市		八島町一丁目	9
+24.33679	124.16006	民宿さくま					guest_house
+24.33457	124.16012	ゲストハウス おり姫					guest_house							石垣市		八島町一丁目	8	7
+24.33488	124.16405	Guest House Yun Terrace					guest_house						Mo-Su 15:00-22:00					510-2
+24.33518	124.15926	アパホテル					hotel							石垣市		八島町一丁目	2	3
+24.33508	124.15934	cafe & restaurant OHAMA			restaurant							buffet	Mo-Su 06:30-10:30	石垣市		八島町一丁目	2	3
+24.33883	124.15780	SABO				clothes
+24.33886	124.15746	A&W			fast_food							burger
+24.33937	124.15767	-			pub							japanese
+24.33929	124.15718	Champる			pub							fish
+24.33975	124.15685	達屋			fast_food							noodle
+24.33838	124.15708	かわだおみやげ				jewelry							Mo-Su 10:00-18:00	石垣市		美崎町	3
+24.34051	124.15670	Tony Soba			restaurant							japanese
+24.34181	124.15417	ゆらてぃく市場				supermarket							Mo-Su 09:00-18:00	石垣市		新栄町	1	2
+24.34197	124.15513	Pizza Parco			fast_food							pizza
+24.33989	124.15646	吉野雜貨店				convenience
+24.34070	124.15631	VANILLA DELI漢堡店			fast_food
+24.33815	124.15590	石垣島きたうち牧場 ハンバーガー店			fast_food							burger
+24.33853	124.15520	月桃庵			restaurant							steak_house		石垣市		美崎町	4	9
+24.33870	124.15761	ファミリーマート				convenience							24/7
+24.34084	124.15167	炭火燒肉 たけさん亭			restaurant							barbecue	We-Mo 17:00-21:00	石垣市		浜崎町二丁目	2	4
+24.33999	124.15535	お宿 やまさし					hostel							石垣市		美崎町	12	8
+24.34250	124.15469	ファミリーマート石垣市役所前店				convenience							24/7					沖縄県石垣市石垣２７０−８
+24.33810	124.15757	夢乃屋			restaurant							regional	Mo-Su 11:00-21:00	石垣市		美崎町	1	12
+24.34116	124.15743	源 総本店			restaurant							fish	Tu-Su 16:00-22:00
+24.34131	124.15715	ファミリーマート石垣ゆいロード店				convenience							24/7					沖縄県石垣市石垣３５
+24.33834	124.15743	730記念碑								memorial
+24.34309	124.15354	やっぱりステーキ			restaurant							steak_house		石垣市		新栄町	10	7
+24.34154	124.15613	オリジン			restaurant
+24.34174	124.15616	焼き肉オリオン			restaurant
+24.34076	124.15668	バニラデリ			fast_food
+24.33975	124.15552	花あかり			bar								Mo-Su 20:00-24:00	石垣市		美崎町	12	15
+24.33696	124.15545	具志堅用高氏像								monument
+24.34166	124.15602	魚仁			restaurant
+24.33843	124.15776	730コート				supermarket
+24.33811	124.15557	海人				clothes							Mo-Su 09:00-21:00	石垣市		美崎町	4
+24.34205	124.15585	もんじゃー・マン			restaurant							japanese	Th-Tu 17:00-05:00					6-2 山田アパート 1F
+24.34017	124.15310	あっき			restaurant							japanese	Th-Tu 17:00-23:00					1-2-6 パティオ石垣1F
+24.33844	124.15770	石田屋			restaurant							japanese	Mo-Su 11:30-23:00					730Court 南棟
+24.34128	124.15690	ピッツェリア イル トレコルデ			restaurant							italian	"Mo-Sa 11:30-16:30,17:00-22:30"
+24.34122	124.15696	寿五八			ice_cream								Mo-Su 12:00-22:00
+24.33916	124.15748	Native DELi			restaurant							steak_house		石垣市
+24.33826	124.15638	島創作料理 居酒屋 うるま			restaurant							japanese;sushi;seafood;regional	Fr-We 18:00-23:00	石垣市		美崎町	3	2F
+24.33836	124.15557	ホテルミヤヒラ					hotel							石垣市		美崎町	4	9
+24.33725	124.15506	とぅもーるショップ			fast_food	gift								石垣市		美崎町	1
+24.33862	124.15522	日本料理郷土料理 ひるぎ			restaurant							japanese;regional		石垣市		美崎町	4	9
+24.33858	124.15520	やいま家庭料理 さつき			restaurant							regional	Mo-Su 17:00-22:00	石垣市		美崎町	4	9
+24.33849	124.15518	トレアドール			restaurant							buffet		石垣市		美崎町	4	9
+24.33844	124.15519	ティーラウンジ カトレア			cafe							cake;ice_cream;juice;tea	Mo-Su 10:00-17:00	石垣市		美崎町	4	9
+24.33974	124.15158	ベッセルホテル石垣島					hotel							石垣市		浜崎町一丁目	2	7
+24.34119	124.15209	琉球の爺			restaurant							regional		石垣市		浜崎町２丁目	1	7
+24.34016	124.15434	あがやースタジオ			bar								Mo-Su 21:00-01:00	石垣市	美崎町		11	11
+24.33861	124.15782	RAWgood HAMBURGUERIA			restaurant							burger	"Mo-Su 11:00-15:00,16:30-20:00"	石垣市	大川	2丁目
+24.34015	124.15758	Hungry Bug			restaurant							sandwich
+24.34016	124.15783	麺屋 八重山ｓｔｙｌｅ			restaurant							ramen
+24.34021	124.15779	アズーラ			restaurant							italian
+24.34011	124.15790	ダグズ・バーガー 石垣島店			restaurant							burger	Mo-Su 11:00-20:00
+24.34031	124.15794	マルゼン薬品			pharmacy
+24.34078	124.15733	酒ト飯 南杯（パイパイ）			restaurant							izakaya;japanese	Mo-Fr 17:00-23:00
+24.34082	124.15729	イルポッツォ			restaurant							italian	Mo-Sa 18:00-23:00
+24.34087	124.15726	立ち呑み焼鳥 とりスタ			restaurant								Mo-Su 14:00-22:00; We off
+24.34091	124.15722	つばめ屋			restaurant								Mo-Su 17:00-22:00; Th off
+24.34235	124.15680	わがままきまま 石垣島店			restaurant							japanese	"Mo-Su 00:00-06:00,18:00-24:00; Tu 00:00-06:00; We 18:00-24:00"
+24.34221	124.15689	島んちゅ焼鶏 島ちゃん			restaurant							japanese;yakitori	Mo-Sa 17:00-23:00
+24.34212	124.15709	ホテル アビアンパナ 石垣島					hotel
+24.34184	124.15716	ラ メゾン デュ ボヌール			restaurant							french	Mo-Su 18:00-23:00; Tu off; We off
+24.34187	124.15781	焼鍋酒場58			restaurant							japanese	Mo-Sa 17:30-23:00
+24.34150	124.15787	石垣 鮨 北倉			restaurant							japanese;sushi	"We-Su 12:00-13:30,17:30-19:30,20:00-22:00"
+24.34143	124.15784	北倉商店 島むすび			restaurant							japanese	Tu-Su 07:30-12:30
+24.34126	124.15759	酒・お食事処奈美ちゃん			restaurant							japanese	Mo-Su 12:00-22:00; Tu off
+24.34162	124.15749	長田御嶽			place_of_worship
+24.34151	124.15753	スーパーホテル石垣島					hotel
+24.34152	124.15718	すし太郎			restaurant							japanese;sushi	"Mo-Su 11:00-14:30,17:00-24:00; We off; Th 17:00-24:00"
+24.34150	124.15699	門			fast_food
+24.34074	124.15705	焼肉金城			restaurant							japanese;yakiniku	"Mo-Su 11:00-14:00,17:00-22:00"
+24.34249	124.15468	ファミリーマート				convenience
+24.34131	124.15715	ファミリーマート				convenience
+24.34248	124.15469	ファミリーマート				convenience
+24.34001	124.15941	ひとし石敢當店			restaurant							japanese;izakaya	Mo-Su 16:30-23:00
+24.33721	124.15831	イーストチャイナシー					hotel							石垣市		美崎町	2	8
+24.33902	124.15812	ぱいかじ			pub							japanese	17:00-24:00	石垣市
+24.33758	124.15852	民宿まつや					hostel
+24.33860	124.15813	スパンコール			pharmacy
+24.33717	124.15831	南国の華			restaurant
+24.33720	124.15919	Happy Holiday					hotel
+24.33979	124.15798	石垣市特産品販売センター			marketplace
+24.33979	124.15805	石桓公設市場				supermarket
+24.33963	124.15887	三線ライブcafe&diningゆにば			restaurant							japanese;okinawan	18:00-24:00	石垣市				198-7
+24.34021	124.15841	邊銀食堂			restaurant
+24.34153	124.16229	あさひ食堂			restaurant
+24.33746	124.15803	Blue Cafe			cafe							bakery	07:00-15:00	石垣市		美崎町	2	6
+24.34204	124.15853	ハッピーマートほんな				supermarket
+24.33962	124.15849	タウンパルやまだ				books
+24.33704	124.15985	e:ma ISHIGAKIJIMA TABISHIKA Hotel			restaurant									石垣市		字登野城	11	3
+24.33994	124.15823	石垣島キッズ			restaurant							japanese
+24.33942	124.15874	石垣島洋服屋				clothes
+24.34017	124.15814	イチグスクガロウ					gallery						Mo-Fr 10:00-17:00
+24.34053	124.15868	ちゅら石垣					hotel
+24.34084	124.15863	民宿うりずん					hotel
+24.34085	124.15836	民宿楽天屋					hotel
+24.34050	124.15834	Klatch Coffee			cafe
+24.34014	124.15846	シガーバー レガロ			bar								"Mo 00:00-02:00; Tu 17:00-24:00; We-Su 00:00-02:00,17:00-24:00"
+24.33998	124.15860	森のこかげ居酒屋てぃんがーら			restaurant
+24.33993	124.15862	Cotton Cafe			cafe								Mo-Sa 14:00-22:00; We off; Th off; Su 11:00-22:00
+24.33985	124.15871	石垣牛焼肉専門店まる本店			restaurant							japanese;yakiniku	Mo-Su 16:30-21:30; We off
+24.33958	124.15890	石垣島 MARUYAKI			restaurant							izakaya;japanese	Mo-Su 17:30-24:00
+24.33954	124.15893	鮨・島居酒屋 じごろ石垣			restaurant							sushi	Mo-Su 18:00-23:30
+24.33944	124.15906	ホテルベルハーモニー石垣島					hotel
+24.33973	124.15935	ブラザーズ			ice_cream								"Tu-Th 11:30-18:00; Fr,Sa 11:30-21:30"
+24.33984	124.15947	カフェバーモンステラ			bar								Mo-Su 19:00-24:00
+24.33981	124.15943	鉄板居酒屋満月			restaurant							japanese;izakaya	Mo-Sa 18:00-23:00; We off; Su 18:00-22:30
+24.33991	124.15957	居酒屋浦島太郎			restaurant							japanese;izakaya
+24.34002	124.15965	居食屋ターキー			restaurant							japanese;izakaya	Mo-Su 17:00-23:00
+24.33994	124.15937	東串			restaurant							japanese;izakaya	Mo-Sa 18:00-22:00
+24.34034	124.15999	炭火焼屋台膠			restaurant							japanese	Mo-Su 18:00-22:00; We off
+24.34097	124.15874	バガブンド			restaurant							mexican
+24.34114	124.15877	のぶちゃん			restaurant
+24.34174	124.15948	きものサロンゆい				clothes							Mo-Sa 11:00-18:00
+24.34151	124.15913	石垣島冷菓			ice_cream
+24.34129	124.15913	CafeBar K-house ケーハウス			bar								"Mo-Su 00:00-01:00,19:00-24:00; Tu 00:00-01:00; We 19:00-24:00"
+24.33620	124.17018	ダイソー石垣平真店				variety_store												沖縄県石垣市登野城６３２
+24.33350	124.16619	ほっともっと			fast_food							japanese
+24.33333	124.16508	Doteppen 海鮮館どてっぺん			restaurant
+24.33366	124.16580	麒麟閣			restaurant
+24.33624	124.16916	刺身・天ぷら屋				deli
+24.33327	124.16712	ファミリーマート				convenience
+24.33440	124.17680	徳村菓子店				confectionery
+24.33125	124.17473	cafe			cafe
+24.33252	124.17545	ホテルミスター金城サンズイン石垣島					hotel
+24.33307	124.17334	島の麺飯処 琉家 石垣島店			restaurant							chinese
+24.34236	124.16646	ファミリーマート				convenience							24/7
+24.34181	124.16715	マックスバリュー石垣店				supermarket
+24.34202	124.16666	ミスタードーナツ			fast_food							coffee_shop
+24.33733	124.16910	まつかぜザゲストハウス					guest_house
+24.33734	124.16578	ファミリーマート				convenience
+24.33731	124.16633	食堂			restaurant
+24.34174	124.16654	キミ食堂			restaurant
+24.33738	124.16930	ベスト電器登野城店				electronics
+24.33733	124.16916	島たい焼き本舗			restaurant
+24.33814	124.16537	古民家の宿ひらた					hotel
+24.34238	124.17465	あんぶれら			restaurant
+24.34093	124.17547	ファミリーマート石垣平得店				convenience							24/7					沖縄県石垣市平得２３１
+24.33642	124.18138	マックスバリュ				supermarket
+24.33543	124.18089	東京靴流通センター石垣島店				clothes
+24.33635	124.18091	ダイソー				variety_store												沖縄県石垣市真栄里２９２−１
+24.33583	124.18051	しまむら				clothes
+24.33515	124.18029	ふるさと食堂			restaurant
+24.33574	124.17793	ファミリーマート				convenience							24/7	石垣市		真栄里	237	11
+24.33551	124.18064	GEO石垣店				books
+24.33668	124.18255	炭火燒肉大					hotel
+24.33129	124.18348	多田浜海岸									beach
+24.33661	124.18158	大戸屋		大戶屋	restaurant							japanese	Mo-Su 11:00-22:30	石垣市		真栄里	292	1
+24.33588	124.18481	鮨人（すしんちゅ）			restaurant							sushi
+24.33387	124.18908	真栄里ビーチ									beach
+24.33559	124.18521	Oase Maezato					apartment
+24.33982	124.17860	石垣島ショッピングプラザ				gift
+24.33765	124.18321	エディオン		3A		electronics
+24.33756	124.18091	MOS Burger Ishigaki Maezato Shop			fast_food
+24.33682	124.18931	LENTO			restaurant							japanese
+24.34375	124.15552	桃林寺			place_of_worship
+24.34449	124.15249	HItoshi			restaurant
+24.34493	124.15201	なかよし食堂			restaurant								Th-Tu 11:30-19:30
+24.34470	124.15172	海人居酒屋 源			pub								Mo-Sa 15:50-23:00	石垣市		新栄町	25	5
+24.34560	124.15769	中村屋			restaurant							curry	Th-Tu 11:30-14:30					215
+24.34357	124.15304	まるひろ鮮魚店			restaurant							seafood
+24.34390	124.15598	喫茶シロクマ			cafe								Mo-Sa 13:00-18:30
+24.34440	124.15598	まだんばし家			restaurant
+24.34554	124.15573	南星スーパー				supermarket							Mo-Su 06:30-20:00
+24.34496	124.15610	韓琉庭（はるてい）			restaurant
+24.34351	124.15595	権現堂			place_of_worship
+24.34554	124.15926	来夏世			restaurant							soba	Mo-Sa 11:00-14:00
+24.34923	124.16432	美崎牛本店			restaurant
+24.35354	124.16038	とうふの比嘉			restaurant								Mo-Sa 06:30-10:00
+24.34581	124.16655	知念商會				supermarket
+24.34404	124.16491	ほっともっと登野城小学校前店			fast_food
+24.34907	124.16466	ファミリーマート				convenience
+24.36261	124.15716	一休食堂			restaurant							regional
+24.36185	124.15434	石垣鐘乳石洞					attraction				cave_entrance			石垣市		石垣	1666
+24.36017	124.15503	龍神鍾乳洞					attraction				cave_entrance
+24.35978	124.15769	日蓮正宗唱行寺			place_of_worship
+24.36187	124.15420	Ishigakijima Restaurant		石垣島食堂	restaurant
+24.36854	124.15730	バンナ岳南口					viewpoint
+24.34486	124.18130	石垣島料理丸八			restaurant
+24.36545	124.14135	創価学会八重山文化会館			place_of_worship									石垣市
+24.33084	124.15718	サザンゲート公園						park
+24.33836	124.15740	730シィーシィーパーク						park
+24.33815	124.15826	GranView ISHIGAKI					hotel
+24.33807	124.15958	石垣市立八重山博物館					museum						Mo-Su 09:00-17:00	石垣市		字登野城	4	1
+24.34117	124.15973	宮良殿内		宮良殿內				garden					Mo-Su 09:00-17:00; Tu off
+24.33316	124.16860	真栄里公園						park
+24.33617	124.17031	マックスバリュ				supermarket
+24.33298	124.17593	民宿しまかぜ					guest_house
+24.33178	124.17186	Daily & Weekly Condominium BLUE OCEAN ISHIGAKI					hotel
+24.34458	124.17300	石垣市中央運動公園						park
+24.33087	124.17774	やどかり公園						park
+24.33718	124.16843	ビックワン石垣店				variety_store
+24.33773	124.16955	タウンプラザかねひで				supermarket
+24.33694	124.17133	お食事処珈琲亭			restaurant
+24.34120	124.17261	ファミリーマート				convenience								Ishigaki		Hirae	135	1
+24.33641	124.18130	マックスバリュ		MaxValu超市		supermarket
+24.33689	124.18188	ドラッグイレブン			pharmacy
+24.33444	124.18680	ANAインターコンチネンタル石垣リゾート					hotel
+24.33739	124.18196	BOOKSきょうはん				books
+24.33743	124.18299	和風亭			restaurant
+24.33896	124.18545	ファミリーマート				convenience							24/7	Ishigaki	Aza Maesato		469	1
+24.34472	124.15548	石垣氏庭園						garden
+24.34774	124.16082	アートホテル石垣島					hotel
+24.35702	124.16556	石垣宝来宝来神社			place_of_worship								06:00-21:00	石垣市	大川宇志原1134-1
+24.34440	124.18108	焼肉　石垣島大昌園			restaurant									石垣市		真栄里	599	10
+24.34245	124.15143	ルートイン					hotel							石垣市		新栄町		21

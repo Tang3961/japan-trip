@@ -1,0 +1,1000 @@
+34.31039	134.02273	ファミリーマート				convenience
+34.31002	134.02911	えびす書店				books
+34.31800	134.03084	ファミリーマート				convenience
+34.31939	134.03120	さぬき麺業			restaurant								08:00-18:00
+34.31072	134.03693	ドン・キホーテ				variety_store
+34.31087	134.03702	アニーズクレープ				confectionery
+34.31100	134.04127	韓丼			fast_food							beef_bowl
+34.31120	134.04445	タモそば			restaurant							noodle	"We-Mo,PH 09:00-15:00; Tu off"
+34.31122	134.04436	中国料理 永華			restaurant							chinese	"Fr-We,PH 11:00-15:00,17:00-21:30; Th off"
+34.31114	134.04418	お好み焼 せいや			restaurant							japanese	"Mo-Fr 18:00+; Sa,Su,PH 17:00+"
+34.31607	134.03911	ファミリーマート				convenience
+34.31531	134.03762	カメラのキタムラ				electronics
+34.31186	134.03725	くら寿司			fast_food							sushi
+34.31574	134.04315	ユニクロ				clothes
+34.31517	134.04163	エディオン				electronics
+34.31698	134.04152	ゆめタウン高松				mall							Mo-Su 09:30-22:00	高松市				608-1
+34.31607	134.04115	スシロー		壽司郎	fast_food							sushi
+34.31662	134.04178	3COINS				variety_store							Mo-Su 10:00-22:00
+34.31781	134.04208	Ristorante めぐみ			restaurant							italian
+34.31627	134.04139	マクドナルド			fast_food							burger
+34.31657	134.04112	スターバックス			cafe							coffee_shop
+34.31626	134.04204	Sanrio Gift Gate				gift
+34.31704	134.04202	無印良品				variety_store
+34.31660	134.04213	キデイランド				gift
+34.31611	134.04211	L.L.Bean				outdoor
+34.31580	134.04276	GU				clothes
+34.31607	134.04307	リンガーハット			restaurant							japanese
+34.31614	134.04278	Pepper Lunch			fast_food							teppanyaki
+34.31679	134.04602	大狸 本店			restaurant							ramen
+34.31091	134.05375	ローソン				convenience
+34.31113	134.06001	ハローズ 高松レインボー店				supermarket							24/7
+34.31178	134.05192	伏石神社			place_of_worship
+34.31676	134.05500	セブン-イレブン				convenience
+34.31558	134.05411	コープ				supermarket
+34.31143	134.05786	立石神社			place_of_worship
+34.31751	134.05462	マクドナルド			fast_food							burger
+34.31766	134.05736	ほっかほっか亭				deli
+34.31164	134.06012	ヤマダデンキ				electronics							Mo-Su 10:00-21:00	高松市				2084
+34.31229	134.05577	農民神社			place_of_worship
+34.31800	134.04021	洋服の青山				clothes
+34.32120	134.03856	ザ・ダイソー				variety_store
+34.32164	134.03851	うどん レストラン			restaurant
+34.32397	134.03459	出雲大社 高松分祠			place_of_worship
+34.32351	134.04310	まなべ				sports
+34.31914	134.04625	印鑑道				stationery							"Mo-Su,PH 10:00-19:00"
+34.32512	134.03774	室山									peak
+34.32567	134.04565	ハローズ				supermarket							24/7
+34.32580	134.04663	ZONE				toys							"We-Mo,PH 13:30-21:00; Tu off"
+34.32582	134.04650	芝苑			restaurant							chinese	Su off
+34.32709	134.04537	上原屋本店			fast_food							udon		高松市		栗林町一丁目	18	8
+34.32522	134.04537	ザグザグ			pharmacy								"Mo-Su,PH 09:00-24:00"
+34.32860	134.04385	講武榭					viewpoint
+34.32723	134.04269	楓岸					viewpoint
+34.32710	134.04292	巾子峰					viewpoint
+34.33035	134.04415	ガーデンカフェ栗林			cafe								Tu-Su 09:00-17:00
+34.32882	134.04472	芙蓉峰					viewpoint
+34.32793	134.04398	飛猿巌					viewpoint
+34.32786	134.04335	渚山					viewpoint
+34.32791	134.04333	古理兵衛九重塔								monument
+34.32818	134.04443	和船乗場					viewpoint
+34.32964	134.04571	栗林庵				gift
+34.32783	134.04254	大茶屋 掬月亭			cafe
+34.32974	134.04665	諏訪神社乃記								memorial
+34.32997	134.04600	特別名勝 栗林公園								memorial
+34.32311	134.05322	マルナカ				supermarket
+34.31993	134.04960	三条							station
+34.32383	134.05275	平野市太郎顕彰碑								memorial
+34.32359	134.05654	宮脇書店				books
+34.32314	134.05929	ローソン				convenience
+34.32396	134.05762	はなまるうどん			restaurant							japanese;udon
+34.32405	134.05991	BAKERY CAFE モンテカルロ			cafe	bakery
+34.32339	134.05816	ケンタッキーフライドチキン			fast_food							chicken
+34.32404	134.05718	アップルハウス				clothes
+34.32716	134.04825	楠大荒神			place_of_worship
+34.33008	134.04859	神木神社			place_of_worship
+34.33074	134.05154	カトリック桜町教会			place_of_worship
+34.32727	134.04789	三社神社			place_of_worship
+34.32814	134.04813	藤ノ木神社			place_of_worship
+34.32507	134.05232	博多らーめん喜楽			fast_food							pizza
+34.32550	134.05101	モスバーガー			fast_food							burger
+34.33010	134.05174	ファミリーマート				convenience
+34.32886	134.05116	栗林公園							station
+34.32542	134.05180	オフハウス				second_hand
+34.32548	134.05154	ハードオフ				second_hand
+34.32621	134.05084	こがね			restaurant							udon	07:00-16:00
+34.32591	134.04751	ぽんちゃん家			pub
+34.32966	134.05654	フジ				supermarket
+34.32837	134.05771	マルヨシセンター				supermarket
+34.32666	134.05942	セブン-イレブン				convenience
+34.32460	134.05431	鳴門水産			restaurant							sushi
+34.32864	134.05765	うどんふじや			fast_food
+34.32769	134.05651	じゃがいも			fast_food
+34.33746	134.02862	Fudo Myoo-in Temple			place_of_worship
+34.33824	134.02278	石清尾山									peak
+34.34301	134.02446	花樹海					hotel
+34.34190	134.02899	ミニストップ西宝町店				convenience
+34.34406	134.03215	昭和町							station
+34.33811	134.03252	蜂穴神社			place_of_worship
+34.34777	134.02221	ディスカウントドラッグコスモス			pharmacy
+34.35055	134.02365	スーパー銭湯あかね温泉			public_bath
+34.34741	134.02727	ファミリーマート				convenience
+34.34738	134.02752	こだわり麺屋			restaurant							udon
+34.34798	134.02656	はま寿司			fast_food							sushi
+34.34829	134.02758	マルヨシセンター				supermarket
+34.34818	134.02375	ファミリーマート				convenience
+34.34959	134.02744	いただき海鮮食堂			restaurant
+34.34802	134.02479	くら寿司			restaurant
+34.34434	134.03236	ファミリーマート				convenience
+34.34484	134.03244	エディオン				electronics							Th-Tu 10:00-20:00
+34.34532	134.03319	COOP Ogimachi コープ 扇町				supermarket							Mo-Su 09:30-22:00
+34.34535	134.03263	（株）レデイ薬局 扇町店			pharmacy								Mo-Su 09:00-22:00
+34.34438	134.03092	グランデリーズ (Grandelies)				supermarket							Mo-Su 08:30-23:00
+34.33176	134.03951	稲荷山									peak
+34.33434	134.04690	ローソン				convenience
+34.33186	134.04655	ホテルパークサイド高松					hotel
+34.33228	134.04664	ファミリーマート				convenience
+34.33610	134.04335	セブン-イレブン				convenience
+34.33136	134.04525	瞰鴨閣					viewpoint
+34.33190	134.04304	栗林公園碑								monument
+34.33151	134.04362	松平頼壽伯胸像								memorial
+34.33403	134.04169	栗林公園北口							station
+34.33362	134.04235	INARI GUEST HOUSE1					hostel
+34.33363	134.04326	KANEMITSU CAPITAL HOTEL					hotel
+34.33651	134.04302	旅館銀星					hotel
+34.33241	134.04477	Farm to kitchen 納屋			restaurant								Th-Su 11:00-17:00; Mo-We off
+34.33427	134.04264	花房珈琲店			cafe								Mo-Fr 09:00-15:00; Sa-Su off
+34.33370	134.04177	中野稲荷神社			place_of_worship
+34.33270	134.04547	Hostel JAQ takamatsu					hostel
+34.33247	134.04459	Tasu Hiko			restaurant
+34.34403	134.03444	高松市歴史資料館					museum						Tu-Su 09:00-17:00; Mo off
+34.34311	134.03880	ローソン				convenience
+34.34347	134.03826	香川大学博物館					museum
+34.33902	134.03720	マルナカ宮脇店				supermarket
+34.33880	134.03757	麺やkyo			restaurant							noodle;ramen;japanese	"Mo-Su,PH 11:30-14:30,17:30-19:30"
+34.33820	134.04366	中野天満神社			place_of_worship
+34.33937	134.04458	ファミリーマート				convenience
+34.34181	134.04500	香川県文化会館					museum
+34.33790	134.04510	ローソン				convenience
+34.33812	134.04236	竹清(ちくせい)			restaurant								Tu-Su 11:00-14:30
+34.33829	134.04311	幡内科消化器科医院			pharmacy
+34.34054	134.04204	さぬき手打ちうどん番丁			restaurant
+34.34302	134.04516	あっさりラーメン まとや			restaurant
+34.34038	134.04706	漆芸家 玉楮象谷(たまかじぞうこく)の像								memorial
+34.34032	134.04733	國東照太翁像								memorial
+34.34029	134.04596	カレーショップ マドラス			restaurant
+34.34071	134.04483	コトブキ調剤薬局			pharmacy
+34.33977	134.04163	うどん さか枝			restaurant
+34.34309	134.04497	成豊堂				stationery							"Mo-Fr 09:00-18:30; Su off; Sa,PH 10:00-18:00; Sa[3] off; PH Mo off ""「月曜日かつ祝日」は休業"""
+34.34310	134.04115	ローソン				convenience
+34.34059	134.04200	Rawstyle Cafe Verita			cafe							international	"Mo,We-Su 11:00-15:00"	高松市				4-14-26
+34.34378	134.04579	四番町スクエア					attraction
+34.34397	134.04628	高松市埋蔵文化財センター					attraction
+34.33983	134.04721	ドーミーイン高松中央公園前					hotel							高松市	天神前	1	3
+34.34007	134.04467	こだわり麺や			restaurant							noodle
+34.34265	134.04528	DRAGON炒飯			restaurant
+34.34000	134.04462	A.Swing			cafe
+34.33993	134.04460	オオニシ薬局			pharmacy
+34.34029	134.04464	香川県薬剤師会営薬局			pharmacy
+34.34039	134.04465	照文堂				stationery
+34.34080	134.04472	日本調剤高松薬局			pharmacy
+34.34085	134.04473	ティーサロンナン			cafe
+34.34089	134.04473	アイン薬局			pharmacy
+34.34192	134.04502	漆芸研究所					museum
+34.34224	134.04556	中央公園薬局			pharmacy
+34.34315	134.04493	ニコニコスポーツ				sports
+34.34307	134.04518	大西スポーツ				sports
+34.34284	134.04465	ラボボマーラータン			restaurant
+34.33160	134.05043	金山神社			place_of_worship
+34.33267	134.05239	コープ栗林				supermarket
+34.33286	134.04790	ファミリーマート				convenience
+34.33672	134.04852	マルナカ				supermarket							Mo-Su 09:00-22:00
+34.33644	134.05264	アルファ調剤薬局			pharmacy
+34.33710	134.04943	琴平神社			place_of_worship
+34.33193	134.05295	セブンイレブン				convenience
+34.33685	134.05222	スーパーホテル高松禁煙館					hotel
+34.33223	134.05339	栗林							station
+34.33527	134.05191	みさご寿司			restaurant							sushi
+34.33313	134.04818	ミカワ調剤薬局			pharmacy
+34.33367	134.04827	一本堂				bakery
+34.33748	134.04740	コンフォートホテル高松					hotel
+34.33639	134.05020	コトリ					hostel
+34.33735	134.04754	アピ　スパイス&居酒屋			pub								"11:00-15:00,17:00-22:00"
+34.33752	134.04902	カフェグレコ			cafe
+34.33718	134.04846	鳥三八			restaurant							japanese
+34.33757	134.04901	タチマスリフト				clothes
+34.33746	134.04875	こねくと				toys
+34.33747	134.04871	MUZIN				clothes
+34.33739	134.04875	福本文照堂				stationery
+34.33713	134.04895	セブン-イレブン				convenience
+34.33744	134.04754	ドゥーニャ			restaurant							nepalese	11:00-22:00
+34.33591	134.05599	セブン-イレブン				convenience
+34.33615	134.05451	ホテルNo.1高松					hotel
+34.33676	134.05861	うどんバカ一代			restaurant							noodle;udon	06:00-18:00
+34.33555	134.05399	イナモト薬局			pharmacy
+34.33522	134.06030	ごんちゃん			restaurant							noodle
+34.33416	134.05943	花園							station
+34.34270	134.05276	ファミリーマート				convenience
+34.33989	134.04784	ファミリーマート				convenience
+34.34212	134.05023	ダイワロイネットホテル 丸亀町グリーン					hotel
+34.33963	134.04811	高松シティホテル					hotel
+34.34291	134.04997	無印良品				department_store							10:30-19:30
+34.34300	134.04981	スターバックス			cafe							coffee_shop
+34.34390	134.04997	宮脇書店 本店				books							09:00-21:00
+34.33899	134.05238	スターバックスコーヒー 高松天満屋店			cafe								08:00-21:00
+34.33980	134.04823	ステーキハウス やま			restaurant
+34.33974	134.04826	イタリア料理 ラ・モンターニャ			restaurant
+34.33969	134.04931	吉野家	吉野家	吉野家	fast_food							beef_bowl
+34.33963	134.04911	Ladies Shoes ミカサヤ				shoes
+34.34162	134.04758	ハゲさん								memorial
+34.33905	134.05352	サテンドール			cafe
+34.33915	134.05289	セブン-イレブン				convenience							24/7
+34.34271	134.04976	ファミリーマート				convenience							24/7
+34.34228	134.05011	まちマルシェきむら				supermarket
+34.34349	134.05006	セブン-イレブン				convenience							00:00-24:00
+34.33924	134.05170	ローソン				convenience
+34.34040	134.05230	セブン-イレブン				convenience							"Mo-Su,PH 00:00-00:00"
+34.34287	134.04889	琉球御殿			restaurant							okinawan	"00:00-01:00, 18:00-24:00"	高松市				4-15-3F
+34.34099	134.05288	うどん職人 さぬき麵之介			fast_food							noodle	"Mo-Fr 09:00-14:00, 17:00-02:00; Sa, Su 09:00-16:00, 17:00-02:00, 06:00-08:30"
+34.34054	134.05363	アパホテル					hotel
+34.34321	134.04986	紹興酒家			restaurant							chinese	"11:00-14:30,17:30-23:00"	高松市				丸亀町5-8
+34.34092	134.05267	スパッカ ナポリ			restaurant							italian_pizza		高松市				1-13-4
+34.34148	134.04960	Bakery Cafe ル・レーヴ				bakery							Mo-Su 10:00-19:00	高松市				13-4
+34.33952	134.04840	うどん棒			restaurant
+34.33820	134.04907	しんぺいうどん			restaurant							japanese
+34.33886	134.05245	瓦町FLAG				department_store
+34.34124	134.05023	麺鮮醤油房 周月			restaurant							japanese;ramen;noodles;asian	Mo-Sa 11:00-01:30
+34.34306	134.04876	骨付鳥 一鶴			restaurant
+34.34259	134.04986	BAR MAR Espana			bar							spanish	Mo-Su 17:00-00:30
+34.34343	134.04990	ワコールガーデン				clothes							Mo-Su 10:30-19:30
+34.33957	134.05348	瓦町							station
+34.33893	134.05252	瓦町							station
+34.33852	134.05160	トイ ・トイ・ トイ			ice_cream
+34.34246	134.05284	エクストールイン高松					hotel
+34.34271	134.05336	Hotel de Louvre					hotel
+34.34298	134.05341	シティホテル パティオ					hotel
+34.34315	134.04997	PINK HOUSE INGEBORG				clothes
+34.34194	134.04955	DOORS				clothes
+34.34192	134.04974	United Arrows				clothes
+34.34407	134.05017	ハマノ製靴所				shoes
+34.34403	134.05017	香川ミシン株式会社				electronics
+34.34406	134.05003	3ble				second_hand
+34.34393	134.05015	SENKOYA				cosmetics
+34.34387	134.05014	焼肉和牛 いちえ			restaurant							japanese	17:30-22:30
+34.34397	134.04999	エゾバルバンバン			restaurant							japanese
+34.34381	134.04996	ココカラファイン			pharmacy
+34.34383	134.05015	鎌倉パスタ			restaurant							italian
+34.34383	134.05022	焼き鳥 ギャング			pub
+34.34365	134.05008	Rustic Barn				clothes							10:30-19:00; We Off
+34.34374	134.04996	アオヤギ				jewelry
+34.34379	134.05012	弁慶			pub
+34.33842	134.05203	中央堂薬局			pharmacy
+34.34142	134.04947	セブン-イレブン				convenience
+34.34140	134.04958	37&COFFEE				clothes
+34.34131	134.04960	non rhetonic				clothes
+34.34123	134.04959	REGAL SHOES				shoes
+34.34126	134.04968	Cafe Gallery 銀色			cafe
+34.34119	134.04958	La air				clothes
+34.34108	134.04957	ミライザカ			pub
+34.34110	134.04964	鳥メロ			pub
+34.34093	134.04952	TSUMURA				clothes
+34.34091	134.04937	瀬戸内ジェラート MARE			ice_cream
+34.34085	134.04931	南珈琲店			cafe								Mo-Su 07:00-20:00
+34.34084	134.04949	ごはん屋さん たまも食堂			restaurant							japanese	09:00-21:30
+34.34072	134.04947	たわら屋			restaurant							barbecue;burger	11:00-21:00
+34.34068	134.04947	COSTUME de FURUYAMA				clothes
+34.33968	134.04929	ミキ珈琲専門店			cafe
+34.33966	134.04928	東京油組総本店			restaurant							japanese
+34.33956	134.04931	晴屋製麺所			restaurant							noodle
+34.33957	134.04909	松のや			restaurant							japanese
+34.33949	134.04928	LANCRET				clothes
+34.33940	134.04924	麺処 綿谷			restaurant							noodle	"08:30-14:00; Su,PH off"
+34.33935	134.04923	MARUCHA			fast_food							juice
+34.33913	134.04921	餃子の王将			restaurant							chinese;gyoza	11:00-22:00
+34.33883	134.04921	CREPE DE GIRAFE			restaurant							crepe
+34.33899	134.04917	春風堂				bakery
+34.33842	134.05208	手打ちうどん　花のれん			restaurant							noodle
+34.33964	134.04958	ちゃんぽん食べたかー			restaurant							noodle
+34.34394	134.05174	すし森山			restaurant							japanese
+34.34239	134.04769	谷文盛堂				stationery
+34.34384	134.05160	牛たん屋　BERO			restaurant							japanese
+34.34405	134.05131	しゃぶしゃぶ　べべんこ			restaurant							japanese
+34.33945	134.05084	Lima Coffee Roasters			cafe							breakfast;coffee_shop;hot_dog;sandwich;tea	Mo-Su 09:00-18:00			瓦町二丁目		2-6
+34.33951	134.05210	パワードラッグワンズ			pharmacy
+34.33941	134.05108	マダン			restaurant							korean	Mo-Sa 17:00-23:00
+34.33865	134.04893	スーパーホテル					hotel
+34.33837	134.04854	TEN to SEN					hostel
+34.33857	134.05129	スマホ堂				electronics
+34.33881	134.04961	茶々娘			cafe
+34.33882	134.04956	にぱち			pub
+34.33882	134.05029	揚げまる商店			restaurant
+34.33965	134.04928	晴屋製麺所			restaurant							udon
+34.33845	134.04857	YoMs				books							"Mo,We-Su 12:00-21:00"
+34.33881	134.04860	ラムジャム			restaurant							indian	11:00-15:00; 17:00-22:00
+34.33895	134.04858	や台ずし			pub								15:00-24:00
+34.33871	134.04840	ルヌガンガ				books							"Mo,We-Su 10:00-19:00; Tu off"
+34.33869	134.05032	ねこカフェ肉灸			cafe
+34.33943	134.05096	ビジネスホテル瓦町					hotel
+34.33867	134.05121	Sai			cafe								"Mo-Fr 11:00-17:00; Sa,Su,PH 09:30-18:00"
+34.34023	134.04934	CoCo壱番屋			fast_food							curry	11:00-23:30
+34.33892	134.05306	カレー屋さんキリン堂			restaurant							curry;japanese	Mo-Fr 10:30-14:30; Sa-Su 10:30-20:00
+34.33990	134.04808	中国料理揚州			restaurant							chinese	"Mo-Sa 11:00-14:00,17:00-22:00"	高松市			8	8
+34.33880	134.04920	タリーすぱいす			restaurant							indian;nepali	"Mo-Su 11:00-15:00,17:00-22:00"
+34.33975	134.04893	TURQUOISE KEBAB			restaurant
+34.33978	134.04860	菊池寛池通り調剤薬局			pharmacy								"Mo,We,Fr 09:00-18:30; Tu,Th 09:00-18:00; Sa 09:00-17:00; Su,PH off"
+34.33994	134.04932	永森時計店				watches
+34.34038	134.04922	ダイソー				variety_store							10:00-20:00
+34.34015	134.04918	さか枝うどん			restaurant							udon	"Mo-Su,PH 07:00-17:00"
+34.34058	134.04944	まぐろ食堂			restaurant							sushi	"Mo-Su,PH 18:00-21:30; Mo-Fr 11:00-14:00; Sa,Su,PH 11:00-15:00"
+34.33822	134.05356	Traditional Apartment トラディショナルアパートメント					apartment											3-7
+34.34382	134.05295	カフェImajin			cafe
+34.34140	134.05263	はやぶさ			restaurant							noodle
+34.34366	134.04993	科学と音楽アインシュタインのグァルネリ			cafe
+34.34354	134.04990	English rosa				clothes
+34.34322	134.05000	マツモトキヨシ			pharmacy
+34.34333	134.05004	スミレ洋装店				clothes
+34.34340	134.05007	SUIT SELECT				clothes
+34.34301	134.04976	Y'S BLUE				clothes
+34.34295	134.04978	つねや本店				clothes
+34.34288	134.04977	BLISS				clothes
+34.34264	134.04988	銀座ダイヤモンドシライシ				jewelry
+34.34280	134.04992	ダイコクドラッグ			pharmacy
+34.34272	134.04990	モニパン				bakery
+34.34286	134.04994	マリメッコ				clothes
+34.33952	134.05156	ポールスミス				clothes
+34.33938	134.05120	真鍋ボタン店				clothes
+34.33945	134.05068	わくわく			pub
+34.33944	134.05059	GARDEN				clothes
+34.33899	134.04895	セブン-イレブン				convenience								高松市		南新町	6
+34.34121	134.05133	半空			pub								13:00-03:00
+34.33781	134.04909	うなぎ乃助			restaurant							japanese
+34.33856	134.04919	はなまるうどん			restaurant							japanese;udon
+34.33892	134.04938	丼丸			restaurant							japanese
+34.33873	134.05103	Caravansary Dining			restaurant
+34.33852	134.05145	文八はなれ			restaurant
+34.33970	134.05181	や台ずし			pub
+34.33838	134.05160	MUZIN				clothes
+34.33823	134.05156	福園			restaurant							chinese
+34.33788	134.04886	二川				cosmetics
+34.33864	134.04899	ココカラファイン			pharmacy
+34.33797	134.05297	タカラヤ			restaurant							noodle
+34.34198	134.05259	讃岐酒場			pub
+34.34143	134.05249	瓦町餃子			pub
+34.33878	134.05046	守破離			pub
+34.33874	134.04984	糸しょう				clothes
+34.33772	134.04882	ギャラリーフォレスト					gallery
+34.33827	134.04893	百草園			pharmacy
+34.33882	134.04933	LAGOON CAFE			cafe
+34.33932	134.04923	羊雲				books
+34.33951	134.04928	メルヘン				clothes
+34.33999	134.04913	心火			restaurant							ramen
+34.34128	134.04963	豫園			restaurant							chinese
+34.34143	134.04959	銀だこハイボール酒場			pub
+34.34199	134.04932	The North Face				clothes
+34.33839	134.04895	みよし屋				deli
+34.33866	134.05022	サンフー			fast_food							chinese
+34.34158	134.04990	OUI FOYER				clothes
+34.34183	134.05013	マクドナルド			fast_food							burger
+34.34229	134.05051	とき家			restaurant							japanese
+34.34353	134.04908	どちらいか			restaurant
+34.33945	134.04928	Fujiya				bag
+34.34062	134.04928	さりょう			fast_food							chinese
+34.34076	134.04948	餃子酒場			pub
+34.34132	134.05300	とんたろー			restaurant							ramen
+34.34222	134.05268	プロレスリングバー ジャッジメント			bar
+34.34241	134.04985	Csmart				electronics
+34.34027	134.04983	なタ書				books
+34.34028	134.04970	サルタン			pub
+34.34028	134.04975	粋つ家			pub
+34.33823	134.04836	僕が僕であるために			restaurant
+34.33824	134.04828	AMNINE				clothes
+34.33834	134.04914	TAMACHI26					guest_house
+34.34236	134.04991	お野菜食堂SOHSOH			restaurant								"Mo-Su, PH 11:00-22:00; Dec 31 11:00-20:00; Jan 1 off"
+34.34088	134.05070	ごんなレジェンド			restaurant							ramen
+34.33929	134.05336	風狸 FUURI			restaurant							american;mexican
+34.34198	134.04994	サイゼリヤ 丸亀町グリーン			restaurant								Mo-Su 10:00-23:00
+34.33777	134.05856	多賀神社			place_of_worship
+34.34309	134.05777	ミニストップ高松築地町店				convenience
+34.34065	134.05842	せんたくウサギ			pharmacy
+34.34125	134.05421	チサンホテル					hotel
+34.33902	134.05476	ローソン				convenience							24/7
+34.34181	134.05559	松屋玩具				toys
+34.34173	134.05914	今橋							station
+34.34404	134.05981	マルナカ				supermarket							09:00-22:00
+34.34053	134.05991	Bamiyan			restaurant							chinese
+34.34061	134.05597	アイン薬局			pharmacy								"Mo-We,Fr 09:00-18:00; Sa 09:00-12:30; Th 09:00-17:00; PH closed"
+34.33990	134.05542	Kokua Coffee Island			cafe								"Tu-We,Fr 11:00-19:00; Sa-Su 09:00-15:00; Sa-Su 17:00-24:00; PH closed"
+34.34086	134.05678	Domino's pizza			fast_food
+34.34054	134.05641	Eco Ring				second_hand
+34.34146	134.05433	福宿					guest_house
+34.34619	134.03752	いとよリ温泉			public_bath								Mo-Su 15:00-22:00
+34.34738	134.03426	Z Mini super				convenience
+34.34900	134.04625	大衆割烹いとう			restaurant
+34.34569	134.04548	ちく泉			restaurant
+34.34520	134.04535	手作りカレー＆キッチン マサラ			restaurant
+34.34971	134.04729	めりけんや			fast_food							noodle;udon	07:00-20:00
+34.34985	134.04614	味庄			fast_food							noodle	Mo-Su 05:00-15:00
+34.34974	134.04690	ビジネスホテル ルピナス					hotel
+34.34797	134.04729	パレス高松					hotel
+34.35069	134.04615	高松							station
+34.35055	134.04710	リトルマーメイド				bakery
+34.35064	134.04705	ロッテリア			fast_food							burger
+34.34978	134.04662	Wakadaisho			pub
+34.34980	134.04651	万城			pub
+34.34979	134.04644	ICHIBAN			restaurant							chinese
+34.34915	134.04625	ビジネスホテルニュー月光園					hotel
+34.34986	134.04623	Magomi			restaurant							japanese
+34.34962	134.04609	Shoraiken			pub
+34.34962	134.04617	Hakuryu			restaurant
+34.34973	134.04638	波津馬			restaurant							japanese
+34.34974	134.04645	立ち飲みおばんざい屋モア			pub								"11:30-13:30,17:00-22:00"
+34.34960	134.04638	Seikei					hotel
+34.34879	134.04646	マンジャル			restaurant							indian
+34.34955	134.04685	Wakahachiya			pub
+34.34951	134.04661	Maruyoshi			pub
+34.34954	134.04616	Wakajiro			pub								"Mo-Sa 17:00-24:00;Sa,PH 17:00-21:30"
+34.34483	134.04646	高松紺屋町薬局			pharmacy
+34.34480	134.04682	フロンティア薬局			pharmacy
+34.34456	134.04715	ピッツァリア18			restaurant							italian
+34.34612	134.04600	ホテル福屋					hotel
+34.34622	134.04577	Cafe SHION			cafe
+34.34760	134.04494	ホテルリブマックス 高松駅前					hotel
+34.35039	134.04711	杉玉			restaurant							sushi	17:00-23:00
+34.34672	134.04564	オバナ				clothes							"Mo-Fr 10:00-18:00; Sa-Su,PH 10:00-17:00"
+34.34455	134.04514	シャトレーゼ				confectionery
+34.34643	134.04615	天勝			restaurant							japanese
+34.34861	134.04383	高松センチュリーホテル					hotel
+34.35284	134.03717	NORTHSHORE Cafe & Dining			restaurant								Mo-Fr 08:00-19:00; Sa-Su 07:00-19:00	高松市				49-20
+34.35183	134.04308	マルナカ				supermarket
+34.35075	134.04673	Kitchen Style Rocket Café			cafe							japanese
+34.35222	134.04722	セブン-イレブン				convenience
+34.35261	134.04656	情報通信交流館 e-とぴあ・かがわ			training		attraction						10:00-20:00	高松市				2-1
+34.35089	134.04691	杵屋			restaurant							japanese
+34.35083	134.04677	スターバックス			cafe							coffee_shop
+34.35092	134.04664	セブン-イレブン				convenience
+34.35076	134.04706	セブン-イレブン				convenience
+34.35089	134.04702	創作とんかつ ケ晴レ			restaurant								11:00-21:00
+34.35073	134.04684	キャンドゥ				variety_store
+34.35227	134.04718	カフェ・ド・クリエ			cafe							coffee_shop	"Mo-Fr 07:30-20:00; Sa,Su,PH 08:00-20:00"
+34.35130	134.04661	タカマツ オルネ				mall
+34.35107	134.04684	バーガーキング			fast_food							burger
+34.35112	134.04672	TSUTAYA				books
+34.35275	134.04648	Open Air Observation Deck 8F					viewpoint
+34.35122	134.04681	コメダ珈琲店			cafe							coffee_shop
+34.35152	134.04659	ロフト				variety_store
+34.35139	134.04648	ONWARD CROSSET Select				clothes
+34.35103	134.04663	ココカラファイン				chemist
+34.35096	134.04668	ミスタードーナツ			fast_food							donut
+34.35117	134.04687	無印良品				variety_store
+34.35085	134.04700	そじ坊			restaurant							soba
+34.34971	134.04741	ミニストップ				convenience							24/7
+34.34577	134.05295	Beijing Chinese Restaurant			restaurant							chinese
+34.34625	134.05008	Ariosto			restaurant							italian	"11:00-14:30, 17:00-20:00"	高松市	兵庫町	1	10
+34.34421	134.05192	Tantan Indian			restaurant							indian
+34.35003	134.05039	高松城								castle
+34.34631	134.04968	カフェ ルルド			cafe
+34.34619	134.04892	大森屋				supermarket
+34.34542	134.05129	ホテル川六　エルステージ					hotel
+34.34828	134.04839	セブン-イレブン				convenience
+34.34876	134.04908	すき家			fast_food							beef_bowl	24/7
+34.34824	134.04848	ドーム			cafe
+34.34921	134.04774	ハイパーイン 高松駅前					hotel
+34.35019	134.04780	ちょっといこう			restaurant
+34.35061	134.04872	高松築港調剤薬局			pharmacy
+34.34959	134.04794	Irish Pub The Craic			pub								Tu-Sa 18:00-00:00; Su 15:00-23:00	高松市				7-8
+34.34465	134.05244	Bakery Kukkia				bakery								高松市				2-8
+34.34571	134.05192	Al Vecchio Duomo			restaurant							pizza	We-Su 17:00-24:00; Mo 17:00-01:00	高松市				10-18
+34.34491	134.05195	ざるうどんの宗家 川福本店			restaurant								"11:00-14:00, 18:00-22:00"	高松市	大工町	2	1
+34.35036	134.04781	天下一品ラーメン			restaurant							ramen
+34.34716	134.04880	兵庫町商店街				gift
+34.34531	134.05057	ダイソー				variety_store
+34.34601	134.05054	高松丸亀町壱番街前ドーム広場					attraction
+34.34935	134.04742	刺身一品料理 たこ讃			restaurant							japanese	Mo-Sa 17:00-01:00; Su 17:00-23:00
+34.34643	134.04870	高松書林				books
+34.34964	134.05193	竜櫓跡								ruins
+34.35015	134.05023	中川櫓跡								ruins
+34.34988	134.04953	地久櫓跡								ruins
+34.34969	134.05140	桜御門跡								ruins
+34.34899	134.05235	玉藻公園								memorial
+34.35067	134.05359	艮櫓台								ruins
+34.35028	134.04958	矩櫓跡								ruins
+34.35057	134.04961	文櫓跡								ruins
+34.35019	134.05016	中櫓跡								ruins
+34.34911	134.05025	古太鼓門跡								ruins
+34.34640	134.04875	うどん市場			fast_food
+34.34631	134.04936	松屋		松屋	fast_food							beef_bowl
+34.34880	134.04908	セルフ釜あげうどん 岡じま			fast_food
+34.34511	134.04766	イタ飯酒場 サルーテ			bar								Mo-Sa 17:00-23:00					8-4
+34.34697	134.05351	Lieu de Surprise Pátisserie				confectionery
+34.34576	134.05194	デイリーヤマザキ				convenience
+34.34572	134.05208	BAR MOTORE			bar
+34.34532	134.05189	本格炭火焼おりじん			restaurant								17:00-24:00	高松市	百間町	1	6
+34.34584	134.05246	韋駄天			pub								15:00-23:30	高松市	片原町	2	1
+34.34578	134.05337	讃岐うどん えん家			restaurant							noodle	"11:00-15:00,17:00-01:00"	高松市	片原町	3	1
+34.34619	134.05046	tri cafe			cafe								11:00-19:00	高松市	兵庫町	1	3
+34.34576	134.04753	喰いしん坊			restaurant
+34.34573	134.04769	NON気			restaurant
+34.34748	134.05170	平尾篤勇美術館					museum
+34.34585	134.05038	GINCHO&Fullhouse				clothes
+34.34576	134.05035	Max Mara				clothes
+34.34565	134.05033	NON NON				clothes
+34.34539	134.05021	パリス				clothes
+34.34544	134.04986	Tronica				clothes
+34.34558	134.04993	6(six)				clothes
+34.34480	134.05016	はるやま				clothes
+34.34591	134.05065	Rolex				watches
+34.34636	134.04903	まいしょく家			restaurant							japanese
+34.34640	134.04880	とんかつひがさ			restaurant							japanese
+34.34691	134.05033	手打ちセルフうどん植田			fast_food							noodle
+34.34614	134.05066	ルイ・ヴィトン				jewelry
+34.34581	134.05058	コレクションこにし				variety_store
+34.34629	134.04949	寄鳥味鳥			restaurant							japanese	17:00-22:00;Mo Off
+34.34611	134.04940	さぬき麺業本店			restaurant							noodle
+34.34631	134.04944	佐野化粧品店				cosmetics
+34.34588	134.05060	松風庵かねすえ				pastry
+34.34621	134.04909	はなまるうどん			restaurant							japanese;udon
+34.34601	134.05033	ティファニー				jewelry
+34.34611	134.05365	焼鳥なぎさ			pub
+34.34608	134.05380	中華一番			restaurant							chinese
+34.34658	134.05363	地上最強のウドン ゴッドハンド			restaurant							noodle
+34.34546	134.05371	浜右江門			restaurant
+34.34564	134.05364	今村屋			cafe
+34.34566	134.05353	おおもり屋			pub								17:00-23:00
+34.34566	134.05359	COZY Cafe			cafe
+34.34552	134.05339	キタガワ				cosmetics
+34.34568	134.05341	プランタン				clothes
+34.34554	134.05331	買取専門店 大吉				jewelry
+34.34803	134.04739	トイ珈琲			cafe							coffee_shop
+34.34811	134.04737	ALPHABED INN					hotel
+34.34591	134.05336	大衆酒場 にぼし			pub
+34.34533	134.05024	サンマルクカフェ			cafe							coffee_shop	07:30-21:30
+34.34527	134.05022	I-PRIMO				jewelry
+34.34519	134.05044	ASICS				shoes
+34.34515	134.05044	なんぼや				second_hand
+34.34509	134.05043	LOLO				shoes
+34.34505	134.05042	ドトールコーヒーショップ			cafe							coffee_shop
+34.34505	134.05052	ガスト			restaurant							western;japanese
+34.34458	134.05033	LUPICIA			cafe
+34.34458	134.05006	RANDA				clothes
+34.34455	134.05049	Coomb				clothes
+34.34444	134.05033	TOMORROWLAND				clothes
+34.34438	134.05032	IL BISONTE				clothes
+34.34420	134.05022	ASHIYA				bakery
+34.34422	134.05005	KAITORI ELITE				second_hand
+34.34419	134.05019	FRAU KOBE JAPAN				jewelry
+34.34604	134.05101	Rouge Fonce				clothes
+34.34603	134.05124	Ichinoya				clothes
+34.34602	134.05119	NOBUYA Collection				bag
+34.34783	134.05226	Masaya			restaurant							noodle
+34.34786	134.05152	左甚五郎美術館					museum
+34.35054	134.04793	高松パールホテル					hotel
+34.34617	134.05100	Bee			cafe
+34.34619	134.05096	Atri				clothes
+34.34618	134.05103	Mitsuya			cafe
+34.34614	134.05113	Misura				shoes
+34.34609	134.05245	サンダー酒場			pub
+34.34618	134.05022	ito				clothes
+34.34622	134.05011	萬福楼			restaurant							chinese
+34.34615	134.05040	はまの			restaurant							crepe
+34.34606	134.05097	Favori				jewelry
+34.34605	134.05118	串焼鉄板 ぼの			restaurant
+34.34600	134.05151	Jiro				jewelry
+34.34604	134.05152	Mokuran			restaurant							noodle
+34.34607	134.05152	うるとら５			restaurant							japanese
+34.34609	134.05152	ラーメン混ぜそば ゴールデン			restaurant							noodle
+34.34599	134.05156	JEWEL HIRATA				jewelry
+34.34579	134.05164	自家焙煎 八番館			cafe
+34.34578	134.05182	Yatai Zushi			pub
+34.34584	134.05263	Sekiya			pub
+34.34583	134.05269	剛麺屋			restaurant							noodle
+34.34564	134.05270	カワニシブロイラー			restaurant
+34.34579	134.05279	Green				clothes
+34.34578	134.05289	SONODA				bag
+34.34560	134.05294	小麦工房パン屋さん				bakery
+34.34580	134.05308	Beijing Chinese Restaurant			restaurant							chinese
+34.34543	134.05281	焼鳥 有明			pub
+34.34542	134.05288	食堂 うらら			restaurant							japanese
+34.34579	134.05285	二和電気				electronics
+34.34618	134.05059	高松城外濠の常盤橋と高札場の辻跡								memorial
+34.34510	134.04752	たこ焼き居酒屋　丸蛸			pub
+34.34628	134.04819	ローソン				convenience
+34.34516	134.04754	頼酒店			pub
+34.34531	134.04751	Pochi			pub
+34.34471	134.04787	そば処　まえかわ			restaurant							noodle
+34.34471	134.04781	よこはま亭			restaurant							chinese
+34.34512	134.04771	岩部保多織本舗				clothes
+34.34616	134.04898	かねみつ				cosmetics
+34.34626	134.04960	Lar				clothes
+34.34566	134.05235	喫茶室 了見			cafe
+34.34594	134.05248	夢路			pub
+34.34588	134.05245	牡蠣スタンド			pub
+34.34563	134.05264	柿屋				watches
+34.34494	134.05358	料亭 二蝶			restaurant							japanese
+34.34499	134.05294	餃子雪松			restaurant							japanese
+34.34530	134.05199	串カツ田中			pub
+34.34538	134.05200	バインミーゴンゴン			restaurant							sandwich;vietnamese
+34.34540	134.05190	仏蘭西屋				clothes
+34.34543	134.05201	ヤキブタ酒場大門屋			pub
+34.34547	134.05201	甘味茶屋 ぶどうの木			cafe
+34.34555	134.05203	cafeらんぷ			cafe
+34.34623	134.05000	TANAKA				clothes
+34.34625	134.04993	オズコレボ				toys
+34.34624	134.04985	SENKOYA				clothes
+34.34598	134.04982	コーヒーサロン皇帝			cafe
+34.34602	134.04979	瀬戸の祭寿司			restaurant							sushi
+34.34456	134.04878	喫茶 城の眼			cafe
+34.34423	134.05163	龍馬			pub
+34.34418	134.05161	牛若丸			restaurant							japanese
+34.34494	134.05050	ドン・キホーテ				variety_store
+34.34694	134.04961	松村画廊					gallery
+34.34692	134.04993	Bistro Tableau Noir			restaurant
+34.34592	134.05078	Gucci				clothes
+34.34591	134.05087	Bottega Veneta				fashion_accessories
+34.34587	134.05069	Gap				clothes
+34.34644	134.04848	高松市道路元標								memorial
+34.34707	134.04835	たく			pub
+34.34628	134.05049	おたからや				second_hand							10:00-19:00
+34.34578	134.05156	セブン-イレブン				convenience
+34.34575	134.05150	川六ホテル					hotel
+34.34834	134.04847	セブン-イレブン				convenience
+34.34970	134.04794	COFFEE BEER TO GO			cafe
+34.34618	134.04819	ダイコクドラッグ			pharmacy
+34.34672	134.04747	asuplund			pub								"Th-Sa 17:00-22:30; Su, Mo off"
+34.34623	134.05297	はんぶん			pub
+34.34631	134.05316	あまの			restaurant
+34.34685	134.05313	ステーキハウス听			restaurant							steak_house
+34.34498	134.04908	鉄板料理と豚料理 豚満			restaurant
+34.34516	134.04894	おやわか			restaurant								"Mo-Tu,Th-Su 11:00-14:00,17:00-22:00; We off"
+34.34558	134.04974	ティールーム　ワキ			cafe
+34.34595	134.05175	保護猫カフェ CATLOAF					zoo						"Mo off; Tu-Fr,PH 11:30-19:00; Sa-Su 11:00-19:00"
+34.34605	134.05424	マルヨシセンター				supermarket
+34.35037	134.05445	鳥源			restaurant							japanese;regional	"Mo-Sa 16:00-22:00; Su[2,4] 16:00-22:00"	高松市	北浜町		11番	25号
+34.34786	134.05816	倚水軒			restaurant							chinese	"11:00-14:30, 17:00-23:00"	高松市	城東町	1	4	16
+34.34588	134.05437	片原町							station
+34.34417	134.06005	Maru Cafe			cafe
+34.34498	134.05581	マルナカ				supermarket
+34.34510	134.05527	ニューグランデみまつ					hotel
+34.34769	134.06029	ほっかほっか亭			fast_food							japanese
+34.34748	134.05808	元気			restaurant							japanese
+34.34781	134.05553	カプセルサウナFirst Inn			public_bath
+34.34544	134.05390	平和薬房			pharmacy
+34.34626	134.05648	家庭料理の店 たま井			restaurant							japanese
+34.34738	134.05552	手打ちうどん えびす			fast_food							noodle
+34.34528	134.05438	初代めんめ焼き トサカ			restaurant							japanese
+34.34538	134.05445	ちゃんぽん慶造			restaurant							noodle
+34.34553	134.05455	欽山製麺所			restaurant							noodle
+34.34552	134.05465	餃子 寺岡			restaurant
+34.34552	134.05462	キッチャカバマルエフ			cafe
+34.34531	134.05464	喫茶おりおん			cafe
+34.34528	134.05524	お好み焼き げんき			restaurant							japanese
+34.34520	134.05563	松本薬局			pharmacy
+34.34481	134.05559	こすもす			pub
+34.34816	134.05615	高松港発祥の地								memorial
+34.34889	134.05598	きっちゃてん			cafe
+34.34913	134.05602	焼肉玉藻			restaurant
+34.34912	134.05629	海鮮食堂			restaurant
+34.34480	134.05455	サキカ					hotel											6-9
+34.35099	134.04874	高松ステーションホテル					hotel
+34.35148	134.04933	玉藻公園								memorial
+34.35152	134.04982	水任流保存会会長松平賴明顕彰碑								memorial
+34.35110	134.05269	鹿櫓跡								ruins
+34.35112	134.04959	弼櫓跡								ruins
+34.35147	134.04962	簾櫓跡								ruins
+34.35140	134.05035	武櫓跡								ruins
+34.35114	134.05034	黒櫓跡								ruins
+34.35073	134.04949	高松築港							station
+34.35254	134.04744	郷屋敷			restaurant							regional		高松市	サンポート		2
+34.35154	134.04867	JRホテルクレメントイン高松					hotel
+34.35147	134.04869	セブン-イレブン				convenience
+34.35150	134.04835	PRONTO			cafe							coffee_shop	06:30-22:00
+34.35147	134.04852	舟忠			pub
+34.35105	134.04874	徳島ラーメン麺王			restaurant							ramen
+34.35106	134.04859	納屋之炭			pub
+34.35107	134.04828	Gains Yatsu			restaurant							noodle
+34.35106	134.04823	North Point			restaurant							japanese
+34.35088	134.04806	Kouraku			restaurant							japanese
+34.35088	134.04806	TORIBAKO514			restaurant							japanese
+34.35083	134.04800	ホテルエリアワン高松I					hotel
+34.35077	134.04793	SIN			pub
+34.35243	134.04759	こだわり麺や			restaurant							japanese
+34.35107	134.04868	セトウチスタンダード			pub
+34.35108	134.04862	瀬戸酒場			pub
+34.35231	134.04737	本格手打 もり屋			restaurant							noodle
+34.35099	134.05668	北浜アリー					attraction						Su 10:00-15:00
+34.35117	134.05632	瀬戸内フレンチアウラ			restaurant
+34.35086	134.05694	ピーカブーヤ				clothes
+34.35105	134.05667	北浜アリー			cafe
+34.35108	134.05616	BOOK MARUTE				books
+34.35113	134.05618	マルテギャラリー					gallery
+34.35089	134.05657	ツマム			fast_food
+34.35106	134.05646	i am with bread cafe			cafe								11:00-16:00
+34.35105	134.05626	RAG-STYLE				gift
+34.35115	134.05650	i am with bread				bakery
+34.35097	134.05641	element				gift
+34.35120	134.05621	umie			cafe
+34.31122	134.06112	スポーツデポ				sports							Mo-Su 10:00-20:00	高松市				2138-5
+34.31649	134.06209	ガスト			restaurant							western;japanese
+34.31779	134.06181	こがね製麺所 レインボー通り店			restaurant
+34.31650	134.06568	焼肉 丸恵			restaurant
+34.31172	134.06573	竣工記念碑								memorial
+34.31359	134.06150	ローソン				convenience
+34.31635	134.06408	セブンイレブン				convenience
+34.31595	134.06185	博多らーめん渦流 レインボー通り店			restaurant							ramen
+34.31986	134.06220	マルヨシセンター				supermarket
+34.32083	134.06345	熊野神社			place_of_worship
+34.31953	134.06298	ファミリーマート				convenience
+34.31887	134.06263	お好み焼き 道とん堀			restaurant
+34.31897	134.06333	お好みハウス かんらん			restaurant
+34.32227	134.06503	ドミノ・ピザ			fast_food							pizza
+34.32250	134.06654	来来亭 高松松縄店			restaurant							noodle
+34.32145	134.06294	IHAVTOVE				clothes
+34.32337	134.06375	はま寿司			fast_food							sushi	11:00-23:00
+34.32331	134.06150	コメダ珈琲店			cafe							coffee_shop
+34.32420	134.06396	Big More				clothes
+34.32339	134.06081	松のや			fast_food
+34.32262	134.06241	パワーストーンのお店				gift
+34.31807	134.06157	ぴこぴこ精肉店 レインボー通り			restaurant							barbecue
+34.32123	134.06774	洋風居酒屋ビストロいしはら			restaurant
+34.32701	134.06284	ちろりん村				supermarket							Mo-Sa 09:00-19:00	高松市				2058-2
+34.32904	134.06504	すけろく			restaurant
+34.32827	134.06475	なか卯			fast_food							udon	24/7
+34.32688	134.06401	大阪王将		大阪王將	restaurant							japanese;chinese
+34.32966	134.06427	ダイレックス				chemist
+34.32656	134.06459	ジャンプワールド				outdoor
+34.32784	134.06558	A-Price				supermarket
+34.32758	134.06456	GO-KAMI			restaurant							ramen
+34.32712	134.06457	スターバックス			cafe							coffee_shop
+34.32457	134.06348	志満秀				confectionery
+34.32687	134.06876	セブン-イレブン				convenience
+34.33759	134.06171	ファミリーマート				convenience
+34.33747	134.06561	ローソン				convenience
+34.33482	134.06591	うなぎ匠大川			restaurant
+34.33725	134.06455	Chishiti			restaurant							indian		高松市				3-5-1
+34.33705	134.06145	焼肉香蘭			restaurant							japanese
+34.33425	134.06503	セブン-イレブン				convenience
+34.33516	134.06538	ファーマシィ薬局たかまつ			pharmacy
+34.33466	134.06711	小川祥雲堂				stationery
+34.33470	134.06822	覚善寺			place_of_worship
+34.34052	134.06083	ファミリーマート				convenience
+34.34021	134.06213	ビオルネ			fast_food							juice
+34.34004	134.06462	松島二丁目							station
+34.34380	134.06208	らびっと				convenience
+34.34332	134.06538	ローソン				convenience
+34.33796	134.06687	エコぽん太			restaurant							noodle
+34.33988	134.06192	松島小学校跡								memorial
+34.34085	134.06696	お食事居酒屋　まったり			pub
+34.33974	134.06390	生餃子				deli
+34.33919	134.06930	ダイソー				variety_store
+34.34181	134.06784	FamilyMart				convenience
+34.34264	134.06798	ほっともっと			fast_food							japanese
+34.34343	134.06783	お好み焼き 木村			restaurant							japanese
+34.34415	134.06845	香松			restaurant							french	"11:30-15:00,17:30-22:00"
+34.34386	134.06828	KU STYLE			cafe
+34.34338	134.06826	ハツ			cafe
+34.34781	134.06063	NMS高松調剤薬局 駅側店			pharmacy
+34.34849	134.06399	レデイ薬局 朝日町調剤薬局			pharmacy
+34.34832	134.06397	セブン-イレブン				convenience
+34.34778	134.06180	香川県薬剤師会 調剤薬局			pharmacy
+34.34438	134.06270	ファミリーマート				convenience
+34.34957	134.06388	活魚料理あきやま			restaurant							japanese
+34.34488	134.06104	焼肉くれ福			restaurant							japanese
+34.34467	134.06196	お好み焼店 かどや			restaurant							japanese
+34.34461	134.06233	ヤスイレディスショップ				clothes
+34.34442	134.06591	Matsuya			restaurant							japanese
+34.34446	134.06203	Kumao			pub
+34.34570	134.06644	サリールン			cafe
+34.34917	134.06799	高松平家物語歴史館					museum
+34.34673	134.06852	FamilyMart				convenience
+34.34428	134.06808	メグミ調剤薬局			pharmacy
+34.34670	134.06983	Infinity			restaurant							italian
+34.34616	134.06919	高松念法寺			place_of_worship
+34.35723	134.06580	宮脇書店				books
+34.35096	134.06440	鮮DOエブリイ				supermarket
+34.35168	134.06411	冨士屋			restaurant							japanese
+34.30985	134.02434	御殿集会所						park
+34.31110	134.02609	勅使町御殿ふれあい公園						park
+34.31468	134.03428	廣瀬神社			place_of_worship									高松市	田村町	字馬場	79
+34.31589	134.03045	セリア				variety_store								高松市	紙町	字新開	552
+34.31298	134.03049	霊友会			place_of_worship									高松市	田村町	字西内	230
+34.31929	134.02872	さぬき麺業			restaurant							japanese	Mo-Fr 10:00-12:00; Sa 12:00-24:00; Su 00:00-12:00
+34.31823	134.03224	サウンドオブヌードル			restaurant									高松市	西ハゼ町	字土居	284
+34.32121	134.03375	コスモス			pharmacy								Mo-Su 10:00-21:00	高松市	西ハゼ町	字土居	120
+34.32345	134.03136	鶴尾神社			place_of_worship									高松市	西春日町	字北山浦	1066
+34.33025	134.02573	峰山公園						park
+34.31118	134.04017	味ノ笑			pub									高松市	上天神町	字三条	828
+34.31068	134.04723	Caraque				pastry								高松市	三条町	字下所	135	1
+34.31811	134.04586	妙楽寺			place_of_worship									高松市	三条町	字中所	498
+34.31802	134.03812	ReuseBox				second_hand								高松市	東ハゼ町		22	19
+34.31376	134.03759	焼肉きんぐ			restaurant							japanese
+34.31326	134.03807	沖天満宮			place_of_worship									高松市	上天神町	字源太也	225
+34.31330	134.03751	丸源ラーメン			restaurant							ramen
+34.31302	134.03738	晴れる屋				games								高松市	上天神町	字中の坪	562
+34.31194	134.03714	くら寿司			fast_food									高松市	上天神町	字中の坪	539
+34.31717	134.03598	春日神社			place_of_worship									高松市	紙町	字櫨ノ股	411	1
+34.31215	134.03620	桃山御陵礼拝所			place_of_worship									高松市	上天神町	字堀ノ角	624
+34.31320	134.03639	明専寺			place_of_worship									高松市	上天神町	字堀ノ角	574
+34.31582	134.03831	セカンドストリート				second_hand								高松市	上天神町	字源太也	190
+34.31400	134.03754	すき家			fast_food							beef_bowl		高松市	上天神町	字源太也	217
+34.31755	134.03712	へんろ宿りつりん南					guest_house
+34.31328	134.04291	高田公園						park						高松市	上天神町	字高田	405	2
+34.31308	134.04271	金光教 花之宮教会			place_of_worship									高松市	上天神町	字高田	408	2
+34.31545	134.04638	Shin			pub							japanese
+34.31529	134.04625	はなまるうどん			fast_food							noodle	"Mo-Su,PH 10:00-21:30"	高松市	三条町	字下所	310	2
+34.31662	134.04642	たも屋			fast_food							noodle	"Mo-Tu,Th-Su 08:00-15:00; We off"	高松市	三条町	字下所	316	1
+34.31687	134.04586	蔵人			restaurant							japanese		高松市	三条町	字中所	511	4
+34.31759	134.04607	吉見薬品			pharmacy									高松市	三条町	字中所	506	3
+34.31739	134.04600	コスモ調剤薬局			pharmacy								"Mo,Tu,Th,Fr 09:00-18:00; We 09:00-17:00; Sa 09:00-13:00; Su,PH off"	高松市	三条町	字中所	507	2
+34.31520	134.04578	英			restaurant							japanese	"Tu-Fr 17:00-24:00; Su,PH 17:00-23:30; Mo off"	高松市	三条町	字下所	72	3
+34.31748	134.04633	ちありー				pastry							"Sa-Tu,PH 13:00-18:30; We-Fr off"	高松市	三条町	字中所	478	3
+34.31566	134.04630	ファミリーマート				convenience							24/7	高松市	三条町	字下所	313	5
+34.31220	134.04521	ミナミデンキ				electronics								高松市	三条町	字下所	172	1
+34.31306	134.04555	ジョイフル三条店			restaurant								"Mo-Su,PH 08:00-01:00"	高松市	三条町	字下所	238	1
+34.31796	134.04864	三条公園						park						高松市	三条町	字中所	450	1
+34.31376	134.05553	伏石中央公園						park
+34.31395	134.05830	野田池緑地公園						park
+34.31467	134.05458	ファミリーマート		全家便利商店		convenience
+34.32053	134.03640	coffee tea GARRO			cafe									高松市	西ハゼ町	字清水	51	1
+34.31839	134.03721	正信寺			place_of_worship									高松市	紙町	字新開	7	9
+34.32047	134.03523	大乗寺			place_of_worship									高松市	西ハゼ町	字土居	339
+34.32091	134.03811	マルナカ				supermarket								高松市	西ハゼ町	字清水	18
+34.32052	134.03484	圓通寺			place_of_worship									高松市	西ハゼ町	字土居	336
+34.31923	134.04005	ココス			restaurant									高松市	東ハゼ町		18	1
+34.31903	134.03944	ハゼ西公園						park						高松市	東ハゼ町		18	6
+34.32025	134.03902	東ハゼ町ちびっこ広場						park						高松市	東ハゼ町	字萬蔵	828
+34.31984	134.04541	上之町南公園						park						高松市		上之町一丁目
+34.32236	134.04509	上之町北公園						park						高松市		上之町一丁目
+34.31960	134.04359	つくだ橋公園						park						高松市		上之町一丁目
+34.32057	134.04155	焼肉 五苑			restaurant							barbecue	"Mo-Fr 11:30-15:00,17:00-24:00; Sa,Su,PH 11:30-24:00"
+34.32124	134.04621	ファミリーマート				convenience							24/7	高松市		上之町一丁目
+34.31968	134.04513	ドラッグストア コスモス			pharmacy								"Mo-Su,PH 10:00-21:00"	高松市		上之町一丁目
+34.31995	134.04366	セブン-イレブン				convenience							24/7	高松市		上之町一丁目
+34.31888	134.04275	髙尾最中種商店				confectionery								高松市	三条町	字中所	633	6
+34.31976	134.04217	にこりパン				bakery								高松市	東ハゼ町		9	1
+34.32144	134.04136	ケンタッキーフライドチキン			fast_food							chicken		高松市	東ハゼ町		12	5
+34.32160	134.04209	吉野家			fast_food									高松市	東ハゼ町		2	14
+34.32115	134.04260	ハゼ東公園						park						高松市	東ハゼ町		4	7
+34.32412	134.04349	コナズ珈琲			restaurant							regional	Mo-Fr 10:00-22:00; Sa-Su 09:00-22:00	高松市	室新町	字万蔵	972	1
+34.32371	134.04328	マライカ BAZAAR				variety_store								高松市	室新町	字万蔵	970	1
+34.32299	134.04159	瀬戸風月					hotel							高松市	室新町	字万蔵	1069	5
+34.32321	134.04205	宮武時計店				watches								高松市	室新町	字万蔵	1072	8
+34.32308	134.04091	瀬戸風月					hotel							高松市	室新町	字万蔵	1077	1
+34.32018	134.04657	イナモト薬局			pharmacy									高松市		上之町二丁目
+34.32210	134.04543	上之町調剤薬局			pharmacy									高松市		上之町一丁目
+34.32215	134.04512	秋葉神社			place_of_worship									高松市		上之町一丁目
+34.32192	134.04699	守り地蔵			place_of_worship									高松市		上之町二丁目
+34.32224	134.04672	イチデンテクノ				electronics								高松市		上之町二丁目
+34.32307	134.04678	かねすえ福扇堂				pastry								高松市		花ノ宮町二丁目
+34.32372	134.04691	ほっともっと			fast_food							japanese	"Mo-Su,PH 10:00-22:00"	高松市		花ノ宮町二丁目
+34.32945	134.04366	栗林公園		栗林公園				garden					Dec-Jan Mo-Su 07:00-17:00; Feb Mo-Su 07:00-17:30; Mar Mo-Su 06:30-18:00; Apr-May Mo-Su 05:30-18:30; Jun-Aug Mo-Su 05:30-19:00; Sep Mo-Su 05:30-18:30; Oct Mo-Su 06:00-17:30; Nov Mo-Su 06:30-17:00	高松市	栗林町	１丁目	20	16
+34.31920	134.04099	はるやま				clothes								高松市	東ハゼ町		11	6
+34.32445	134.04370	SELEPIE				clothes							"Mo-Su,PH 12:00-21:00"	高松市	室新町	字万蔵	1009	1
+34.32455	134.04296	田中食品センター				supermarket								高松市	室新町	字万蔵	1040	11
+34.32451	134.04129	願聖寺			place_of_worship									高松市	室町	字室	1849
+34.32301	134.04082	中山どれみ薬局			pharmacy
+34.32996	134.04730	松本書店				books								高松市		栗林町一丁目
+34.33014	134.04500	讃岐民芸館					museum						Tu-Su 08:30-17:00
+34.32915	134.04511	花園亭			cafe							teahouse
+34.33084	134.04657	栗林親愛公園						park						高松市		栗林町一丁目
+34.32700	134.04384	吹上亭			cafe							teahouse
+34.32827	134.04241	鳳尾塢						garden
+34.32843	134.04694	イーストパーク栗林					hotel							高松市		栗林町一丁目
+34.32963	134.04658	諏訪神社			place_of_worship									高松市		栗林町一丁目
+34.32569	134.04434	三好薬品			pharmacy									高松市	室新町	字万蔵	1034
+34.32626	134.04405	ガスト			restaurant									高松市	室町	字室	1915	1
+34.32667	134.04108	観興寺			place_of_worship
+34.32681	134.04097	熊野宮			place_of_worship
+34.32703	134.04585	縁 yukari					guest_house							高松市		栗林町一丁目
+34.32946	134.04720	ブティック右川				clothes								高松市		栗林町一丁目
+34.32918	134.04710	シブヤ呉服店				clothes								高松市		栗林町一丁目
+34.32949	134.04690	青い空青い海GuestHouse					guest_house							高松市		栗林町一丁目
+34.33099	134.04660	栗林公園前薬局			pharmacy									高松市		栗林町一丁目
+34.32754	134.04553	TAZURAYA 栗林					guest_house							高松市		栗林町一丁目
+34.32353	134.04923	うなぎ松本			restaurant							japanese;fish;grill		高松市		花ノ宮町二丁目
+34.32341	134.05231	ローソン				convenience							24/7	高松市		上之町三丁目
+34.32371	134.05119	上之町第1ちびっこ広場						park						高松市		上之町三丁目
+34.32497	134.05022	ミニストップ				convenience							24/7	高松市		花ノ宮町二丁目
+34.32540	134.05871	今里中央公園						park
+34.32962	134.05660	FUJI楠上店				supermarket
+34.33333	134.02515	薬師堂			place_of_worship
+34.33241	134.02559	大師堂			place_of_worship
+34.34407	134.02275	西方寺			place_of_worship
+34.33671	134.02286	峰山公園						park
+34.34938	134.02489	茜町小公園						park
+34.34807	134.02346	CURRY HOUSE CoCo 壱番屋			restaurant								Mo-Su 09:00-23:30
+34.34728	134.02260	コスモス				supermarket							Mo-Su 10:00-21:00
+34.34715	134.03103	瀬戸内チャペル			place_of_worship
+34.34561	134.03163	水明神社			place_of_worship
+34.35375	134.02772	新北町北公園						park
+34.35076	134.02538	茜町さくら公園						park
+34.35172	134.02531	新北町南公園						park
+34.34127	134.04659	高松市中央公園						park
+34.33659	134.04729	御先神社			place_of_worship
+34.34330	134.04465	カトリック番町教会			place_of_worship
+34.34324	134.04339	浄願寺			place_of_worship
+34.34405	134.04923	高松市美術館					museum							高松市	紺屋町		10	4
+34.34412	134.04755	金光教高松教会			place_of_worship									高松市	番町	一丁目	1番	11号
+34.34140	134.05035	ドーミーイン高松					hotel
+34.34228	134.04938	丸亀町グリーン西館				mall
+34.34179	134.05081	WeBase 高松					hotel
+34.33870	134.05161	三びきの子ぶた			cafe							sandwich;cake
+34.34205	134.04892	亀戸水神社			place_of_worship
+34.34213	134.05002	丸亀町グリーン東館				mall
+34.34333	134.05289	西福寺			place_of_worship
+34.34341	134.05234	浄土真宗興正寺高松別院			place_of_worship
+34.34358	134.05257	勝法寺			place_of_worship
+34.34058	134.05099	ホテルウィングインターナショナル高松					hotel
+34.34317	134.05436	無量寿院			place_of_worship
+34.34323	134.05408	御坊町小公園						park
+34.34238	134.05709	高野山 讃岐別院			place_of_worship
+34.34274	134.05749	大本寺			place_of_worship
+34.34279	134.05696	高野山 讃岐別院			place_of_worship
+34.34276	134.05728	妙朝寺			place_of_worship
+34.34046	134.05488	うどん市場めんくい			restaurant							noodle
+34.34997	134.03774	浜ノ町公園						park
+34.34787	134.04030	弘憲寺			place_of_worship
+34.34880	134.03877	蓮華寺			place_of_worship
+34.34785	134.03952	吉祥寺			place_of_worship
+34.34709	134.03956	若一王子神社			place_of_worship
+34.34768	134.03497	金刀比羅神社			place_of_worship
+34.34895	134.03790	地蔵寺			place_of_worship
+34.34760	134.03721	扇町公園						park
+34.34763	134.03766	愛宕神社			place_of_worship
+34.34617	134.03442	惠比須神社			place_of_worship
+34.34513	134.04043	徳成寺			place_of_worship
+34.34545	134.03734	真行寺			place_of_worship
+34.34538	134.03654	常福寺			place_of_worship
+34.34954	134.04428	錦町公園						park
+34.34964	134.04107	ローソン				convenience
+34.34727	134.04114	泉立寺			place_of_worship
+34.34657	134.04187	救世軍高松小隊			place_of_worship
+34.34723	134.04330	天理教 香川教務支庁			place_of_worship
+34.35618	134.04748	MIKAYLA			restaurant							italian	11:00-22:00
+34.35072	134.04212	大的場公園						park
+34.34502	134.04089	二番丁公園						park
+34.35275	134.04720	マリタイムプラザ高松				mall
+34.34856	134.04091	日妙寺			place_of_worship
+34.34622	134.04805	高松東急REIホテル					hotel
+34.34655	134.04818	東横イン高松兵庫町					hotel
+34.34970	134.05332	香川県立ミュージアム					museum						Mo-Su 09:00-17:00
+34.34878	134.05203	艮櫓								building
+34.34536	134.04879	リーガホテルゼスト高松					hotel
+34.34490	134.04863	ファミリーマート				convenience							24/7
+34.34636	134.05150	高松三越				department_store							10:00-19:00
+34.34445	134.05052	高松丸亀町参番街東館				mall
+34.34469	134.04998	高松丸亀町参番街西館				mall								高松市	丸亀町		3番地	13
+34.34994	134.05185	高松城陳列館					museum
+34.34766	134.05223	キリスト丸の内教会			place_of_worship
+34.34776	134.05262	香川大神宮			place_of_worship
+34.34744	134.05241	SUNNY DAY HOSTEL					hostel
+34.34788	134.05159	左甚五郎美術館(閉館中)					museum
+34.34537	134.05283	華下天満宮			place_of_worship
+34.34582	134.05857	杣場川公園						park
+34.35015	134.05556	北浜小公園						park
+34.34964	134.05598	北浜恵比寿神社			place_of_worship
+34.34689	134.05672	吉野湯			public_bath
+34.34608	134.05803	ザ・セレクトン高松					hotel
+34.34763	134.05635	東方美食			restaurant							chinese
+34.34768	134.05556	ファーストイン高松					hotel
+34.34686	134.05420	宝成寺			place_of_worship
+34.34837	134.05786	シャトーエスト 高松					hotel
+34.34882	134.05804	東浜恵美須神社			place_of_worship
+34.34533	134.05962	新橋緑地						park
+34.34789	134.05874	ローソン				convenience
+34.34648	134.05747	城東公園						park
+34.34521	134.05820	金刀比羅神社			place_of_worship
+34.34433	134.05878	法華宗 妙本寺			place_of_worship
+34.34526	134.05483	清光寺			place_of_worship
+34.35012	134.05105	玉藻公園		高松城				park						高松市	玉藻町		2	1
+34.35199	134.04828	JRホテルクレメント高松					hotel
+34.35121	134.05627	北浜遊歩道						park
+34.31090	134.06610	平塚公園						park
+34.31084	134.06172	伏石東公園						park
+34.31561	134.06562	木太中央公園						park
+34.31701	134.06219	日本料理大渚亭			restaurant
+34.31523	134.06962	新鮮市場きむら				supermarket
+34.31855	134.06495	松縄天満公園						park
+34.32170	134.06495	松縄東公園						park
+34.32770	134.06175	平石井神社			place_of_worship
+34.32737	134.06407	海鮮食堂 おくどさん			restaurant
+34.33478	134.06698	洲端西公園						park
+34.33753	134.06637	松島神社			place_of_worship
+34.34334	134.06362	新開西公園						park
+34.33806	134.06206	松島公園						park
+34.34059	134.06251	向良神社			place_of_worship
+34.34041	134.06821	沖松島南公園						park
+34.34349	134.06948	沖松島ル公園						park
+34.34356	134.06914	常勝寺			place_of_worship
+34.34235	134.06829	多聞寺			place_of_worship
+34.34292	134.06917	塩釜神社			place_of_worship
+34.34243	134.06933	末日聖徒イエス キリスト教会			place_of_worship
+34.33859	134.06960	くら寿司 高松松島店			fast_food							sushi	Mo-Su 11:00-23:00
+34.34873	134.06401	NMS高松調剤薬局			pharmacy
+34.34926	134.06387	NMS高松調剤薬局			pharmacy
+34.34755	134.06653	セブン-イレブン				convenience
+34.35726	134.06565	本のテーマパーク・宮脇書店 総本店					theme_park
+34.35189	134.06416	プシプシーナ珈琲			cafe							coffee_shop
+34.35705	134.06422	たも屋			restaurant							noodle
+34.35080	134.06307	四国ドク神社			place_of_worship
+34.31568	134.04139	ゆめタウン				mall							Mo-Su 09:30-22:00	高松市	三条町	字中所	608	1
+34.33944	134.05522	塩上公園						park
+34.34256	134.06666	新開東公園						park

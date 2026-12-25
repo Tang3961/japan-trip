@@ -1,0 +1,341 @@
+26.29019	127.75554	ローソン				convenience							24/7	宜野湾市	伊佐	3丁目	3	3
+26.29114	127.75549	Naan House & Cafe			restaurant							nepalese		宜野湾市		伊佐三丁目	9	9
+26.29175	127.75720	東江そば			restaurant							soba	Mo-Fr 10:00-16:00; Sa 10:00-17:00; Su off	宜野湾市	伊佐	三丁目	16	14
+26.29338	127.75917	足立屋			restaurant							izakaya	Mo-Su 11:30-01:00	宜野湾市	伊佐	三丁目	29	2
+26.29472	127.75982	Good Day Hotel					hotel							北谷町		北前	278
+26.29568	127.76013	ピロチイ			bar									北谷町		北前	251	6
+26.29591	127.76021	Burger Bear			restaurant									北谷町		北前
+26.30131	127.75919	ローソン				convenience							24/7	北谷町		北前一丁目	19	13
+26.30101	127.76090	北谷龍			restaurant							yakiniku	"Mo-Su,PH 11:30-15:00,17:00-24:00; Jan 01 off"	北谷町		北前一丁目	1	1
+26.29852	127.75938	エピ ドゥ ブレ				bakery
+26.29858	127.75911	金城			restaurant							barbecue
+26.29826	127.76067	カスタマンダプネパールスパイスキッチン			restaurant							indian;curry;Nepalese
+26.29955	127.75852	ラウラ イリカイ			restaurant							regional;hawaiian
+26.29994	127.75854	串角			restaurant
+26.30040	127.75837	Wa-Ryu			restaurant							beef
+26.30085	127.75870	Doner Kabab			restaurant
+26.29846	127.75844	パルメットカフェ			restaurant
+26.30149	127.76057	サンエー				supermarket							Mo-Su 09:00-23:00	北谷町	北前	1	2	3
+26.30160	127.76024	サンエー ハンビータウン				mall								北谷町	北前	1	2	3
+26.30135	127.76030	マツモトキヨシ			pharmacy									北谷町	北前	1	2	3
+26.29933	127.75845	A			restaurant
+26.29890	127.75863	ファミリーマート				convenience
+26.30169	127.76073	宮脇書店				books
+26.30162	127.75986	無印良品				variety_store								北谷町	北前	1	2	3
+26.30239	127.76132	ア・ダニー			restaurant							indian
+26.29910	127.75849	Indira			restaurant							indian	Th-Tu 09:00-15:00; 17:00-22:00	北谷町	北前	一丁目	17	9
+26.30241	127.76139	すき家			fast_food							beef_bowl
+26.30208	127.76064	LIFEFORM			fast_food							burger
+26.30604	127.76239	まるの家			restaurant							noodle
+26.30673	127.76124	鶴小			restaurant							noodle	We-Mo 11:30-22:00	北谷町	北谷	一丁目	11	10
+26.30407	127.75953	イタリアーノ			restaurant							italian
+26.30429	127.76198	びっくりドンキー			restaurant							burger
+26.30455	127.75952	ぽこあぽこ			restaurant
+26.30508	127.76224	Startex				clothes
+26.30471	127.76205	Greater Friendly Church of God in Christ			place_of_worship
+26.30301	127.76052	Istanbul Kebab House			fast_food							kebab
+26.30688	127.76069	hali hali			cafe							breakfast	Fr-We 07:00-15:00	北谷町	北谷	一丁目	12	11
+26.30761	127.76072	欧風料理ビストロぷちぱん			restaurant							french	17:00-24:00; We off	北谷町	北谷	一丁目	12	17
+26.30785	127.76162	Grill&Bar GARDEN			restaurant							steak_house	Mo-Su 17:00-02:00	北谷町	北谷	一丁目	11	15
+26.30792	127.76166	石垣島キッチンBin			fast_food							burger;regional	Th-Su 11:00-19:00; Mo 11:00-18:00	北谷町	北谷	一丁目	11	21
+26.30790	127.76177	割烹すいれん			restaurant							japanese	Th-Tu 18:00-02:00	北谷町	北谷	一丁目	11	21
+26.30788	127.76185	Mike's ハンビ店			restaurant							tex-mex	"Su-Tu, Th 17:00-21:00; Fr-Sa 17:00-22:00"	北谷町	北谷	一丁目	11	24
+26.30849	127.76193	HAMBY 101					guest_house							北谷町	北谷	一丁目	4	6
+26.30827	127.76179	Bonne Chance				fashion_accessories							Tu-Su 11:00-19:00
+26.30497	127.76031	Namaste India			restaurant							indian
+26.30457	127.75965	Fluffy coconut				bakery
+26.30289	127.75968	ELEGLAM				clothes							Mo-Su 11:00-22:00	北谷町	北谷	二丁目	14	7
+26.30473	127.76033	Making Lingerie MARUKO				clothes							"We-Fr 10:00-21:00; Mo-Tu 10:00-18:00; Sa-Su 10:00-18:00, PH 10:00-18:00"	北谷町	中頭郡	二丁目	17	6
+26.30413	127.76194	バーガーキング			fast_food							burger	"Mo-Su,PH 10:00-23:00"	北谷町		北谷二丁目	7	1-2
+26.30556	127.76260	アメリカンスペース				variety_store
+26.30665	127.76333	最強食堂 北谷ハンビー店			restaurant							regional
+26.30880	127.76363	プロマート				supermarket
+26.30766	127.76302	Bar Lux Okinawa			bar
+26.30599	127.76820	北谷長老山			place_of_worship
+26.31339	127.75565	Hawaiian Juice Bar			bar								"Mo-Su,PH 12:00-21:00"
+26.31521	127.75411	ベッセルホテル カンパーナ					hotel
+26.31568	127.75580	Okinawa Brewing Cafe			pub
+26.31538	127.75399	ローソン				convenience							"Mo-Su,PH 00:00-24:00"
+26.31557	127.75369	ポクタマゴオニギリ		豬肉蛋飯糰總店	restaurant								Mo-Su 07:00-20:00
+26.31589	127.75480	Fila				clothes
+26.31597	127.75413	Cheers			bar
+26.31579	127.75371	Horizon			restaurant
+26.31492	127.75563	カラハーイ			pub
+26.31589	127.75581	ブルーシール			ice_cream
+26.31584	127.75443	BOLLYWOOD Dreams			restaurant
+26.31561	127.75408	Okinawa Market				gift
+26.31582	127.75439	la.goon OKINAWA				gift
+26.31607	127.75480	デポアイランド				mall
+26.32230	127.75028	民宿					hostel
+26.31601	127.75492	ブルーシール			ice_cream
+26.31661	127.75548	夢丸			restaurant							yakiniku
+26.31694	127.75547	追風丸			restaurant							ramen	Mo-Su 11:30-24:00
+26.31671	127.75489	ステーキハウス88			restaurant							steak_house
+26.31670	127.75570	NOMIX			restaurant							indian;curry
+26.32041	127.75383	琉球の牛		琉球之牛 北谷店 (美國村)	restaurant							japanese;kebab	Mo-Su 15:00-23:30
+26.32013	127.75361	FOGO BRAZIL			restaurant							brazilian
+26.32036	127.75355	WaGyu Café KAPUKA			restaurant
+26.31759	127.75496	ローソン				convenience
+26.31742	127.75503	OKINAWA MARKET				gift
+26.31718	127.75459	Dr. Martens				shoes
+26.32073	127.74979	Kupu Kupu			restaurant							breakfast; pancake
+26.32100	127.74938	Cafe Halcyon			cafe
+26.32104	127.74941	DB Cooper's			bar
+26.32072	127.74962	ベトナムちゃん北谷			restaurant							vietnamese
+26.32111	127.75041	Timeless Chocolate			cafe							chocolate_food		北谷町		港	14	14
+26.31689	127.75526	マシソヨ			restaurant							korean
+26.31605	127.75399	Baum Kuchen				confectionery
+26.31716	127.75466	Irish Pub Howdy			pub
+26.31737	127.75455	サイコロ堂SEASIDE				games							Mo-Su 10:00-01:00
+26.32220	127.75191	ケンズブリトー			fast_food							mexican
+26.32016	127.75361	地球村酒場 EARTH VILLAGE IZAKAYA			restaurant
+26.32019	127.75360	蒸気海鮮 Chatan Steam Seafood			restaurant
+26.32023	127.75359	石垣牛炭火焼ステーキ ISLAND BEEF			restaurant
+26.32000	127.75367	カジュアルスペイン酒場 オレンジブーム			restaurant
+26.32002	127.75378	バサタイ			restaurant							thai
+26.31992	127.75370	Sushi on la Cienaga			restaurant							sushi
+26.31989	127.75380	MUQBEL				jewelry
+26.31952	127.75393	ザ・ココビーチ			bar
+26.32091	127.75380	チャタンハーバー			restaurant
+26.31827	127.75568	ZHYVAGO COFFEE WORKS OKINAWA			cafe							coffee_shop
+26.32253	127.75075	アイエン コーヒー＆ホステル			cafe									北谷町	港		6	9
+26.31701	127.75523	文具屋				stationery
+26.31626	127.75388	CAFE 808			cafe
+26.31053	127.76159	みはま食堂			restaurant							soba
+26.31499	127.75592	レッドロブスター			restaurant							seafood
+26.31371	127.76118	ブルーシール			ice_cream								Mo-Su 11:00-22:00	北谷町	美浜	一丁目	5	8
+26.31306	127.75591	Terme VILLA ちゅらーゆ			public_bath
+26.31493	127.75742	ヴィレッジヴァンガード				variety_store
+26.31402	127.75725	イオン				supermarket							Mo-Su 07:00-24:00
+26.31481	127.75681	ベスト電器				electronics
+26.31458	127.75758	ダイソー				variety_store							10:00-22:00
+26.31326	127.75615	足湯			public_bath
+26.31490	127.75966	ラーメン我道			restaurant							ramen	Fr-We 11:00-21:30
+26.31023	127.76217	カッパのお城				games
+26.31552	127.75730	Tony Roma's			restaurant							barbecue
+26.31427	127.75746	ミスタードーナツ			fast_food							donut	Mo-Su 09:00-22:00	北谷町	美浜		8	3
+26.31485	127.75729	宮脇書店				books
+26.31157	127.76203	ゆくい酒処礎～いしずえ～			restaurant							izakaya		北谷町	美浜	一丁目	3	5
+26.31577	127.75934	Crocodile			restaurant
+26.31014	127.76294	美浜クライストチャーチ			place_of_worship
+26.31954	127.75981	ファミリーマート				convenience							24/7	北谷町	字桑江		93
+26.31815	127.76067	マクドナルド			fast_food							burger					87	沖縄県中頭郡北谷町桑江８７−１
+26.32171	127.75704	ほっともっと			fast_food							japanese	24/7
+26.32097	127.75833	くら寿司			fast_food							sushi						中頭郡北谷町美浜3-1-3
+26.31633	127.75665	A.m.y				boutique
+26.31625	127.75676	Bensons			restaurant
+26.31610	127.75648	Habu Box				clothes
+26.31604	127.75628	Depot's Garden			restaurant
+26.31618	127.75653	SOHO				clothes
+26.31616	127.75675	Pocke Farm			restaurant
+26.31625	127.75664	Ranch				clothes
+26.32131	127.75903	はま寿司			fast_food							sushi						沖縄県中頭郡北谷町伊平230
+26.31627	127.75915	きんぱぎんぱ			restaurant
+26.31652	127.75736	アメリカンビレッジ		美國村			attraction
+26.32218	127.75729	らぁめん花月嵐			restaurant							ramen;rice
+26.31750	127.75935	ステーキハウス四季			restaurant							steak_house
+26.32112	127.75913	焼肉きんぐ			restaurant							japanese
+26.31603	127.75781	スターバックス		星巴克	cafe							coffee_shop
+26.31712	127.75619	セリア				variety_store
+26.31832	127.75941	A&W			fast_food								24/7	北谷町	美浜	2	5	5
+26.32036	127.75989	牛角			restaurant							barbecue						沖縄県中頭郡北谷町伊平２３８
+26.32078	127.76073	東洋飯店北谷店			restaurant							chinese						沖縄県中頭郡北谷町伊平264
+26.31925	127.75994	吉野家	吉野家	吉野家	fast_food							beef_bowl
+26.31670	127.75925	グルメ回転寿司市場美浜店		迴轉壽司 美浜店	restaurant							sushi	Mo-Su 11:00-22:00
+26.32139	127.75970	すこやか薬局 伊平店			pharmacy													沖縄県中頭郡北谷町伊平２５０
+26.31681	127.75923	味自慢			pub
+26.32234	127.75717	Tacos and Coffee			restaurant
+26.31610	127.76005	マイカリー食堂			restaurant							curry	24/7	北谷町	美浜	二丁目	1	9
+26.31767	127.75718	回転寿司 一番亭			restaurant							sushi
+26.31794	127.75715	麺やKEIJIRO			restaurant							noodle
+26.32078	127.75781	神鮨			restaurant							sushi
+26.31730	127.75905	セブン-イレブン				convenience
+26.31792	127.75967	ケンのブリトートラック			fast_food							mexican
+26.31790	127.75613	Chocolate Jesus				clothes
+26.31654	127.75927	ダイコクドラッグ			pharmacy
+26.31936	127.75912	やっぱりステーキ			restaurant							steak_house
+26.31995	127.75899	HAMMERHEAD SHARK GRILL			restaurant
+26.31988	127.75902	808 POKE Bowls			restaurant
+26.32824	127.74634	TERRA			restaurant							crepe	Mo-Su 07:00-17:00
+26.32477	127.75498	ファミリーマート				convenience							24/7	北谷町	美浜	三丁目	6	5-1
+26.32378	127.75135	マツモトキヨシ			pharmacy													沖縄県中頭郡北谷町宮城1−37
+26.32353	127.75037	HARDREEF				outdoor								Chatan-cho			1-20
+26.32354	127.75028	サンドボックス			pub							burger		Chatan-cho			1-20
+26.32317	127.75063	Nodo			restaurant							japanese
+26.32369	127.75152	大阪王将		大阪王將	restaurant							japanese;chinese
+26.32338	127.75051	タコス屋 北谷店			restaurant							japanese;mexican	Tu-Su 11:30-21:00					1-5
+26.33401	127.74750	ゴーディーズ			restaurant							burger;chicken sandwich
+26.32935	127.74435	浜屋そば		浜屋	restaurant							noodle						2-99
+26.32931	127.74422	Side Lines			restaurant
+26.32915	127.74398	宮城海岸					viewpoint
+26.32969	127.74595	Bagel and Coffee Cactus			cafe
+26.33498	127.74583	ソロ　エクスプレス　スクインビット　81			fast_food
+26.33352	127.74641	5-Star Deli			restaurant
+26.33257	127.74340	Newport Sushi			restaurant
+26.33148	127.74453	Cafe Casa			cafe
+26.33098	127.74462	Coffee Casa			cafe
+26.33324	127.74478	wake&bagel.				bakery							Fr-We 07:00-15:00	北谷町	宮城		3	223
+26.33075	127.74425	Coffee Shop Only			cafe								Tu-Su 06:00-18:00	北谷町	宮城		3	41
+26.33305	127.74725	ブックパーラー 砂辺書架				books
+26.33057	127.74500	ラーメン暖暮 北谷砂辺店			restaurant							ramen	Mo-Su 11:00-24:00	北谷町	宮城		2	123
+26.32913	127.74547	My Parlor			restaurant								Fr-Tu 08:00-16:00	北谷町	宮城		1	43
+26.33322	127.74453	TIMELESS CHOCOLATE			cafe								Mo-Su 09:00-18:00	北谷町	宮城		3	223
+26.33016	127.75448	Jack's Place			restaurant								off
+26.32386	127.75946	北谷町立博物館					museum						Tu-Su 09:00-17:00	Chatan	伊平	一丁目	11	1
+26.32771	127.76284	タージ沖縄			restaurant							indian;curry
+26.32779	127.76255	アジト			bar
+26.32411	127.76715	旧字桑江御願所			place_of_worship
+26.32704	127.76896	とらじ			pub
+26.33215	127.75956	Chapel 1			place_of_worship
+26.29071	127.77458	ローソン				convenience							24/7
+26.29102	127.77523	Vietnam Marley			restaurant							vietnamese	"Tu-Sa 11:00-14:30, 17:30-21:00"
+26.29107	127.77534	カフェオリーンズ			cafe							cajun	"We-Su 11:00-15:00, 18:00-22:00"	宜野湾市	普天間	二丁目	33	16
+26.29168	127.77724	ふてんま堂				stationery								宜野湾市	普天間			2-50-1
+26.29174	127.77718	るねさんす			cafe									宜野湾市	普天間			2-50-10
+26.29308	127.77698	普天満宮洞穴									cave_entrance
+26.29180	127.77707	スパイシーキッチンカフェ			fast_food
+26.30041	127.77854	Foster Four Seasons				outdoor							Mo-Su 10:00-20:00
+26.30046	127.77807	Food Court			fast_food								Mo-Fr 06:00-21:00; Sa-Su 07:00-21:00
+26.29994	127.77967	Subway			fast_food							sandwich
+26.29999	127.77968	Taco Bell			fast_food							tex-mex
+26.29721	127.77944	サムズカフェ			restaurant							steak_house
+26.31430	127.76924	Oyado hostel					hostel
+26.31011	127.77308	Puu Bakery				bakery							Th-Su 10:00-18:30	北谷町	玉上		243	1
+26.31712	127.77158	謝刈そば			restaurant							noodle	Mo-Su 11:00-14:30
+26.31943	127.77887	ファミリーマート				convenience							24/7					沖縄県中頭郡北谷町桃原17-8
+26.32072	127.77711	yokoda パン工房				bakery							"Mo-We,Sa 10:00-18:00, Su 09:00-17:00"	北谷町	桃原		5	1
+26.31851	127.77682	平和之塔								memorial
+26.32609	127.77419	ユニオン北谷店				supermarket							24/7	北谷町		桑江	517	1
+26.32279	127.77246	ファミリーマート				convenience							24/7					中頭郡北谷町吉原709-1
+26.32812	127.77004	ファミリーマート				convenience							24/7	北谷町	上勢頭		812	2
+26.32257	127.77132	ジミー北谷店				supermarket
+26.32270	127.77125	福耳福助			pub
+26.32421	127.77032	浜寿し			restaurant							sushi
+26.32772	127.77048	セブン-イレブン				convenience
+26.32822	127.77047	スターバックス		星巴克	cafe							coffee_shop
+26.32852	127.77185	すこやか薬局			pharmacy
+26.32978	127.77781	A&W			fast_food							burger	24/7					中頭郡北谷町上勢頭549−2
+26.32944	127.77834	ファミリーマート				convenience							24/7	北谷町	上勢頭		550	11
+26.32980	127.77706	焼肉五苑			restaurant							yakiniku; Korean BBQ						545-3
+26.32981	127.77670	キャンドゥ				variety_store
+26.33597	127.75850	Pillbox Hospital Cave									cave_entrance
+26.33577	127.77004	Shoppette				convenience							Mo-Su 05:00-00:00
+26.33831	127.77781	Marshall Dining Facility			restaurant							american	"Mo-Fr 00:00-00:30,05:30-08:00,10:30-13:00,16:00-19:30,22:00-24:00; Sa,Su 00:00-00:30,06:30-13:00,16:00-19:00,22:00-24:00"
+26.29381	127.75582	伊佐児童公園						park
+26.29633	127.76017	ローソン				convenience							24/7	北谷町	字北前		240
+26.29330	127.76078	Camp Foster Commissary				supermarket												5675
+26.29238	127.76770	すこやか薬局			pharmacy								"Mo-Fr 08:30-18:00; Sa,Su,PH off || ""休日: 年末年始"""	宜野湾市	安仁屋			409-1
+26.29968	127.76085	CoCo壱番屋			restaurant							curry;japanese		北谷町	北前	1	10	3
+26.30241	127.75995	七輪焼肉安安　北谷店			restaurant
+26.30041	127.76095	スターバックス		星巴克	cafe							coffee_shop	"Mo-Su,PH 07:00-23:00 || ""不定休"""	北谷町	北前	1	6	1
+26.30151	127.75866	セブン-イレブン				convenience
+26.29803	127.76832	Military Dining Facility			restaurant													488
+26.29835	127.76714	Military Clothing				clothes							Mo-Fr 09:00-18:00; Sa 10:00-18:00; Su Closed					5950
+26.30395	127.75894	安良波公園						park
+26.30918	127.76253	ドラッグストアモリ			pharmacy								Mo-Su 09:00-24:00
+26.30432	127.75832	アラハビーチ									beach
+26.30527	127.76097	北前第一公園						park
+26.30660	127.76008	Happy Bowls Okinawa			cafe							coffee_shop;breakfast;brunch;hawaiian;brazilian		北谷町	北谷	二丁目
+26.30743	127.76078	次郎長寿司			restaurant							sushi	We-Mo 17:30-23:00	北谷町	北谷	一丁目	12	8
+26.30756	127.76214	ホテルハンビ―リゾート					hotel
+26.30779	127.76084	Oile by DSH Resorts					hotel
+26.30769	127.76288	トールハウス					apartment
+26.30638	127.76308	テラスリゾートMIHAMA					hotel
+26.30719	127.76345	Breaky					hotel
+26.31344	127.75488	サンセットビーチ									beach
+26.32148	127.75580	ココシャスモンパ					hotel
+26.31869	127.75467	Hilton Okinawa Chatan Resort					hotel							北谷町
+26.32095	127.75528	La'gent Hotel Okinawa Chatan / Hotel and Hostel		冲绳北谷拉哥特酒店			hotel							北谷町	美浜	25	3
+26.32182	127.75165	港公園						park
+26.31754	127.75390	DoubleTree by Hilton Okinawa Chatan Resort					hotel							北谷町				43
+26.32027	127.75435	MBギャラリーチャタンbyザ・テラスホテルズ					hotel
+26.31452	127.75711	イオン				mall							Mo-Su 10:00-00:00	北谷町	美浜		8	3
+26.31494	127.76044	洋服の青山				clothes
+26.31401	127.76022	あぐーの隠れ家			restaurant
+26.31386	127.76103	スターバックス		星巴克	cafe							coffee_shop	Mo-Su 06:00-23:00	北谷町	美浜	一丁目	5	11
+26.31224	127.76179	ゴルフ5				sports
+26.31269	127.76148	フォーエル				clothes
+26.31204	127.76207	CoCo壱番屋			restaurant							curry;japanese
+26.31549	127.76013	やよい軒			restaurant							japanese
+26.31107	127.76424	ファミリーマート				convenience							24/7	北谷町	吉原		1191	2
+26.31627	127.75664	アメリカンデポ				mall
+26.32252	127.75647	ファミリーマート				convenience							24/7	北谷町	伊平		35	1
+26.31607	127.76006	松屋		松屋	fast_food							beef_bowl	24/7	北谷町	美浜	二丁目	1	9
+26.31608	127.75612	Kona’s Coffee			cafe
+26.31771	127.75963	テラスガーデン美浜リゾート					hotel
+26.31729	127.75725	ドラゴンパレス				mall
+26.32104	127.75768	美浜第四公園						park
+26.31873	127.75871	美浜第三公園						park
+26.31686	127.75946	ラーメン魁力屋			restaurant							ramen
+26.31697	127.75962	ローソン				convenience							24/7
+26.31829	127.75937	A&W			fast_food							burger
+26.31662	127.75981	とんかつ太郎			restaurant							japanese
+26.32157	127.75787	スンドゥブドゥビドゥブ			restaurant							korean
+26.32070	127.76073	東洋飯店			restaurant							chinese
+26.32184	127.76057	ドラッグイレブン			pharmacy								Mo-Su 10:00-23:00
+26.31637	127.75984	美浜教会			place_of_worship
+26.32155	127.76108	奈留川西公園						park
+26.32000	127.76005	はるやま				clothes
+26.31959	127.75989	ファミリーマート				convenience							"PH,Mo-Su 00:00-24:00+"
+26.32218	127.76008	ローソン				convenience
+26.31983	127.75848	ローソン				convenience
+26.31824	127.76034	大戸屋		大戶屋	restaurant							japanese
+26.31691	127.75760	RIHGA ROYAL HOTEL OKINAWA CHATAN					hotel
+26.31937	127.75906	やっぱりステーキ			restaurant							steak_house	Mo-Su 11:00-22:00
+26.32755	127.74805	宮城公園						park
+26.32553	127.75335	浜川ロッジ					hotel
+26.32400	127.75129	San A				supermarket
+26.32703	127.75061	マルヒサてんぷら				deli
+26.32366	127.75548	美浜第五公園						park
+26.32510	127.75484	アメリ感・アメリ館			restaurant							american
+26.32651	127.75451	ごはん処 かつ庵			restaurant							friture;japanese	Mo-Su 10:00-23:30
+26.32617	127.75485	ココス			restaurant							western;japanese	Mo-Su 10:00-02:00
+26.32598	127.75500	熟成焼肉いちばん			restaurant							yakiniku
+26.32556	127.75542	ジョリーパスタ			restaurant							pasta
+26.32472	127.75515	ドミノ・ピザ			fast_food							pizza
+26.32505	127.75577	Ruler's TACORICE			restaurant
+26.32619	127.75376	セブン-イレブン				convenience							24/7
+26.33522	127.74530	砂辺ビーチ									beach
+26.32389	127.75582	ダイレックス				variety_store								北谷町	美浜	三丁目	6	2
+26.33400	127.74533	砂辺馬場公園						park
+26.33037	127.74340	Roll Up			fast_food							burrito	08:00-21:00
+26.33317	127.74463	ホテルサンセットテラス					hotel							北谷町	宮城		3	223
+26.33124	127.75129	ファミリーマート				convenience								北谷町	砂辺		370	1
+26.32287	127.75675	天下一品			restaurant							ramen	11:00-25:00
+26.32300	127.75660	ケンタッキーフライドチキン			fast_food							chicken
+26.32496	127.75618	コメダ珈琲店			cafe							coffee_shop
+26.32543	127.75755	タウンプラザかねひで				supermarket								北谷町	字伊平	140番地	2
+26.32366	127.75806	セブン-イレブン				convenience
+26.32687	127.75598	THE HOTEL CHATAN					apartment
+26.32394	127.75753	ナガサ公園						park
+26.32450	127.75795	縄文の海									beach
+26.32652	127.76784	しまむら				clothes
+26.32643	127.76649	CoCo壱番屋			fast_food							japanese	24/7	北谷町	上勢頭		844	1
+26.32792	127.76831	北谷町うちなぁ家					theme_park						Tu-Su 09:00-17:00	北谷町	上勢頭		808
+26.32432	127.76798	桑江公園						park
+26.32800	127.76855	北谷あしびなぁ						park
+26.29101	127.77561	サンエー				supermarket								宜野湾市	普天間	二丁目	33	17
+26.29002	127.77111	すき家			fast_food							beef_bowl	"Mo-Su 00:00-03:00,04:00-03:00"
+26.29044	127.77225	マクドナルド			fast_food							burger
+26.29276	127.77723	普天満宮			place_of_worship
+26.29092	127.77745	普天間スポーツ				sports
+26.29804	127.77667	Shoppette / Taco Bell			fast_food													464
+26.30008	127.77839	Exchange Mall				mall							Mo-Su 09:00-19:00					1002
+26.29975	127.77949	Camp Foster Exchange				department_store												1004
+26.30217	127.77778	Popeyes			fast_food							chicken						1017
+26.30961	127.77202	樹昌院			place_of_worship
+26.30395	127.77058	Saint Nicholas Chapel			place_of_worship													450
+26.30518	127.77329	お食事処 玄			restaurant							japanese;sushi
+26.32235	127.77770	桃原公園						park
+26.31701	127.77216	謝苅公園						park
+26.32823	127.77403	上勢頭南公園						park
+26.32816	127.77138	ローソン				convenience
+26.32792	127.77091	ドミノ・ピザ			fast_food							pizza
+26.32774	127.76923	ワークマン				clothes							Mo-Fr 08:00-19:00
+26.32797	127.76981	セブン-イレブン				convenience
+26.33037	127.77165	上勢頭北公園						park
+26.32977	127.77657	ドラッグイレブン			pharmacy
+26.33603	127.75682	Tee House Restaurant			restaurant
+26.31164	127.75833	北谷公園						park
+26.31398	127.75625	ザ・ビーチタワー沖縄					hotel
+26.32329	127.75857	モスバーガー			fast_food							burger	07:00-25:00	Chatan

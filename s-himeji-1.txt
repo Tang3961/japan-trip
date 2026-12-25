@@ -1,0 +1,750 @@
+34.82193	134.66214	荒川村道路元標								memorial
+34.82549	134.66055	荒川神社			place_of_worship
+34.81491	134.66575	GOLF5				sports
+34.81271	134.66539	ファミリーマート				convenience							24/7
+34.81039	134.67334	Les 3 boules				bakery
+34.81104	134.67505	国鉄飾磨港線廃線跡ルート								monument
+34.81098	134.68171	和食さと			restaurant							japanese
+34.81059	134.68155	なか卯			fast_food							udon
+34.81477	134.67663	ワンカルビ			restaurant							barbecue
+34.81524	134.67670	セブン-イレブン				convenience							24/7
+34.81287	134.68250	セブンイレブン				convenience
+34.81066	134.67666	亀山							station
+34.81455	134.68588	コメダ珈琲店			cafe							coffee_shop
+34.81507	134.68877	サイゼリヤ			restaurant							italian	11:00-23:00	姫路市	庄田	225
+34.81497	134.68443	ファミリーマート				convenience
+34.81596	134.68404	ホテルリブマックス					hotel
+34.81767	134.66746	サンクス				convenience
+34.81773	134.66716	ヤキタテイ				bakery
+34.81744	134.66731	餃子の王将			restaurant							chinese
+34.82207	134.67620	手柄山交流ステーション					museum
+34.81891	134.67546	手柄山温室植物園					attraction
+34.82794	134.66601	ゴダイドラッグ			pharmacy
+34.82718	134.66509	マックスバリュ				supermarket
+34.82266	134.67634	姫路市立水族館					aquarium
+34.82305	134.67501	手柄山									peak
+34.82684	134.67293	ヤマダ電機				electronics
+34.82596	134.67179	ローソン				convenience
+34.82630	134.67193	天下一品			fast_food							noodle;ramen
+34.82624	134.67230	かつや			fast_food							japanese
+34.82756	134.67628	冑山神社			place_of_worship
+34.82339	134.67172	手柄山平和公園							station
+34.81721	134.68178	ファミリーマート				convenience
+34.81986	134.68128	手柄							station
+34.81782	134.68494	アプライド				electronics
+34.82155	134.68666	ローソン				convenience
+34.81708	134.68450	minami kansen			cafe
+34.81902	134.68639	セブンイレブン				convenience
+34.81717	134.68533	希望軒			restaurant
+34.82190	134.68772	洋服の青山				clothes
+34.81641	134.68494	くら亭			restaurant
+34.82069	134.68922	華楽の湯			public_bath
+34.82144	134.68837	フローラルイン					hotel
+34.82821	134.68291	セブン-イレブン				convenience
+34.82402	134.67888	CoCo壱番屋			fast_food							curry
+34.82384	134.68129	ローソン				convenience
+34.82872	134.68917	ファミリーマート				convenience
+34.82509	134.68444	大歳神社			place_of_worship
+34.82752	134.68322	大将軍神社			place_of_worship
+34.82309	134.68831	ローソン				convenience
+34.82869	134.68955	らーめん京			restaurant							noodle
+34.82547	134.68941	セブン-イレブン				convenience							24/7
+34.82731	134.68864	廻鮮鮨 力丸			restaurant							sushi
+34.82730	134.68884	GU				clothes							Mo-Su 10:00-21:00
+34.82843	134.68934	LOFT				variety_store							Mo-Su 10:00-19:30
+34.82637	134.68848	山内農場			bar
+34.82539	134.68823	げんか酒馬			bar
+34.82865	134.68867	林商店				supermarket								姫路市	西駅前町			31
+34.82885	134.68938	山陽姫路							station
+34.82733	134.68838	セブン-イレブン				convenience
+34.82309	134.68882	Ramen Masamasaa			restaurant							ramen	Mo off; Tu-Su 11:00-15:00
+34.82646	134.68899	京			restaurant							ramen	11:00-23:00
+34.82087	134.69215	マックスバリュ				supermarket
+34.81949	134.69441	北条天満神社			place_of_worship
+34.82019	134.69269	スシロー			restaurant							sushi
+34.82640	134.69080	姫路							station
+34.82367	134.69384	ステーキのどん			restaurant							steak
+34.82831	134.69085	ローソン				convenience							24/7
+34.82794	134.69141	マツモトキヨシ			pharmacy	chemist
+34.82642	134.68991	ハートイン				convenience
+34.82646	134.68963	DELI CAFE			cafe
+34.82644	134.68977	PELCOLA			restaurant
+34.82655	134.69018	piole おみやげ館				gift							"PH,Mo-Su 08:00-20:00"
+34.82662	134.69019	PRONTO			cafe							coffee_shop	"PH,Mo-Su 07:00-22:00"
+34.82693	134.68971	piole ヤング館				mall
+34.82665	134.68963	ジュンク堂書店				books
+34.82897	134.69311	ボンマルシェ				supermarket
+34.82818	134.68993	カフェサンタマリア和み			cafe
+34.82857	134.69005	ミスタードーナツ				confectionery
+34.82858	134.68976	ロッテリア			fast_food
+34.82855	134.69092	お好み焼 ボナンザ			restaurant
+34.82540	134.69022	ホテル日航姫路					hotel
+34.82628	134.69162	デイリーヤマザキ				convenience
+34.82911	134.68969	ボンマルシェ				supermarket
+34.82743	134.69022	キャッスルビュー		展望台			viewpoint
+34.82871	134.69162	ゴダイドラッグ			pharmacy
+34.82804	134.69078	サンマルクカフェ			cafe							coffee_shop
+34.82712	134.69028	ハートイン				convenience
+34.82851	134.69026	マネケン				confectionery								姫路市	南町		1番地
+34.82851	134.69468	セブンイレブン				convenience
+34.82845	134.69239	セブン-イレブン				convenience
+34.82854	134.69224	餃子の王将			restaurant							chinese
+34.82884	134.69164	麺や六三六			fast_food							noodle;ramen
+34.82341	134.69438	セブン-イレブン				convenience
+34.82866	134.69016	ローゲンマイヤー				bakery
+34.82845	134.69089	ゴダイ薬局			pharmacy
+34.82852	134.69157	ゴダイ薬局			pharmacy
+34.82538	134.69100	ファミリーマート				convenience							24/7
+34.82571	134.69098	東横イン					hotel
+34.82469	134.68999	ホテル姫路プラザ					hotel
+34.82895	134.69232	プロ酒場			pub
+34.82731	134.69073	ユニクロ				clothes
+34.82892	134.69246	赤心			restaurant							fried_food
+34.82856	134.69243	遊示堂			fast_food							pancake
+34.82891	134.69216	とんかついわしろ			restaurant							fried_food
+34.82814	134.69183	ふく鳥			restaurant							wings
+34.82825	134.69217	なか卯			fast_food							japanese
+34.82810	134.69181	カフェ ラ ダダ			cafe
+34.82717	134.69049	吉野家	吉野家	吉野家	fast_food							beef_bowl
+34.82756	134.69156	タコピア			restaurant
+34.82465	134.69059	楽歳			bar
+34.82428	134.69040	さわさわ			bar
+34.82523	134.69051	川富			restaurant
+34.82523	134.69093	欧風居酒屋 Quavto			bar
+34.82548	134.69053	カフェレストラン セリーナ			restaurant
+34.82536	134.69051	ローゲンマイヤー				bakery
+34.82517	134.69038	桃李			restaurant
+34.82510	134.69097	鳥勝			restaurant
+34.82781	134.69148	サイゼリヤ			restaurant							italian	10:00-23:00	姫路市	駅前町	188	1
+34.82866	134.69230	ふく鳥 小溝筋店			pub									姫路市	駅前町			295
+34.82876	134.69248	灘菊			pub
+34.82690	134.69024	姫路							station
+34.82724	134.68964	スターバックス			cafe							coffee_shop
+34.82808	134.69090	ガスト			restaurant							western;japanese
+34.82729	134.69103	モンベル				sports
+34.82818	134.69147	ドトールコーヒーショップ			cafe							coffee_shop
+34.82802	134.69126	豚屋とん一			restaurant							friture
+34.82796	134.69124	ディッパーダン			fast_food							crepe
+34.82802	134.69086	星乃珈琲店			cafe
+34.82722	134.69200	カフェ・ベローチェ			cafe							coffee_shop
+34.82703	134.69374	ABCマート				shoes
+34.82721	134.69254	いきなり！ステーキ			restaurant							steak_house
+34.82729	134.69234	エディオン				electronics
+34.82712	134.69351	ミスタードーナツ			fast_food							donut
+34.82704	134.69364	しまむら				clothes
+34.82709	134.69359	セリア				variety_store
+34.82734	134.69388	マックスバリュ				supermarket
+34.82670	134.69515	ふじの花調剤薬局			pharmacy
+34.82615	134.69190	Shohei fly			bar
+34.82795	134.69183	Tabist カプセルホテルAPODS姫路駅前					hotel						24/7
+34.82894	134.69247	魚と鳥			restaurant							japanese
+34.82420	134.69414	森の湯			public_bath								"Mo-Su 13:00-24:00; We[1,3,5] off"
+34.82638	134.69183	飛龍			restaurant							chinese
+34.82889	134.69245	炭焼あなご やま義			restaurant							japanese	Mo-Su 11:00-20:00
+34.82608	134.69243	立ち喰い寿司ととろ			restaurant							sushi	"Mo-Sa 11:30-14:30, 17:00-23:30"
+34.82692	134.69067	御座候				confectionery
+34.82650	134.69012	Maneki珈琲			cafe
+34.82638	134.68977	大衆串焼き酒場 つぼさか商店			pub
+34.82638	134.68971	フレッシュネスバーガー			fast_food							burger
+34.82721	134.69137	ハンズ				variety_store								姫路市	駅前町	188	1
+34.82693	134.69192	McDonalds			fast_food
+34.82839	134.69008	Mister Donut				bakery
+34.82870	134.69247	喃風			restaurant							japanese;お好み焼
+34.82854	134.69250	喃風どろ焼酒場			pub									姫路市			54
+34.82860	134.69244	ラ・ポール			cafe
+34.82849	134.69223	五味屋			restaurant							barbecue	"Mo-Tu,Th-Fr 16:00-22:30; We off; Sa-Su,PH 12:00-15:00,16:00-22:30"
+34.82806	134.69146	Nikunohi			restaurant							barbecue
+34.82813	134.69147	Suit Select				clothes
+34.82393	134.70165	あずきミュージアム					museum
+34.82624	134.70184	タリーズコーヒー			cafe
+34.82694	134.70559	マックスバリュ				supermarket
+34.82569	134.70547	国宝姫路城大天守閣鯱								memorial
+34.82578	134.70988	ホームセンター ナフコ				outdoor
+34.82907	134.70956	8番ラーメン			restaurant							ramen
+34.83853	134.66254	圓山記念日本工藝美術館					museum
+34.83171	134.66669	丸慶			restaurant							ramen
+34.83379	134.67531	ローソン				convenience
+34.84000	134.66848	セブン-イレブン				convenience							24/7
+34.83960	134.66672	珈琲処 藤あん			cafe							japanese		姫路市	東今宿	４丁目	2	30
+34.83699	134.66606	中華飯店てんじく 姫路店			restaurant
+34.83915	134.67057	題目碑								monument
+34.83536	134.68150	ゑびす屋				confectionery
+34.83541	134.68152	井上洋品店				clothes
+34.83325	134.67739	ファミリーマート				convenience
+34.83533	134.68162	ホットボイス				electronics							Th-Tu 11:00-19:00
+34.83265	134.67978	ロードアイランドカフェ			cafe							cake;coffee_shop	Su 08:00-18:00; Mo-Sa 08:00-20:00					兵庫県姫路市東雲町３丁目７
+34.83286	134.67913	Cafe & Dinner Spoon(姫路スプーン)			restaurant								We-Su 11:30-22:00
+34.82920	134.68957	ダイソー				convenience
+34.83052	134.68878	クレール日置					hotel
+34.83098	134.68952	角			restaurant							chicken
+34.83379	134.68704	Himeji Green Hotel					hotel
+34.83405	134.68865	チョ•ウィシン氏生家趾								memorial
+34.83368	134.68785	西山珈琲			cafe
+34.83381	134.68752	高麗寺			place_of_worship
+34.83435	134.68565	埋門跡								castle
+34.83381	134.68533	坂元稲荷			place_of_worship
+34.83393	134.68579	オアシス			restaurant
+34.83346	134.68404	金岡製菓				confectionery
+34.83335	134.68423	イケダ屋				supermarket
+34.83214	134.68374	さつま本陣			restaurant
+34.83264	134.68378	双葉製菓				confectionery
+34.83205	134.68521	姫路藩勤皇志士終焉之地								monument
+34.83236	134.68528	姫路藩藩獄趾								memorial
+34.83135	134.68588	中島地蔵			place_of_worship
+34.83146	134.68586	とよ			restaurant
+34.83130	134.68605	ちんぐやー			pub
+34.83138	134.68589	キルモック			restaurant
+34.83106	134.68578	四季			restaurant
+34.83086	134.68574	鳥伸			restaurant
+34.83098	134.68759	セブン-イレブン				convenience
+34.83113	134.68767	さくら			restaurant
+34.83126	134.68773	たろう			pub
+34.83138	134.68848	ごん太			pub
+34.83128	134.68885	とんかつよあけ			restaurant
+34.83215	134.68910	牛凪			restaurant
+34.83105	134.68391	ローソン PLUS				convenience
+34.83351	134.68597	十二也			restaurant
+34.83304	134.68559	北京			restaurant
+34.83272	134.68572	蔵前			restaurant
+34.83237	134.68563	茶々			restaurant
+34.83192	134.68568	お好み焼き三木			restaurant
+34.83096	134.68395	梅澤饅頭				confectionery
+34.83056	134.68497	サイアム2			restaurant							thai
+34.83047	134.68909	西村屋			restaurant
+34.83162	134.68615	不死鳥 フェニックス			bar													116明功ビル２０２
+34.83168	134.68722	串りょう			restaurant							japanese		姫路市塩町174ナイトインプラザ１
+34.82950	134.68946	姫路天ぷら酒場 天家 まるまさ			bar							friture
+34.82937	134.68942	ラーメンじなん坊			fast_food							ramen
+34.83090	134.68894	旧町名記念碑								memorial
+34.83054	134.68950	しょうあん			bar
+34.83110	134.68763	おいとおっちゃん			restaurant							japanese	Mo-Fr 17:30-04:00	姫路市				65
+34.83472	134.68445	つけ麺 富			restaurant							ramen;つけ麺	"Mo-We,Fr-Sa 11:30-14:30"
+34.82920	134.68819	つちだ				toys
+34.82928	134.68802	おいで家 もも			pub											忍町		12
+34.83287	134.68522	Torino Museum					museum
+34.84211	134.68192	マックスバリュ				supermarket
+34.83721	134.68296	のこぎり横丁								memorial
+34.83750	134.68255	大西邸								building
+34.83697	134.68181	真宗大谷派 光専寺			place_of_worship
+34.83670	134.67875	東城家住宅								building
+34.83668	134.67839	吉中家住宅								building
+34.83657	134.67814	表忠碑道の道標								memorial
+34.84190	134.68293	スシロー			fast_food
+34.84157	134.68840	姫路文学館		姬路文學館			museum
+34.84151	134.68453	ローソン				convenience							24/7
+34.83586	134.68547	船場川船繋ぎ岩								memorial
+34.83574	134.68566	西国街道の道標								monument
+34.83613	134.68488	初井しずゑ邸								memorial
+34.84135	134.68849	お菊虫					viewpoint
+34.84154	134.68899	千姫天満宮			place_of_worship
+34.84124	134.68941	水尾神社			place_of_worship
+34.83878	134.68599	景福寺展望台					viewpoint
+34.83823	134.68763	道標								monument
+34.83813	134.68825	市之橋門趾								memorial
+34.83817	134.68761	千姫像								monument
+34.83789	134.68811	三十九連隊記念碑								monument
+34.83759	134.68883	西御屋敷跡発掘遺構調査図								memorial
+34.83943	134.68645	Lactee				electronics
+34.83986	134.68546	ラジーズ			cafe
+34.83814	134.68814	市之橋門趾整備事業記念碑								memorial
+34.83929	134.68722	ぼうしや調剤薬局			pharmacy
+34.84019	134.68958	ゲストハウス 縁楽堂					guest_house
+34.84165	134.68925	石鳥居								monument
+34.83791	134.68753	歳徳神社			place_of_worship
+34.83718	134.68641	史蹟船入川之跡								memorial
+34.83738	134.68956	花の庭					attraction
+34.83777	134.68927	夏木の庭					attraction
+34.83794	134.68898	流れの平庭					attraction
+34.83806	134.68938	茶の庭					attraction
+34.83836	134.68957	苗の庭					attraction
+34.84141	134.68359	くら寿司			fast_food							sushi
+34.83796	134.68800	史蹟姫路城								memorial
+34.84058	134.68853	Jyunisyo pharmacy			pharmacy
+34.84234	134.66479	西源寺			place_of_worship
+34.84717	134.67336	西松屋				clothes
+34.84684	134.67303	シャトレーゼ				pastry
+34.84434	134.67981	なか卯			fast_food
+34.84390	134.67971	コナズ珈琲姫路			restaurant							coffee_shop
+34.84759	134.68407	カフェドムッシュ　新在家店			cafe
+34.84488	134.68667	睦月			restaurant							japanese
+34.84424	134.68810	スリースリー			restaurant
+34.84491	134.68825	たかた			restaurant
+34.84677	134.68850	杵屋 県大前店			restaurant
+34.84503	134.68645	Boulangerir AS				bakery
+34.82920	134.69050	すし宗			restaurant							sushi
+34.82946	134.69054	セブン-イレブン				convenience							24/7	姫路市	南町			65
+34.82954	134.69168	ファミリーマート				convenience							24/7
+34.83310	134.69483	かごの屋			restaurant							japanese
+34.83389	134.69315	黒田書店				books
+34.82957	134.68978	イタリアン酒場バル			pub
+34.82958	134.68993	水都の宴			pub
+34.83008	134.69008	串カツ屋			restaurant
+34.83183	134.69069	信州屋			fast_food
+34.83192	134.69074	もぐらや			restaurant
+34.83222	134.69081	Gセブン			cafe
+34.83230	134.69083	かもめ屋			restaurant
+34.83266	134.69095	上高地			restaurant
+34.83234	134.69108	東来春			restaurant							chinese	Mo-Tu off; We-Su 11:00-17:00
+34.83301	134.69136	赤船堂漢方薬局			pharmacy
+34.83352	134.69127	けいこ			cafe
+34.83420	134.69169	鷺庵			restaurant
+34.83446	134.69142	さくらさく			cafe
+34.83526	134.69237	夢そだち たまごや			restaurant
+34.83527	134.69242	垣内商店				supermarket
+34.83530	134.69230	アンテナショップ・レガーレ			restaurant							japanese
+34.83545	134.69198	高田の馬場				gift
+34.83407	134.69319	美津和電器				electronics
+34.83327	134.69294	武将カフェ二の丸			cafe
+34.83313	134.69292	薩摩屋					gallery
+34.83548	134.69531	城見台公園					viewpoint
+34.83347	134.69183	時代カフェ			cafe
+34.83311	134.69080	M&A			cafe
+34.83203	134.69014	焼肉とよだ			restaurant							yakiniku
+34.83180	134.69008	ルパン			bar
+34.83519	134.69534	鯱								monument
+34.83158	134.69080	浜豊食品			restaurant
+34.83076	134.69053	クリーン薬局			pharmacy
+34.83092	134.68981	やまどり			restaurant
+34.83059	134.68980	トン吉			pub
+34.83034	134.68962	HOSANNA			bar
+34.82996	134.69069	鳥貴族			pub									姫路市	白銀町			20
+34.83229	134.69288	茶房大陸			cafe
+34.83208	134.69209	とんかつ むさし			restaurant
+34.82947	134.69199	ドカ盛り丸十			fast_food							ramen
+34.82966	134.69128	松屋		松屋	fast_food							japanese	24/7	姫路市	駅前町			352 1.2F
+34.83187	134.69265	カフェ・ド・クリエ			cafe							coffee_shop	Mo-Su 07:30-19:30
+34.83402	134.69199	ベーカリー燈			cafe	bakery							10:00-19:00
+34.82926	134.69337	アパホテル					hotel
+34.82921	134.69340	自遊空間			cafe
+34.82995	134.69182	ダイソー				variety_store
+34.83151	134.69254	青丹堂				stationery
+34.83256	134.69268	わたまち調剤薬局			pharmacy
+34.83130	134.69074	うめ野			restaurant
+34.83236	134.69264	きてーな宍粟				gift							10:00-18:00	"Himeji,Hyogo"
+34.83358	134.69501	アニバーサリーギフト				gift
+34.83382	134.69539	射盾兵主神社								monument
+34.83347	134.69497	ヒーリングルーム 石匠煌				jewelry
+34.83247	134.68971	ぶらり地蔵			restaurant
+34.83443	134.69155	焼肉丼				deli
+34.82975	134.69410	紅宝石			restaurant
+34.82966	134.69422	ビジネスホテル 鷺の荘					hotel
+34.83317	134.69315	ひめじガハハゲストハウス					guest_house
+34.83313	134.69313	ampleur				clothes
+34.83309	134.69308	レディースファッション コトブキヤ				clothes
+34.82970	134.69380	明神神社			place_of_worship
+34.83001	134.69236	橋亭			restaurant
+34.82963	134.69191	マツモトキヨシ			pharmacy	chemist
+34.83027	134.69213	やすい				confectionery							09:00-18:45
+34.83027	134.69193	高田屋			restaurant							noodle
+34.83001	134.69164	月の庵			restaurant
+34.83236	134.69493	iSABORTTE!			pub
+34.83165	134.69258	木村家			fast_food
+34.83346	134.69526	血乃池趾								monument
+34.83339	134.69249	おひさまゆうびん舎				books
+34.83393	134.69202	古美術 巧美堂				gift
+34.83242	134.69153	貸衣装 高砂屋				clothes
+34.83194	134.69250	ねぎ蛸			fast_food
+34.83360	134.69325	きむら			pub
+34.83383	134.69356	千姫茶屋			cafe
+34.83367	134.69382	ポムの樹			restaurant
+34.83228	134.69513	キッチンしまだ			restaurant
+34.83093	134.69473	レンタルコスチューム シンデレラ				clothes
+34.83154	134.69546	アロマ			cafe
+34.83149	134.69586	六花亭			cafe
+34.83129	134.69575	とんかつふなこし			restaurant
+34.83121	134.69479	大黒時計店				watches
+34.83043	134.69596	ユーカリ			cafe
+34.83024	134.69551	うめおか				clothes
+34.82936	134.69402	さくら			restaurant
+34.82921	134.69198	鶴亀家			restaurant							ramen
+34.83195	134.69200	ヤマサ蒲鉾				deli							Mo-Su 09:30-19:00
+34.83103	134.69204	喜代八寿司			restaurant
+34.83193	134.69106	みきで				clothes
+34.83230	134.69506	米らあめん ぜん			restaurant							noodle;ramen
+34.83166	134.69264	呉服岩井屋				clothes
+34.83455	134.69105	パリシエ			cafe
+34.83453	134.69121	姫八神茶			cafe
+34.83446	134.69162	拝啓			restaurant
+34.83178	134.69489	珈琲茶屋			cafe
+34.83134	134.69054	明治屋調剤薬局			pharmacy
+34.83333	134.69136	中ノ門跡								memorial
+34.83480	134.69143	姫路藩酒井家家老高須隼人屋敷跡石碑								memorial
+34.83082	134.69477	服飾物ONOYA				clothes
+34.83112	134.69480	吉川商店				clothes
+34.83152	134.69124	えきそば			restaurant							noodle	10:00-18:00
+34.83140	134.69120	ファミリーマート				convenience							24/7
+34.83082	134.69314	麺哲			fast_food							noodle;ramen	"Tu-Sa 11:30-15:00,17:30-21:00; Su 11:30-20:30"
+34.83236	134.69372	ホテルウィングインターナショナル姫路					hotel
+34.82924	134.69193	湘南らぁめん頂			fast_food							ramen
+34.83230	134.69488	Not blue			pub
+34.83347	134.69498	真善美堂				books
+34.83352	134.69499	真善美堂				books
+34.82934	134.69049	新生軒			fast_food							ramen
+34.83405	134.69277	速鳥丸				confectionery
+34.83415	134.69272	CASTELO COFFEE			cafe							coffee_shop
+34.83517	134.69459	兵庫縣姫路護國神社								memorial
+34.83556	134.69468	兵庫縣姫路護國神社								memorial
+34.83553	134.69482	比島散華								memorial
+34.83526	134.69478	詩歌吟詠道 賀堂流碑								memorial
+34.83533	134.69478	鎮魂								memorial
+34.83540	134.69478	鎮魂碑								memorial
+34.83122	134.69311	中華食堂			restaurant							japanese	"Fr-We 11:30-14:30,18:00-21:00"
+34.83141	134.69250	はまもと			cafe								Fr-We 07:00-17:00
+34.83100	134.69237	Ebiya				clothes
+34.83079	134.69228	Fumiya				bag
+34.82945	134.69059	Yakiniku Riki			restaurant							yakiniku
+34.83467	134.69225	ぼんぼり				gift
+34.83016	134.69078	Brisk Stand			restaurant							burger
+34.83269	134.69117	folk				variety_store
+34.83278	134.69116	札の辻								monument
+34.83272	134.69100	MARGUERITE SPOON				bakery
+34.83076	134.69062	甘音屋				confectionery
+34.83160	134.69280	wacca			cafe
+34.82945	134.69229	ホリーズカフェ			cafe
+34.82955	134.69244	ダイワロイネットホテル姫路					hotel
+34.83488	134.69233	Kushiyaki Kobebeef			restaurant							yakitori
+34.83139	134.69388	エグチバッグ袋物店				bag								姫路市	二階町		２１
+34.83135	134.69380	エグチ				clothes								姫路市	二階町		２２
+34.83359	134.69129	Spiceスエヒロ			restaurant							curry
+34.83318	134.69240	特別史跡 姫路城址								memorial
+34.83385	134.69313	たこ焼あずきち			restaurant
+34.82974	134.69040	麺dining だいふく 姫路駅前店			restaurant							ramen		姫路市	白銀町３
+34.82973	134.69040	Plus One				clothes							"Mo,Su off; Tu-Th 12:00-22:00; Fr-Sa 14:00-24:00"	姫路市				65
+34.82974	134.69037	ラーメンステーション 姫路			restaurant							ramen		姫路市				65
+34.82976	134.69027	963			bar
+34.83337	134.69299	Crepe betsubara				confectionery
+34.83158	134.69376	Cafe & Restaurant Kineya			cafe
+34.83363	134.69161	KUUHAKU COFFEE			cafe								We-Mo 11:00-19:00					兵庫県姫路市本町68-42
+34.83343	134.69318	手毬				confectionery
+34.83460	134.69089	Nakazaki Coffee roaster			cafe
+34.83222	134.69259	米粉鯛焼き				confectionery						taiyaki
+34.83082	134.69321	il riccio			restaurant							japanese	Tu-Su 11:30-18:30
+34.83383	134.69053	Don-jon			cafe
+34.82962	134.69133	コメダ珈琲			restaurant								"Mo-Su,PH 07:00-23:00"
+34.83147	134.69407	ONE HOSTEL Himeji					hostel
+34.83232	134.69505	かふぇのんのん			cafe
+34.83032	134.69213	まじめや			pub
+34.83217	134.69510	cloak CANNON				clothes
+34.83170	134.68986	アオババ			restaurant							vietnamese	"Mo-We,Fr-Sa 11:30-14:30,17:30-22:00; Th off; Su 11:30-14:30,17:30-21:00"
+34.83419	134.69152	WholeHouse Himeji					guest_house
+34.83347	134.69247	Vim Vim Curry			restaurant							japanese;curry;
+34.83211	134.69100	井上			restaurant								"Mo-Tu,Th 11:00-14:00; We off; Fr-Su 11:00-14:00,17:30-20:30"
+34.83223	134.69040	和ノ食奏			restaurant							japanese
+34.83211	134.69040	九両			restaurant							chinese
+34.83212	134.69034	ぶらり焼蔵			pub								Mo off; Tu-Su 17:30-22:00
+34.83209	134.69045	ヨコヤマ				toys
+34.83301	134.69005	花そば 料理ゆう			restaurant							japanese
+34.83376	134.69421	Rooftop View of Himeji Castle					viewpoint
+34.83202	134.69078	Tai Yaki Honpo Yuji Do			fast_food
+34.82993	134.69178	Yellow Submarine				games
+34.83349	134.69128	Last One			bar
+34.82993	134.69201	Pilina				fashion_accessories
+34.82984	134.69178	garden				jewelry
+34.83256	134.69113	m&a			cafe
+34.83349	134.69180	kotonaki			cafe
+34.83019	134.69189	Kotobukiya Club				cosmetics
+34.83422	134.69157	5W2H			cafe							coffee_shop
+34.83340	134.69184	Yamato			cafe
+34.82925	134.69159	Flimiya				bag
+34.82994	134.69070	バーガーキング			fast_food							burger
+34.82978	134.69199	Borboss				fashion_accessories
+34.82967	134.69173	echo				clothes
+34.83089	134.69214	ドトールコーヒーショップ			cafe							coffee_shop
+34.83061	134.69224	jolisac				fashion_accessories
+34.83034	134.69186	Nakajima				shoes
+34.83118	134.69221	ローソン				convenience
+34.83348	134.69187	Darbar			restaurant							indian
+34.83401	134.69694	播磨国総社 射楯兵主神社			place_of_worship
+34.83357	134.69718	ダイニング珈琲 和			cafe
+34.83427	134.69829	人形のモリシゲ				toys
+34.83379	134.70072	ラマーマン			restaurant
+34.83409	134.70083	悠				deli
+34.83361	134.70237	魚佐寿司			restaurant
+34.83306	134.70164	あした葉			restaurant
+34.83289	134.69975	善導寺			place_of_worship
+34.83339	134.69892	園登寺			place_of_worship
+34.83307	134.69684	元祖招福			fast_food							noodle
+34.83095	134.69672	割烹森富			restaurant
+34.83027	134.69672	人形の店かすが				toys
+34.83372	134.69696	撫でみみづく			place_of_worship					memorial
+34.83405	134.69714	大塚徹「北海の蟹」歌碑								memorial
+34.83412	134.69713	五十嵐播水 句碑								memorial
+34.83387	134.69700	狛犬(あ)								monument
+34.83384	134.69708	神馬								monument
+34.83387	134.69688	狛犬(ん)								monument
+34.83405	134.69719	昭和復興の記念碑								memorial
+34.83393	134.69740	鬼石								memorial
+34.83393	134.69731	新命碑								memorial
+34.83405	134.69681	幸乃鐘								memorial
+34.83525	134.69843	内京口門跡								memorial
+34.83255	134.70024	Brazil			cafe								Mo-Sa 07:30-18:00
+34.83374	134.70021	ファミリーマート				convenience
+34.83253	134.69837	憩いの湯			public_bath			sauna
+34.83105	134.69648	セブン-イレブン				convenience
+34.83217	134.70022	カフェ・ハッチ			cafe								"Mo-Th,Sa-Su 07:30-18:00; Fr off"
+34.83119	134.70162	浜さき			restaurant							ramen	"Mo-Tu,Fr-Su 11:30-14:00; We-Th off"
+34.83697	134.69505	インコ					attraction
+34.83705	134.69506	インコ					attraction
+34.83713	134.69509	インドクジャク					attraction
+34.83642	134.69556	シマウマ					attraction
+34.83676	134.69426	アカカンガルー					attraction
+34.83751	134.69451	ラクダ					attraction
+34.83761	134.69430	カバ					attraction
+34.83636	134.69347	世界遺産 姫路城								memorial
+34.83651	134.69489	観覧車					attraction
+34.83678	134.69220	千姫ぼたん園石碑								monument
+34.83708	134.69158	公園中心のモニュメント								monument
+34.83792	134.69386	歩兵第十連隊後碑								memorial
+34.83681	134.69520	エゾヒグマ					attraction
+34.83680	134.69529	ライオン					attraction
+34.83797	134.69373	下山里展望台開設記念碑								memorial
+34.83785	134.69194	鷺庵								monument
+34.83735	134.69579	小鳥の丘					attraction
+34.83791	134.69575	アニメランド					attraction
+34.83823	134.69585	魔法の城					attraction
+34.83834	134.69605	コーヒーカップ					attraction
+34.83829	134.69588	びっくりハウス					attraction
+34.83843	134.69597	バッテリーカー					attraction
+34.83840	134.69381	上山里					viewpoint
+34.83956	134.69539	光花石碑								memorial
+34.83969	134.69544	秋千烈遺								memorial
+34.83726	134.69447	ホッキョクグマ					attraction
+34.83601	134.69483	桜見所					viewpoint
+34.83724	134.69491	アフリカタテガミヤマアラシ					attraction
+34.83719	134.69491	アライグマ					attraction
+34.83690	134.69449	カピバラ					attraction
+34.83699	134.69490	タンチョウ					attraction
+34.83740	134.69422	チンパンジー					attraction
+34.83715	134.69491	ニッポンアナグマ					attraction
+34.83660	134.69448	フラミンゴ					attraction
+34.83709	134.69490	ホンドキツネ					attraction
+34.83712	134.69490	ホンドタヌキ					attraction
+34.83704	134.69541	マゼランペンギン					attraction
+34.83680	134.69448	ワラビー					attraction
+34.83774	134.69602	ダチョウ					attraction
+34.83880	134.69560	公德								memorial
+34.83881	134.69580	国土復興記念碑								memorial
+34.83885	134.69567	殉職警官顕彰碑								memorial
+34.83759	134.69565	ゾウ					attraction
+34.83746	134.69596	アナホリフクロウ					attraction
+34.83752	134.69598	アメリカワシミミズク					attraction
+34.83749	134.69597	オオコノハズク					attraction
+34.83751	134.69598	オオバズク					attraction
+34.83744	134.69595	シロフクロウ					attraction
+34.83747	134.69596	メンフクロウ					attraction
+34.83987	134.69582	姫路神社			place_of_worship
+34.83758	134.69602	オジロワシ					attraction
+34.83705	134.69448	サバンナモンキー					attraction
+34.83702	134.69448	ニホンザル					attraction
+34.83699	134.69449	ブラッザグェノン					attraction
+34.83793	134.69610	モルモット					attraction
+34.83867	134.69543	合坂								castle
+34.83670	134.69055	好古堂跡								monument
+34.83628	134.69010	デイリーヤマザキ				convenience
+34.84066	134.69250	北勢隠門跡								ruins
+34.84116	134.69289	白鷺城回想の賦								memorial
+34.83609	134.69292	史跡姫路城								memorial
+34.83625	134.69011	大手門茶屋			restaurant
+34.83932	134.69038	姫山公園								memorial
+34.83808	134.69036	活水軒			restaurant							japanese	Mo-Su 10:00-16:00
+34.83733	134.68998	竹の庭					attraction
+34.83758	134.69024	築山池泉の庭					attraction
+34.83769	134.68965	松の庭					attraction
+34.83842	134.69024	御屋敷の庭					attraction
+34.83954	134.69354	二の櫓								memorial
+34.83885	134.69228	中村大佐顕彰碑								memorial
+34.83876	134.69486	姫路城大天守 西心柱二代目檜								memorial
+34.83861	134.69384	お菊井戸								memorial
+34.83951	134.69465	長壁神社遺趾								memorial
+34.83719	134.69032	都市公園コンクール　建設大臣賞								memorial
+34.83700	134.69019	好古園								memorial
+34.83753	134.69608	Castle with reflection					viewpoint
+34.83746	134.69518	Castle Viewpoint					viewpoint
+34.83750	134.69580	Himeji Zoo					zoo
+34.83831	134.69135	Western Bailey Corridor					museum
+34.83724	134.69014	ししおどし					attraction
+34.83763	134.68986	好古園歴史展示室					museum
+34.84094	134.69589	光輝								monument
+34.84084	134.69600	Himeji Municipality 100th Anniversary 1989								memorial
+34.84112	134.69687	兵庫県立歴史博物館					museum						Tu-Su 10:00-17:00
+34.83938	134.69648	姫路市立美術館		姬路市立美術館			museum
+34.83823	134.69621	リスザル					attraction
+34.84004	134.70087	ホルモン竜			restaurant							barbecue
+34.84181	134.69869	東部中濠保存整備工事完工記念								memorial
+34.83759	134.69941	史蹟姫路城 中濠								memorial
+34.83403	134.70514	京口							station
+34.82934	134.70839	街かど屋			restaurant
+34.83121	134.70397	maid cafe Beauty Beast			cafe
+34.83124	134.70387	メンレディー			cafe
+34.83118	134.70406	金豚			restaurant							noodle;ramen
+34.83268	134.70272	河合惣兵衛邸跡								monument
+34.83042	134.70821	町田商店			restaurant							ramen
+34.82925	134.70934	味園			restaurant							barbecue
+34.84117	134.70334	ナカザキ（豆の販売のみ）			cafe
+34.84297	134.69671	史蹟 姫路城 中濠								memorial
+34.84243	134.69931	katten café			cafe
+34.84244	134.69921	café salon de kei			cafe
+34.84841	134.70287	正願寺			place_of_worship
+34.84402	134.70955	最明寺			place_of_worship
+34.81575	134.66265	玉手北公園						park
+34.81428	134.66146	大年神社			place_of_worship
+34.81190	134.66191	玉手団地第一公園						park
+34.81877	134.65968	ディスカウントドラッグコスモス				chemist
+34.82314	134.66186	法輪寺			place_of_worship
+34.81236	134.66453	ジョリーパスタ姫路中地店			restaurant							italian
+34.81442	134.66763	中地天神公園						park
+34.81295	134.66483	とりでん中地店			restaurant							japanese
+34.81462	134.66633	SPORTS DEPO				sports
+34.81009	134.67469	たいこ弁当			restaurant							japanese
+34.81601	134.67841	ドラッグアルカ			pharmacy
+34.81030	134.67765	亀山御坊本徳寺			place_of_worship
+34.81026	134.68126	ジャパン				variety_store
+34.81143	134.68194	ケンタッキーフライドチキン			fast_food
+34.81032	134.68226	ローソン				convenience							24/7
+34.81399	134.68728	運河公園						park
+34.82039	134.66427	町坪中公園						park
+34.81860	134.66572	中地早瀬公園						park
+34.82187	134.67417	姫路市平和資料館					museum
+34.82748	134.67608	冑山公園						park
+34.82258	134.67496	太平洋戦全国戦災都市空爆死没者慰霊塔								memorial
+34.82120	134.67395	手柄山平和公園						park					24/7	姫路市		西延末	440
+34.82682	134.66575	岡田北公園						park
+34.81864	134.67777	ジョーシン				electronics
+34.81734	134.68477	松屋			fast_food							beef_bowl	24/7	姫路市	安田	3		119
+34.81890	134.68553	星乃珈琲店			cafe
+34.82069	134.68929	姫路キヤッスル グランヴィリオホテル					hotel
+34.82917	134.68787	東横イン					hotel
+34.82372	134.68143	むらぶち公園						park
+34.82857	134.68675	焼肉 千山閣			restaurant							焼肉
+34.82765	134.68340	ローソン				convenience
+34.82424	134.68752	リッチモンドホテル姫路					hotel										2	7
+34.81718	134.69727	市川西第一公園						park					24/7	姫路市		北条永良町	184	3
+34.82630	134.69741	キャスティ21公園						park
+34.82733	134.69107	ピオレ姫路				mall							10:00-21:00
+34.82762	134.69086	キャッスルガーデン						park
+34.82742	134.69252	ホテルモントレ姫路					hotel							姫路市	駅前町	188	1
+34.82847	134.69506	コンフォートホテル姫路					hotel
+34.82475	134.69057	ドーミーイン姫路					hotel
+34.82536	134.69230	ヴィアイン姫路					hotel							姫路市	南駅前町			33-1
+34.82725	134.69377	テラッソ姫路				mall
+34.82872	134.69002	姫路山陽百貨店				department_store							Mo-Su 09:45-19:00
+34.82849	134.68994	山陽百貨店				department_store
+34.82689	134.70560	マックスバリュ				supermarket
+34.82648	134.70511	Can Do				supermarket								姫路市		4丁目	36
+34.84178	134.66021	ローソン				convenience
+34.84850	134.66213	高岳神社			place_of_worship									姫路市	西今宿	8丁目	5	8
+34.83019	134.66530	西庄南スポーツ広場						park
+34.83161	134.66787	前川公園						park
+34.83146	134.67497	ガスト			restaurant
+34.83113	134.67492	はなまるうどん			restaurant	deli						noodle
+34.83208	134.67266	土山スポーツ公園						park
+34.83245	134.67271	土山公園						park
+34.83185	134.67510	ケンタッキーフライドチキン			fast_food							chicken
+34.83037	134.67046	かみやなぎ公園						park
+34.84076	134.66989	ゆめタウン				supermarket							24/7
+34.83423	134.67645	A－プライス姫路店				supermarket
+34.83574	134.67239	マックスバリュ南今宿店				supermarket								姫路市	南今宿	1	13
+34.83959	134.66790	伊豆原家住宅								building
+34.83752	134.66820	今宿団地第一公園						park
+34.83867	134.67037	福居家住宅								building
+34.83664	134.67025	五反山公園						park
+34.83438	134.67920	琴陵公園						park
+34.83252	134.68928	伊勢屋本店				confectionery
+34.83014	134.68922	グリーンホテル立町					hotel
+34.83346	134.68896	ロイヤルホスト			restaurant
+34.83193	134.68887	森重			restaurant
+34.83208	134.68845	ローソン				convenience							24/7
+34.83044	134.68745	ホテルアベスト姫路					hotel
+34.83033	134.68629	お菊神社			place_of_worship
+34.83005	134.68623	十二所神社			place_of_worship
+34.83068	134.68638	光源寺			place_of_worship
+34.83168	134.68330	姫路シティホテル					hotel
+34.83085	134.68910	城南公園						park
+34.82937	134.68885	ホテルリブマックス					hotel
+34.83799	134.68959	好古園						garden					Sep 01-May 31 Mo-Su 09:00-17:00; Jun 01-Aug 31 Mo-Su 09:00-18:00; Dec 29-Dec 30 off
+34.84214	134.68931	Otokoyama Haisuiike Park						park
+34.83396	134.68295	船場本徳寺			place_of_worship
+34.83819	134.68920	双樹庵			cafe							teahouse	Mo-Su 12:00-16:00
+34.83865	134.68683	高田神社			place_of_worship
+34.84180	134.68931	雄徳山八幡宮			place_of_worship
+34.83797	134.68464	景福寺			place_of_worship
+34.84832	134.67301	マクドナルド			fast_food							burger
+34.84852	134.67072	ユニクロ				clothes
+34.84705	134.67023	姫路バプテスト教会			place_of_worship
+34.84710	134.67272	CoCo壱番屋			restaurant							curry
+34.84784	134.67308	丸亀製麺姫路辻井			restaurant							noodle
+34.84765	134.67819	ヤマダストアー				supermarket
+34.84744	134.68530	ザグザグ			pharmacy
+34.84765	134.68488	かな福			restaurant							japanese;udon
+34.84892	134.68600	新在家公園						park
+34.83016	134.69180	サンドラッグ			pharmacy	chemist
+34.82930	134.69005	メリーポピンズ			restaurant
+34.82943	134.69011	大衆食堂 福十			restaurant
+34.83217	134.69237	ボンマルシェ				supermarket							Mo-Su 08:00-21:00
+34.83184	134.69248	平和堂スポーツ				sports								兵庫県姫路市				67
+34.83186	134.69274	平野時計本店				watches
+34.83146	134.69295	梅岡				clothes
+34.83445	134.69166	vert				confectionery
+34.83336	134.69252	ブックカフェギャラリー Quiet Holiday				books
+34.83251	134.69371	ホテルウイング姫路					hotel							姫路市		錦町
+34.83230	134.69021	オクノ				jewelry
+34.83147	134.68995	長壁神社			place_of_worship
+34.83164	134.69346	マツヤ洋品店				clothes
+34.83162	134.69378	ことぶきや				bag
+34.83162	134.69371	ヒツジヤ				clothes
+34.83224	134.69518	ちから餅			restaurant							japanese
+34.83147	134.69334	しまむら				clothes
+34.83145	134.69442	のだや人形店				toys
+34.83133	134.69391	和田書店				books
+34.83171	134.69479	BISTROT ZEBRA			restaurant
+34.83134	134.69387	エグチバッグ袋物店				bag								姫路市	二階町		２１
+34.83214	134.69001	オクノ				jewelry
+34.83102	134.69478	山崎屋				confectionery
+34.83151	134.69501	Bar necco			bar
+34.83076	134.69472	Jack Clothing Supply				clothes
+34.83119	134.69455	呉服山村				clothes
+34.83151	134.69484	タックメイト谷田				supermarket
+34.83305	134.69535	姫路モノリス			events_venue					building				姫路市		総社本町	115
+34.83375	134.69551	若獅子			restaurant									姫路市		総社本町	195	2
+34.83374	134.69670	恵美酒社 住吉社			place_of_worship
+34.83407	134.69749	案内社八幡宮			place_of_worship
+34.83411	134.69739	戸隠社			place_of_worship
+34.83408	134.69780	祖霊社			place_of_worship
+34.83405	134.69761	長壁神社			place_of_worship
+34.83408	134.69773	姫道天神社			place_of_worship
+34.83411	134.69743	稲荷社			place_of_worship
+34.83372	134.69656	車祓所			place_of_worship
+34.83409	134.69755	粟嶋社			place_of_worship
+34.83468	134.69943	お料理今熊			restaurant
+34.83273	134.69754	仕出し金熊			restaurant							japanese
+34.83459	134.69909	かわばた			cafe
+34.83386	134.69865	大矢電器				electronics
+34.83310	134.70031	好竹神社			place_of_worship
+34.83365	134.69956	妙行寺			place_of_worship
+34.83364	134.70144	本店かもめ屋			restaurant
+34.83413	134.70199	シロノシタゲストハウス					hostel
+34.83362	134.69743	和ダイニング三日潮			restaurant
+34.83382	134.69750	厳島社			place_of_worship
+34.83184	134.70150	下寺公園						park					24/7
+34.83571	134.69461	兵庫縣姫路護國神社			place_of_worship
+34.83795	134.69611	ふれあい広場						park
+34.83635	134.69613	東御屋敷公園						park
+34.83542	134.69530	城見台公園						park
+34.84157	134.69538	シロトピア記念公園						park
+34.83933	134.69402	姫路城		姬路城						castle			Sep 01-Apr 26 Mo-Su 09:00-16:00; Apr 27-Aug 31: Mo-Su 09:00-17:00	Himeji				68
+34.83725	134.69181	千姫ぼたん園						garden
+34.83901	134.69386	備前丸						park
+34.84095	134.69060	手作り豆腐 藤本豆腐店				deli							Mo-Sa 10:00-16:00
+34.84005	134.69337	姫山公園						park
+34.83692	134.69998	小松原豆腐店				deli
+34.83841	134.70059	天理教大路分教会			place_of_worship
+34.83787	134.70191	ザグザグ			pharmacy
+34.84050	134.70891	湯ったりハウス			public_bath
+34.84107	134.70326	天理教			place_of_worship
+34.84464	134.69935	雲松寺			place_of_worship
+34.85006	134.69538	城北本町公園						park
+34.85017	134.70118	桑原神社			place_of_worship
+34.20942	132.96072	山陽新幹線		山阳新干线					station
+34.83896	134.69428	姫路公園						park
+34.84175	134.68770	望景亭								building
+34.83719	134.69519	姫路市立動物園					zoo
