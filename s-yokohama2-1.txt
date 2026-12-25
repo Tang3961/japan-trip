@@ -1,0 +1,1766 @@
+35.40039	139.61718	ハックドラッグ			pharmacy
+35.40031	139.61699	薬局 ナチュラル・メディクス			pharmacy
+35.40016	139.61703	SUZUKIYA				supermarket
+35.40051	139.61592	WEショップいそご 磯子店				second_hand
+35.40058	139.61641	花房薬局			pharmacy
+35.40142	139.61708	大武飯店			restaurant							chinese
+35.40094	139.61734	さっぽろ味噌ラーメン 味の時計台			fast_food							ramen
+35.40111	139.61761	洋風居酒屋 ローザ・ディ・ヴェンティ			pub							italian
+35.40106	139.61770	フードコート コン			fast_food
+35.40111	139.61773	保険調剤 横山薬局			pharmacy
+35.40129	139.61763	居酒屋 安兵衛			pub
+35.40126	139.61751	中華料理 チャイナ・チャイム			pub							chinese
+35.40123	139.61759	焼き鳥 とり花			pub							chicken
+35.40128	139.61770	洋風居酒屋 Sei			pub
+35.40086	139.61751	ぽんぽん			cafe
+35.40078	139.61746	蕎麦 辰味			restaurant							noodle
+35.40068	139.61740	旬のお寿司 茶月			fast_food							sushi
+35.40232	139.61487	マルエツ				supermarket							09:00-22:00	横浜市磯子区磯子3-13-2
+35.40261	139.61534	ハックドラッグ 横浜磯子店			pharmacy								09:00-21:00	横浜市磯子区磯子3丁目13番 ブリリアシティ横浜磯子 Ｋ棟１Ｆ
+35.40175	139.61696	上永谷薬局			pharmacy
+35.40234	139.61496	VILLAGE CAFE 磯子店			cafe								Mo-Su 10:00-19:30
+35.40117	139.61759	ダイソー				variety_store							Mo-Su 09:00-21:00
+35.40084	139.61750	松屋		松屋	fast_food							beef_bowl	Mo-Su 07:00-23:00
+35.40016	139.61673	コメダ珈琲店			cafe							breakfast;cake;coffee_shop;hotdog;ice_cream;pasta;pizza	Mo-Su 07:00-23:00	横浜市		森一丁目	7	10
+35.40058	139.61732	タリーズコーヒー			cafe
+35.40062	139.61572	韓料理夢回廊			restaurant							korean
+35.40014	139.61816	磯子							station
+35.40327	139.61894	鮨処 なかの			restaurant
+35.40299	139.61893	ヤオコー				supermarket							Mo-Su 09:00-21:45
+35.40292	139.61892	セリア				variety_store							Mo-Su 09:00-21:00	横浜市		磯子三丁目	4	23
+35.40297	139.61915	クリエイト			pharmacy
+35.40228	139.61913	美空ひばり生誕記念碑								memorial
+35.40711	139.60214	大岡山眞光寺			place_of_worship
+35.40607	139.60306	黒船見物の丘								memorial
+35.41655	139.60114	Snack 梓			bar
+35.41873	139.60241	ファミリーマート				convenience							24/7	横浜市		大岡三丁目	2	25
+35.41706	139.60167	焼肉　泰山			restaurant
+35.41146	139.60990	ローソン				convenience							24/7
+35.41207	139.60910	笹堀薬局			pharmacy
+35.41094	139.60949	食品館あおば				supermarket							Mo-Su 10:00-20:00	横浜市	岡村	8	9	7
+35.40954	139.61100	ウエルシア薬局			pharmacy	chemist								横浜市	磯子	6	41	23
+35.41227	139.60899	お好み焼き しぐれ			bar							japanese	We-Mo 17:00-23:00
+35.41367	139.60837	セブン-イレブン				convenience								横浜市		岡村五丁目	14	21
+35.41414	139.60865	京急ストア				supermarket
+35.41313	139.60840	ファミリー丸岡				supermarket
+35.41262	139.60907	Miluki				bakery
+35.41240	139.60921	焼肉ホルモン ゆず苑			restaurant							barbecue
+35.41305	139.60650	クリエイトSD				chemist
+35.41598	139.61312	岡村天満宮(Okamura-Tenmangu)			place_of_worship
+35.41809	139.61277	セブン-イレブン				convenience							24/7
+35.42323	139.60163	広島風お好み焼き ぐあんばる亭			restaurant
+35.42329	139.60165	うどん 伊之助			restaurant
+35.42371	139.60188	メイワ薬局			pharmacy
+35.42337	139.60169	ジンギスカン焼 ホルモン焼			restaurant
+35.42341	139.60171	らーめん坦々麺 まえたん			restaurant
+35.42332	139.60156	旬菜と魚 くれば			pub
+35.42353	139.60127	Le message			bar							french	"Th-Mo 12:00-14:30, 18:00-21:00"				4	85
+35.42363	139.60133	ゴルカキッチン インドネパールレストラン			restaurant							curry	"Mo-Su 11:00-15:00, 17:00-22:30"					4-85-15
+35.42373	139.60136	BAR CAROU			bar
+35.42371	139.60150	あいわパン				bakery
+35.42399	139.60162	お好み焼き いなちゃん			restaurant
+35.42435	139.60159	サウナ 天然温泉 中島館			public_bath
+35.42346	139.60099	本場韓国食堂 どやじ			restaurant							korean
+35.42360	139.60101	酒処 玄や			pub
+35.42353	139.60100	パティスリー レリッシュ				confectionery
+35.42381	139.60109	弘寿堂漢方薬局			pharmacy
+35.42367	139.60106	さくら薬局			pharmacy
+35.42398	139.60103	旬菜 かわ田			pub
+35.42428	139.60127	ブティック ハーモニー				clothes
+35.42325	139.60192	海道			pub
+35.42331	139.60190	ベーカリー デューク				bakery
+35.42343	139.60199	でんきのお店 SHALLナカムラ				electronics
+35.42366	139.60211	炭火焼鳥 とりこ			pub							barbecue
+35.42358	139.60207	お宝本舗 えびすや				second_hand
+35.42364	139.60211	ラーメン まさき亭			restaurant							noodle
+35.42355	139.60206	スクール洋品ナカムラ				clothes
+35.42397	139.60226	弘明寺ノ貫			restaurant							ramen	"Mo-Sa 11:00-15:00, 18:00-21:30; Su 11:00-15:00"				4	111
+35.42418	139.60238	中華料理 美味苑			restaurant							chinese
+35.42390	139.60224	鶏笑			pub
+35.42386	139.60222	コーヒー ランチ プチトゥルー			cafe
+35.42458	139.60257	とんかつ割烹 陣屋			restaurant							japanese	We-Mo 11:30-22:00				4	91
+35.42437	139.60246	炭火焼 八剣伝			pub
+35.42542	139.60301	Jazz Live & Session Live House J&B			bar
+35.42350	139.60008	ハセガワ				bag
+35.42351	139.60004	ひよこ薬局			pharmacy
+35.42338	139.60008	地球堂				shoes
+35.42336	139.60105	モスバーガー			fast_food							burger
+35.42340	139.60001	おかしの街 こじま				confectionery
+35.42332	139.60077	OZAWA				jewelry
+35.42326	139.60055	friend				clothes
+35.42340	139.60054	琉二家			restaurant							ramen
+35.42337	139.60057	魚海家			restaurant
+35.42322	139.60058	七輪焼肉 安安			restaurant							barbecue
+35.42323	139.60068	ジャーマンベーカリー FUKUYA			cafe
+35.42322	139.60074	お弁当 惣菜の店 あしな				deli
+35.42333	139.60074	中華料理 広州亭			restaurant							chinese
+35.42327	139.60099	横濱ハット				clothes
+35.42327	139.60095	ほまれや				clothes
+35.42319	139.60089	ジャスミンパレスキッチン			restaurant							vietnamese
+35.42317	139.60100	濱田屋				clothes
+35.42318	139.60096	あいわパン				bakery
+35.42323	139.60114	不二家				confectionery
+35.42320	139.60126	Hosoi				shoes
+35.42325	139.60104	天ぷら ふく うなぎ シバ天			restaurant
+35.42312	139.60117	カラオケ ダンス Helen			bar
+35.42314	139.60110	とんかつ さぼてん			fast_food
+35.42319	139.60133	マリ・クレール				clothes
+35.42311	139.60122	寿司 割烹 はじめ			restaurant
+35.42317	139.60138	スナック モーリ			bar
+35.42307	139.60135	下町のカルビ屋本舗			restaurant							barbecue
+35.42319	139.60130	BENKYODO				clothes
+35.42315	139.60149	MELU CAFE			cafe
+35.42316	139.60143	JEWEL CAFE				second_hand
+35.42304	139.60151	だるま薬局			pharmacy
+35.42310	139.60167	手造り豆腐の店				deli
+35.42310	139.60172	つけ麺らーめん 春樹			restaurant							ramen
+35.42295	139.60180	すき家			fast_food							beef_bowl
+35.42308	139.60181	弘明堂				books
+35.42300	139.60173	関寿し			restaurant							sushi
+35.42329	139.60092	心味			fast_food							chinese
+35.42331	139.60469	ファミリーマート				convenience							24/7	横浜市		大岡二丁目	31	2
+35.42198	139.60185	ローソン				convenience							24/7
+35.42283	139.60213	横浜国立大学工学部 旧横浜高等工業学校発祥の地								memorial
+35.42296	139.60216	鎌倉街道								memorial
+35.42090	139.60173	善然寺			place_of_worship
+35.42192	139.60146	中屋			restaurant							ramen	"Mo-Sa 11:00-14:30, 19:00-23:00"			大岡二丁目	7	1
+35.42252	139.60170	Bar コッコ			bar
+35.42091	139.60121	メイワ薬局			pharmacy
+35.42130	139.60108	とんかつ スズキ			restaurant
+35.42196	139.60149	四季素材 お々岡			pub
+35.42272	139.60176	すし処 いなせ			restaurant							sushi	"Tu-Su 11:00-15:00, 16:30-22:00"			大岡二丁目	3	2
+35.42212	139.60157	ローソン・スリーエフ				convenience							24/7
+35.42134	139.60110	珈琲&食事 ドリーム			cafe
+35.42184	139.60139	かずさ			restaurant
+35.42044	139.60092	カラオケ ドレミ			bar
+35.42278	139.60178	盛光堂 総本舗				confectionery
+35.41990	139.60058	BSNSURF				sports
+35.42109	139.60172	BISTRO INDIGO JAM			pub
+35.42127	139.60172	えんどらん			pub
+35.41897	139.60178	井上電機商会				electronics
+35.42103	139.60171	憩いサロン灯			pub
+35.42086	139.60145	来たろう			pub
+35.41913	139.60188	荒木だるま薬品			pharmacy
+35.41930	139.60185	車屋呉服店				clothes
+35.42048	139.60151	銀の鍵亭			pub
+35.42117	139.60171	ねこ娘とねずみ男			restaurant							steak_house
+35.42180	139.60139	タイ ランド レストラン			restaurant							thai	"We-Su 11:00-15:00, 17:00-21:30; Tu 11:00-15:00"			大岡二丁目	7	1
+35.42309	139.60126	二代目　茂蔵　豆富				deli
+35.42329	139.60206	弘明寺							station
+35.42364	139.60016	柳屋 弘明寺２号店				clothes
+35.43045	139.60448	グラッチェガーデンズ			restaurant
+35.43189	139.60315	串工房 とりあえず			pub
+35.43192	139.60321	和洋季節料理 かなり家			pub
+35.43182	139.60320	中華料理 福隆			restaurant							chinese
+35.43093	139.60397	そば処 中村屋			restaurant							noodle
+35.43025	139.60453	焼肉冷麺 アリラン飯店			restaurant							korean
+35.42680	139.60358	ウサギヤ洋装店				clothes
+35.42676	139.60366	デュエットハウス くに			bar
+35.42734	139.60319	うなぎ蒲焼 丸十			restaurant							japanese
+35.42756	139.60358	ラウンジ 蘭			bar
+35.42569	139.60323	スナック フレンチ			bar
+35.42582	139.60337	自家製天然酵母 こむぎかおるや				bakery
+35.42597	139.60348	炭火焼バル ボスとん			pub							barbecue
+35.42593	139.60348	BAR &DINING REX			bar
+35.42619	139.60378	翠仙			restaurant							chinese
+35.42632	139.60389	韓国風ビビンバ タンタンメン			restaurant							korean
+35.42641	139.60400	中国料理 上海軒			restaurant							chinese
+35.42624	139.60006	旧弘岡橋橋名板								memorial
+35.42627	139.60382	横浜ラーメン 田上家			restaurant							ramen	"We-Mo 11:00-14:30, 17:00-23:00"					3-48
+35.42592	139.60390	塩野商店				supermarket								横浜市	通町
+35.42340	139.61095	横浜中央イエス之御霊教会			place_of_worship
+35.42921	139.60980	ファミリーマート				convenience							24/7	横浜市		宮元町四丁目	86
+35.43005	139.61001	横浜市営地下鉄 第1号車両搬入の地								memorial
+35.42945	139.61073	カシワバ薬局			pharmacy
+35.42985	139.61016	スナック まどか			bar
+35.42934	139.61056	蕎麦処 太田屋			restaurant
+35.42978	139.61025	台湾服飾				clothes
+35.43005	139.61126	濱倶楽部			bar
+35.42936	139.61037	ネパールインドレストラン アンナプルナ			restaurant							indian;ネパール料理
+35.42956	139.61029	濱うさぎ				confectionery
+35.42914	139.61008	海射人			restaurant
+35.43007	139.61074	パン工房 麦わら				bakery
+35.42981	139.61100	中華料理 太田楼			restaurant
+35.42916	139.60999	ミルク				clothes
+35.42971	139.61109	恵海			pub
+35.43020	139.61088	養老乃瀧			pub
+35.43059	139.61008	居酒屋 佳仙			pub
+35.42777	139.60615	すき焼き 村越			restaurant
+35.42898	139.60785	STORE GO GO				clothes
+35.42795	139.60592	BEZ RECORD			bar
+35.42782	139.60588	YASUKAWA				electronics
+35.42790	139.60582	Kitchen Ren's			restaurant
+35.43073	139.61048	リヨン			bar
+35.42967	139.60903	スナック 風船			bar
+35.43025	139.61002	ファミリーマート				convenience							24/7	横浜市		宮元町三丁目	46	2
+35.42928	139.60745	パン工房しゃるる				bakery
+35.43074	139.60991	中国料理 珠海			restaurant							chinese
+35.43091	139.60927	スナック オアシス			bar
+35.42909	139.60656	カラオケ 南南			bar
+35.43109	139.60918	日本キリスト教団 蒔田教会			place_of_worship
+35.42715	139.60519	和風らーめん 味のほうさく			restaurant							noodle
+35.42762	139.60600	沖縄そば てぃあんだー			restaurant							noodle
+35.42719	139.60526	家庭料理居酒屋 だんらん			pub
+35.43014	139.61004	そば処 花月			restaurant							noodle
+35.42964	139.60936	インド料理店 チャイ			restaurant							indian
+35.42962	139.60930	細井電機商会				electronics
+35.42871	139.60781	へんな洋食屋			restaurant
+35.42821	139.60699	中華料理 隆中			restaurant							chinese
+35.43056	139.61062	まゆみ薬局			pharmacy
+35.42862	139.61099	辰巳の門					information			memorial
+35.42703	139.60845	生岳霊神								memorial
+35.42839	139.60783	大橋薬局			pharmacy
+35.43056	139.61110	まいばすけっと				supermarket
+35.42821	139.60758	横浜屋				supermarket
+35.42965	139.60985	Abeem			bar
+35.42960	139.60976	まえだ			pub
+35.42951	139.60966	ちび丸			pub
+35.42943	139.60954	手焼きせんべい 雷神堂				confectionery						japanese
+35.42913	139.60906	蒔田飯店			restaurant							chinese
+35.42846	139.60794	たっちゃん亭			pub
+35.43115	139.60988	遠野			pub
+35.43186	139.61080	Cafe Kimagure			cafe
+35.43048	139.60930	まいばすけっと				supermarket
+35.42991	139.60998	蒔田							station
+35.43109	139.61134	TIES			restaurant
+35.43062	139.61069	まいばすけっと				supermarket
+35.43085	139.61020	すし冨			restaurant
+35.43154	139.60879	プラザ薬局			pharmacy
+35.43164	139.60866	KEY'S CAFE			cafe
+35.43170	139.60874	ダイソー				variety_store
+35.43175	139.60881	くら寿司			fast_food							sushi
+35.43181	139.60880	ライフ				supermarket
+35.43203	139.61316	ローソンストア100				convenience
+35.43161	139.61332	喜代鮨			restaurant
+35.43139	139.61306	フローレス タカハシ				clothes
+35.43121	139.61300	トイボックス サンタ				toys
+35.42998	139.61362	小料理 やきとり ふじの			pub							barbecue
+35.43001	139.61363	もつ焼き 幸大			pub							barbecue
+35.43004	139.61361	Patisserie confisieri PHILIPPO				confectionery
+35.43071	139.61353	焼鳥 のんき			pub							barbecue
+35.43012	139.61361	そば処 遠州屋			restaurant							noodle
+35.43050	139.61356	BAKERY アズマ				bakery
+35.43158	139.61316	鉄板 お好み焼き 美丁			restaurant
+35.43160	139.61314	ホルモン焼き 元気			pub							barbecue
+35.43168	139.61323	呑喰処 とわ			pub
+35.43194	139.61303	オリジン弁当			fast_food							japanese
+35.43180	139.61229	ドラッグ　セイムス				chemist
+35.43140	139.61176	長崎ちゃんぽんの店 雲仙			restaurant							noodle
+35.43054	139.61709	まいばすけっと				supermarket
+35.42952	139.61236	セブン-イレブン				convenience
+35.42973	139.61266	ローソンストア100				convenience
+35.43154	139.61244	セブン-イレブン				convenience
+35.43111	139.61188	すき家			fast_food							beef_bowl
+35.43104	139.61177	つけ麺はるき			restaurant							ramen
+35.43177	139.61732	コーヒー＆お食事　睦			cafe
+35.42960	139.61731	シャルロット　キミツヤ				bakery
+35.42967	139.61704	スリーアローズ			restaurant							curry
+35.42992	139.61140	居酒屋　じゃぱ亭　横濱			pub
+35.42947	139.61248	炭火焼鳥　べじたぶう			restaurant							barbecue
+35.42967	139.61246	焼肉 天龍			restaurant							barbecue
+35.42853	139.61552	魚末			restaurant							seafood
+35.42974	139.61286	CITY PUB まこ			bar
+35.42990	139.61573	ローソン				convenience								横浜市	東蒔田町		18	4
+35.42983	139.61693	きそば　福しま			restaurant							noodle
+35.42985	139.61620	スナック TaMa			bar
+35.42975	139.61428	下忠			pub
+35.42962	139.61743	中央マート				supermarket
+35.42989	139.61392	居酒屋 しまのねっこ			pub
+35.42976	139.61740	岩田屋豆腐				deli
+35.42975	139.61322	廣東楼			restaurant							chinese
+35.42975	139.61340	文具のさくら堂				stationery
+35.42991	139.61271	異酒屋　伽寧舎			pub
+35.42991	139.61267	鮨　わかし			restaurant							sushi
+35.43179	139.61722	横浜ウィークリー第1吉野町店 Yokohama Weekly Yoshimocho					guest_house											1-17-6
+35.43168	139.61183	アウトレットショップ　まいた館				second_hand
+35.42974	139.61760	BistroCafeFiore			cafe
+35.43045	139.61203	古本屋しろくま堂				books							Mo-Su 10:00-19:00
+35.43297	139.60204	CoCo壱番館			restaurant							curry
+35.43272	139.60254	オリジン弁当			fast_food							japanese
+35.43433	139.60058	やきとり ひろちゃん			restaurant
+35.43371	139.60156	マクドナルド			fast_food							burger
+35.43279	139.60109	ファミリーマート				convenience							24/7	横浜市		井土ヶ谷中町	157
+35.43315	139.60115	チャイナ飯店			restaurant							chinese
+35.43338	139.60476	おしゃれ泥棒			bar
+35.43337	139.60470	スナック ふーみん			bar
+35.43329	139.60450	文太郎			pub
+35.43301	139.60330	CAFETERIA ACO			restaurant
+35.43226	139.60287	湘南 丼丸			fast_food
+35.43209	139.60299	とんかつ さくらい			restaurant
+35.43382	139.60151	松屋		松屋	fast_food							beef_bowl
+35.43379	139.60152	sunkus				convenience
+35.43361	139.60162	ハックドラッグ			pharmacy
+35.43354	139.60157	のみくい処 お富			pub
+35.43354	139.60207	マツモトキヨシ			pharmacy
+35.43284	139.60207	寿司とうまいもん いっ笑			pub
+35.43277	139.60261	きそば 天丼 大むら			restaurant							noodle
+35.43368	139.60387	ミュージックパブ れもん			bar
+35.43311	139.60339	井土ケ谷薬局			pharmacy
+35.43314	139.60343	パブ スナック ひまわり			bar
+35.43644	139.60380	妙法寺			place_of_worship
+35.43224	139.60311	岳陽楼			restaurant							chinese
+35.43262	139.60143	あけぼの薬局			pharmacy
+35.43222	139.60006	レディースショップ のま				clothes
+35.43230	139.60159	サミット				supermarket
+35.43231	139.60201	TOKIWA-AN				confectionery
+35.43257	139.60353	HORIZON			place_of_worship
+35.43291	139.60113	サカミ文房具				stationery
+35.43390	139.60147	和来			pub
+35.43373	139.60147	はなの舞			pub
+35.43329	139.60121	MA			restaurant
+35.43259	139.60223	Ando				shoes
+35.43311	139.60478	Rythm			bar
+35.43393	139.60054	井土ヶ谷							station
+35.43286	139.60247	さくら薬局			pharmacy
+35.43363	139.60308	マルエツ				supermarket
+35.43445	139.61111	ガールズバー ハマジェンヌ			restaurant
+35.43573	139.61061	いさぎや				stationery
+35.43530	139.60950	フジタ郁文堂				stationery
+35.43549	139.60862	大光寺			place_of_worship
+35.43547	139.60836	水天宮			place_of_worship
+35.43491	139.60846	手作りパンの店 グリーンキャビン				bakery
+35.43464	139.60772	中国料理 老孫家			restaurant							chinese
+35.43392	139.60608	WEショップみなみ				second_hand
+35.43310	139.60497	カラオケ スナック 押し花			bar
+35.43325	139.60510	ローソンストア100				convenience
+35.43341	139.60585	セブン-イレブン				convenience
+35.43403	139.60720	ローソン				convenience
+35.43451	139.60814	ラーメン やおや			fast_food							ramen
+35.43280	139.60485	鉄板焼きイタリアン VERDURA			restaurant							italian
+35.43274	139.60495	うどんそば 長寿庵			restaurant							noodle
+35.43301	139.60566	かくれ味処 藤			pub
+35.43331	139.60593	救世軍			place_of_worship
+35.43214	139.60660	井土ヶ谷事件の跡								memorial
+35.43381	139.60645	ウチマサラ			restaurant							curry
+35.43548	139.60840	杉山神社			place_of_worship
+35.43420	139.60804	佛立寺			place_of_worship
+35.43728	139.60702	大原隧道								memorial
+35.43214	139.60619	ニューおりーぶ			bar
+35.43211	139.60641	焼菓子　キミドリ				confectionery
+35.43400	139.60697	駄菓子屋ばあば				confectionery
+35.43243	139.61303	ジョナサン			restaurant							italian;japanese
+35.43686	139.61462	オリジン弁当			fast_food							japanese
+35.43626	139.61360	マクドナルド			fast_food							burger
+35.43693	139.61473	セブン-イレブン				convenience							24/7	横浜市		南太田一丁目	6	13
+35.43673	139.61442	丸亀食堂			restaurant							japanese
+35.43638	139.61385	喫茶トミー			cafe
+35.43735	139.61289	常照寺			place_of_worship
+35.43689	139.61419	炭火焼やきとり工房			restaurant							barbecue
+35.43714	139.61458	珈琲ぱぁら〜泉			cafe
+35.43719	139.61457	とと			restaurant
+35.43723	139.61441	カッセルカフェ				bakery
+35.43658	139.61420	味香苑			restaurant							chinese
+35.43664	139.61425	南苑			restaurant							barbecue
+35.43566	139.61417	梅の木			restaurant							noodle
+35.43572	139.61240	焼鳥食堂まさむね			restaurant							barbecue
+35.43720	139.61435	立ち呑み処 ころりん亭			bar
+35.43727	139.61447	スナック萩			bar
+35.43661	139.61428	もんじゃ小町			fast_food							pizza
+35.43622	139.61395	ブティックCANAL				boutique
+35.43460	139.61617	まいばすけっと				supermarket							07:00-24:00
+35.43465	139.61640	ファミリーマート				convenience
+35.43461	139.61658	おこのみ もんじゃ 宴家			fast_food							japanese
+35.43485	139.61712	中国料理 南昌飯店			restaurant							chinese
+35.43493	139.61735	すき家			fast_food							japanese
+35.43500	139.61756	コーヒーの店 えみ			cafe
+35.43506	139.61773	小料理 つどい			pub							japanese
+35.43554	139.61774	セブン-イレブン				convenience
+35.43669	139.61774	たぐち屋			restaurant
+35.43684	139.61766	炭火やきとり 大黒家			pub
+35.43712	139.61754	支那そば 流星軒			fast_food							ramen	"11:30-14:30, 18:00-21:00"	横浜市		日枝町4丁目	97	2
+35.43855	139.61678	マツモトキヨシ			pharmacy
+35.43777	139.61606	りんどう薬局			pharmacy
+35.43599	139.61377	パシオス				clothes
+35.43813	139.61621	小料理 安兵衛			pub							japanese
+35.43745	139.61426	名代寿司 久月			restaurant							sushi
+35.43804	139.61384	清水ヶ丘協会			place_of_worship
+35.43845	139.61548	茶房みき			cafe
+35.43829	139.61537	和菓子処 三吉野				confectionery						japanese
+35.43793	139.61501	日本酒処 友膳			pub							japanese
+35.43773	139.61475	和みの城 ChaCha			bar
+35.43769	139.61465	熊澤紙袋店				stationery
+35.43660	139.61321	ハート薬局			pharmacy
+35.43592	139.61502	調剤薬局ミナミファーマシー			pharmacy								"Mo-Fr 09:00-18:00; Sa 09:00-15:00; Su,PH off"
+35.43401	139.61171	おでん屋　遊			pub
+35.43340	139.61148	お好み焼き ふくみ			restaurant
+35.43335	139.61182	炭火焼肉 我家			pub							barbecue
+35.43325	139.61188	月島もんじゃ お好み焼き 花之木			restaurant
+35.43293	139.61218	居酒屋 あうん			pub							japanese
+35.43289	139.61221	中華料理 平安			restaurant							chinese
+35.43283	139.61226	洋風酒場 まっちゃげ			pub
+35.43279	139.61229	お好み もんじゃ じんや			restaurant
+35.43269	139.61239	中華そば・ふじ田			restaurant							noodle		横浜市	宿町	1	18番地
+35.43254	139.61218	もんじゃ お好み焼き 麦家			restaurant
+35.43237	139.61233	ファミリーマート				convenience
+35.43380	139.61537	和食レストラン 夢庵			restaurant								10:00-01:00
+35.43230	139.61444	仙寿堂薬局			pharmacy
+35.43208	139.61390	そば処 増家			restaurant
+35.43281	139.61423	酒処 花飛舎			pub
+35.43291	139.61430	広東菜館 翠葉			restaurant							chinese
+35.43237	139.61366	焼き鳥・とり９			pub									横浜市	宮元町	1	23-6
+35.43311	139.61452	本家 かまどや			restaurant
+35.43316	139.61459	中華家庭料理 雲海			restaurant							chinese
+35.43237	139.61218	BRASSERIE LA MARMITE			restaurant
+35.43303	139.61137	cafe and restaurant ルシェール			restaurant
+35.43789	139.61785	FREE BIRDS			bar
+35.43715	139.61693	瑞延寺			place_of_worship
+35.43589	139.61642	敷島あられ 嵯峨乃家本店				confectionery
+35.43623	139.61755	snack むーんばりー			bar
+35.43802	139.61601	エビン			restaurant							curry
+35.43238	139.61608	いなげや				supermarket
+35.43442	139.61653	pequena area				sports
+35.43465	139.61775	居酒屋 いのうえ			pub
+35.43538	139.61611	苦難除けの石燈籠								ruins
+35.43543	139.61609	創建当時の手水鉢								ruins
+35.43232	139.61742	お好み焼　鉄板焼　べにや			restaurant
+35.43857	139.61781	前里薬局			pharmacy
+35.43750	139.61495	ローソン				convenience							24/7	横浜市		南太田一丁目	27	19
+35.43647	139.61781	セブン-イレブン				convenience
+35.43587	139.61730	ダンス&カラオケ GORILLA2			bar
+35.43448	139.61589	bake16				bakery							"09:00-18:00; We, Th off"
+35.43737	139.61438	居酒屋 カラオケ 秀			pub
+35.43602	139.61368	FUJI				supermarket							Mo-Su 09:00-01:00	横浜市	南太田	1	21	6
+35.43624	139.61758	Tails			restaurant
+35.43613	139.61721	みーしゃ			pub
+35.43634	139.61735	Silver Rock			bar
+35.43271	139.61206	炭焼酒家 とりぎゅたぶう			pub							barbecue
+35.43763	139.61486	まいばすけっと				supermarket
+35.43683	139.61322	南太田							station
+35.43945	139.61349	スナック 和			bar
+35.43883	139.61539	セブン-イレブン				convenience
+35.43915	139.61423	まいばすけっと				supermarket
+35.43913	139.61430	シーガル				bakery
+35.43913	139.61479	クスリのスギヤマ			pharmacy
+35.43895	139.61489	おにぎり 弁慶			fast_food							japanese
+35.43897	139.61523	中国食堂			restaurant							chinese
+35.43889	139.61509	乙女屋しばさき				electronics
+35.43894	139.61533	マスカワ電器				electronics
+35.43949	139.61492	藤原薬品			pharmacy
+35.43898	139.61568	中華園			restaurant
+35.43936	139.61515	久保田書店				books
+35.43935	139.61521	HEART				cosmetics
+35.43909	139.61528	花ろまん				confectionery
+35.43912	139.61396	milliona			cafe
+35.43905	139.61459	かしわ			pub
+35.41009	139.62236	ローソン				convenience							24/7	横浜市		磯子二丁目	14	12
+35.41231	139.62318	うなぎ 小島屋			restaurant
+35.41234	139.62319	カフェ 洗濯船			cafe							grill;curry;sandwich;cake;coffee_shop;diner;pasta;friture;japanese	Mo-Su 11:00-21:00					磯子区久木町203
+35.41015	139.62200	CAKES COFFEE 女屋			cafe							cake;coffee_shop
+35.41034	139.62208	松村電気商会				electronics
+35.40778	139.62136	安藤橋の跡								memorial
+35.40743	139.62271	安藤橋親柱								memorial
+35.40814	139.62803	ローソン				convenience							24/7
+35.41602	139.62364	ドラッグかのこ			pharmacy
+35.41679	139.62294	ファミリーマート				convenience
+35.41298	139.62403	ローソンストア100				convenience							24/7
+35.41282	139.62373	ローソン				convenience							24/7
+35.41420	139.61902	有美 ステージ磯子					apartment
+35.41295	139.62240	デッサン			restaurant								Mo-Su 11:30-20:30
+35.41837	139.62328	西洋料理 たじま			restaurant							friture;japanese	"We-Su 12:00-14:00, 17:00-21:00"					磯子区広地町1-12
+35.41828	139.62327	中華 来来亭			restaurant							chinese
+35.41258	139.62273	まつのや菓子店				confectionery
+35.41257	139.62264	旭屋				shoes
+35.41361	139.62607	YAMADA				electronics
+35.41334	139.62518	ガスト			restaurant
+35.41313	139.62487	バーミヤン			restaurant
+35.41368	139.62623	そうてつローゼン				supermarket
+35.41698	139.62634	とんかつ とん吉			restaurant							japanese;friture;fish	"Fr-We 11:30-14:00, 17:00-21:00"
+35.41829	139.62880	有座			fast_food							deli;japanese;breakfast;regional	We-Mo 06:00-14:30
+35.41721	139.62970	そば処 鶴岡 根岸店			restaurant							soba	Fr-We 11:30-20:00
+35.41380	139.62506	Sunset DINER			fast_food							burger;italian
+35.41532	139.62903	笠井商店				stationery
+35.41530	139.62808	柴原珈琲店			cafe
+35.41568	139.63455	マクドナルド根岸(McDonald)			fast_food
+35.41678	139.63457	ハックドラッグ横浜根岸店			pharmacy
+35.41630	139.63564	ミスタードーナツ (Mister Donut)				bakery
+35.41820	139.63340	稲荷大神			place_of_worship
+35.41634	139.63571	東急ストア根岸店				supermarket							Mo-Su 09:30-23:00					17-30
+35.41565	139.63504	根岸							station
+35.41589	139.63512	Little Mermaid				bakery
+35.41587	139.63448	ドトールコーヒーショップ			cafe							coffee_shop
+35.41579	139.63478	NewDays				convenience
+35.41868	139.63668	エルフィーノ横濱根岸					apartment
+35.41851	139.63736	日神グランパレス  根岸森林公園					apartment
+35.41860	139.63387	コスモ根岸旭台					apartment
+35.41869	139.63430	ベルフィーヌ 根岸					apartment
+35.41872	139.63453	ロイヤル・ブラフ					apartment
+35.41874	139.63474	インペリアル・ブラフ					apartment
+35.41625	139.63568	HAC Welcia				chemist
+35.41640	139.63589	ダイソー				variety_store
+35.41628	139.63271	とんかついぶき			restaurant							japanese
+35.41628	139.63144	聘華楼			restaurant							chinese;ramen
+35.41596	139.63397	港や			pub
+35.41658	139.63377	中華料理百里香			restaurant							chinese
+35.41666	139.63716	インマージノ			restaurant							italian
+35.41643	139.63458	サイゼリヤ根岸駅前店			restaurant							coffee_shop;italian;italian_pizza;pasta;tea	Mo-Su 10:00-23:00
+35.41759	139.63862	ローソン				convenience							24/7
+35.41814	139.63987	元祖ニュータンタンメン本舗根岸店			restaurant							ramen;chinese	"Mo-Tu, Th-Sa 11:30-14:00, 18:00-23:00; Su 11:30-14:00, 17:00-22:00"					3-173
+35.41828	139.63840	棕櫚会堂			place_of_worship
+35.41819	139.64028	明華			restaurant							chinese
+35.41824	139.64101	自家焙煎珈琲カフェハンズ			cafe							coffee_shop		横浜市		根岸町3丁目	143
+35.42418	139.62372	シンワ薬局			pharmacy
+35.42198	139.62320	セブン-イレブン				convenience							24/7	横浜市		丸山二丁目	9	13
+35.42129	139.62233	わたなべ				clothes
+35.42125	139.62263	新華			restaurant							chinese	Th-Tu 11:00-20:00; We 11:00-14:30
+35.42069	139.62257	レストラン シン			restaurant							japanese;grill;french	Tu-Sa 11:00-16:00
+35.42214	139.62364	金彩			restaurant
+35.42233	139.62381	コスモ薬局			pharmacy
+35.42244	139.62355	どーなつ				bakery							Tu-Fr 11:00-17:00
+35.42495	139.62136	業務スーパー				supermarket							Mo-Su 09:00-19:00
+35.42219	139.62451	生そば 翁庵			restaurant							noodle
+35.42538	139.62578	白山神社			place_of_worship
+35.41920	139.62446	Three Penguin Coffee & Roaster			cafe
+35.42215	139.62655	スギ薬局			pharmacy
+35.42209	139.62667	ローソン				convenience
+35.42588	139.62292	ローソン 磯子丸山店 (LAWSON)				convenience
+35.42635	139.62279	La Fille				pastry
+35.42672	139.62251	ヤオコー横浜天神橋店				supermarket							Mo-Su 09:00-21:45					1-102
+35.43075	139.62037	鶴岡仁成薬局			pharmacy
+35.43124	139.62068	忠勇			pub
+35.42825	139.62154	PISOLA 横浜睦町店			restaurant							italian		横浜市		睦町2丁目	199	9
+35.43118	139.62009	ローソン				convenience
+35.43182	139.61989	さつまっ子			restaurant							ramen
+35.43177	139.61990	蕎麦処 東京庵			restaurant							noodle
+35.43150	139.62042	焼肉 安楽亭			restaurant							barbecue	Mo-Su 11:00-00:00	横浜市		睦町一丁目	3	3
+35.43188	139.61987	寅や			restaurant							ramen
+35.42611	139.61819	青龍弁財天			place_of_worship
+35.43049	139.62022	そば処　伊勢福本店			restaurant							noodle;soba;friture;japanese	"Fr-We 11:00-15:00, 16:30-20:00"
+35.43000	139.61895	やきとり　鳥せん			pub							chicken
+35.42998	139.61892	パインテール			bar
+35.42991	139.61912	ムツミ無線商会				electronics
+35.43023	139.61969	弁当のなみき			fast_food							japanese
+35.43002	139.61901	弥太郎最中本舗				confectionery						japanese
+35.42962	139.61852	新華			restaurant							chinese
+35.42642	139.62274	麦草			cafe							curry;coffee_shop;sandwich;seafood;diner;pasta;friture;tea;breakfast;local	Mo-Sa 07:00-19:00					1-1-2
+35.43060	139.62009	まいばすけっと　横浜中村橋				supermarket
+35.43003	139.63074	リーベスト山手					apartment											平楽144-1
+35.43031	139.63030	日神パレステージ山手西第2					apartment											平楽146-1
+35.42327	139.63630	Nex / Commissary 				supermarket
+35.42114	139.63481	馬頭観音								memorial
+35.42270	139.63702	ハンブルク桜の女王来園記念樹								memorial
+35.41926	139.63664	レガティス横濱山手					apartment
+35.41967	139.63475	横浜山手デュープレックスリズホース パークサイド イーストヒル					apartment
+35.41913	139.63446	横浜山手デュープレックスリズホースパークサイドサウスヒル					apartment
+35.41947	139.63747	ファミールグラン 山手不動坂					apartment
+35.42004	139.63681	トーカン旭台マンション					apartment
+35.41946	139.63431	横浜山手デュープレックスリズホースパークサイドウェストヒル					apartment
+35.41936	139.63490	ルミネ根岸公園					apartment
+35.41895	139.63526	根岸台ハイホーム					apartment
+35.41902	139.63598	根岸台ハイツ					apartment
+35.42005	139.63750	シーズガーデン山手旭台					apartment
+35.41990	139.63557	ヒルトップ横浜山手レジデンス					apartment
+35.41933	139.63726	藤和南山手ホームズ					apartment
+35.41984	139.63709	カフェ&レストラン ドルフィン			restaurant							western
+35.42255	139.63975	馬の博物館					museum
+35.41963	139.64273	御嶽神社			place_of_worship
+35.41958	139.64074	白滝不動尊			place_of_worship
+35.42322	139.64105	横浜国際バプテスト教会			place_of_worship
+35.42206	139.63847	梅・コブシ・アメリカハナミズキ寄贈碑								memorial
+35.42156	139.63944	少年どち若葉染みに来くつわ展　太穂								memorial
+35.42116	139.63872	つつじ1810本進呈の記念碑								memorial
+35.42413	139.63974	横浜サンディエゴ姉妹都市提携50周年記念植樹は								memorial
+35.41935	139.64121	ナイスアーバン 根岸森林公園					apartment
+35.42138	139.64025	グランツオーベル横濱山手					apartment
+35.42190	139.64073	コンフォール滝之上2号棟					apartment
+35.42220	139.64068	コンフォール滝之上3号棟					apartment
+35.42182	139.64032	コンフォール滝之上4号棟					apartment
+35.42070	139.63908	パークハイツ					apartment
+35.42048	139.63885	山手ブラフ138					apartment
+35.42000	139.63791	ベルセーヌ南山手					apartment
+35.41956	139.63839	ヴィラージュ根岸旭台					apartment
+35.42080	139.64005	パークハイム山手の杜					apartment
+35.42102	139.64164	第2山手シティハウス					apartment
+35.41944	139.64165	エクセル根岸					apartment
+35.42157	139.64091	コンフォール滝之上1号棟					apartment
+35.42070	139.63950	根岸台第1マンション					apartment
+35.41951	139.63818	ランドシティ 横濱山手伍番館					apartment
+35.42023	139.63788	根岸コート					apartment
+35.41927	139.64061	白滝不動尊の大震災記念碑								memorial
+35.42986	139.63609	西有寺			place_of_worship
+35.42932	139.63497	東漸寺			place_of_worship
+35.42873	139.63468	久昌寺横浜別院			place_of_worship
+35.43004	139.63638	サニーヨコハママンションA棟					apartment											大平町96
+35.42998	139.63675	サニーヨコハママンションB棟					apartment											大平町97
+35.42793	139.63750	一勝亭			restaurant							chinese;japanese;friture;noodles;fish	"Th-Tu 11:30-15:00, 17:00-20:00"					山元町3-3-153
+35.42823	139.63747	三日坊主			pub
+35.43132	139.63847	クリオ山手弐番館					apartment							横浜市		山元町二丁目	59	4
+35.43182	139.64057	パティオ山手					apartment							横浜市		山元町一丁目	50	1
+35.42559	139.64080	コスモ横濱山手ヒルズ					apartment							横浜市		山元町五丁目	197	1
+35.42749	139.64014	グリーンヒルズ山手					apartment
+35.43049	139.63802	ランドシティ横濱山手参番館					apartment
+35.43160	139.63904	信濃屋			restaurant							chinese;ramen	"Th-Tu 11:00-14:00, 17:00-20:00"	横浜市		山元町一丁目	15	7
+35.42652	139.63962	プチマルシェ フジ 山元町店				supermarket							Mo-Su 10:00-21:00
+35.42762	139.64380	県公社竹之丸共同住宅					apartment											竹之丸88
+35.42831	139.64311	グリーンヒル山手D棟					apartment
+35.42842	139.64328	グリーンヒル山手B棟					apartment
+35.42916	139.64356	アソシエール横浜山手					apartment											竹之丸127-9
+35.42931	139.64359	GOLD HILL YAMATE					apartment
+35.42947	139.64373	グリーンルーフ山手					apartment
+35.42833	139.64349	グリーンヒル山手C棟					apartment
+35.42891	139.64343	ヒルトップワレリ					apartment											竹之丸127-8
+35.42851	139.64316	グリーンヒル山手A棟					apartment
+35.42940	139.64387	ヴァンリール					apartment											竹之丸127-4
+35.42937	139.63805	メゾン・ド・イーグル					apartment
+35.43135	139.63926	エンゼル				supermarket							Mo-Su 10:00-21:00	横浜市		山元町一丁目	16	1
+35.43068	139.64270	竹之丸パークマンション					apartment
+35.43116	139.64374	チェルシー山手					apartment
+35.42917	139.63775	ローソン				convenience							24/7	横浜市	山元町	2丁目	77	10
+35.43089	139.63816	ドラッグヨコハマ				chemist
+35.43131	139.63818	葉牡丹			restaurant							ramen	"11:30-14:30, 17:00-20:30; Th off"
+35.41822	139.65528	まかどシーマリンパーク					aquarium
+35.41773	139.65273	ラーメン大将(Ramen noudle Taisho)			restaurant							ramen
+35.41704	139.65878	横浜三渓園					museum
+35.41520	139.65868	松風閣					viewpoint
+35.41634	139.65924	旧燈明寺三重塔					viewpoint
+35.41626	139.66252	横浜本牧シティハウス					apartment
+35.41497	139.66224	コスモ横浜本牧 シーサイドテラス					apartment
+35.41589	139.66285	神奈川県住宅供給公社大里団地2号棟					apartment
+35.41701	139.66063	三渓園天満宮			place_of_worship
+35.41708	139.65895	茶亭望塔亭			cafe
+35.41691	139.65926	原三渓翁の碑								memorial
+35.41668	139.65974	高浜虚子句碑								memorial
+35.41536	139.66004	茶筅塚								memorial
+35.41728	139.65901	ミュージアムショップ				gift
+35.41661	139.65813	下馬								memorial
+35.41435	139.66029	埋立記念碑								memorial
+35.41307	139.66169	Marine cafe			cafe
+35.41886	139.66369	横浜フィラデルフィア教会			place_of_worship
+35.41508	139.66481	横浜市八聖殿郷土資料館					museum
+35.41712	139.66907	ホーユウパレス 本牧元町					apartment
+35.41500	139.66439	本牧臨海公園						park
+35.41674	139.66685	「おはちおうじさま」の碑								memorial
+35.41907	139.64851	ファミリーマート				convenience							24/7	横浜市		根岸町一丁目	1
+35.42501	139.64833	ハイム矢口台					apartment
+35.42479	139.64840	ユニーブル横浜山手第2					apartment											矢口台91
+35.42127	139.65036	コスモ山手					apartment											池袋11
+35.42097	139.64621	メゾンヒルトップ山手					apartment											豆口台83
+35.42383	139.64466	グレイス山手壱番館					apartment							横浜市		豆口台	107	1
+35.42369	139.64514	清水寺			place_of_worship									横浜市		豆口台	110	12
+35.41913	139.64630	グレイス根岸					apartment
+35.41969	139.64615	グランドメゾン根岸					apartment
+35.41911	139.64579	朝日プラザ根岸					apartment
+35.42529	139.64958	本牧緑ヶ丘・渡邊メゾン					apartment									本牧緑ヶ丘	77	11
+35.42495	139.64948	横浜メソニックテンプル			place_of_worship
+35.42382	139.64939	YC&AC Mollison's			restaurant							american;mexican;grill;cake;sandwich;seafood;steak_house;diner;burger;pasta;pizza;fish_and_chips;chicken;friture	"Mo, We-Th 10:00-21:30; Fr 10:00-22:00; Sa-Su 08:00-22:00"	横浜市		矢口台	11	1
+35.42366	139.64958	YC&AC Sports Bar			pub							american;coffee_shop;sandwich	"Su, We-Th 11:00-22:00; Fr-Sa 11:00-00:00"	横浜市		矢口台	11	1
+35.42333	139.65065	サンフラワー山手					apartment											本牧緑ヶ丘124-1
+35.42346	139.65027	ドミール山手					apartment
+35.42333	139.65020	ベルウッド山手					apartment
+35.41977	139.65477	食品館あおば 本牧店				supermarket							10:00-20:00
+35.42075	139.65511	ステーキガスト			restaurant							steak
+35.42056	139.65580	ダルパン			restaurant								"Mo-Fr 11:00-15:00, 17:00-22:30; Sa-Su 11:00-22:30"					32-10
+35.42055	139.65420	井上商店				bakery							Mo-Fr 07:00-14:00					37-18
+35.42186	139.65286	ヒルサイドコーポラス					apartment											本牧荒井77
+35.42182	139.65465	東福院			place_of_worship
+35.41974	139.65160	プリマ本牧間門					apartment							横浜市		本牧間門	36	23
+35.41979	139.65257	本牧シティ三和プラザ					apartment							横浜市		本牧間門	43	19
+35.42045	139.65304	サンハイツ三渓園					apartment							横浜市		本牧間門	36	6
+35.42114	139.65634	どん亭 横浜本牧店			restaurant							japanese;regional	Mo-Su 11:00-23:30	横浜市		本牧和田	34	1
+35.41961	139.65161	マカド薬局			pharmacy
+35.42076	139.65677	とき鮨			restaurant							sushi;japanese;fish	Th-Tu 11:30-22:00			本牧間門	24	1
+35.42436	139.65081	メゾン緑ヶ丘					apartment											本牧緑ヶ丘46-1
+35.42316	139.65075	ネバーランド山手					apartment											本牧緑ヶ丘122
+35.42511	139.65080	サーン山手住宅A					apartment
+35.42524	139.65067	サーン山手住宅B					apartment
+35.42419	139.65112	ハイツグリーンヒル山手					apartment
+35.42294	139.65438	緑ヶ丘サンコーポ					apartment
+35.42294	139.65419	緑が丘ハイツ					apartment
+35.42337	139.65097	クオーレ山手					apartment
+35.42359	139.65100	山手ヒルズ弐番館					apartment
+35.42381	139.65111	山手ヒルズ壱番館					apartment
+35.42296	139.65281	ガーデンヒルズ山手					apartment
+35.41994	139.65497	クリエイトSD			pharmacy								10:00-20:00
+35.42039	139.65561	間門湯			public_bath								Su-Fr 16:00-21:00					横浜市中区本牧間門32-8
+35.42689	139.64637	フーケ				bakery							Mo-Su 07:00-21:00
+35.42782	139.64572	セブン-イレブン				convenience							24/7
+35.42735	139.64622	山手							station
+35.42677	139.64619	トップ山手店				supermarket
+35.43085	139.64818	Sandesh			restaurant							indian
+35.42798	139.64578	Luna			restaurant							pizza
+35.42885	139.64660	Boutique 450 Eiko Yokoo				clothes
+35.42877	139.64653	Harvest Coffee			cafe
+35.42868	139.64633	Gelateria PostoFelice			ice_cream
+35.42865	139.64643	protago			restaurant
+35.42763	139.64610	NewDays				convenience							24/7
+35.42817	139.64606	Super Taste Noodles Sukeichiya			fast_food							japanese
+35.42914	139.64696	Toriko			fast_food							japanese
+35.43155	139.64977	faein			restaurant
+35.42992	139.64758	+R				clothes
+35.43135	139.64834	セブン-イレブン				convenience							24/7
+35.42809	139.64614	北欧			restaurant							local;oriental;grill;sandwich;seafood;coffee_shop;curry;american	"Mo-Su 11:00-16:00, 17:00-23:00"	横浜市		大和町二丁目	50
+35.42905	139.64674	伊勢福支店			restaurant							soba;noodles;local	Fr-We 11:00-20:00					2-32
+35.42892	139.64665	やまて食堂			restaurant							local;oriental;japanese;friture;fish	We-Mo 11:00-20:30	横浜市		大和町二丁目	33
+35.42707	139.64660	サンプレイス山手					apartment											立野80
+35.43060	139.64554	フェリース山手					apartment
+35.43025	139.64537	竹之丸十番館					apartment
+35.43005	139.64536	グリーンヒル山手					apartment
+35.42851	139.64463	ブレイブ山手B棟					apartment							横浜市		竹之丸	63	10
+35.42782	139.64449	サンライフ山手					apartment							横浜市		竹之丸	88	3
+35.42780	139.64558	Ramen Stand GROW			restaurant							ramen	Mo-Su 18:00-01:00	横浜市		大和町二丁目	37
+35.42754	139.64487	山手アーバンハウス					apartment							横浜市		竹之丸	78	13
+35.43090	139.64463	ライオンズマンション山手					apartment											竹之丸138-1
+35.43155	139.64565	グリーンコート山手B					apartment
+35.43188	139.64617	レジデンス鷺山					apartment											鷺山46
+35.42829	139.64706	ハイライフ山手B棟					apartment											立野51
+35.42854	139.64885	サマーハイツ					apartment
+35.42835	139.64936	山手ドリーム					apartment
+35.42984	139.64529	サンロード山手					apartment
+35.42762	139.64523	手打そば百花			restaurant							soba	"We-Su 11:30-14:30, 17:30-20:30"					竹之丸77
+35.43127	139.64561	山手鷺山シティハウス					apartment
+35.43174	139.64619	シルバーエンジェル					apartment											鷺山53
+35.43180	139.64713	横浜・山手鷺山ハイムセイントヒル					apartment											鷺山50-4
+35.42896	139.64692	ラ・メゾン 山手八番館					apartment							横浜市		大和町二丁目	48	1
+35.42847	139.64687	ダイヤハイツ山手					apartment							横浜市		大和町二丁目	56
+35.42862	139.64853	山手ヒルズ					apartment
+35.42835	139.64481	妙晃寺			place_of_worship													竹之丸71
+35.42998	139.64414	パークハイム山手台					apartment											竹之丸131-1
+35.42900	139.64799	レジデンスヒルトップガーデン					apartment											立野44
+35.42869	139.64819	元倉マンション					apartment
+35.42858	139.64832	メゾン山手					apartment											立野39
+35.42839	139.64445	メゾン山手					apartment											竹之丸78-10
+35.43103	139.64588	グリンハイツ山手					apartment											鷺山91
+35.42955	139.64453	NTT竹之丸第二社宅					apartment
+35.42904	139.64442	クリフサイドハイツ					apartment
+35.43054	139.64812	まいばすけっと				supermarket							Mo-Su 08:00-24:00
+35.43168	139.65678	ローソン				convenience
+35.43188	139.65624	本牧調剤薬局			pharmacy
+35.43159	139.65564	留仙閣 本牧店			fast_food							chinese	We-Su 09:00-15:00					本郷町3-202-5
+35.42704	139.65339	ランドシティ横濱山手の杜					apartment											本郷町3-171-3
+35.42861	139.65105	山手ガーデンハイツ					apartment											西之谷18-6
+35.42694	139.65292	クレストフォルム横濱山手					apartment											本牧満坂236-14
+35.42907	139.65668	ベイサイドヒル山手B					apartment
+35.42855	139.65528	エルベ山手A					apartment
+35.42874	139.65589	グリーンガーデン本郷町					apartment											本郷町3-257-1
+35.42836	139.65544	エルベ山手G					apartment
+35.42829	139.65533	エルベ山手D					apartment
+35.42807	139.65560	ラックスホーム 本牧パート1					apartment							横浜市		本牧町一丁目	204	6
+35.42689	139.65346	ランドシティ 横濱山手の杜A					apartment
+35.42415	139.65986	百度石								memorial
+35.42124	139.65993	ファミリーマート				convenience
+35.42153	139.65866	レッドロブスター 新本牧店			restaurant							american;grill;seafood;steak_house	Mo-Su 11:00-00:00	横浜市		本牧和田	27	1
+35.42093	139.65770	ブギーカフェ			cafe							american;sausage;diner;burger;pasta;pizza;hotdog;grill;caribbean;coffee_shop	Fr-We 11:30-02:00			本牧間門	20	1
+35.42184	139.66269	ファースト・エバグリーンビル					apartment
+35.42139	139.65740	オーケー				supermarket							Mo-Su 08:30-21:30	横浜市		本牧和田	33	1
+35.42087	139.65773	西島ハイツヒルサイド・アパート					apartment
+35.42198	139.66086	デニーズ			restaurant							american;grill;cake;coffee_shop;sandwich;seafood;pancake;friture;japanese	24/7	横浜市		本牧和田	12	4
+35.41982	139.66022	グランツオーベル 本牧三渓園					apartment
+35.42491	139.65733	レオパレス本牧満坂					apartment
+35.42491	139.65887	パークサイド本牧					apartment
+35.42394	139.66375	下村観山顕彰碑								memorial
+35.41911	139.66353	アトリエもこ					gallery
+35.42220	139.66289	ジョリーパスタ本牧店			restaurant							italian
+35.42176	139.66243	マツザキ商店				clothes
+35.42160	139.66130	HONMOKU Hachi café			cafe
+35.42157	139.66111	本牧まかど 豆松			restaurant							japanese
+35.42131	139.66079	お菓子のアトリエ ラ・ネージュ/				pastry
+35.42026	139.66225	桜山ホテルカフェ			cafe							cake
+35.42223	139.66498	セブン-イレブン				convenience
+35.42310	139.66565	HAC			pharmacy
+35.41921	139.66669	ファミリーマート				convenience							24/7	横浜市		本牧大里町	3	29
+35.42218	139.66751	百度石								memorial
+35.42526	139.66560	hasamu			fast_food							burger
+35.42547	139.66568	ローソン				convenience							24/7
+35.42371	139.66577	ケンタッキーフライドチキン			fast_food							chicken
+35.42376	139.66633	ラ・オハナ			restaurant							grill;american;savory_pancakes;seafood;burger;cake;coffee_shop;barbecue;pancake;chicken;friture	Mo-Fr 09:00-00:00; Sa-Su 07:00-00:00					本牧原18-22
+35.42547	139.66710	イオン本牧店				supermarket							Mo-Su 07:00-22:00					本牧原7-1
+35.42526	139.66542	創造中華 華星			restaurant							chinese;ramen;noodles;friture	Mo-Su 10:00-21:00					本牧原12-1
+35.42309	139.66606	日中友好食処 本牧 玉家			restaurant							chinese;japanese;friture;fish;local;ramen;noodles;soba	"Th-Tu 11:00-15:00, 17:00-21:00"	横浜市		本牧三之谷	1	14
+35.42479	139.66575	マクドナルド			fast_food							burger	Mo-Su 07:00-23:00					本牧原14-1
+35.42475	139.66503	アトレ横濱本牧					apartment											本牧原13-1
+35.41950	139.66480	マイキャッスル 本牧三渓園2					apartment
+35.42195	139.66546	グラン・コート本牧					apartment							横浜市		本牧三之谷	5	14
+35.42187	139.66564	アドバンテージ本牧					apartment							横浜市		本牧三之谷	5	6
+35.42163	139.66566	ビバヴェルデ本牧					apartment							横浜市		本牧三之谷	8	5
+35.42521	139.66873	UR都市機構 ベイシティ本牧南 6号棟					apartment
+35.42502	139.66909	UR都市機構 ベイシティ本牧南 7号棟					apartment
+35.42464	139.66989	UR都市機構 ベイシティ本牧南 3号棟					apartment
+35.42517	139.66969	UR都市機構 ベイシティ本牧南 2号棟					apartment
+35.42452	139.66919	UR都市機構 ベイシティ本牧南 4号棟					apartment
+35.42463	139.66866	UR都市機構 ベイシティ本牧南 5号棟					apartment
+35.42268	139.66769	キッチンさし田			restaurant							japanese;friture;fish;curry	"Mo-Sa 11:30-13:30, 17:00-21:30"					本牧原29-2
+35.42318	139.66609	とりサブロー			fast_food
+35.42452	139.66627	なか卯			fast_food							udon	24/7
+35.42237	139.66537	PECO PECO			cafe
+35.41980	139.66674	Jaslin			restaurant
+35.41923	139.66834	横浜本牧絵画館					museum
+35.42078	139.66406	韓国料理+故郷の家			restaurant							korean
+35.42083	139.66486	本牧霧亭			bar
+35.42060	139.66540	オムキッチン			restaurant							french
+35.42141	139.66489	やきとり本牧			pub
+35.42143	139.66481	旬菜居酒屋拓			pub
+35.42236	139.66545	みなと			restaurant							japanese
+35.42230	139.66558	七井電気商会				electronics
+35.42237	139.66561	並木薬局			pharmacy
+35.43149	139.65966	大黒屋				supermarket
+35.42559	139.65939	見晴らし山					viewpoint				peak
+35.42933	139.66258	海望			fast_food							soba
+35.43069	139.66037	ゴールデンカップ			pub							american;diner;sandwich;burger;pizza;hot_dog		横浜市		本牧町一丁目	46
+35.43157	139.65722	橋亭			fast_food							local;regional;japanese;deli		横浜市		本牧町一丁目	56
+35.43070	139.65955	イタリアンガーデン			pub							italian_pizza;burger;hot_dog;pizza	Mo-Su 19:00-03:00	横浜市		本牧町一丁目	106	2
+35.43028	139.66141	天一景			restaurant							ramen;chinese	"Mo-Su 11:30-12:45, 17:00-21:30"	横浜市		本牧町二丁目	287
+35.42920	139.66274	ベルストーン本牧					apartment											本牧宮原7-1
+35.42875	139.66376	プロムナード本牧3					apartment											本牧宮原6-3
+35.42913	139.66311	ベイコート本牧					apartment											本牧宮原7-15
+35.42970	139.66124	ベルグラン本牧					apartment							横浜市		本牧町二丁目	328
+35.43066	139.66077	イクシア本牧ユニーブル					apartment							横浜市		本牧町二丁目	284	19
+35.43091	139.66114	フォンテヌ本牧					apartment
+35.43070	139.66258	ハイラーク本牧					apartment
+35.43048	139.66271	フルール本牧					apartment							横浜市		本牧町二丁目	312
+35.43030	139.66225	ニックハイム本牧					apartment							横浜市		本牧町二丁目	308
+35.43101	139.65951	アドヴァンス本牧					apartment							横浜市		本牧町一丁目	37	1
+35.43094	139.66005	ライオンズグローベル本牧					apartment							横浜市		本牧町一丁目	42	4
+35.43175	139.65868	メゾン・ド・フレーズ					apartment							横浜市		本牧町一丁目	28	4
+35.43165	139.65831	ポートヒル本牧					apartment
+35.42962	139.66169	ライオンズマンション本牧					apartment							横浜市		本牧町二丁目	355	7
+35.43105	139.66125	ドミシールヒルサイド本牧					apartment
+35.43025	139.66243	ベイサイドヴィラ本牧					apartment							横浜市		本牧町二丁目	307
+35.43087	139.66026	アーバンピア本牧					apartment							横浜市		本牧町一丁目	44	1
+35.43062	139.66230	グランデール本牧					apartment							横浜市		本牧町二丁目	311	2
+35.43054	139.66247	ロサブリーズ本牧					apartment
+35.43014	139.66271	ウィング本牧					apartment							横浜市		本牧町二丁目	305
+35.43146	139.65972	本牧タウンハイツ					apartment
+35.43106	139.65983	リーベスト本牧					apartment							横浜市		本牧町一丁目	41
+35.43167	139.65866	コスタ本牧壱番館					apartment							横浜市		本牧町一丁目	28	1
+35.43123	139.66048	ハイツ本牧					apartment							横浜市		本牧町一丁目	48	4
+35.43011	139.66477	三和				supermarket
+35.43031	139.66514	ベルベ				bakery
+35.43022	139.66497	ノジマ				electronics
+35.43081	139.66470	ダイソー				variety_store
+35.42559	139.66464	はま寿司			fast_food							sushi
+35.42783	139.66518	Book Off				books
+35.42888	139.66387	ジョナサン			restaurant							italian;japanese
+35.43064	139.66827	百鶴樓			restaurant							chinese	Mo-Su 11:00-23:00					16-1
+35.43054	139.66819	ラーメン大将錦町店			restaurant							ramen	Mo-Sa 06:30-18:00					17
+35.43122	139.66871	ナポリタン食堂パンチ本牧埠頭店			restaurant							pasta	Mo-Sa 06:30-15:00					16-1
+35.42566	139.66514	焙煎工房 フィガロコーヒー			cafe							coffee_shop;cake;pasta;ice_cream;savory_pancakes	Mo-Su 10:00-19:00	横浜市		本牧原	12	1
+35.42550	139.66504	フレッシュ・フードストア スマイル・ワン				supermarket							Mo-Su 10:00-21:00	横浜市		本牧原	12	1
+35.42871	139.66511	ベルパーク本牧					apartment											本牧宮原1-39
+35.42890	139.66496	シーガルポート新本牧					apartment											本牧宮原1
+35.42898	139.66462	サンタハウス本牧					apartment											本牧宮原1-5
+35.42822	139.66456	プロムナード本牧2					apartment											本牧宮原6-2
+35.42607	139.66731	パークシティ本牧14街区					apartment
+35.42619	139.66808	パークシティ本牧H棟					apartment											本牧原5-2
+35.42652	139.66862	パークシティ本牧I棟					apartment											本牧原5-3
+35.42672	139.66755	パークシティ本牧F棟					apartment											本牧原4-2
+35.42705	139.66826	パークシティ本牧D棟					apartment											本牧原3-2
+35.42744	139.66793	パークシティ本牧C棟					apartment											本牧原3-1
+35.42714	139.66723	パークシティ本牧12街区					apartment											本牧原4-1
+35.42755	139.66706	パークシティ本牧A棟					apartment											本牧原2-1
+35.42783	139.66759	パークシティ本牧B棟					apartment											本牧原2-2
+35.42736	139.66626	すいとぴー本牧三渓園					apartment											本牧原1-5
+35.42766	139.66505	プロムナード本牧					apartment											本牧宮原6-1
+35.42563	139.66943	UR都市機構 ベイシティ本牧南 1号棟					apartment
+35.42791	139.66563	ピザハット			fast_food							pizza
+35.42862	139.66505	モスバーガー			fast_food							burger
+35.42889	139.66466	Welcia			pharmacy
+35.42663	139.66661	あさひ				sports
+35.42661	139.66626	セブン-イレブン				convenience
+35.42804	139.66499	BOOK OFF				books
+35.43007	139.66777	やらかし亭			fast_food							ramen;jiro	"Mo-Fr 11:30-14:30, 17:00-20:00; Sa 11:30-14:30"	横浜市	錦町		17	1
+35.42558	139.66711	ブックオフ				books							Mo-Su 09:00-21:00
+35.43517	139.61817	もつ串焼 煮込み もつしげ			pub
+35.43519	139.61822	ホルモンばんちょう			pub
+35.43521	139.61831	焼鳥 番吉			pub							chicken
+35.43520	139.61833	bar Ki			bar
+35.43518	139.61837	サンマー麺にこだわった店			fast_food							ramen
+35.43515	139.61841	らーめん鶏喰			fast_food							ramen
+35.43623	139.61793	同仁漢方薬局			pharmacy
+35.43631	139.61790	萌火			pub
+35.43523	139.61874	ファミリーマート				convenience
+35.43526	139.61877	庄屋			pub
+35.43612	139.61833	ミニストップ				convenience
+35.43346	139.62166	ファミリーマート				convenience
+35.43244	139.61959	お好み焼 こゆみ			restaurant
+35.43245	139.61996	味来			restaurant							chinese	Mo-Th 11:00-00:00; Fr-Su 11:00-01:00
+35.43714	139.62026	コミュニティサロン おさん			cafe
+35.43701	139.61974	コスモ薬局			pharmacy
+35.43664	139.61899	大阪王将			restaurant							chinese
+35.43750	139.62202	パブ じぶんかって			bar
+35.43758	139.62177	大平薬局			pharmacy
+35.43797	139.62344	セブン-イレブン				convenience
+35.43789	139.62315	子育地蔵尊			place_of_worship
+35.43840	139.62319	焼肉 金光			pub
+35.43774	139.62284	まいばすけっと				supermarket
+35.43329	139.61894	旭川ラーメン ぺーぱん			restaurant							ramen	"Mo-Tu, Th-Fr 11:30-21:00; Sa-Su 11:30-16:00, 17:30-21:00"
+35.43351	139.61791	カシワバ薬局			pharmacy
+35.43619	139.62086	バーグ			restaurant							curry
+35.43640	139.62124	マックスバリュ エクスプレス				supermarket
+35.43531	139.61998	ファミリーマート				convenience							24/7	横浜市		新川町二丁目	3	3
+35.43573	139.62027	CoCo壱番屋			restaurant							curry
+35.43644	139.62139	ほっともっと			fast_food							japanese
+35.43592	139.61989	Bar Hour glass			bar
+35.43591	139.61984	SHIN			pub
+35.43578	139.61937	おもや				confectionery						japanese
+35.43809	139.62408	カラオケBAR　のみらっく			bar
+35.43598	139.62009	マック本店				clothes
+35.43559	139.61858	スナック＆喫茶　藝花夢			cafe
+35.43606	139.62038	居酒屋　俊			pub
+35.43655	139.62193	MEN-YA DAISUKE			restaurant							ramen
+35.43806	139.62402	漢方　大晏堂薬局			pharmacy
+35.43590	139.61980	長崎ちゃんぽん皿うどんの店　びぃどろ亭			restaurant							noodle
+35.43612	139.62162	松井印店				stationery
+35.43566	139.61998	カラオケスナック恋子			bar
+35.43589	139.62080	ドラッグストア  スマイル			pharmacy
+35.43571	139.62018	炭火焼 八剣伝			pub
+35.43812	139.62323	ラトリエビルド			restaurant							italian
+35.43807	139.62302	MMドラッグ			pharmacy
+35.43786	139.62189	コーヒーと雑貨の店 Angle			cafe
+35.43828	139.62364	銚子屋				confectionery						japanese
+35.43328	139.61924	鶴岡仁成堂薬局			pharmacy
+35.43381	139.62157	とんこつラーメン たかさご家			restaurant							ramen
+35.43374	139.62280	米米ハウス			fast_food
+35.43377	139.62299	TOWNSHOP				convenience
+35.43329	139.62020	T's Avenue			cafe
+35.43342	139.61908	島知佳子の店			bar
+35.43335	139.62051	Bunny Cafe			cafe
+35.43387	139.62334	ラーメンショップ マンザイ			restaurant							ramen	Mo-Sa 11:00-17:00					5-77-18
+35.43342	139.61912	ちゃら			bar
+35.43343	139.61916	BAR 久美			bar
+35.43373	139.62109	セブン-イレブン				convenience
+35.43585	139.61843	鶴岡仁成堂薬局			pharmacy
+35.43664	139.62078	ファミリーマート				convenience							"PH,Mo-Su 00:00-23:55+"
+35.43856	139.62314	Takeya			cafe
+35.43696	139.62174	CAFE CHOCOLAT			cafe
+35.43652	139.62032	天理教濱分教会			place_of_worship
+35.43858	139.62382	鳥末			pub
+35.43731	139.61972	パブ もり山			bar
+35.43850	139.62318	らーめん 晴れる家			restaurant							ramen
+35.43847	139.62320	上州			pub
+35.43854	139.62406	かっ飛ばせ和田			pub
+35.43830	139.62406	山屋キッチン			pub
+35.43828	139.62400	新や			restaurant							ramen
+35.43807	139.62361	南イタリア料理　Trattoria Granduca			restaurant							italian
+35.43794	139.62332	古書買入　博文堂書店				books
+35.43808	139.62308	どんや宝			restaurant
+35.43783	139.62301	相模屋			restaurant
+35.43798	139.62276	田中印舗				stationery
+35.43770	139.62266	ハマ				electronics
+35.43632	139.62094	利助			pub
+35.43561	139.61871	鶏の里			pub
+35.43545	139.61816	LOOP			bar
+35.43574	139.61905	みそら薬局			pharmacy
+35.43642	139.61823	海津			pub
+35.43741	139.62177	楽			pub
+35.43674	139.61879	おこめカフェ			restaurant
+35.43705	139.61989	FELLOWS			bar
+35.43739	139.62116	おっちゃん			pub
+35.43749	139.62302	旬彩ダイニング　月兎			restaurant
+35.43771	139.62325	和泉屋			restaurant
+35.43534	139.62134	SアンドK			bar
+35.43517	139.61962	ガナパティ			restaurant							india
+35.43575	139.62154	Oira			bar
+35.43543	139.61872	吉野町							station
+35.43512	139.61875	カナパニ			restaurant							india
+35.43382	139.62170	つきじ海賓			restaurant
+35.43317	139.62760	神奈川県立埋蔵文化財センター					museum
+35.43804	139.62618	平和記念碑								memorial
+35.43857	139.62460	ファミリーマート				convenience
+35.43675	139.62541	ファミリーマート				convenience
+35.43616	139.62576	ミニストップ				convenience							24/7
+35.43794	139.62460	TSUTAYA				books
+35.43686	139.62865	すし塚								memorial
+35.43693	139.62857	伏見稲荷大神			place_of_worship
+35.43511	139.62955	北京			restaurant							chinese
+35.43496	139.62951	タケダセイコー堂				watches
+35.43512	139.62939	ホワイ・ノット				clothes
+35.43508	139.62943	香港美味			restaurant							chinese
+35.43531	139.62946	海寿田屋				confectionery						japanese
+35.43491	139.62967	三吉茶屋			cafe
+35.43492	139.62954	や川				shoes
+35.43505	139.62946	釜山			restaurant							chinese
+35.43503	139.62960	勢津家			restaurant							ramen
+35.43393	139.62544	健民厚生								memorial
+35.43456	139.62517	日本調剤			pharmacy
+35.43453	139.62495	川田薬局			pharmacy
+35.43463	139.62548	五番街ファーマシー			pharmacy
+35.43558	139.62999	はまっ子カレー			restaurant							curry
+35.43513	139.62879	海鮮丼 海幸			restaurant							seafood
+35.43473	139.62599	そば処 佳雅			restaurant							soba
+35.43492	139.62700	モスバーガー			fast_food							burger
+35.43546	139.62896	リサイクルショップ ミライクル				second_hand
+35.43504	139.62859	あかつき			restaurant							ramen
+35.43479	139.62614	ひばり薬局			pharmacy
+35.43500	139.62755	ライジングサン			restaurant
+35.43510	139.62872	むつみ薬局			pharmacy
+35.43522	139.62823	The Bar LG II			bar
+35.43628	139.63092	マイテック ツツミ				electronics
+35.43534	139.62856	リサイクル市場				second_hand
+35.43506	139.62777	美せん			pub
+35.43538	139.62870	マツザキ				clothes
+35.43474	139.62604	スーラーメン			restaurant							ramen
+35.43528	139.62836	あけぼの薬局			pharmacy
+35.43501	139.62746	横浜ラーメン 味玉			restaurant							ramen
+35.43507	139.62866	寿司 川徳			restaurant							sushi
+35.43618	139.63064	お好み焼き 粉鉄			restaurant
+35.43551	139.62909	信濃屋			pub
+35.43505	139.62503	そば処 一二三屋			restaurant							soba
+35.43489	139.62515	伊勢屋			restaurant
+35.43473	139.62543	とり松			pub
+35.43535	139.62520	Lapin Coffee & Bakery			cafe
+35.43491	139.62531	さくら薬局			pharmacy
+35.43476	139.62541	PIRO CAFE			cafe
+35.43496	139.62530	喫茶カネコ			cafe
+35.43479	139.62521	中華料理 うらふね			restaurant							chinese
+35.43480	139.63083	田辺釣具店				outdoor
+35.43558	139.62907	ダイソー				variety_store							09:30-20:00
+35.43719	139.62803	丸十ベーカリー				bakery							Tu-Su 09:00-19:00					1-4
+35.43835	139.62753	麺や太華			restaurant							ramen	"Mo-Su 11:00-15:00, 17:00-21:00"					2-18-48
+35.43741	139.62788	栃木屋惣菜店			fast_food							friture;fish	Sa-Th 10:00-20:00				1	4
+35.43801	139.62763	うなぎハ舟			restaurant							fish;japanese	Tu-Su 10:00-19:00				2	18
+35.43782	139.62776	安楽			restaurant							soba					2	18
+35.43836	139.62756	豊野丼			restaurant							friture;japanese;local;fish	"Mo-Sa 11:00-14:30, 17:00-20:00"					2-18
+35.43569	139.62901	いろは			restaurant							soba;noodles;friture;local	Mo-Sa 10:45-20:00					1-1
+35.43720	139.63053	龍華			restaurant							chinese;ramen	Th-Tu 11:00-20:00
+35.43485	139.63093	埼玉屋食堂			restaurant							friture;japanese;breakfast;noodles	"We-Mo 07:00-13:00, 16:00-19:00"
+35.43790	139.62506	花浜笑			pub
+35.43796	139.62513	まいばすけっと				supermarket
+35.43763	139.62515	阪東橋							station
+35.43609	139.62874	スマイル			pharmacy
+35.43585	139.62891	おかしのまちおか				confectionery
+35.43578	139.62895	ニッショウ生活応援館				supermarket
+35.43807	139.62760	カネダ食品				deli
+35.43650	139.62844	キャンドゥ				variety_store
+35.43631	139.62858	スマイル			pharmacy
+35.43636	139.62856	スマイル			pharmacy
+35.43272	139.63044	ローソン				convenience							24/7
+35.43306	139.63058	セブン-イレブン				convenience							24/7
+35.43990	139.62208	中華料理 松林			restaurant							chinese
+35.43950	139.61988	すき家			fast_food							japanese
+35.43938	139.61948	お好み焼き たけ田 伍栄門			fast_food
+35.43934	139.61941	炭火やきとり だんらん亭			pub							chicken
+35.43929	139.61929	家系 あってりラーメン			fast_food							ramen
+35.43932	139.61894	ローソン				convenience
+35.43905	139.61856	CHEROKEE			restaurant							steak_house
+35.43902	139.61836	千家本店			fast_food							ramen
+35.43865	139.61827	デニーズ			restaurant
+35.43981	139.62180	麺場 鶏源			fast_food							ramen
+35.43944	139.62291	まいばすけっと				supermarket
+35.43993	139.62362	めしきんぐ			pub
+35.43890	139.62088	お弁当 こい屋			fast_food
+35.43984	139.62331	わたみん家			pub
+35.43982	139.62332	ファミリーマート				convenience							24/7	横浜市		白金町一丁目	1
+35.43922	139.62377	焼鳥 鳥末			pub
+35.43917	139.62381	オリジン弁当			fast_food							japanese
+35.43884	139.62294	ホテルマイステイズ横浜					hotel
+35.43861	139.62415	ローソン・スリーエフ				convenience
+35.43952	139.62088	カレータンタン麺 征虎			restaurant							ramen
+35.43909	139.62384	らーめん 鹿島家			restaurant							ramen
+35.43888	139.62395	南華楼			restaurant							chinese
+35.43884	139.62398	四季の味 藍			pub
+35.43881	139.62395	鳥末			bar
+35.43877	139.62393	花みづき			cafe
+35.43915	139.62419	洗濯船			restaurant
+35.43964	139.62274	ケンちゃん3			pub
+35.43969	139.62287	じえもん			pub
+35.43996	139.62365	Glide			pub
+35.43980	139.62319	旬八			pub
+35.43974	139.62305	粉亭			restaurant
+35.43968	139.62283	Classic				shoes
+35.43971	139.62297	佐野薬局			pharmacy
+35.43992	139.62315	黄金町							station
+35.43921	139.62431	横浜家系ラーメン 黄金家			restaurant							ramen	We-Mo 11:00-01:00	中区	末吉町	3丁目	67-7
+35.43995	139.62769	Zaku76			bar
+35.43982	139.62749	つけ麺屋　司郎			restaurant							ramen
+35.43886	139.62570	のぼる靴店				shoes
+35.43891	139.62582	呑み処　ヤマシヅ			pub
+35.43938	139.62680	呑兵衛			pub
+35.43872	139.62544	呑処　あすか			pub
+35.43869	139.62540	夢			bar
+35.43979	139.62744	居酒屋　海鮮王			pub							seafood
+35.43964	139.62720	米世甘納豆				confectionery						japanese
+35.43867	139.62533	草加煎餅　丸美商店				confectionery						japanese
+35.43874	139.62548	華福酒家			restaurant							chinese
+35.43888	139.62578	誠和堂書店				books
+35.43984	139.62753	鳥英			pub
+35.43998	139.62833	エディオン横浜曙町店				electronics
+35.43991	139.62822	セリア				variety_store							Mo-Su 10:00-20:00
+35.43915	139.62700	一番本店			restaurant
+35.43986	139.62813	ハックドラッグ			pharmacy								09:00-22:00	横浜市	曙町	3	39	1
+35.43956	139.62767	地獄ラーメン			restaurant							ramen	Tu-Sa 11:00-03:00; Su 11:00-01:00
+35.43882	139.62496	炭火焼肉　ホルモン　お華			pub
+35.43889	139.62473	ISEYA			bar
+35.43886	139.62469	北京楼			restaurant							chinese
+35.43873	139.62479	田中薬局			pharmacy
+35.43879	139.62454	オオノデンキ				electronics
+35.43942	139.62565	柳はきもの　飯田				shoes
+35.43929	139.62545	出嶋屋本店			restaurant							soba
+35.43926	139.62538	エコあんてぃーく				second_hand
+35.43907	139.62543	珈琲の店　コーリン			cafe
+35.43922	139.62533	ハシモトヤスポーツ				sports
+35.43901	139.62534	Margaret Tart Coffee				bakery
+35.43911	139.62514	ビール居酒屋　ウラカンラナ			pub
+35.43907	139.62507	立花屋				books
+35.43974	139.62617	古書　川崎書店				books
+35.43971	139.62610	自由が丘１０１　YOKOHAMA				clothes
+35.43958	139.62628	KJ winery			bar
+35.43955	139.62624	JEANS & CASUAL WEAR				clothes
+35.43952	139.62619	アメリカヤ				sports
+35.43967	139.62601	シナノ				electronics
+35.43949	139.62614	大野屋				books
+35.43945	139.62608	スイタヤ				clothes
+35.43952	139.62584	錦珍楼点心舗				deli
+35.43991	139.62676	poem			cafe
+35.43998	139.62655	七輪焼肉　安安			pub
+35.43993	139.62648	ミナト				second_hand
+35.43987	139.62672	つるや				shoes
+35.43991	139.62645	漢方相談　すみれ薬局			pharmacy
+35.43988	139.62642	香水屋				bag
+35.43978	139.62658	ATOM			cafe
+35.43979	139.62659	昭和堂				stationery
+35.43974	139.62654	新潟らーめん　がんこ屋			restaurant							ramen
+35.43971	139.62650	うどん工房 桃一			restaurant							udon
+35.43961	139.62465	八光堂				sports
+35.43986	139.62510	慶寿薬局			pharmacy
+35.43979	139.62530	特選呉服総合卸　丸天				clothes
+35.43984	139.62537	木の実			pub
+35.43958	139.62864	アルペンジロー			restaurant							curry;japanese	"Tu-Su 11:00-15:00, 17:00-21:30"					3-3-26
+35.43872	139.62963	トルーヴィル			restaurant							pasta;steak_house;curry;pizza;friture	"Mo-Th 11:00-14:00, 17:00-22:00"
+35.43934	139.62750	守茂 本店			restaurant							soba;friture;japanese;noodles	Fr-We 11:00-20:30
+35.43989	139.62747	千屋			bar							chicken;japanese	Th-Tu 18:00-23:30
+35.43925	139.62653	麺屋M			restaurant							ramen	"We-Mo 11:00-14:00, 18:00-22:00"
+35.43956	139.62760	寿々喜家 曙町店			restaurant							ramen	Th-Tu 11:00-21:00
+35.43950	139.62647	はやし軒			restaurant							ramen	Mo-Su 11:00-04:00
+35.43943	139.62604	業務スーパー				supermarket
+35.43942	139.62672	酒て通れない			pub
+35.43992	139.62732	MAVERICK			pub
+35.43962	139.62639	ファミリーマート				convenience
+35.43556	139.63312	玉泉寺			place_of_worship
+35.43555	139.63266	ローソン				convenience
+35.43730	139.63720	ローソン				convenience
+35.43662	139.63754	ファミリーマート				convenience
+35.43356	139.63104	吾妻稲荷社			place_of_worship
+35.43358	139.63104	忠霊祠			place_of_worship
+35.43358	139.63110	百度石								memorial
+35.43635	139.63106	ローソン				convenience
+35.43645	139.63195	若松家			restaurant
+35.43662	139.63161	すき家			fast_food							beef_bowl
+35.43640	139.63117	潤賢飯店			restaurant							chinese
+35.43673	139.63259	ファミリーマート				convenience
+35.43670	139.63182	味香苑			restaurant							chinese
+35.43683	139.63273	ビッグシマ				electronics
+35.43731	139.63298	デニーズ			restaurant							western;japanese
+35.43668	139.63176	横濱 英郎			pub
+35.43642	139.63121	万世			pub							korean
+35.43691	139.63290	ハマのオヤジ			restaurant							ramen	"Mo-Tu, Th-Fr 11:00-15:00, 17:30-22:30; Sa-Su 11:00-22:00"
+35.43663	139.63695	うどん高橋			restaurant							japanese;noodles;local	Mo-Fr 06:00-14:00; Sa 06:00-13:30	横浜市		石川町五丁目	210	3
+35.43327	139.63559	ライオンズマンション山手石川町					apartment											南区唐沢25-5
+35.43322	139.63740	パークハイム横濱山手					apartment
+35.43660	139.63649	和栗食肉店			fast_food							deli;friture	Mo-Sa 00:00-24:00	横浜市		石川町五丁目	210	7
+35.43694	139.63225	まいばすけっと				supermarket
+35.43681	139.64354	山手イタリア山								memorial
+35.43673	139.64340	イタリア山									peak
+35.43663	139.64310	Bluff Garden Cafe			cafe
+35.43777	139.64276	Ceyhan			restaurant							turkish	"11:00-14:30,17:00-23:00"	横浜市		石川町二丁目	70
+35.43773	139.64197	リストランテ レガ			restaurant							italian	"Tu 18:00-21:30; We-Fr 11:00-14:30, 18:00-21:30; Sa-Su 11:00-15:30, 18:00-21:30"	横浜市		石川町二丁目	66	3
+35.43810	139.64368	AMI			restaurant							french;grill;seafood	"Tu-Fr 17:00-00:00; Sa-Su 12:00-15:00, 17:00-24:00"	横浜市		石川町二丁目	72	1
+35.43776	139.64370	パティスリー レ・ビアン・エメ			cafe							cake;coffee_shop	Th-Mo 11:00-19:00	横浜市		石川町二丁目	78	15
+35.43780	139.64284	ラトリエ・ドゥ・アンティーク				confectionery							Mo-Su 11:00-19:00	横浜市		石川町二丁目	70
+35.43814	139.64307	横浜骨付き鶏 まる金			bar							japanese;regional;chicken	"Su, Tu-Th 15:00-23:00; Fr-Sa 15:00-00:00"	横浜市		石川町二丁目	62	3
+35.43814	139.64303	創作料理4040			restaurant							japanese;fish;friture	"Mo-Tu, Th-Sa 17:00-23:00; Su 12:00-21:00"	横浜市		石川町二丁目	62	3
+35.43809	139.64364	ステージコーチ			pub							burger;pasta;pizza	Mo-Su 17:00-05:00	横浜市		石川町二丁目	72
+35.43808	139.64362	貴らく			bar							japanese;regional;fish;local;friture		横浜市		石川町二丁目	72
+35.43825	139.64406	天咲 元町店			restaurant							japanese;friture;fish	"Mo-Fr 11:30-14:30, 17:00-21:00; Sa-Su 11:00-14:30, 17:00-21:00"	横浜市		石川町二丁目	74
+35.43816	139.64379	大寿司			restaurant							sushi;japanese	"We-Mo 12:00-14:00, 17:30-21:00"	横浜市		石川町二丁目	73	2
+35.43787	139.64327	夢あかり			bar							japanese;friture;chicken	Mo-Su 18:00-02:00	横浜市		石川町二丁目	77
+35.43839	139.64385	ル・ピピ・ダンジュ			pub							french	We-Su 18:00-00:00	横浜市		石川町二丁目	61	2
+35.43757	139.64230	やきとりけいこ			bar							japanese;chicken;grill	Mo-Sa 09:00-23:00	横浜市		石川町二丁目	86
+35.43772	139.64075	にっこり食堂 やすのぶ			restaurant									横浜市		石川町三丁目	105	1
+35.43751	139.64137	SHIMOMURA			restaurant							japanese;fine_dining	"Tu-Su 11:30-15:30, 18:00-22:30"	横浜市		石川町三丁目	107
+35.43824	139.64339	ポティエコーヒー			cafe							coffee_shop;cake;sandwich	Mo-Su 08:00-20:00	横浜市		石川町二丁目	62	1
+35.43738	139.64166	wine&kitchen yamazaki			restaurant							pasta;italian	"Mo-We, Fr-Sa 11:45-15:00, 17:45-23:30; Su 11:45-22:00"	横浜市		石川町三丁目	108	1
+35.43738	139.64149	旭酒楼			restaurant							chinese	"We-Mo 11:30-15:00, 17:00-21:30"	横浜市		石川町三丁目	108	12
+35.43753	139.64221	俺蔵 (オレッツォ)			restaurant							italian;grill;pizza	"Mo-Tu,Th-Fr 11:30-15:00,17:00-02:00; Sa-Su 11:30-02:00"	横浜市		石川町二丁目	85	5
+35.43553	139.63796	ベイヒルズ山手					apartment							横浜市		打越	42	4
+35.43711	139.64197	セシリア山手					apartment							横浜市		山手町	15	24
+35.43223	139.64095	ファインウェル					apartment
+35.43561	139.64364	スターレッド・プラザマンション					apartment							横浜市		山手町	21	1
+35.43548	139.64269	山手町マンション					apartment							横浜市		山手町	9	3
+35.43647	139.64222	山手ガーデンハウス					apartment							横浜市		山手町	13	9
+35.43605	139.64269	トーカンマンション山手石川町					apartment											山手町12
+35.43660	139.64277	ヒルサイドパレス					apartment
+35.43517	139.63808	ランドシティ横濱山手					apartment
+35.43567	139.63801	スカイコート横浜石川町					apartment							横浜市		石川町五丁目	231	2
+35.43673	139.64212	横浜弁天堂			place_of_worship											山手町	14
+35.43663	139.64219	横浜山手キリスト教会			place_of_worship											山手町	14
+35.43621	139.64332	群馬銀行山手寮					apartment
+35.43737	139.64185	ヒルサイドハウス					apartment
+35.43227	139.64173	メゾンドールMK					apartment											柏葉27-3
+35.43246	139.64147	安本マンション					apartment
+35.43205	139.64153	ハイツ新井					apartment
+35.43756	139.64391	コンフォート・ネスト石川町					apartment							横浜市		石川町二丁目	78	11
+35.43252	139.64289	プレタメゾンボナール					apartment
+35.43235	139.64181	アーバンヒルズ					apartment											柏葉27-4
+35.43764	139.64366	グランバレ石川町					apartment							横浜市		石川町二丁目	78
+35.43222	139.63923	おかめ			restaurant							japanese;chinese;friture;noodles;ramen				山元町一丁目	4
+35.43209	139.63905	生そば 多むら家			restaurant							soba;japanese;friture;noodles;local	Mo-Su 11:00-18:00			山元町一丁目	4
+35.43241	139.64134	サンセール山手					apartment
+35.43764	139.64260	ファミリーマート				convenience
+35.43743	139.64169	HanaUta Cafe			cafe
+35.43653	139.63809	Launch Pad Gallery					gallery
+35.43849	139.64187	ARK					gallery
+35.43853	139.64201	ブランカスタ				second_hand							10:00-19:00
+35.43832	139.64364	ローソン				convenience							24/7
+35.43696	139.63853	玉川屋商店				convenience							Mo-Sa 07:30-19:30				184	1
+35.43906	139.63635	埋地豊川稲荷神社			place_of_worship
+35.43877	139.63557	地球の中華そば			restaurant							ramen	"Tu-We, Fr-Sa 11:30-15:00, 18:00-21:00; Mo, Th 11:30-15:00"
+35.43878	139.63564	横濱家系ラーメン 勝鬨家			restaurant							ramen	Mo-Fr 11:00-03:00; Sa-Su 11:00-21:00
+35.43864	139.63572	まいばすけっと				supermarket							Mo-Su 08:00-23:00
+35.43863	139.63626	音小屋 LIVE BAR NECOYA			bar								"Tu,Fr 18:45-23:00; Sa-Su 17:40-23:00; PH ""不定期"""	横浜市		長者町一丁前	4	13
+35.43965	139.64303	食品館あおば				supermarket
+35.43927	139.64263	ドトールコーヒーショップ			cafe							coffee_shop	07:00-22:00	横浜市		吉浜町	1	6
+35.43918	139.64104	ローソン				convenience							24/7
+35.43919	139.64267	餃子の王将			restaurant							chinese;gyoza	11:00-23:00
+35.43987	139.64150	Columbus Okonomiyaki			restaurant
+35.43923	139.64275	石川町							station
+35.43976	139.64297	サンマルクカフェ			cafe							coffee_shop
+35.43983	139.64259	日乃屋カレー			restaurant
+35.43992	139.64249	スマイル				chemist
+35.43933	139.64120	木			pub
+35.43949	139.64139	マウンテン			restaurant							curry
+35.43966	139.64162	鳥新			restaurant
+35.43977	139.64175	焼肉シンセン			restaurant							barbecue
+35.43982	139.64183	まいばすけっと				supermarket
+35.43995	139.64173	ラーメン鹿島家			restaurant							ramen
+35.43972	139.64234	純喫茶 モデル			cafe
+35.43277	139.64909	大村薬局			pharmacy
+35.43854	139.65058	ブラフ溝								memorial
+35.43621	139.64726	聖母像			place_of_worship					wayside_shrine
+35.43446	139.64852	国指定名勝 山手公園								memorial
+35.43429	139.64626	市電車庫跡地								memorial
+35.43768	139.64415	CUPBAKE カフェリコ				pastry
+35.43593	139.64498	エレーナ			cafe
+35.43782	139.64890	末日聖徒 イエス・キリスト教会			place_of_worship
+35.43528	139.64813	日本庭球発祥之地								memorial
+35.43238	139.64933	Bee's Cafe			cafe
+35.43209	139.64915	守屋履物店				shoes
+35.43333	139.64743	中国料理 奇珍			restaurant							chinese;noodles;ramen	"Fr-We 11:30-15:00, 17:00-20:45"	横浜市		麦田町二丁目	44
+35.43853	139.64446	サンヨーG&Bアウトレット元町店				clothes							Mo-Su 11:00-19:00
+35.43837	139.64460	鴻			restaurant							chinese	"Th-Tu 11:30-14:00, 17:30-22:00"
+35.43852	139.64430	そば処 木の芽			restaurant							soba	Th-Tu 11:30-21:00
+35.43835	139.64444	洋風レストランソレイユ			restaurant							grill;curry;steak_house;pasta;friture;japanese	"Mo-Sa 11:30-15:00, 18:00-22:00"
+35.43846	139.64481	ひょうたん 石川町店			restaurant							grill;korean	Mo-Su 17:00-00:00
+35.43850	139.64485	みずむら 肉屋の肉料理 石川町横浜元町			restaurant							grill;steak_house;friture;japanese;regional	"Mo-Tu, Th-Sa 11:30-14:00, 16:30-22:00; Su 16:30-22:00"
+35.43859	139.64520	チャポーラ			restaurant							spanish	"Mo, We-Th 15:30-23:30; Fr-Sa 15:30-00:00; Su 15:00-23:30"
+35.43834	139.64544	045ピザマイロ			fast_food							pizza	Tu-Fr 11:30-22:00; Sa-Su 11:30-19:00
+35.43853	139.64542	餃子スタンド玲玲			pub							chinese;noodles;japanese	Th-Tu 16:00-00:00
+35.43827	139.64543	広典			restaurant							sushi;fish;japanese	Mo-Su 18:00-22:00	横浜市		石川町一丁目	24	2
+35.43842	139.64502	中華楼			restaurant							chinese;ramen;noodles	"We-Mo 11:15-15:00, 17:00-21:00"	横浜市		石川町一丁目	17	14
+35.43804	139.64422	オイノス			restaurant							italian;italian_pizza	"Tu-Fr 11:30-15:00, 17:30-23:30; Sa-Su 11:30-15:00, 17:00-23:30"	横浜市		石川町一丁目	1	21
+35.43786	139.64542	PIZZERIA QUO VADIS			restaurant							italian_pizza;italian;pizza;pasta	"Th-Tu 11:30-14:30, 17:30-22:00; We 11:30-14:00"	横浜市		石川町一丁目	25
+35.43837	139.64489	エンルート			restaurant							italian_pizza;italian;pizza;pasta;curry	Tu-Su 11:30-00:00	横浜市		石川町一丁目	18	2
+35.43778	139.64542	季節の旬彩イタリアン ナビガンテ			restaurant							italian;pasta;grill	"We-Mo 11:30-13:30, 18:00-21:30"	横浜市		石川町一丁目	25
+35.43792	139.64423	レトロカフェー			pub							italian;grill;pasta;italian_pizza;pizza	Mo-Sa 17:00-01:00	横浜市		石川町一丁目	21
+35.43786	139.64539	ベニーズ プレイス			pub							american;grill;diner;burger;sandwich;steak_house;barbecue;hotdog;friture	Tu-Th 18:00-00:00; Fr-Sa 18:00-02:00	横浜市		石川町一丁目	25
+35.43842	139.64574	ドゥジエーム・ラ・セーヌ			restaurant							french	Mo-Sa 18:00-23:00	横浜市		元町五丁目	216
+35.43827	139.64454	味処 日浦屋			restaurant							japanese;friture;fish	"Mo-Su 12:00-15:00, 18:00-22:00"	横浜市		石川町一丁目	18	7
+35.43272	139.64572	パークハイム山手鷺山					apartment											鷺山20-1
+35.43330	139.64641	メゾン鷺山					apartment											鷺山16
+35.43314	139.64616	社会保険横浜鷺山宿舎					apartment											鷺山15
+35.43304	139.64576	第一生命鷺山寮					apartment
+35.43721	139.64756	スチュアートプラザ					apartment
+35.43591	139.64686	ロッジ山手					apartment							横浜市		山手町	35
+35.43586	139.64649	山手町コーポラス					apartment							横浜市		山手町	35	1
+35.43641	139.64582	ラ・レジダンス・ド・ピエール					apartment
+35.43537	139.64690	山手町ハイム					apartment							横浜市		山手町	31	1
+35.43476	139.64691	山手パークハイツ					apartment											麦田町1-32
+35.43622	139.64561	ルバンシス山手					apartment
+35.43843	139.64970	ブラフベーカリー				bakery							Mo-Su 08:00-18:30	横浜市		元町二丁目	80	9
+35.43624	139.64466	Solana					apartment							横浜市		山手町	24	2
+35.43641	139.64460	シティヒル山手24					apartment
+35.43572	139.64548	FLAT・YAMATE					apartment							横浜市		山手町	32	4
+35.43795	139.64524	東急ドエル・アルス横濱元町					apartment
+35.43706	139.64488	マイセレス石川1					apartment
+35.43760	139.64491	元町リバージュ310					apartment
+35.43758	139.64483	メリーパレス元町					apartment
+35.43759	139.64564	ベイステージ元町					apartment							横浜市		山手町	27	5
+35.43382	139.64765	タウンコート山手第2					apartment
+35.43399	139.64747	G・Sハイム第2山手					apartment
+35.43385	139.64742	メゾンプルニエ					apartment
+35.43737	139.64610	マイセレス元町					apartment
+35.43377	139.64793	タウンコート山手					apartment
+35.43279	139.64924	フローレンス山手					apartment
+35.43268	139.64967	ラ・メゾン山手3番館					apartment
+35.43300	139.64936	パーソンズ山手					apartment
+35.43347	139.65052	妙香寺台スカイマンション					apartment
+35.43272	139.64947	グリフィン横浜・山手					apartment
+35.43218	139.64931	旧大和橋跡								memorial
+35.43220	139.64927	旧大和橋跡								memorial
+35.43764	139.65306	ブリキのおもちゃ博物館					museum
+35.43840	139.65265	山手資料館					museum
+35.43242	139.65095	セブン-イレブン				convenience							24/7
+35.43248	139.65188	レストラン 松山			restaurant
+35.43278	139.65661	カシワバ薬局			pharmacy
+35.43317	139.65175	セブン-イレブン				convenience							24/7
+35.43522	139.65328	麒麟麦酒開源記念碑								memorial
+35.43540	139.65310	文化遺跡 日本最初の麦酒工場								memorial
+35.43244	139.65578	ヒルママーケットプレイス 本牧店				supermarket
+35.43756	139.65200	Enokitei			cafe								"Mo-Su,PH 11:00-19:00"
+35.43753	139.65131	しょうゆ・きゃふぇ			cafe								Mo-Su 10:00-16:00
+35.43247	139.65543	本牧館				bakery
+35.43254	139.65494	いなせ寿司			restaurant							sushi	Tu-Su 11:00-21:00	横浜市		本郷町一丁目	31
+35.43238	139.65630	ポーテラス本郷					apartment
+35.43842	139.65429	マートルコート 山手261番館					apartment							横浜市		山手町	261	1
+35.43824	139.65454	山手ハイム					apartment							横浜市		山手町	103	1
+35.43772	139.65496	ファインズ山手107					apartment
+35.43781	139.65522	ハイツ山手					apartment
+35.43697	139.65593	ヘボン山手家族寮					apartment							横浜市		山手町	245	2
+35.43759	139.65628	山手ロイストン教会			place_of_worship									横浜市		山手町	241	1
+35.43735	139.65710	パールハウス					apartment							横浜市		山手町	243	1
+35.43509	139.65551	オープンレジデンシア山手127・S棟					apartment
+35.43460	139.65609	ライオンズマンション 山手第2					apartment											千代崎町3-87-1
+35.43548	139.65380	パークハイム山手					apartment											千代崎町1-25-1
+35.43527	139.65359	ライオンズマンション 横浜山手					apartment
+35.43513	139.65350	FOREST VIEW YAMATE					apartment
+35.43851	139.65509	山手ビラポルテ					apartment							横浜市		山手町	109
+35.43796	139.65317	メゾン山手					apartment							横浜市		山手町	102
+35.43451	139.65623	ヒルサイド山手					apartment
+35.43449	139.65666	ダイアパレス山手					apartment
+35.43367	139.65211	シャーレ山手					apartment
+35.43378	139.65210	シャトー山手					apartment
+35.43396	139.65206	パーク・ハイム 山手上野町					apartment
+35.43328	139.65445	本牧ゆあそび館			public_bath
+35.43288	139.65599	市場橋								memorial
+35.43220	139.65145	アンダーブラフコーヒー			cafe									横浜市		上野町一丁目	8
+35.43916	139.64616	エクセルシオール カフェ			cafe							coffee_shop	Mo-Su 08:00-20:00
+35.43980	139.64507	かばのおうどん			fast_food							noodle	"Tu-Sa 11:30-23:00, Sa,Su,PH 11:00-22:30"
+35.43979	139.64498	ひとみ薬局			pharmacy
+35.43922	139.64560	石川屋			restaurant
+35.43906	139.64977	BLUFF BAKERY				bakery							Mo-Su 08:00-18:30	横浜市		元町二丁目	80	9
+35.43995	139.64987	茶倉			cafe								11:00-19:00; Mo off	横浜市		元町二丁目	107
+35.43884	139.64484	ドトールコーヒーショップ			cafe							coffee_shop		横浜市		石川町一丁目	4
+35.43942	139.64698	ｱﾛﾊｱｳﾄﾚｯﾄ				gift
+35.43979	139.64696	ロジェール			cafe
+35.43957	139.64677	ポンパドウル				bakery							Mo-Su 09:00-20:00	横浜市		元町四丁目	171
+35.43872	139.64455	Charcoal Grill green			restaurant							steak_house
+35.43882	139.64474	日高屋			fast_food							noodle	Mo-Su 10:00-03:00
+35.43875	139.64454	グリーン 石川町店			restaurant							grill;italian	Mo-Fr 17:00-02:00; Sa-Su 16:00-02:00
+35.43867	139.64438	喜多方ラーメン坂内 石川町店			restaurant							ramen	Mo-Sa 11:00-22:45; Su 11:00-21:45
+35.43862	139.64423	八十八 石川町店			restaurant							japanese;fish	"Mo-Fr 11:30-15:00, 17:00-20:30; Sa-Su 11:30-20:30"
+35.43863	139.64468	鳥貴族			pub							grill;japanese;chicken	Mo-Su 17:00-01:00
+35.43874	139.64495	だんまや水産 横浜元町店			bar							japanese;fish	Mo-Su 16:00-00:00
+35.43976	139.64785	たまや			bar							grill;japanese;chicken	Mo-Fr 16:30-23:00; Sa-Su 11:30-23:00
+35.43872	139.64536	食彩和牛 しげ吉			restaurant							grill;korean	"Mo-Fr 17:00-23:00; Sa-Su 11:30-14:30, 17:00-23:00"	横浜市		石川町一丁目	15
+35.43921	139.64560	石川屋			bar							japanese;local;regional;fish	Tu-Su 17:00-23:00	横浜市		元町五丁目	190
+35.43873	139.64584	cafe de lento			cafe							coffee_shop;cake;tea	Mo-Su 11:00-18:00	横浜市		元町五丁目	213
+35.43929	139.64539	ガーリックジョーズ			restaurant							italian_pizza;grill;steak_house;pasta;pizza;noodles;chicken	Mo-Su 11:30-23:00	横浜市		元町五丁目	191
+35.43893	139.64621	J PASTA amann			restaurant							pasta	Tu-Su 11:30-17:30	横浜市		元町五丁目	209
+35.43922	139.64559	石川屋			bar							japanese;regional;local;fish	Tu-Su 17:00-18:00	横浜市		元町五丁目	190
+35.43882	139.64582	久佑			bar							japanese;regional;fish	"Mo-Sa 11:45-13:15, 17:30-22:30"	横浜市		元町五丁目	196
+35.43884	139.64464	Restaurant EISUKE			restaurant							french	"Th-Tu 11:30-15:00, 17:30-22:00"	横浜市		石川町一丁目	1	6
+35.43878	139.64577	cafe & bar MÉLI MÉLO			cafe							asian;japanese;thai;vietnamese	"Tu-Th 18:00-00:00; Fr-Su 12:00-16:00, 18:00-24:00"	横浜市		元町五丁目	196
+35.43894	139.64513	いろり			cafe							japanese;ice_cream	Tu-Su 11:00-19:00	横浜市		石川町一丁目	1
+35.43907	139.64580	上島珈琲店			cafe							coffee_shop	Mo-Fr 07:30-22:00; Sa-Su 08:00-22:00	横浜市		元町五丁目	198
+35.43923	139.64682	ホッと こめや			restaurant							japanese;local;regional;curry	"Mo-Su 11:00-15:00, 18:00-21:00"	横浜市		元町五丁目	5
+35.43949	139.64707	チーチョス			restaurant							italian;italian_pizza;pasta;pizza	Th-Tu 11:30-23:00	横浜市		元町四丁目	169
+35.43936	139.64710	ラ・タッパ フィッサ			restaurant							italian;italian_pizza;pasta	"We-Mo 12:00-15:00, 17:30-23:00"	横浜市		元町四丁目	161	8
+35.43930	139.64696	WINE HALL 元町倶楽部			restaurant							grill;diner;pizza;friture;pasta;burger	"Mo-Su 11:30-15:00, 17:00-23:00"	横浜市		元町四丁目	161
+35.43978	139.64673	プリバディ			restaurant							indonesian	"Tu-Su 11:00-14:30, 17:00-23:30"	横浜市		元町四丁目	179
+35.43942	139.64793	KANDY			restaurant							italian;italian_pizza;pasta;pizza	"Mo-Tu, Th-Fr 11:00-15:00, 17:00-21:00; Sa-Su 11:00-17:00, 18:00-22:00"	横浜市		元町三丁目	143
+35.43973	139.64675	イルネッソ			restaurant							italian	"Tu-Sa 12:00-15:00, 18:00-22:00; Su 12:00-15:00"	横浜市		元町四丁目	179
+35.43929	139.64794	JH Cafe			pub							curry;grill;coffee_shop;pasta;local	"Tu-Fr 11:30-15:00, 18:00-24:00; Sa-Su 11:30-16:00, 18:00-24:00; Mo 18:00-24:00"	横浜市		元町三丁目	145
+35.43999	139.64838	ビストロ エルエラ			restaurant							french	"Tu-Fr 11:00-15:00, 17:30-22:00; Sa-Su 11:00-22:00; Mo 11:00-15:00"	横浜市		元町三丁目	132
+35.43898	139.64632	ル・プティ・クラージュ			restaurant							french	"Tu-Su 11:30-15:00, 18:00-22:00"	横浜市		元町五丁目	209
+35.43901	139.64512	いきなり！ステーキ			restaurant							steak_house
+35.43942	139.64983	バイミー スタンド			cafe							sandwich;coffee_shop;breakfast	Mo-Su 08:00-22:00	横浜市		元町二丁目	108
+35.43927	139.65014	リアージュヤマテエイト					apartment							横浜市		山手町	75	14
+35.43883	139.64970	ST			restaurant							french	"Mo-Tu, Th-Fr 12:00-22:00; Sa-Su 12:00-21:00"	横浜市		元町二丁目	80	22
+35.43898	139.64974	パティ・カフェ			cafe							cake;coffee_shop;sandwich;pasta;burger;local	Tu-Su 11:00-19:00	横浜市		元町二丁目	80	22
+35.43910	139.64980	ビラ代官坂					apartment
+35.43880	139.64665	b'CASA元町					apartment
+35.43871	139.64486	ファミリーマート				convenience							Mo-Su 07:00-23:00	横浜市		石川町一丁目	14
+35.43864	139.64429	CoCo壱番屋			restaurant							curry;japanese	Mo-Su 11:00-23:30
+35.43978	139.64686	キタムラ元町本店				fashion_accessories
+35.43958	139.64699	カフェラミル横浜元町店			cafe
+35.43870	139.64448	Kelly			cafe							coffee_shop	10:00-17:00	横浜市		石川町一丁目	9
+35.43864	139.64467	ペンギンベーカリー 横浜元町店				bakery
+35.43909	139.64794	中島敦「山月記」文学碑								memorial
+35.43884	139.64806	茶つぼ			restaurant							japanese
+35.43960	139.64693	Uni Coffee Roastery			cafe									横浜市		元町四丁目	170
+35.43951	139.65347	岩崎博物館（ゲーテ座記念）					museum
+35.43922	139.65087	我国塗装発祥之地記念碑								memorial
+35.43920	139.65266	Marks house Cafe			cafe								08:00-20:00; Tu off	横浜市		山手町	246
+35.43880	139.65483	Café the Rose			cafe
+35.43430	139.66280	味奈登庵			restaurant							noodle;soba	Mo-Su 11:00-22:30					1-4-12
+35.43677	139.66218	アイン薬局			pharmacy
+35.43655	139.66238	阪神調剤薬局			pharmacy
+35.43644	139.66228	みなみ薬局			pharmacy
+35.43644	139.66213	ファーマライズ薬局			pharmacy
+35.43784	139.66073	みはらしカフェ			cafe
+35.43728	139.66042	とんかついこい			restaurant							friture		横浜市		新山下三丁目	14
+35.43716	139.65944	PIZZA PAZZA			restaurant							italian_pizza	We-Fr 16:00-22:00; Sa-Su 12:00-22:00	横浜市		新山下二丁目	8	1
+35.43711	139.65788	アネシス山手					apartment							横浜市		山手町	143	1
+35.43667	139.65853	山手ホームズ					apartment							横浜市		山手町	143	6
+35.43603	139.65897	山手HELENメモリアル教会			place_of_worship									横浜市		山手町	150
+35.43523	139.65960	エトワール山手					apartment							横浜市		山手町	155	8
+35.43531	139.65879	リブゼ横浜 クイーンズテラス 山手					apartment							横浜市		山手町	151	1
+35.43408	139.66045	ネオコーポ山手					apartment							横浜市		山手町	159	1
+35.43268	139.66022	ペルシェール山手					apartment							横浜市		山手町	166	1
+35.43236	139.66066	ベイヒルズ山手					apartment							横浜市		山手町	168	4
+35.43366	139.65724	エンゼルハイム山手					apartment
+35.43590	139.65994	GSハイム山手					apartment							横浜市		山手町	154	1
+35.43475	139.66135	新山下ベイシティ7号棟					apartment											新山下3-15-7
+35.43332	139.66028	ザ・ブラフ160					apartment							横浜市		山手町	160
+35.43231	139.66042	ハインズ山手167					apartment							横浜市		山手町	167	27
+35.43505	139.66215	新山下ベイシティ6号棟					apartment
+35.43442	139.66174	グレーシア横濱ベイA					apartment
+35.43443	139.66229	グレーシア横濱ベイB					apartment
+35.43439	139.66347	UR都市機構 ビューコート小港 1号棟					apartment
+35.43542	139.66154	UR都市機構 新山下ベイシティ3					apartment
+35.43715	139.66031	ベイサイド新山下Aー１号棟					apartment
+35.43477	139.66256	グレーシア横濱ベイC					apartment
+35.43657	139.66102	UR都市機構 新山下ベイシティ1					apartment
+35.43608	139.66105	UR都市機構 新山下ベイシティ2					apartment
+35.43636	139.66203	DUNGKANG			restaurant
+35.43653	139.66185	萬珍茶坊			cafe
+35.43683	139.66149	Da cafe			restaurant
+35.43687	139.66145	ラーメン一番			restaurant							noodle;ramen
+35.43293	139.66371	美濃屋あられ製造本舗				pastry
+35.43741	139.66019	上海			restaurant							chinese
+35.43332	139.66740	United Seamens Service			restaurant
+35.43337	139.66406	市営ビューコート 小港11号棟					apartment
+35.43413	139.66497	UR都市機構 ビューコート小港 8号棟					apartment
+35.43443	139.66462	UR都市機構 ビューコート小港 4号棟					apartment
+35.43430	139.66426	UR都市機構 ビューコート小港 5号棟					apartment
+35.43391	139.66383	UR都市機構 ビューコート小港 6号棟					apartment
+35.43350	139.66510	UR都市機構 ビューコート小港 9号棟					apartment
+35.43409	139.66436	UR都市機構 ビューコート小港 7号棟					apartment
+35.43339	139.66447	UR都市機構 ビューコート小港 10号棟					apartment
+35.43460	139.66390	UR都市機構 ビューコート小港 2号棟					apartment
+35.43481	139.66428	UR都市機構 ビューコート小港 3号棟					apartment
+35.43272	139.66384	セブン-イレブン				convenience
+35.43409	139.66682	記念碑								memorial
+35.43252	139.66451	小湊橋								memorial
+35.43264	139.66439	小湊橋								memorial
+35.43944	139.66001	マクドナルド			fast_food							burger
+35.43904	139.65817	ファミリーマート				convenience
+35.43974	139.66034	オーケーストア				supermarket							10:00-21:00
+35.43981	139.65825	ローソン				convenience							24/7
+35.42340	139.67137	横浜本牧							station
+35.42991	139.67305	後藤そうざい店			fast_food							deli	Mo-Sa 10:00-19:00	横浜市		錦町	5
+35.43194	139.67416	本牧埠頭							station
+35.40626	139.60729	久良岐公園						park
+35.40555	139.61130	ブタ公園						park
+35.40145	139.60863	エーコープ				supermarket
+35.40299	139.61661	磯子間坂第二公園						park
+35.40199	139.61470	旧東伏見博英伯爵別邸								building
+35.40303	139.61265	磯子台紅取第二公園						park
+35.40322	139.61399	磯子台紅取公園						park
+35.40431	139.61636	磯子台公園						park
+35.40126	139.61639	まいばすけっと				supermarket							Mo-Su 08:00-23:00	横浜市	磯子	3	12-12
+35.40346	139.62072	ファミリーマート				convenience							24/7	横浜市		磯子三丁目	14	30
+35.40524	139.61832	磯子間坂公園						park
+35.41133	139.60228	大谷戸公園						park
+35.40798	139.60326	上大岡東公園						park
+35.40831	139.60236	日行寺			place_of_worship
+35.40998	139.60065	西福寺			place_of_worship
+35.41650	139.60228	大岡三丁目公園						park
+35.41784	139.60185	Big-A				supermarket
+35.41326	139.60375	大岡四丁目第三公園						park
+35.41297	139.60026	大岡五丁目公園						park
+35.41288	139.60107	大岡五丁目第二公園						park
+35.41260	139.60212	大岡四丁目公園						park
+35.40946	139.61064	笹堀第四公園						park
+35.40855	139.60538	大岡四丁目第二公園						park
+35.41029	139.60851	笹堀第一公園						park
+35.41063	139.60788	岡村八丁目公園						park
+35.40888	139.60916	笹堀第二公園						park
+35.41192	139.61108	笹堀第五公園						park
+35.41019	139.61057	ドミノ・ピザ横浜磯子店			restaurant							pizza	Mo-Su 11:00-24:00	横浜市	岡村	7	35-10
+35.41020	139.60549	大岡官舎児童公園						park
+35.40744	139.61343	磯子谷第一公園						park
+35.40873	139.61607	磯子谷第二公園						park
+35.40935	139.61429	磯子山田公園						park
+35.40988	139.61350	磯子山田第二公園						park
+35.41182	139.61599	磯子峰公園						park
+35.41241	139.61399	泉谷公園						park
+35.41227	139.61766	磯子峯第二公園						park
+35.41228	139.61130	泉谷第二公園						park
+35.41590	139.60878	金剛院			place_of_worship
+35.41797	139.61018	仲久保公園						park
+35.41724	139.60624	大岡三丁目第二公園						park
+35.42008	139.60280	大岡公園						park
+35.42522	139.60117	経力寺			place_of_worship
+35.43114	139.60138	井土ヶ谷中町公園						park
+35.42584	139.60265	中島町公園						park
+35.42894	139.60157	鳥井戸公園						park
+35.42111	139.61076	横浜市三殿台考古館					museum
+35.42074	139.61070	竪穴住居跡保護棟								ruins
+35.42370	139.60576	大岡はらっぱ						park					06:00-22:00
+35.41991	139.61033	岡村三殿台公園						park
+35.42343	139.60737	吉祥寺			place_of_worship
+35.42460	139.60726	若宮八幡宮			place_of_worship
+35.42012	139.61086	竪穴住居 (古墳時代)								ruins
+35.42049	139.61080	竪穴住居 (弥生時代)								ruins
+35.42020	139.61097	竪穴住居 (縄文時代)								ruins
+35.41992	139.60884	岡村西公園						park
+35.42330	139.61418	蒔田三度台公園						park
+35.42250	139.61349	滝頭第三公園						park
+35.42405	139.61147	谷戸田第二公園						park
+35.42262	139.61213	岡村三丁目第二公園						park
+35.42419	139.61305	蒔田谷戸田上第二公園						park
+35.42326	139.61276	谷戸田公園						park
+35.42183	139.61281	岡村三丁目第四公園						park
+35.42281	139.61675	滝頭公園						park
+35.42320	139.61379	蒔田見晴らし公園						park
+35.42285	139.61336	蒔田谷戸田上公園						park
+35.41930	139.61542	岡村三丁目公園						park
+35.42247	139.61275	岡村三丁目第三公園						park
+35.43098	139.61810	睦町公園						park
+35.42922	139.61768	睦町さくら公園						park
+35.42285	139.61137	岡村ひばりヶ丘公園						park
+35.42555	139.61014	勝國寺			place_of_worship
+35.42063	139.61773	滝頭一丁目公園						park
+35.42959	139.60575	鶴巻橋公園						park
+35.42848	139.61075	蒔田の森公園						park					Apr-Sep 08:00-18:00; Oct-Mar 08:00-17:00
+35.43126	139.60646	宿の前公園						park
+35.42703	139.60834	西森稲荷大神			place_of_worship
+35.42879	139.61003	南龍山 無量寺			place_of_worship
+35.43011	139.60981	杉山神社			place_of_worship
+35.43005	139.60815	ファミリーマート				convenience							24/7	横浜市		宿町四丁目	70	6
+35.43152	139.60886	VIERRA蒔田				mall
+35.42995	139.61526	東蒔田第二公園						park
+35.42857	139.61666	堀ノ内第二公園						park
+35.42736	139.61739	門前公園						park
+35.43062	139.61653	石畠公園						park
+35.42823	139.61346	蒔田伊勢山公園						park
+35.42638	139.61353	堀之内稲荷神社			place_of_worship
+35.42830	139.61475	子神社			place_of_worship
+35.43010	139.61737	光勝寺			place_of_worship
+35.43429	139.60371	ダイソー				variety_store
+35.43623	139.60246	南太田四丁目公園						park
+35.43849	139.60498	清水ヶ丘公園						park
+35.43905	139.60085	南太田4丁目高架下子どもの遊び場						park
+35.43644	139.60703	南太田二丁目フレンド公園						park
+35.43384	139.60795	下の前公園						park
+35.43302	139.60626	井土ケ谷公園						park
+35.43599	139.60519	南太田三丁目公園						park
+35.43401	139.61367	蒔田公園						park
+35.43629	139.61443	山王橋公園						park
+35.43604	139.61334	HAC			pharmacy	chemist
+35.43232	139.61690	東蒔田公園						park
+35.43235	139.61570	共進第一公園						park
+35.43539	139.61575	日枝神社			place_of_worship
+35.43560	139.61557	堰神社			place_of_worship
+35.43488	139.61117	南太田公園						park
+35.43932	139.61001	清水ヶ丘ふれあい公園						park
+35.44002	139.61323	庚台公園						park
+35.40966	139.62308	芦名橋公園						park
+35.40933	139.61969	金蔵院			place_of_worship
+35.40984	139.62801	磯子・海の見える公園						park					Mar-May 07:00-18:00; Jun-Aug 07:00-19:00; Sep-Nov 07:00-18:00; Dec-Feb 07:00-17:00
+35.41888	139.61976	金晴湯			public_bath								Fr-We 14:10-22:00
+35.41501	139.62116	真照寺			place_of_worship
+35.41833	139.62133	広地町公園						park
+35.41756	139.62417	密蔵院			place_of_worship
+35.41606	139.62100	磯子腰越公園						park
+35.41796	139.62329	ローソン				convenience
+35.41635	139.62758	セブン-イレブン				convenience							24/7
+35.41827	139.62548	滝頭第二公園						park
+35.41855	139.62760	磯子下町公園						park
+35.41539	139.62767	八幡神社			place_of_worship
+35.41494	139.62561	中浜町第二公園						park
+35.41471	139.62501	中浜稲荷神社			place_of_worship
+35.41570	139.62479	中浜町公園						park
+35.41292	139.62813	掘割川いそご桟橋						park
+35.41867	139.63151	根岸なつかし公園						park					09:00-17:00
+35.41761	139.63426	大聖院			place_of_worship
+35.41840	139.63266	根岸八幡神社			place_of_worship
+35.41587	139.63201	西町公園						park
+35.41562	139.63217	西町公園						park
+35.41884	139.63394	根岸旭台公園						park
+35.41763	139.63690	ファミリーマート				convenience							24/7	横浜市		東町	11	10
+35.41843	139.64207	根岸小公園						park
+35.41709	139.63951	不動下公園						park
+35.41813	139.63946	セブン-イレブン				convenience
+35.42330	139.62376	ファミリーマート				convenience							24/7	横浜市		丸山二丁目	1	5
+35.42352	139.62396	吉野家	吉野家	吉野家	fast_food							beef_bowl	"Sa-Su 00:00-24:00; Mo 00:00-02:00, 04:00-26:00; Tu-Th 04:00-26:00; Fr 04:00-24:00"
+35.42283	139.62160	丸山町公園						park
+35.42378	139.61943	丸山一丁目第二公園						park
+35.42425	139.62080	はらっぱ						park
+35.42495	139.62048	分田公園						park
+35.42421	139.62197	丸山中公園						park
+35.41967	139.62262	滝頭二丁目公園						park
+35.41978	139.62399	ファミリーマート				convenience							24/7	横浜市		滝頭三丁目	1	42
+35.42229	139.62439	中華料理 上海楼			restaurant
+35.42206	139.62391	クリエイトS・D			pharmacy								Mo-Su 09:00-21:00	横浜市		丸山二丁目	4	15
+35.42172	139.62272	FUJI 根岸橋店				supermarket							09:00-22:00	横浜市		丸山2丁目	16	18
+35.41982	139.62321	クリエイトSD滝頭店			pharmacy	chemist							Mo-Su 09:00-21:00
+35.41925	139.62361	Patisserie Bouquet				pastry
+35.42282	139.62352	オオクボ薬局			pharmacy
+35.42457	139.62575	宝積寺			place_of_worship
+35.42178	139.62578	根岸馬場町公園						park
+35.41990	139.62947	根岸坂下公園						park
+35.42436	139.62515	磯子上町公園						park
+35.43210	139.62625	中村公園						park
+35.43202	139.62875	中村町3丁目南部シルバー健康ひろば						park
+35.43123	139.63094	八幡公園						park
+35.42540	139.61912	丸山一丁目公園						park
+35.42039	139.62449	横浜市電保存館					museum
+35.42794	139.62193	睦町二丁目公園						park
+35.42934	139.61883	西ノ谷公園						park
+35.43080	139.62254	中村稲荷公園						park
+35.42909	139.62319	中村町五丁目公園						park
+35.42640	139.62049	LAWSON磯子丸山一丁目店				convenience							24/7
+35.42944	139.61977	弘誓院			place_of_worship
+35.43054	139.62619	山谷公園						park
+35.42913	139.62843	中村冒険パーク						park
+35.43088	139.62890	八幡第二公園						park
+35.42941	139.63051	平楽公園						park
+35.42840	139.62970	増徳院			place_of_worship
+35.41983	139.63715	ドルフィン			restaurant									横浜市	根岸旭台		16	1
+35.42436	139.63628	旧一等馬見所								ruins
+35.42335	139.63459	簑沢公園						park
+35.42128	139.63389	パティオ根岸台						garden
+35.42292	139.63960	馬の博物館					museum
+35.42294	139.64192	仲尾台第二公園						park
+35.42296	139.64363	豆口台第二公園						park
+35.42296	139.64388	豆口台第三公園						park
+35.42104	139.63827	根岸森林公園レストハウス			cafe
+35.42486	139.63627	根岸森林公園						park
+35.42294	139.63795	根岸森林公園						park
+35.42774	139.63505	大芝台公園						park
+35.42953	139.63565	大圓寺			place_of_worship
+35.42741	139.63615	寳光一心教会			place_of_worship									横浜市	簑沢		112
+35.43069	139.64199	柏葉公園						park
+35.42717	139.64190	クレスト山手					apartment
+35.41474	139.66033	本牧市民公園						park
+35.41710	139.65915	三溪園						garden					09:00-17:00
+35.41837	139.64470	七曲公園						park
+35.41414	139.66296	小野別邸跡広場						park
+35.41714	139.65814	臨春閣								castle
+35.41672	139.65955	茶寮			cafe
+35.41513	139.65944	旧東慶寺仏殿			place_of_worship
+35.41623	139.66038	旧燈明寺本堂			place_of_worship
+35.41606	139.66012	待春軒			restaurant							soba;japanese	Th-Tu 10:00-16:00
+35.41672	139.65920	雁ケ音茶屋			cafe
+35.41822	139.66141	小島屋			restaurant	gift
+35.41677	139.65791	旧天瑞寺寿塔覆堂			place_of_worship
+35.41573	139.65953	梅林（臥竜梅）						garden
+35.41645	139.66762	本牧元町東公園						park
+35.41438	139.66614	本牧ひろば公園						park
+35.42486	139.64795	矢口台公園						park
+35.42200	139.64913	池袋第二公園						park
+35.42168	139.65024	池袋公園						park
+35.42079	139.64950	池袋第三公園						park
+35.42503	139.64558	仲尾台公園						park
+35.42205	139.64492	豆口台公園						park
+35.41937	139.64920	池袋第四公園						park
+35.41941	139.64698	王子稲荷社			place_of_worship
+35.42001	139.65531	本牧間門公園						park					24/7
+35.42055	139.65579	Darpan Indian Restaurant			restaurant							indian					32	10
+35.42074	139.65243	本牧荒井公園						park					24/7
+35.42548	139.66033	本牧山頂公園						park
+35.43204	139.65674	コバヤシ				stationery
+35.43203	139.65225	健康はらっぱ						park
+35.42763	139.65096	善行寺			place_of_worship													西之谷20
+35.42584	139.64898	本牧緑ヶ丘公園						park
+35.43138	139.64540	鷺山公園						park
+35.43201	139.65161	健康はらっぱ						park
+35.43152	139.65346	北方皇太神宮			place_of_worship
+35.43035	139.65544	本郷町ガス山公園						park
+35.43087	139.65421	海老原商店				confectionery
+35.42419	139.65994	宇気の稲荷社			place_of_worship
+35.42424	139.65969	本牧神社			place_of_worship
+35.42282	139.66007	新本牧公園						park
+35.42122	139.65952	本牧館				bakery
+35.41976	139.66357	CLAIR				bakery
+35.42488	139.65962	さくら広場						garden
+35.42290	139.65818	本牧和田公園						park
+35.42135	139.66672	多聞院			place_of_worship
+35.42300	139.66766	本牧原南公園						park
+35.42226	139.66535	本牧江戸清			restaurant							soba	"Fr-We 11:00-15:00, 16:30-20:00"				9	3
+35.42326	139.66447	本牧なかよし公園						park
+35.42194	139.66757	本牧元町公園						park
+35.42235	139.66756	吾妻神社			place_of_worship
+35.41980	139.66644	本牧元町南公園						park
+35.42054	139.66487	三之谷公園						park
+35.41975	139.66481	三之谷南公園						park
+35.42550	139.66780	本牧くすのき公園						park
+35.42441	139.66413	観山広場 ひざくらの丘						park
+35.42677	139.66337	天徳寺			place_of_worship
+35.43174	139.65758	おおの屋 (総菜・食堂)			restaurant	deli
+35.43112	139.66285	本牧町二丁目公園						park
+35.43135	139.65870	森山時計店				watches
+35.42577	139.65785	本牧大鳥公園						park
+35.43116	139.66619	小港南公園						park
+35.42804	139.66658	本牧いずみ公園						park
+35.42714	139.66500	本牧せせらぎ公園						park
+35.42663	139.66704	本牧たき公園						park
+35.42665	139.66412	琴平神社			place_of_worship
+35.43528	139.62308	阪東橋公園						park
+35.43790	139.62212	富士見川公園						park
+35.43242	139.62073	池下橋公園						park
+35.43397	139.61931	食道園			restaurant							barbecue;korean
+35.43630	139.63015	真金町公園						park
+35.43375	139.62950	中村東公園						park
+35.43240	139.62768	双葉公園						park
+35.43686	139.62862	金刀比羅大鷲神社			place_of_worship
+35.43828	139.62543	カシワバ薬局			pharmacy
+35.44046	139.63076	大通り公園						park
+35.43859	139.61922	業務スーパー				supermarket
+35.43347	139.63103	中村八幡宮			place_of_worship
+35.44027	139.61929	薬王寺			place_of_worship
+35.43634	139.63493	東橋公園						park
+35.43757	139.63327	千歳公園						park
+35.43408	139.63275	山ノ下公園						park
+35.43557	139.63657	石川町五丁目公園						park
+35.43464	139.63147	中居公園						park
+35.43321	139.63313	唐沢公園						park
+35.43517	139.63606	淨光寺			place_of_worship
+35.43631	139.63892	牛坂下公園						park					09:00-17:00
+35.43651	139.63933	諏訪神社			place_of_worship
+35.43663	139.64326	外交官の家					attraction			yes
+35.43678	139.64392	ブラフ18番館					attraction			yes
+35.43549	139.64201	蓮光寺			place_of_worship
+35.43685	139.64359	山手イタリア山庭園						park					Mo-Su 09:30-17:00
+35.43996	139.63168	山吹公園						park
+35.43926	139.64155	吉浜町公園						park					09:00-17:00
+35.43942	139.64136	味臨軒			restaurant							chinese
+35.43885	139.63901	寿公園						park
+35.43485	139.64844	山手公園						park
+35.43743	139.64955	Yokohama Union Church			place_of_worship
+35.43842	139.64464	俺のラーメン			restaurant
+35.43462	139.64907	山手68番館 (公園管理センター)					attraction			yes
+35.43491	139.64832	横浜山手テニス発祥記念館					museum			yes
+35.43853	139.64574	AFFECT USED CLOTHING				clothes
+35.43845	139.64601	和食			restaurant
+35.43801	139.65247	Christ Church			place_of_worship													235
+35.43770	139.65214	山手234番館					attraction			yes			Mo-Su 09:30-17:00					234
+35.43758	139.65129	エリスマン邸					attraction			yes			Mo-Su 09:30-17:00
+35.43260	139.65405	喜月堂				confectionery
+35.43554	139.65552	山手町公園						park
+35.43220	139.65704	だるま薬局			pharmacy
+35.43377	139.65281	津田薬局			pharmacy
+35.43296	139.65692	たかなしでんき				electronics
+35.43346	139.65249	木むらや本店				confectionery
+35.43254	139.65438	Toast				bakery							Th-Tu 08:00-17:00					1-25
+35.43719	139.65183	元町公園						park
+35.43785	139.65095	山手80番館遺跡								ruins			24/7
+35.44013	139.65439	港の見える丘公園		港見丘公園				park
+35.43857	139.65140	元町公園						park
+35.43380	139.65014	妙香寺			place_of_worship
+35.43765	139.65071	ベーリックホール					attraction			yes			Mo-Su 09:30-17:00
+35.43755	139.65071	元町公園 ベーリックホール						park
+35.43872	139.65599	神奈川近代文学館 展示館					museum
+35.43888	139.64567	IDA時計店				gift
+35.43975	139.64739	もとまちユニオン				supermarket
+35.43909	139.64698	元町嚴島神社			place_of_worship
+35.43970	139.64888	元町百段公園						park
+35.43877	139.65476	山手111番館					museum						Mo-Su 09:30-17:00
+35.43934	139.65531	大佛次郎記念館					museum
+35.43941	139.65444	横浜市イギリス館					museum						Mo-Su 09:30-17:00
+35.43885	139.65258	山手十番館			restaurant									横浜市		山手町	247
+35.43953	139.65238	横浜外国人墓地資料館					museum
+35.43962	139.65277	港の見える丘公園 ブラフ99ガーデン						park
+35.43970	139.65093	ジェラール水屋敷地下貯水槽								ruins			24/7
+35.43606	139.65840	聖坂公園						park
+35.43792	139.65849	新山下二丁目ベイサイド公園						park
+35.43549	139.66077	山手見晴らし公園						park
+35.43399	139.66182	小港一丁目公園						park
+35.43294	139.66024	ワシン坂公園						park
+35.43697	139.66138	ローソン				convenience							24/7
+35.43585	139.65948	ワシン坂上公園						park
+35.43939	139.65747	新山下公園(Shin Yamashita Park)						park
+35.42897	139.67398	錦町第一公園						park
+35.42995	139.67200	錦町第二公園						park
+35.47000	139.87431	東京湾	東京灣	東京灣							bay
+35.42759	139.61927	青龍山宝生寺			place_of_worship

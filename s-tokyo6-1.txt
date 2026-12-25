@@ -1,0 +1,3496 @@
+35.62403	139.59113	キタミ電器				electronics
+35.62076	139.59628	喜多見弁当店			fast_food							japanese
+35.62861	139.59294	喜多見氷川神社			place_of_worship
+35.62848	139.59460	戦歿者慰霊碑								memorial
+35.62844	139.59457	戦捷紀念碑								memorial
+35.62544	139.59292	ファミリーマート				convenience
+35.62816	139.60284	デイリーヤマザキ				convenience							24/7
+35.62766	139.59913	天台宗 知行院			place_of_worship
+35.62362	139.60163	観音寺			place_of_worship
+35.62281	139.60367	常光寺			place_of_worship
+35.62719	139.60341	ラーメン周作			restaurant							ramen	"11:30-15:30,17:00-20:00"
+35.62738	139.59929	City Market kitami				supermarket
+35.62160	139.61094	不二家レストラン世田谷砧店			restaurant								Mo-Su 10:00-21:00					鎌田4丁目-1-11
+35.62466	139.60770	ローソン・スリーエフ				convenience							24/7
+35.62280	139.60894	デニーズ			restaurant							western;japanese	Sa-Su 08:00-21:00; Mo-Fr 09:00-21:00	世田谷区		鎌田四丁目	17	18
+35.62489	139.60736	ブックオフ				books							Mo-Su 10:00-21:00
+35.62390	139.61354	ファミリーマート				convenience
+35.62412	139.61377	六郷用水の歴史								memorial
+35.63477	139.59529	ファミリーマート				convenience
+35.63391	139.59193	くら寿司			fast_food							sushi	"Mo-Fr 11:00-23:00; Sa, Su 10:20-23:00"
+35.63088	139.60030	デイリーヤマザキ				convenience							24/7
+35.63045	139.60044	マクドナルド			fast_food							burger
+35.63066	139.59956	次大夫堀公園民家園					museum						Tu-Su 09:00-16:30	世田谷区		喜多見五丁目	27	14
+35.63488	139.60298	セブン-イレブン				convenience							24/7	世田谷区		成城一丁目	24	5
+35.63316	139.59926	オーケーストア				supermarket
+35.63175	139.60307	Mt.FISHTAIL			restaurant							ネパール料理	11:00-24:00	世田谷区喜多見6-18-8
+35.63177	139.60297	麺ジャラスK			restaurant							noodle	"We-Mo 12:00-14:00,18:00-22:00; Tu off"	世田谷区	喜多見	6	18	7
+35.63293	139.60469	モスバーガー			fast_food							burger	Mo-Su 09:00-21:00	世田谷区		成城一丁目	3	1
+35.63187	139.60245	どん松			fast_food							regional
+35.64159	139.59666	きた山			restaurant							japanese
+35.63946	139.59818	メイセイ薬局			pharmacy
+35.63975	139.59815	箱根そば			fast_food							soba
+35.64060	139.59734	セイジョー			pharmacy								09:00-20:30
+35.64080	139.59772	ローソン				convenience							24/7
+35.63915	139.59782	ローソン				convenience							24/7
+35.63975	139.59687	Trattoria 成城			restaurant							italian
+35.63868	139.59267	喜多見不動尊			place_of_worship
+35.64073	139.59753	Cafe Bouleman			cafe
+35.63994	139.59844	成城学園前							station
+35.64077	139.59885	スーツセレクト成城学園				clothes							Sa-Su 11:00-20:00	世田谷区	成城	6	10	6
+35.63943	139.59871	ミスタードーナツ			fast_food							donut
+35.63844	139.59989	カトリック成城教会			place_of_worship
+35.64004	139.60005	松屋		松屋	fast_food							beef_bowl
+35.63975	139.59963	ケンタッキーフライドチキン			fast_food							chicken	"Mo-Sa 07:00-22:30; Su,PH 07:00-22:00"	世田谷区		成城二丁目	35	10
+35.64059	139.59888	ニイナ薬局			pharmacy
+35.64077	139.59970	ファミリーマート				convenience
+35.63858	139.60084	世田谷美術館分館 清川泰次記念ギャラリー					museum
+35.64001	139.59994	マツモトキヨシ			pharmacy
+35.63984	139.60010	カズン 成城店				supermarket							10:00-22:00
+35.63989	139.59912	スターバックス			cafe							coffee_shop	"Mo-Sa 07:00-22:30; Su,PH 07:00-22:00"	世田谷区		成城二丁目	40	25
+35.63990	139.60019	成城ファーマシー			pharmacy
+35.63938	139.59855	割烹 仙海			restaurant							japanese
+35.63945	139.59883	キャンドゥ				variety_store
+35.64003	139.59865	三省堂書店				books
+35.64136	139.60012	ジーンズメイト				clothes							-22:00
+35.63917	139.59988	Prairial				bakery
+35.64072	139.59845	セブン-イレブン				convenience							24/7	世田谷区		成城六丁目	9	7
+35.64092	139.59903	成城パン				bakery							Tu-Sa 07:00-18:00
+35.63727	139.60027	Treasure Chest				clothes
+35.64046	139.59843	ドトールコーヒーショップ			cafe							coffee_shop	Mo-Su 07:00-21:00	世田谷区		成城六丁目	9	1
+35.63995	139.59880	トモズ			pharmacy								Mo-Su 10:00-21:00
+35.63989	139.59939	上島珈琲店			cafe							coffee_shop	Mo-Su 07:00-22:00
+35.64119	139.60017	ローソン				convenience							24/7
+35.63925	139.59957	ローソン				convenience							24/7
+35.63968	139.59885	珈琲沙羅				deli
+35.63972	139.59884	Court Keeper				sports
+35.63982	139.59890	モンプチ			bar
+35.63983	139.59997	すき家			fast_food							beef_bowl	24/7
+35.63976	139.59921	神戸屋フォーニル 成城店				bakery
+35.63835	139.60029	イムノファーマシー			pharmacy
+35.63483	139.61130	マクドナルド			fast_food							burger	24/7
+35.63317	139.60495	サミットストア成城店				supermarket								世田谷区成城1-3-1
+35.63280	139.60502	サイゼリヤ			restaurant							italian	11:00-00:00	世田谷区	成城	1	3
+35.63482	139.60996	タックルベリー きぬた世田谷通り店				outdoor							Mo-Su 11:00-21:00					5 Chome−1
+35.62875	139.60661	ベッカライマーロー				bakery							Tu-Sa 10:00-18:00
+35.63316	139.60585	石井戸橋								memorial
+35.63503	139.61623	セブン-イレブン				convenience
+35.63478	139.61144	セブン-イレブン				convenience							24/7	世田谷区		砧三丁目	4	6
+35.62991	139.61444	C57 57								memorial
+35.63510	139.61394	Santoku				supermarket
+35.63496	139.61332	コルカッタ			restaurant							indian
+35.62968	139.61401	日時計								memorial
+35.63865	139.60665	砧七丁目広場						park
+35.63750	139.60572	清瀬保二居宅跡								memorial
+35.63863	139.61074	山ちゃん			pub
+35.63976	139.61060	電化のヒロセ				electronics
+35.63807	139.60783	マーサの食卓			restaurant								"Mo,Th 15:15+; Tu,We,Fr 11:00+; Sa,Su off"
+35.64077	139.60824	ウエルシア薬局			pharmacy	chemist
+35.64122	139.60814	ごっつい祖師ヶ谷			restaurant
+35.64127	139.60816	文成堂書店				books
+35.64065	139.60820	ダイソー				variety_store
+35.64115	139.60814	Creperie Tirol			cafe									世田谷区		砧八丁目	7	17
+35.64171	139.60577	ラトゥリエ ドゥ プレジール				bakery							"Tu-We, Fr-Sa 12:00-18:00"
+35.64172	139.60834	パティスリーミニマル　祖師ヶ谷大蔵			cafe							dessert	We-Mo 10:00-18:00	世田谷区	砧	8丁目	8	24
+35.64137	139.61135	稲荷神社			place_of_worship
+35.64086	139.61203	砧区画整理記念碑								memorial
+35.64030	139.61286	Tesco				supermarket
+35.63970	139.61316	陶る				variety_store									砧	4丁目
+35.64018	139.61265	まつやま			pub							焼き鳥
+35.63554	139.61424	ダ・ノンナ			cafe
+35.64052	139.61344	渡辺薬店			pharmacy								09:00-20:00; Su off
+35.63954	139.61479	ヤマグチ薬局 砧店			pharmacy								"Mo,Tu,Th,Fr 09:00-18:30; We,Sa 09:00-12:00; Su,PH off"
+35.64075	139.61338	三峯神社			place_of_worship
+35.64047	139.61254	パブロ			bar
+35.64062	139.61271	セブン-イレブン				convenience							24/7	世田谷区		砧四丁目	6	8
+35.65229	139.59159	西友				supermarket							24/7
+35.65849	139.59046	五山堂書店				books							Mo-Fr 09:00-19:00; Sa 09:00-17:00; PH off
+35.64707	139.59211	サークルK 調布成城富士見橋店				convenience
+35.64727	139.59651	ダイソー				variety_store							Mo-Su 09:30-20:30
+35.64180	139.59652	Lime Light				clothes
+35.64818	139.59653	シェーキーズ			restaurant							pizza
+35.64812	139.59653	サーティワンアイスクリーム			ice_cream							ice_cream
+35.64219	139.59492	Inomata garden & house					attraction
+35.64731	139.59651	THREEPPY				variety_store							Mo-Su 09:30-20:30
+35.64228	139.60003	成城堂書店				books
+35.65046	139.59679	デニーズ			restaurant							western;japanese
+35.65389	139.59644	ミニストップ				convenience
+35.64966	139.59332	セブン-イレブン				convenience							24/7	世田谷区		成城八丁目	32	13
+35.65075	139.59681	ココカラファイン				chemist
+35.64961	139.59680	寿し八			restaurant
+35.64862	139.59674	王府			restaurant							chinese
+35.64328	139.60975	祖師ヶ谷大蔵							station
+35.64269	139.60858	Odakyu OX				supermarket							Mo-Su 10:00-23:45
+35.64214	139.60852	ローソン				convenience							24/7
+35.64425	139.60888	セブン-イレブン				convenience							24/7	世田谷区		祖師谷一丁目	10	5
+35.64277	139.60884	吉野家	吉野家	吉野家	fast_food							beef_bowl	24/7
+35.64331	139.60795	とり将軍			restaurant
+35.64332	139.60805	ココス			restaurant							western;japanese
+35.64317	139.60682	イナ川時計店				jewelry
+35.64333	139.60814	日本調剤祖師谷薬局			pharmacy
+35.64330	139.60846	香風				confectionery						japanese
+35.64312	139.60732	順天堂薬局			pharmacy
+35.64373	139.60869	なか卯			fast_food							udon	24/7
+35.64353	139.60890	日高屋			fast_food							noodle
+35.64196	139.60484	成城ファーマシー			pharmacy
+35.64330	139.60836	VANSAN			restaurant
+35.64435	139.60864	オオゼキ				supermarket
+35.64391	139.60867	ココカラファイン			pharmacy	chemist
+35.64254	139.60866	ドトールコーヒーショップ			cafe							coffee_shop	Mo-Su 07:00-21:00	世田谷区		砧八丁目	10	1
+35.64378	139.60869	おかしのまちおか				confectionery
+35.64285	139.60886	ファミリーマート				convenience
+35.64312	139.60692	コルカッタ			restaurant							indian
+35.64271	139.60867	ちよだ鮨			fast_food	deli						sushi
+35.64313	139.60695	貴福			restaurant							chinese
+35.64328	139.60820	ファミリーマート				convenience
+35.64585	139.60868	Grand Blue			pub
+35.64621	139.60868	ココカラファイン			pharmacy	chemist
+35.64565	139.60785	そしがや温泉21			public_bath
+35.64281	139.60947	セブン-イレブン				convenience							24/7	世田谷区		砧六丁目	39	2
+35.64269	139.60925	エビス参			pub
+35.64456	139.60881	内海靴店				shoes
+35.64365	139.60870	松屋		松屋	fast_food							beef_bowl
+35.64314	139.60871	Floresta				confectionery						donut
+35.64644	139.60867	TSUTAYA				books
+35.64774	139.60826	Big-A				supermarket
+35.64313	139.60905	ドトールコーヒーショップ			cafe							coffee_shop	Mo-Fr 07:00-22:00	世田谷区		祖師谷一丁目	7	1
+35.64292	139.60979	コープみらい				supermarket								世田谷区		砧六丁目	15
+35.64289	139.60601	ローソン				convenience							24/7
+35.64312	139.61102	Toy			cafe
+35.64820	139.60823	つがる			restaurant							japanese
+35.64294	139.60872	ファッションコンビニエンスストア　イッツデモ				confectionery
+35.64294	139.60637	カフェ・メロディ			cafe	yes
+35.64334	139.60873	鎌倉パスタ			restaurant
+35.64344	139.60869	串かつでんがな			restaurant
+35.64360	139.60869	やまと家				confectionery
+35.64405	139.60863	SAIKAYA				clothes
+35.64369	139.60893	patisserie-cafe			cafe
+35.64374	139.60892	EMSENSE				clothes
+35.64396	139.60891	鶏千			restaurant
+35.64399	139.60890	自由が丘１０１				clothes
+35.64403	139.60890	ゴホウビダイナー			restaurant
+35.64439	139.60886	神戸屋フレッシュベーカリー				bakery
+35.64445	139.60885	海鮮三崎港			restaurant
+35.64452	139.60883	ココカラファイン薬局			pharmacy
+35.64454	139.60860	ROSIE				clothes
+35.64458	139.60860	まるや			restaurant							noodle
+35.64463	139.60861	新京			restaurant							chinese
+35.64476	139.60884	牛鉄			restaurant
+35.64482	139.60884	Kamome Pharmacie			pharmacy
+35.64494	139.60883	Tifana				second_hand
+35.64517	139.60875	あおぞら調剤薬局			pharmacy
+35.64530	139.60876	当八			restaurant
+35.64477	139.60861	KIOKU HOUSE				variety_store
+35.64489	139.60858	ひもの屋			restaurant
+35.64496	139.60861	靴専科				shoes
+35.64506	139.60857	さか本			restaurant							noodle;soba
+35.64513	139.60857	靴の山陽堂				shoes
+35.64520	139.60850	サンドラッグ			pharmacy	chemist
+35.64532	139.60853	とんかつ新宿さぼてん			restaurant
+35.64542	139.60849	菊屋				variety_store
+35.64582	139.60850	REJOY				clothes
+35.64663	139.60842	ママのリフォーム				clothes
+35.64723	139.60833	コルカタ ケバブハウス			fast_food
+35.64730	139.60854	ローソン				convenience
+35.64597	139.60870	テイクワン				clothes
+35.64631	139.60871	denfant				clothes
+35.64697	139.60855	ともえ食堂			restaurant
+35.64723	139.60856	ケンコーコム薬局			pharmacy
+35.64737	139.60832	岩田屋豆腐店				deli
+35.64761	139.60830	NEIGHBOR WORKS				shoes
+35.64755	139.60845	インソール・中敷き専門店				shoes
+35.64310	139.60642	まいばすけっと				supermarket							Mo-Su 07:00-24:00
+35.64257	139.60884	黒田珈琲			cafe
+35.64260	139.60884	浩太郎丸			pub
+35.64262	139.60864	磯丸水産			pub								24/7
+35.64268	139.60884	CoCo壱番屋			restaurant							curry;japanese
+35.64269	139.60900	香氣			fast_food							noodle;ramen
+35.64269	139.60915	LOWKEYTONE COFFEE			cafe
+35.64365	139.60791	田辺薬局			pharmacy
+35.64374	139.60849	鈴の家			restaurant							とんかつ
+35.64365	139.60865	鳥貴族			pub
+35.64328	139.60827	蒲正				deli						かまぼこ
+35.64326	139.60782	岡田屋			restaurant							chinese
+35.64376	139.60840	Sri Mangalam A/C			restaurant
+35.64521	139.61690	ファミリーマート				convenience							24/7
+35.64626	139.61354	湯パーク			public_bath
+35.64736	139.61731	みそ一発２			restaurant
+35.64957	139.61051	観音院			place_of_worship
+35.65011	139.60835	うるしばら				supermarket
+35.64875	139.60818	ファミリーマート				convenience							24/7
+35.64917	139.60816	亀龍軒			restaurant							chinese
+35.64913	139.60789	宣教教会			place_of_worship
+35.65035	139.60734	神明社			place_of_worship
+35.65166	139.60871	サミット				supermarket
+35.65380	139.60858	セブン-イレブン				convenience							24/7	世田谷区		祖師谷五丁目	29	12
+35.65026	139.60836	大勝軒			restaurant							ramen
+35.65050	139.60837	そしがや調剤薬局			pharmacy
+35.65053	139.60837	祖師谷書房				books
+35.64909	139.60819	noctambule			bar
+35.64935	139.60817	富士				chemist
+35.64962	139.60826	菊池豆腐店				deli
+35.64958	139.60823	バンコントマテ			restaurant
+35.65063	139.60854	アイセイ薬局			pharmacy
+35.65017	139.60854	多満川壽司			restaurant							japanese
+35.65168	139.60828	満留賀			restaurant							noodle;soba
+35.65436	139.60906	imption				second_hand
+35.65446	139.61023	ゴルフ用具店				sports
+35.65061	139.61529	街路樹			restaurant
+35.65093	139.61492	セブン-イレブン				convenience							24/7	世田谷区		千歳台三丁目	9	10
+35.65444	139.61615	Golf 5				sports
+35.65420	139.61722	寳性寺			place_of_worship
+35.65012	139.61588	千歳丘教会			place_of_worship
+35.65348	139.61553	ユニクロ				clothes
+35.65332	139.61202	洋服の青山				clothes							Mo-Su 10:00-20:00	世田谷区		千歳台三丁目	30	7
+35.65063	139.61693	Pizza Hut			restaurant							pizza
+35.65123	139.61447	焼肉 葉山			restaurant								Th-Su 17:00-23:00
+35.65369	139.61549	THE SPA 成城			public_bath
+35.65700	139.59623	ファミリーマート				convenience
+35.65798	139.59315	バーミヤン			restaurant							chinese
+35.65641	139.59638	セブン-イレブン				convenience
+35.65677	139.59739	上祖師谷之沿革								memorial
+35.65677	139.59750	御大典御成婚記念								memorial
+35.65678	139.59752	せたばや百景								memorial
+35.65814	139.60304	セブン-イレブン				convenience
+35.65795	139.60278	栄寿し総本店			pub
+35.65793	139.60270	はらとく			pub
+35.65883	139.60319	ピザーラ			fast_food							pizza
+35.65920	139.60314	南烏山薬局			pharmacy
+35.66062	139.60177	長太稲荷神社			place_of_worship
+35.66604	139.59502	小林洋菓子店				confectionery
+35.66777	139.59532	セブン-イレブン				convenience							24/7	世田谷区		給田三丁目	1	16
+35.66616	139.59512	Breadal One				bakery
+35.66734	139.59191	ジョナサン			restaurant							italian;japanese	24/7
+35.66795	139.59517	Hana			restaurant							chinese
+35.66703	139.59336	ファミリーマート				convenience
+35.66737	139.59357	大むら			restaurant							noodle;ramen
+35.66775	139.59265	セブン-イレブン				convenience							24/7
+35.66789	139.59988	ミツヤ薬局			pharmacy
+35.66265	139.60292	Pizza Hut			restaurant							pizza
+35.66349	139.60291	藤巻のとうふ				deli
+35.66358	139.60291	広味坊			restaurant
+35.66507	139.60294	かつ膳			restaurant
+35.66538	139.60295	福ちゃん			restaurant							chinese
+35.66547	139.60294	平和亭			restaurant
+35.66563	139.60297	ちとから			pub
+35.66625	139.60325	スマイル			pharmacy
+35.66666	139.60293	セブン-イレブン				convenience
+35.66670	139.60336	ローソンストア100				convenience
+35.66659	139.60351	南烏山薬局			pharmacy
+35.66585	139.60419	彩			pub
+35.66639	139.60347	BELL HOUSE				clothes
+35.66681	139.60291	ハンド				clothes
+35.66690	139.60269	グッディー				clothes
+35.66701	139.60232	正文堂書店				books
+35.66712	139.60207	すしみさき			restaurant							japanese;sushi
+35.66717	139.60205	松のや			restaurant								09:00-23:30
+35.66722	139.60200	文具ハラジマ				stationery
+35.66732	139.60195	Riat!				shoes
+35.66736	139.60192	おかしのまちおか				confectionery
+35.66770	139.60164	ココカラファイン			pharmacy	chemist
+35.66785	139.60157	高田屋			restaurant							noodle;soba
+35.66727	139.60226	ドトールコーヒーショップ			cafe							coffee_shop
+35.66763	139.60200	ORIGIN			restaurant							japanese
+35.66772	139.60195	ミナミ薬局			pharmacy
+35.66785	139.60091	なんでや			pub
+35.66720	139.60230	せい家			fast_food							noodle;ramen
+35.66738	139.60216	シューズ シムラ				shoes
+35.66743	139.60213	よろずや				clothes
+35.66714	139.60179	アイセイ薬局			pharmacy
+35.66708	139.60186	ローソン				convenience
+35.66685	139.60179	武膳			fast_food							noodle;udon
+35.66536	139.60321	ファミリーマート				convenience
+35.66742	139.60064	中華そば トリコ			fast_food							ramen
+35.66780	139.60186	もつやき処 い志井			bar
+35.66696	139.60228	バーガーキング			fast_food							burger
+35.66712	139.59946	水際の散歩道								memorial
+35.66707	139.59949	天神橋								memorial
+35.66634	139.60005	盛橋								memorial
+35.66610	139.60023	南水無橋								memorial
+35.66570	139.60072	愛橋								memorial
+35.66526	139.60110	雲雀橋								memorial
+35.66484	139.60153	西之橋								memorial
+35.66444	139.60176	境橋								memorial
+35.66406	139.60196	栄橋								memorial
+35.66338	139.60258	水際の散歩道								memorial
+35.66315	139.60296	しんおおはし								memorial
+35.66314	139.60401	粕谷橋								memorial
+35.66792	139.60013	MRRRY			fast_food							noodle;ramen
+35.66770	139.60067	Ragtime			cafe
+35.66751	139.60075	セブン-イレブン				convenience
+35.66757	139.59918	まいばすけっと				supermarket							Mo-Su 07:00-24:00
+35.65649	139.61044	千歳台稲荷神社			place_of_worship
+35.65659	139.60924	サミット				supermarket
+35.65878	139.60992	焼肉 牛苑			restaurant							barbecue
+35.65895	139.60766	ファミリーマート				convenience							24/7
+35.65573	139.60746	野島商店				stationery
+35.65885	139.61133	甲州屋			restaurant							noodle;soba
+35.65928	139.61087	業務スーパー				supermarket
+35.65562	139.60946	あけぼの			restaurant							japanese
+35.65625	139.60959	たんぽぽ薬局			pharmacy
+35.65553	139.60939	橙屋			restaurant							chinese
+35.65646	139.61549	デニーズ			restaurant							western;japanese
+35.66125	139.61469	デイリーヤマザキ				convenience
+35.65626	139.61360	青林山 東覚院			place_of_worship
+35.65543	139.61576	神戸屋			restaurant
+35.65598	139.61762	ファミリーマート				convenience							24/7
+35.65850	139.61145	セブン-イレブン				convenience							24/7	世田谷区		千歳台五丁目	22	16
+35.65589	139.61697	セブン-イレブン				convenience							24/7	世田谷区		船橋七丁目	15	4
+35.65909	139.61416	ファミリーマート				convenience
+35.66190	139.60752	ファミリーマート				convenience
+35.66692	139.60887	世田谷文学館					museum						Tu-Su 10:00-18:00	世田谷区		南烏山一丁目	10	10
+35.66783	139.60601	烏山神社記念碑								memorial
+35.66786	139.60614	春日神社高橋番神堂撤去記念碑								memorial
+35.66284	139.60490	原の橋								memorial
+35.66212	139.61453	サイゼリヤ			restaurant							italian
+35.66780	139.61308	ローソン				convenience
+35.66793	139.61378	ファミリーマート				convenience
+35.66341	139.61427	道草橋								memorial
+35.62091	139.62269	庚申塔			place_of_worship
+35.62167	139.62340	旧小坂邸			community_centre		museum
+35.62125	139.63060	セブン-イレブン				convenience							24/7	世田谷区		瀬田四丁目	24	12
+35.62048	139.62618	慈眼寺			place_of_worship									世田谷区		瀬田四丁目	10	3
+35.62020	139.63005	リサイクルマーケット				second_hand
+35.62102	139.62837	大空閣寺			place_of_worship
+35.62641	139.62648	スターバックス			cafe							coffee_shop	Mo-Su 06:00-02:00	世田谷区		瀬田五丁目	39	22
+35.62703	139.62595	マクドナルド			fast_food							burger	24/7
+35.62246	139.62929	シビア			fast_food
+35.62617	139.62719	セブン-イレブン				convenience							24/7	世田谷区		玉川台二丁目	39	6
+35.62409	139.62710	ローソン				convenience
+35.62813	139.62650	Sanyo GB Outlet				clothes
+35.62616	139.62649	ホンマゴルフ				sports
+35.62770	139.62662	木曽路			restaurant							japanese
+35.62074	139.63143	コープ				supermarket
+35.62202	139.63119	ファミリーマート				convenience
+35.62390	139.63204	セブン-イレブン				convenience							24/7	世田谷区		玉川台二丁目	21	16
+35.62786	139.63344	セブン-イレブン				convenience							24/7	世田谷区		用賀四丁目	11	15
+35.62697	139.63384	ココカラファイン			pharmacy	chemist							09:00-22:00
+35.62663	139.63445	ファミリーマート				convenience							24/7
+35.62784	139.63633	本城			restaurant							japanese
+35.62660	139.63737	a2			cafe
+35.62699	139.63499	松屋		松屋	fast_food							beef_bowl	24/7
+35.62268	139.63147	ファミリーマート				convenience							24/7
+35.62541	139.63350	ファミリーマート				convenience							24/7
+35.62558	139.63343	モスバーガー			fast_food							burger	Mo-Su 07:00-23:00	世田谷区		用賀二丁目	41	11
+35.62621	139.63588	ローソン				convenience							24/7
+35.62678	139.63472	CoCo壱番屋			restaurant							curry;japanese	Mo-Su 11:00-23:30	世田谷区		用賀二丁目	38	12
+35.62818	139.63114	ファミリーマート				convenience							24/7
+35.62756	139.63333	キャンドゥ				variety_store
+35.62742	139.63336	ココカラファイン				chemist
+35.62728	139.63377	フジ				supermarket							Mo-Su 09:30-01:30	世田谷区	用賀	4	11	3
+35.62715	139.63366	ちよだ鮨			fast_food	deli						sushi
+35.62696	139.63262	すしみさき 用賀東急店			restaurant							sushi
+35.62650	139.63298	京樽				deli
+35.62651	139.63290	ファーストキッチン			fast_food							friture
+35.62815	139.63116	たつみ			fast_food							ramen
+35.62707	139.63514	松乃屋			restaurant
+35.62734	139.63563	オリジン弁当			fast_food	deli						japanese
+35.62827	139.63491	漁火			pub
+35.62589	139.63332	ナチュラルローソン				convenience
+35.62616	139.63342	フレッシュネスバーガー			fast_food							burger
+35.62493	139.63263	ジョナサン			restaurant							italian;japanese
+35.62623	139.63445	オーケーストア				supermarket
+35.62839	139.63540	イスタンブール			fast_food							turkish
+35.62674	139.63304	ドトールコーヒーショップ			cafe							coffee_shop	"Mo-Fr 07:30-21:00; Sa-Su,PH 08:00-20:00"	世田谷区		用賀四丁目	10	1
+35.62740	139.63356	とんかつサボテン				deli
+35.62720	139.63233	Tapas & Tapas			restaurant
+35.62780	139.63191	ドミノ・ピザ			fast_food							pizza
+35.62643	139.63362	東急ステイ用賀					hotel
+35.62739	139.63322	St. Malo			restaurant
+35.62777	139.63540	セブン-イレブン				convenience							24/7	世田谷区	用賀	4	1	6
+35.62672	139.63454	ドトールコーヒーショップ			cafe							coffee_shop
+35.62761	139.63528	ミナト				confectionery
+35.62749	139.63454	靴のトモエヤ				shoes
+35.62788	139.63526	牛角			restaurant							barbecue
+35.62687	139.63206	焼肉名菜 福寿 用賀店			restaurant							yakiniku;korean;焼肉		世田谷区	用賀	4	10-1	SBSビル-テラス2 2F
+35.62696	139.63415	バーミヤン			restaurant							chinese		世田谷区	用賀	4丁目	11番	5号
+35.62665	139.63415	用賀							station
+35.62560	139.63314	麻辣湯			restaurant
+35.62728	139.63503	玉電用賀駅跡								memorial
+35.62750	139.63429	火の見やぐら跡								memorial
+35.62659	139.63311	東急ストア				supermarket
+35.62667	139.63294	スターバックス			cafe							coffee_shop
+35.62805	139.63369	townsfolk coffee Tokyo			cafe							coffee_shop	08:00-17:30				16	1-102
+35.62777	139.63264	大どころ			pub							japanese	Mo-Sa 17:30-23:30	世田谷区		用賀四丁目	9	20
+35.62798	139.64362	長谷川町子美術館					museum						Tu-Su 10:00-17:30	世田谷区		桜新町一丁目	30	6
+35.62840	139.63956	ソフィア教会			place_of_worship
+35.62352	139.63885	ファミリーマート				convenience							24/7
+35.62685	139.64327	シズラー			restaurant							seafood
+35.62654	139.64257	ロイヤルホスト			restaurant							japanese;italian;french
+35.62713	139.64369	ファミリーマート				convenience
+35.63390	139.62392	デニーズ			restaurant							western;japanese
+35.63162	139.62220	世田谷美術館					museum						Tu-Su 10:00-18:00	世田谷区	砧公園	1	2
+35.63268	139.62837	せたがや電化 用賀店				electronics
+35.63241	139.62844	新月庵			restaurant							soba
+35.64124	139.61941	フジ				supermarket
+35.63656	139.62098	サミット				supermarket
+35.63649	139.61912	GU				clothes
+35.63639	139.61898	タリーズコーヒー			cafe							coffee_shop	Mo-Su 08:30-20:00	世田谷区		砧一丁目	15	3
+35.63683	139.62100	築地銀だこ			fast_food							takoyaki
+35.63602	139.61888	デイリーヤマザキ				convenience							24/7
+35.63664	139.62044	サーティワンアイスクリーム			ice_cream							ice_cream
+35.63955	139.63058	洋服の青山				clothes
+35.63899	139.62642	セブン-イレブン				convenience							24/7	世田谷区		桜丘三丁目	27	6
+35.63727	139.62629	ローソン				convenience
+35.64075	139.63086	カフェテリアグリーン			restaurant
+35.64157	139.63098	一番飯			fast_food
+35.64165	139.63089	生協				convenience
+35.63945	139.62962	SWEEGICC				pastry
+35.63944	139.62953	尾花			restaurant							japanese
+35.63891	139.62675	ヴォアラ				pastry
+35.63411	139.63227	まいばすけっと				supermarket							Mo-Su 08:00-24:00
+35.63105	139.63359	ローソン				convenience							24/7
+35.62948	139.63287	菊池薬局			pharmacy
+35.62918	139.63298	ドミノ・ピザ			fast_food							pizza
+35.62868	139.63462	真福寺			place_of_worship
+35.62888	139.63377	再来軒			restaurant							ramen	Sa 11:30-14:00	世田谷区	用賀	4丁目	30	1
+35.63044	139.64052	ファミリーマート				convenience
+35.63168	139.64385	ケンタッキーフライドチキン			fast_food							chicken
+35.63168	139.64394	ファミリーマート				convenience
+35.63105	139.64258	セブン-イレブン				convenience							24/7	世田谷区		桜新町一丁目	18	14
+35.63174	139.64411	マクドナルド			fast_food							burger	24/7
+35.62969	139.64385	いちゃりぽちょーでー			restaurant							japanese	17:00+
+35.63162	139.64353	ちよだ鮨			fast_food	deli						sushi
+35.63094	139.64227	セイムス			pharmacy	chemist							Mo-Su 09:00-22:45
+35.63110	139.64283	らーめん花月			fast_food								Mo-Su 11:00-02:00
+35.63078	139.64178	ココハナ				supermarket
+35.63388	139.64335	ローソン				convenience							24/7					桜新町2-13-20
+35.63164	139.64373	CoCo壱番屋			restaurant							curry;japanese
+35.63027	139.64402	マルダイ				supermarket							Mo-Sa 10:00-23:00; Su 10:00-21:00	世田谷区		桜新町一丁目	8	10
+35.63137	139.64256	成城石井				supermarket							Mo-Su 08:00-23:00
+35.63156	139.64331	スターバックス			cafe							coffee_shop
+35.63164	139.64359	さぼてん				deli
+35.63143	139.64409	さとう			restaurant							noodle
+35.62968	139.64402	豊嶋屋				supermarket
+35.63231	139.63966	ライフ				supermarket
+35.63007	139.64386	モードオフ				clothes							Mo-Su 10:00-20:00	世田谷区		桜新町一丁目	15	19
+35.63096	139.64391	自然食品F&F桜新町店				supermarket							Mo-Su 10:00-20:00					1-13-3
+35.63898	139.63178	東京農業大学「食と農」の博物館					museum						Tu-Sa 09:30-16:30
+35.63989	139.63430	百麺 世田谷店			restaurant							ramen	11:30-01:00
+35.63967	139.63256	ロイヤルホスト			restaurant							japanese;italian;french
+35.63981	139.63629	セブン-イレブン				convenience							24/7	世田谷区		桜三丁目	8	11
+35.64154	139.63106	アミ			fast_food
+35.63963	139.63301	ツルハドラッグ馬事公苑前店				chemist							Mo-Su 09:00-22:00	世田谷区	上用賀	2丁目	3	1
+35.63988	139.63666	陸			restaurant							ramen
+35.63987	139.63642	Sakura 3812			pub
+35.63988	139.63646	Analog			fast_food							burger
+35.63815	139.63305	rinato kitchen馬事公苑本店			restaurant							western		世田谷区	上用賀	2丁目	1	1
+35.63970	139.63192	くら寿司			fast_food							sushi	Mo-Fr 11:00-00:00; Sa-Su 10:20-00:00	世田谷区		上用賀二丁目	4	18
+35.63579	139.64316	サミット				supermarket							"Mo-Su,PH 09:00-22:00"
+35.64031	139.63865	サミット				supermarket
+35.64042	139.63930	むさしの森珈琲			cafe							coffee_shop
+35.64034	139.64057	ファミリーマート				convenience
+35.63530	139.64066	ウェルパーク			pharmacy	chemist
+35.64042	139.64398	セブン-イレブン				convenience							24/7	世田谷区		世田谷一丁目	41	5
+35.64042	139.63998	Spice Magic			restaurant							indian
+35.63823	139.64153	蛇崩川　洗い場跡								memorial
+35.64062	139.64331	Speed Star Cafe			cafe							japanese;breakfast	"Mo,Tu,Th,Fr,Sa 08:30-20:00; Su 08:00-19:00"	Setagaya-ku		1	47	1
+35.63580	139.64331	つるまき				deli
+35.63584	139.64387	ココス			restaurant							western;japanese
+35.62070	139.64966	ローソン				convenience
+35.62147	139.65221	華屋与兵衛			restaurant							japanese	10:30-00:30
+35.62196	139.65246	醫王寺			place_of_worship
+35.62118	139.65211	ほっかほっか亭			fast_food							japanese	Mo-Su 09:00-23:00	世田谷区		深沢五丁目	9	5
+35.62161	139.65411	鳥忠				deli
+35.62153	139.65407	バンダナ			restaurant
+35.62002	139.65155	深沢神社			place_of_worship
+35.62110	139.65155	セブン-イレブン				convenience
+35.62130	139.65163	呑川橋								memorial
+35.62042	139.65220	宮前橋								memorial
+35.62001	139.65292	大橋								memorial
+35.62153	139.65382	まいばすけっと				supermarket
+35.62199	139.65434	7-eleven			restaurant
+35.62748	139.64455	セブン-イレブン				convenience							24/7	世田谷区		桜新町一丁目	32	1
+35.62723	139.64538	ナチュラルローソン				convenience
+35.62709	139.64494	ジョリーパスタ			restaurant							pasta
+35.62797	139.64623	新櫻橋								memorial
+35.62458	139.65553	公公婆婆 駒沢店			restaurant							chinese
+35.62517	139.65567	ナチュラルローソン				convenience
+35.62601	139.65592	トモズ			pharmacy	chemist							Mo-Su 10:00-21:00
+35.62686	139.65611	モスバーガー			fast_food							burger	Mo-Su 07:00-00:00	世田谷区		駒沢五丁目	25	5
+35.62613	139.65564	セブン-イレブン				convenience							24/7	世田谷区		駒沢四丁目	1	24
+35.62814	139.65606	Mr Chicken			fast_food							chicken
+35.62398	139.65557	深沢教会			place_of_worship
+35.62819	139.65649	Mr. FARMER			restaurant
+35.62234	139.65561	アヂト adito			cafe							coffee_shop;japanese;ice_cream;sandwich		世田谷区	駒沢	5	16	1
+35.62831	139.65608	フレッシュネスバーガー			fast_food							burger
+35.62066	139.66725	セブン-イレブン				convenience							24/7	目黒区		八雲五丁目	14	15
+35.62126	139.66702	ふすま調剤薬局			pharmacy								"Mo-Fr 09:00-18:30; Sa 09:00-15:00; Su,PH off"
+35.62044	139.66728	千登世			restaurant							chinese
+35.62039	139.66734	KITCHEN IROHA			restaurant
+35.62176	139.66653	華屋与兵衛			restaurant							japanese
+35.62850	139.65812	駒澤大学禅文化歴史博物館					museum
+35.62857	139.65857	セブン-イレブン				convenience								世田谷区		駒沢一丁目	23	1
+35.62578	139.66191	聖火台								memorial
+35.62324	139.66063	IPPUKU ラーメン			fast_food							noodle;ramen
+35.62327	139.66071	Komazawa Park Cafe			restaurant
+35.62315	139.66019	ローソン				convenience
+35.62398	139.66596	SORA			cafe
+35.62471	139.66607	サンテ薬局			pharmacy
+35.62504	139.66738	AS CLASSICS DINER			restaurant							burger
+35.62558	139.66973	桃太郎すし			restaurant							sushi
+35.63134	139.65046	ファミリーマート				convenience							24/7
+35.63504	139.64476	Bäckerei Brotheim				bakery							Th-Su 07:30-17:00
+35.63187	139.64495	タリーズコーヒー			cafe							coffee_shop	Mo-Su 07:30-22:00	世田谷区		桜新町二丁目	8	2
+35.63189	139.64632	ファミリーマート				convenience
+35.63230	139.64691	桜神社			place_of_worship
+35.63146	139.64498	セブン-イレブン				convenience							24/7	世田谷区		桜新町一丁目	12	13
+35.63148	139.64439	ドトールコーヒーショップ			cafe							coffee_shop	"Mo-Fr 07:00-21:00; Sa-Su,PH 08:00-20:00"	世田谷区		桜新町一丁目	12	9
+35.63156	139.64625	ロイヤルホスト			restaurant							japanese;italian;french
+35.63146	139.64598	ピーコックストア				supermarket								世田谷区		新町二丁目	37	12
+35.63151	139.64527	ミスタードーナツ			fast_food							donut	Mo-Su 07:00-00:00	世田谷区		新町二丁目	38	14
+35.63192	139.64716	ココカラファイン薬局			pharmacy
+35.63185	139.64573	オリジン弁当			fast_food							japanese
+35.63183	139.64566	中国家常菜 桜子酒家			restaurant							chinese
+35.63187	139.64626	炭火 串 酒 石垣			pub
+35.63185	139.64589	おそば 増田屋			restaurant							noodle
+35.63149	139.64444	松屋		松屋	fast_food							beef_bowl		世田谷区		桜新町一丁目	12	9
+35.63150	139.64511	すき家			fast_food							beef_bowl
+35.63232	139.64597	セブン-イレブン				convenience							24/7	世田谷区		新町三丁目	22	8
+35.63391	139.64543	スギ薬局			pharmacy	chemist
+35.63165	139.64688	サーティワンアイスクリーム			ice_cream									世田谷区		新町二丁目	25	16
+35.63160	139.64562	TSUTAYA				books								世田谷区		新町二丁目	38	16
+35.63183	139.64421	権八 桜新町			restaurant								Mo-Fr 17:00-00:00; Sa 11:30-00:00	世田谷区		桜新町二丁目	9	2
+35.63176	139.64421	カフェ ラ・ボエム 桜新町			restaurant								Mo-Su 11:00-03:00	世田谷区		桜新町二丁目	9	2
+35.63145	139.64414	豊ちゃん			restaurant
+35.63153	139.64481	亀屋万年堂				confectionery
+35.63172	139.64537	桜新町							station
+35.63163	139.64718	ワイガヤ			restaurant							steak;steak_house;	"Mo-Fr 11:00-15:00, 17:00-23:00; Sa, Su, PH 11:00-14:30, 14:30-23:00"
+35.63098	139.64713	新町2-25遊び場						park					24/7
+35.63156	139.64487	ブックオフ				second_hand
+35.63162	139.64548	スギ薬局			pharmacy	chemist
+35.63063	139.65578	西友				supermarket							Mo-Su 10:00-23:00
+35.62897	139.65622	ほっともっと			fast_food							japanese	Mo-Su 08:00-23:00	世田谷区		駒沢四丁目	16	17
+35.63335	139.65089	亀の像								monument
+35.63015	139.65371	蓮爾			restaurant							ramen	Mo-Fr 17:00-23:00; Sa 12:00-17:00	世田谷区		駒沢四丁目	29	13
+35.63041	139.65448	セブン-イレブン				convenience							24/7	世田谷区		駒沢四丁目	23
+35.62887	139.65650	Neighborhood and Coffee			cafe
+35.63080	139.65627	九一			restaurant
+35.63136	139.65646	ファミリーマート				convenience							24/7
+35.63094	139.65676	すき家			fast_food							beef_bowl
+35.63125	139.65633	寧ママ			restaurant							chinese
+35.62879	139.65619	Le Patissier Takagi				pastry
+35.64146	139.64722	世田谷区立郷土資料館					museum						Tu-Su 09:00-17:00
+35.64167	139.64671	セブン-イレブン				convenience							24/7
+35.63623	139.64783	セブン-イレブン				convenience							24/7	世田谷区		弦巻三丁目	19	2
+35.63907	139.65013	常在寺			place_of_worship
+35.64045	139.64676	浄光寺			place_of_worship
+35.63621	139.65375	ローソン				convenience
+35.63695	139.65639	華屋与兵衛			restaurant							japanese
+35.63559	139.65567	向井潤吉アトリエ館					museum
+35.64175	139.65098	セブン-イレブン				convenience							24/7	世田谷区		世田谷一丁目	15	7
+35.64111	139.65095	世和ファーマシー			pharmacy
+35.63636	139.65158	SNOW Contemporary					gallery
+35.63921	139.65122	セブン-イレブン				convenience							24/7	世田谷区		弦巻一丁目	21	1
+35.63686	139.65577	ROAST			cafe
+35.63680	139.65507	水 緑 木地				second_hand							Mo-Sa 11:00-17:00
+35.63696	139.65497	ファミリーマート				convenience
+35.63788	139.65702	小泉橋								memorial
+35.63733	139.65587	駒沢橋								memorial
+35.63692	139.65496	親和橋を偲ぶ								memorial
+35.63673	139.65526	合同会社マウント				books								世田谷区	駒沢		2-40-6
+35.63188	139.65932	ファミリーマート				convenience							24/7
+35.63152	139.66167	ミニストップ				convenience
+35.63240	139.66176	マルエツ				supermarket							10:00-01:00
+35.63422	139.66068	セブン-イレブン				convenience							24/7	世田谷区		上馬四丁目	6	7
+35.63024	139.66265	セブン-イレブン				convenience							24/7	目黒区		東が丘二丁目	12
+35.63349	139.66109	トモズ			pharmacy	chemist							Mo-Sa 09:30-21:30
+35.63269	139.65991	カフェ・ベローチェ			cafe							coffee_shop	Mo-Su 10:00-23:00
+35.63280	139.66113	マクドナルド			fast_food							burger	24/7
+35.63222	139.65912	CoCo壱番屋			restaurant							curry;japanese	Mo-Su 11:00-24:00	世田谷区		駒沢二丁目	11	3
+35.63251	139.66033	餃子の福包			restaurant							chinese
+35.63209	139.66169	ユニクロ				clothes
+35.63334	139.66185	ドトールコーヒーショップ			cafe							coffee_shop	"Mo-Fr 07:00-21:30; Sa-Su,PH 07:30-21:00"	世田谷区		上馬三丁目	18	12
+35.63187	139.66176	Primoordine			cafe							italian
+35.63197	139.66147	ココカラファイン			pharmacy
+35.63083	139.66206	Asian bistro Dai			restaurant							asian
+35.63341	139.66197	ファミリーマート				convenience							24/7
+35.63257	139.66044	天下一品			restaurant							ramen	11:00-23:00
+35.63139	139.65832	ローソン				convenience							24/7
+35.63264	139.66059	松屋		松屋	fast_food							beef_bowl
+35.63121	139.65779	おか本			restaurant								"Mo,We-Su 11:00-15:00,16:00-22:00; Tu off"
+35.63175	139.65906	やよい軒			restaurant							japanese	"Mo-Su,PH 10:00-24:00"	世田谷区		駒沢一丁目	16	7
+35.63319	139.66116	駒沢大学							station
+35.63175	139.66158	駒沢食堂George			restaurant							italian
+35.63184	139.66177	すみれ			pub							yakitori
+35.63318	139.66168	住吉書房				books
+35.63384	139.65993	地理系ブックカフェ空想地図			cafe							カフェメニュー;coffee_shop;sandwich	Tu-Sa 11:00-21:00; Su 11:00-20:00	世田谷区		駒沢二丁目	5	14
+35.63505	139.66374	たこ焼ジョージ			fast_food							friture;japanese	"Su-Mo,We-Sa 11:30-20:00"	世田谷区		上馬四丁目	2	26
+35.63386	139.66121	"Napoli sta' ca"""			restaurant							italian
+35.63321	139.66082	セブン-イレブン				convenience
+35.62896	139.65806	黙仙寮跡								memorial
+35.62897	139.65789	覚仙坦山老師之碑								memorial
+35.62896	139.65802	献鐙碑								memorial
+35.63459	139.66308	ネパリコ			restaurant							nepalese	Mo-Su 11:30-23:00	世田谷区		上馬四丁目	2	6
+35.63384	139.66192	ファミリーマート				convenience							24/7	世田谷区	上馬	4丁目	3	3
+35.63375	139.66186	Trattoria Familiare			restaurant							italian
+35.63354	139.66058	クラリetトラン			restaurant
+35.63313	139.66071	山内農場			pub
+35.63368	139.66095	Tomodo's			pharmacy
+35.63371	139.66126	リーフ薬局			pharmacy
+35.63388	139.65992	時代遅れ			pub
+35.63235	139.66076	カプリチョーザ			restaurant							italian
+35.63220	139.66076	増田屋			restaurant							soba
+35.63348	139.66131	アンテンドゥ				bakery							Mo-Fr 08:30-20:00; Sa 09:00-20:00; Su 09:00-19:00
+35.63120	139.65771	福松			pub
+35.63128	139.65802	らーめん大鳳			restaurant							ramen	10:00-01:15
+35.63125	139.65794	TEA TATAMO!			cafe
+35.63123	139.65788	鉄板焼 お好み焼き ちんとんしやん			fast_food
+35.63217	139.65978	名物串カツ 田中			restaurant
+35.63304	139.66148	成城石井				supermarket							10:00-22:00
+35.63277	139.66151	スターバックス			cafe							coffee_shop	07:00-22:00
+35.63342	139.66159	猿田彦コーヒー			cafe
+35.63321	139.66162	サイゼリヤ			restaurant							italian
+35.63166	139.66160	セカンドストリート				second_hand
+35.63303	139.66135	本格餃子 包-TSUTSUMU-			restaurant							chinese
+35.63209	139.66170	キャンドゥ				variety_store
+35.63226	139.66137	ファミリーマート				convenience							24/7
+35.63360	139.66154	貢茶		貢茶	cafe							bubble_tea
+35.63313	139.66151	NEIGHBORS BREAD				bakery
+35.63304	139.66141	Aburi TORA -熟成鮨と炙り鮨-			restaurant							sushi
+35.63274	139.66151	ロイヤルホスト			restaurant							japanese;italian;french
+35.63266	139.66121	大戸屋		大戶屋	restaurant							japanese	11:00-23:00
+35.63267	139.66123	旬八			pub
+35.63258	139.66909	セブン-イレブン				convenience							24/7	世田谷区		野沢二丁目	13	3
+35.63249	139.66847	ふくもり			restaurant							ramen
+35.63176	139.67028	我楽			restaurant							italian
+35.63197	139.66995	一龍			restaurant							barbecue
+35.63493	139.66567	まいばすけっと				supermarket
+35.63488	139.66495	オオゼキ				supermarket							Mo-Su 10:00-21:00
+35.63511	139.66541	餃子や獅丸			restaurant							chinese
+35.63516	139.66535	つるや鮨			restaurant							sushi
+35.63517	139.66455	トモズ			pharmacy	chemist
+35.63478	139.66431	宗圓寺			place_of_worship
+35.63449	139.66624	焼肉市場 げんかや			restaurant							barbecue
+35.63335	139.66776	ローソン				convenience
+35.63473	139.66587	TORCHES BAR			bar								Mo-Th 19:00-03:00
+35.63777	139.65736	デニーズ			restaurant							western;japanese
+35.64112	139.66054	駒留八幡神社			place_of_worship
+35.63962	139.66183	ローソン				convenience							24/7
+35.63997	139.66168	まいばすけっと				supermarket								世田谷区	三軒茶屋	2	46	4
+35.64174	139.65786	GOLF K STUDIO				sports
+35.63914	139.66145	泉食堂			restaurant
+35.63991	139.66110	駒留橋								memorial
+35.63938	139.66013	宮前橋								memorial
+35.63893	139.65926	田端橋								memorial
+35.63841	139.65824	向橋								memorial
+35.64010	139.66155	駒留橋								memorial
+35.64011	139.66158	鎌倉山橋								memorial
+35.63999	139.66043	POWDER				pastry
+35.63892	139.66011	まいばすけっと				supermarket
+35.63793	139.66059	Shop234			cafe
+35.63629	139.65907	The Residence Komasawa					hotel
+35.64027	139.66151	39 Crepes				pastry							Th-Tu 16:00-01:00
+35.63888	139.66824	ファミリーマート				convenience
+35.64096	139.66873	ローソン				convenience							24/7
+35.63969	139.66768	マルエツ				supermarket							24/7	世田谷区	上馬	2丁目	26	20
+35.63977	139.66399	セブン-イレブン				convenience							24/7	世田谷区		上馬二丁目	31	9
+35.63737	139.66609	須坂屋そば			restaurant							noodle
+35.63533	139.66517	ファミリーマート				convenience							24/7
+35.63523	139.66528	中華食堂			restaurant							chinese
+35.63525	139.66525	アジア食堂ハルハナ			restaurant							asian
+35.64032	139.66929	大衆酒場　やまがた			bar								Mo-Sa 17:00-01:00	世田谷区	三軒茶屋	1丁目	23	8
+35.63673	139.66615	だいまる			restaurant							noodle
+35.63616	139.66567	和げい				clothes
+35.63561	139.66505	オグラ				jewelry
+35.64151	139.66496	松楽			restaurant							noodle
+35.63530	139.66404	セブン-イレブン				convenience
+35.64036	139.66904	正一位　伊勢丸稲荷大神			place_of_worship
+35.63995	139.66950	一之橋								memorial
+35.64035	139.66900	石川右三郎之像								memorial
+35.63976	139.66756	セリア				variety_store							Mo-Su 10:00-21:00	世田谷区	上馬	2丁目	26	20
+35.64165	139.66428	郷之橋								memorial
+35.64147	139.66635	丸山橋								memorial
+35.64022	139.66917	茶屋下橋								memorial
+35.64130	139.66895	すき家			fast_food							beef_bowl	04:00-03:00
+35.63577	139.66463	オリジン弁当			fast_food							japanese	06:00-22:00
+35.64740	139.62382	千歳船橋							station
+35.64677	139.61795	あみやき亭			restaurant							barbecue
+35.64714	139.62402	フレッシュネスバーガー			fast_food							burger
+35.64768	139.62384	笑笑			pub								17:00-05:00
+35.64442	139.62062	千歳船橋教会			place_of_worship
+35.64810	139.62290	セブン-イレブン				convenience							24/7	世田谷区		船橋一丁目	13	22
+35.64821	139.62216	ひかり薬局			pharmacy
+35.64755	139.62195	いちまる			restaurant							japanese
+35.64819	139.62176	世田谷キリスト教会			place_of_worship
+35.64788	139.62390	ココカラファイン				chemist
+35.64739	139.62149	ガスト			restaurant							western;japanese
+35.64713	139.62324	CoCo壱番屋			restaurant							curry;japanese
+35.64684	139.62341	オオゼキ				supermarket
+35.64741	139.62264	さぼてん			fast_food
+35.64693	139.62426	稲荷森稲荷神社			place_of_worship
+35.64740	139.62432	ドトールコーヒーショップ			cafe							coffee_shop	Mo-Su 07:00-22:00	世田谷区		船橋一丁目	1	5
+35.64753	139.62334	マクドナルド			fast_food							burger	07:00-23:00
+35.64743	139.62296	モスバーガー			fast_food							burger	Mo-Su 07:00-00:00	世田谷区		船橋一丁目	9	5
+35.64728	139.62357	ファミリーマート				convenience							24/7
+35.64655	139.62215	Hiro				bakery
+35.64703	139.62355	ココカラファイン			pharmacy	chemist
+35.64760	139.61895	高輪山 浄立寺			place_of_worship
+35.64810	139.61902	菜々家			restaurant
+35.64808	139.61908	京華園			restaurant							chinese
+35.64721	139.62209	ローソンストア100				convenience							24/7
+35.64769	139.62046	漢寿堂薬局			pharmacy
+35.64485	139.62291	瀬山電機				electronics
+35.64511	139.62288	でんきハウス 千歳船橋 ヤマダ				electronics
+35.64504	139.62313	Low Price Shop 千歳船橋店				convenience
+35.64769	139.62346	焼肉 安安			restaurant							barbecue
+35.64767	139.62378	ちよだ鮨			fast_food							sushi
+35.64798	139.62390	松屋		松屋	fast_food							beef_bowl
+35.64765	139.62395	日本調剤			pharmacy
+35.64641	139.62410	ファミリーマート				convenience							24/7
+35.64614	139.62348	すし雅			restaurant							sushi
+35.64652	139.62346	コルカタ			restaurant							indian	11:00-24:00
+35.64779	139.62433	松乃家			restaurant							japanese
+35.64627	139.62119	セブン-イレブン				convenience							24/7	世田谷区		桜丘五丁目	20	7
+35.64374	139.61816	サミット				supermarket
+35.64396	139.61813	ウエルシア薬局			pharmacy	chemist
+35.64429	139.61817	中華そば 西川			restaurant							ramen	Th-Su 11:00-14:30	世田谷区	砧	2丁目	15	10
+35.64471	139.61801	BOOK55				books
+35.64519	139.61791	アルパーノ				second_hand
+35.64719	139.62416	Riat!				shoes
+35.64771	139.62364	すき家			fast_food							beef_bowl
+35.64774	139.62366	おかしのまちおか				confectionery
+35.64784	139.62371	福のから				deli
+35.64797	139.62395	青山堂				stationery
+35.64817	139.62402	ワンハンドレッドベーカリー				bakery
+35.64818	139.62373	安来家			pub
+35.64822	139.62402	とんかつ はま			restaurant							japanese;tonkatsu
+35.64761	139.62270	堀口珈琲			cafe							coffee_shop
+35.64806	139.62380	マルエツ				supermarket							09:00-22:00	世田谷区		船橋1丁目	9-21
+35.64814	139.62386	カプセル楽局				toys							10:00-22:00
+35.64741	139.62301	ぎょうざの満洲			restaurant							chinese;gyoza
+35.64742	139.62322	マツモトキヨシ				chemist
+35.64760	139.62342	自然食品の店 F&F				supermarket							10:00-21:00
+35.64740	139.62309	マツモトキヨシ			pharmacy	chemist							Mo-Fr 09:00-19:30; Sa 09:00-17:00
+35.64766	139.62388	松軒中華食堂			fast_food							chinese		世田谷区		船橋1丁目	1-5
+35.64779	139.62369	菏天酒場			pub
+35.64765	139.62376	丸亀製麺		丸亀製麵	fast_food							noodle	Mo 11:00-22:00; Tu 11:00-15:30; We-Su 11:00-22:00
+35.64797	139.62389	マエカリー食堂			fast_food							curry
+35.64719	139.62344	スターバックス			cafe							coffee_shop	Su-Sa 07:00-22:00
+35.64784	139.62384	ココカラファイン			pharmacy	chemist							Mo-Fr 09:00-19:30; Sa 09:00-17:00
+35.64695	139.62364	ココカラファイン				chemist
+35.64708	139.62370	DAYS				variety_store
+35.64705	139.62368	東宮				confectionery						japanese
+35.64715	139.62297	千歳書店				books							"Mo-Fr 10:00-21:00, Sa 10:00-20:00, Su,PH 10:00-19:00"
+35.64705	139.62262	シュープラザ				shoes							10:00-20:30
+35.64712	139.62287	鍛冶屋文蔵			restaurant							japanese
+35.64730	139.62325	箱根そば			fast_food							soba	"Mo-Sa 07:00-20:00, Su,PH 07:00-18:00"
+35.64727	139.62311	鳥ぷろ			restaurant							japanese;yakitori
+35.64737	139.62276	サラダ館				variety_store
+35.64794	139.62371	てんや			fast_food							fries	"Mo-Su, PH 10:30-22:00"
+35.64624	139.62190	cure			restaurant
+35.64570	139.62872	セブン-イレブン				convenience							24/7	世田谷区		桜丘二丁目	6	14
+35.64723	139.62449	魚民			pub
+35.64548	139.63016	Lafayette St.			restaurant							swiss
+35.64825	139.62604	ケンチカ			restaurant
+35.64766	139.62480	千歳船場駅				supermarket							Mo-Su 10:00-23:45
+35.64689	139.62864	Cock & Hen			bar								"Mo-Fr 11:30-14:00,18:00-27:00; Sa,Su 11:30-14:00,17:00-19:00"
+35.64649	139.62859	経堂わかば薬局			pharmacy
+35.64464	139.62961	なかがわ薬局			pharmacy
+35.64318	139.62795	ファミリーマート				convenience							24/7
+35.64468	139.62923	天理教 東世分教会			place_of_worship
+35.64617	139.62565	ちょんまげ			pub
+35.64675	139.62547	我流庵 点晴			restaurant
+35.64615	139.62539	Caliquors			pub
+35.64978	139.62374	ローソン・スリーエフ				convenience							24/7	世田谷区		船橋一丁目	15	16
+35.65087	139.61965	陽だまり薬局			pharmacy
+35.64854	139.62389	宝寿し			restaurant							sushi
+35.64898	139.61966	たち華			restaurant
+35.65111	139.62351	Ami			cafe
+35.65170	139.62292	船橋 観音堂			place_of_worship
+35.64832	139.62407	横浜餃子軒			restaurant							chinese
+35.64845	139.62395	おさしみ本舗			restaurant
+35.64949	139.62358	きぬ川			pub
+35.64954	139.62381	青い空			cafe
+35.64902	139.62358	ファミリーマート				convenience							24/7	世田谷区		船橋1丁目	7-6	クレストコート
+35.65063	139.62409	Backerei Danke				bakery							Mo-Sa 08:00-21:30	世田谷区		船橋3丁目	7-2
+35.65057	139.61956	ファミリーマート				convenience
+35.64994	139.62479	ビストロ オーランデ・ヴー			restaurant							french		世田谷区		船橋3丁目	1-7
+35.65212	139.62890	セブン-イレブン				convenience							24/7	世田谷区		経堂三丁目	21	6
+35.64841	139.62661	ファミリィ薬局			pharmacy
+35.65031	139.63068	橋場橋								memorial
+35.64886	139.62862	スギ薬局				chemist							Su-Sa 09:00-22:00
+35.64885	139.62861	スギ薬局			pharmacy								"Mo-Fr 10:00-14:00, 15:00-19:00"
+35.64791	139.63129	スーパーオオゼキ				supermarket
+35.64820	139.63225	ライフ				supermarket
+35.64779	139.63496	はま寿司			fast_food							sushi	Mo-Su 11:00-23:00	世田谷区		経堂五丁目	29	17
+35.64804	139.63472	ミニストップ				convenience							"PH,Mo-Su 00:00-24:00"
+35.64830	139.63619	ふちおか			restaurant							steak_house
+35.64824	139.63617	ココカラファイン			pharmacy	chemist
+35.64812	139.63610	吉野家経堂店（テイクアウト・デリバリー専門店）			fast_food							beef_bowl
+35.64807	139.63610	麺匠　億			restaurant
+35.64802	139.63609	王将			restaurant							gyouza
+35.64798	139.63606	ケンボドー薬局			pharmacy
+35.64826	139.63595	m*gri:n				clothes
+35.64817	139.63589	ごっつい経堂			fast_food
+35.64812	139.63585	まいばすけっと				supermarket							"PH,Mo-Su 07:00-24:00"
+35.64806	139.63584	サンタナ			restaurant							thai	"We-Su 12:00-14:30,17:30-22:00"
+35.64801	139.63586	男の台所			restaurant
+35.64778	139.63569	かみ山			restaurant							noodle
+35.64778	139.63564	ムクティナート			restaurant							asian
+35.64778	139.63551	中山商店			restaurant
+35.64779	139.63542	MW			bar								We-Mo 19:30-01:00
+35.64808	139.63449	サンワ			cafe
+35.64350	139.63479	パンジー				bakery
+35.64757	139.63736	中橋								memorial
+35.64825	139.63385	中村橋								memorial
+35.64760	139.63161	業務スーパー				supermarket							"PH,Mo-Su 09:00-21:00"
+35.64779	139.63574	Bistro and Wine Bar Mono			pub
+35.64779	139.63544	Onka				bakery
+35.64811	139.63627	マホラ食堂			restaurant							asian
+35.64442	139.63184	Neko Neko Home					apartment
+35.64751	139.63579	watowa			fast_food							donut		世田谷区	経堂	経堂五丁目	3
+35.64812	139.64261	７８			restaurant							french
+35.64549	139.64314	勝光院			place_of_worship
+35.64829	139.64294	ドエル珈琲店			cafe							coffee_shop
+35.64720	139.64348	宮前橋								memorial
+35.64775	139.63953	小川橋								memorial
+35.64755	139.63802	経橋								memorial
+35.65128	139.63668	経堂							station
+35.65052	139.63624	福昌寺			place_of_worship
+35.65023	139.63479	日本キリスト教団 経堂緑岡教会			place_of_worship
+35.65071	139.63403	まことや			fast_food							ramen
+35.64848	139.63622	らーめん せい家 経堂店			restaurant							ramen
+35.65007	139.63680	時は麺なり			restaurant							ramen
+35.65195	139.63639	ケンタッキーフライドチキン			fast_food							chicken	Mo-Su 07:00-22:00	世田谷区		経堂二丁目	3	1
+35.65367	139.63405	セブン-イレブン				convenience							24/7	世田谷区		経堂二丁目	10	11
+35.65356	139.63393	光輪成院			place_of_worship
+35.65335	139.63381	天七岩屋比売神社			place_of_worship
+35.65457	139.63288	ケンポドー薬局 恵泉通り店			pharmacy
+35.65103	139.63687	マクドナルド			fast_food							burger	24/7
+35.65091	139.63483	まいばすけっと				supermarket
+35.65001	139.63676	とり鉄			pub
+35.65009	139.63681	日高屋			fast_food							noodle
+35.65003	139.63699	ORBITAL				clothes
+35.65038	139.63719	松屋		松屋	fast_food							beef_bowl
+35.64910	139.63657	tecona bagel Co.				bakery
+35.65136	139.63640	スターバックス			cafe							coffee_shop
+35.65167	139.63613	タリーズコーヒー			cafe							coffee_shop	Mo-Su 07:30-22:00	世田谷区		経堂二丁目	1	33
+35.65172	139.63620	Odakyu OX				supermarket							Mo-Su 10:00-23:00
+35.65154	139.63590	ココカラファイン			pharmacy	chemist							Mo-Su 10:00-21:00	世田谷区		経堂二丁目	1	33
+35.65413	139.63322	源来軒			restaurant							chinese
+35.65053	139.63753	洋食バル ウルトラ			restaurant
+35.65064	139.63531	グレッキオ			restaurant							italian
+35.65059	139.63533	太陽堂			pub
+35.65083	139.63625	温野菜			restaurant								17:00-24:00
+35.65070	139.63425	あきの			restaurant
+35.64901	139.63146	小野田書房				books
+35.65071	139.63432	どんぶり亭			restaurant							seafood
+35.64863	139.63360	○			pub
+35.64840	139.63324	ヤング				second_hand
+35.64993	139.63693	KOMEHYO				second_hand
+35.64965	139.63656	台湾餃子 張記			restaurant
+35.64976	139.63625	萬来			restaurant							barbecue	11:30-22:30; We off
+35.64895	139.63653	キングラム				second_hand
+35.64899	139.63648	スパイスワラ				supermarket							18:00-02:00
+35.65427	139.63303	stock				stationery
+35.65440	139.63307	TRATTORIA BUONO			restaurant
+35.65430	139.63296	ナカノ				toys
+35.65084	139.63463	経堂小倉庵				confectionery							12:00-20:00
+35.64891	139.63680	mirabelle				confectionery							Mo 10:00-19:00; We-Su 10:00-19:00
+35.65402	139.63339	ハルカゼ舎				stationery							12:00-20:00
+35.65390	139.63393	梅田青果				supermarket
+35.65296	139.63537	古書 遠藤書店				books
+35.65276	139.63565	太陽と野菜畑 すず銀				supermarket
+35.65123	139.63697	箱根そば			fast_food							soba
+35.65134	139.63331	anamo cafe			cafe
+35.65045	139.63700	ドトールコーヒーショップ			cafe							coffee_shop	"Mo-Fr 06:45-23:00; Sa-Su,PH 07:30-23:00"	世田谷区		経堂一丁目	21	18
+35.65458	139.63277	くるみ堂			cafe
+35.65423	139.63311	鉄板 やま長（呑み処）			restaurant									世田谷区		経堂二丁目	25	13
+35.64886	139.63712	HUSKY				variety_store
+35.64888	139.63705	ケンポドー薬局五番館			pharmacy
+35.64894	139.63664	TROMPA			restaurant
+35.64905	139.63629	ナチュラルクレープ			restaurant
+35.64919	139.63635	ココカラファイン			pharmacy	chemist
+35.64915	139.63660	pimo				clothes
+35.64936	139.63648	大河堂書店				books
+35.64938	139.63652	Import Select Coco				clothes
+35.64940	139.63673	ローソン				convenience
+35.64970	139.63660	Toi et Moi				clothes
+35.64985	139.63659	スシロー		壽司郎	fast_food							sushi
+35.65012	139.63683	串カツ田中			restaurant
+35.65014	139.63676	TAPAS TAPAS			restaurant							pasta
+35.65064	139.63707	はづき			pub
+35.65015	139.63700	鴨と蟹 中華そば 勢			restaurant							ramen
+35.65020	139.63706	横浜餃子軒			restaurant
+35.65035	139.63717	町田商店			restaurant							noodle
+35.65041	139.63724	共創未来経堂駅前薬局			pharmacy
+35.65045	139.63724	DUBARRY				clothes
+35.65051	139.63726	喜楽			restaurant							japanese;sushi
+35.65061	139.63728	めいく				cosmetics
+35.65078	139.63728	ファミリーマート				convenience							"PH,Mo-Su 00:00-24:00"
+35.65084	139.63726	築地銀だこ			fast_food							takoyaki
+35.65099	139.63726	和田屋				clothes
+35.65116	139.63740	ミネドラッグ			pharmacy
+35.65195	139.63650	かつやとんかつ			fast_food
+35.65197	139.63576	TOSOANA			restaurant
+35.65194	139.63568	恵愛薬局			pharmacy
+35.65177	139.63525	ファミリーマート				convenience
+35.65169	139.63511	魚民			pub
+35.65191	139.63458	㐂八			restaurant
+35.65393	139.63388	PACHiViLLA			restaurant
+35.65393	139.63360	PINO DEUX				clothes
+35.65435	139.63292	barcorte			bar
+35.65438	139.63286	ice				clothes
+35.65461	139.63282	WAKASUGI				bakery
+35.65468	139.63243	正楽			restaurant							noodle;ramen
+35.65470	139.63232	Seven Sisters				variety_store
+35.65476	139.63223	ますみ屋				clothes
+35.65478	139.63219	LORRAINE MIYAKE				clothes
+35.65482	139.63207	華味屋			restaurant							chinese
+35.65350	139.63448	らあめん英 本店			restaurant							noodle		世田谷区	経堂	2丁目	8	7
+35.65098	139.63285	牛鉄			restaurant
+35.65096	139.63289	ユメカメラーメン			restaurant
+35.65073	139.63372	麺家ヒロ			restaurant							noodle;ramen
+35.65071	139.63366	鳥へい			restaurant
+35.65072	139.63378	スエヒロ			pub
+35.65072	139.63387	天ん洋			restaurant
+35.65072	139.63567	升			pub
+35.65075	139.63587	しずる			restaurant
+35.65074	139.63581	202			restaurant
+35.65079	139.63608	中村靴店				shoes
+35.65082	139.63616	六文銭			restaurant
+35.65004	139.63670	常笑家族			restaurant
+35.64894	139.63647	Mrs.Angel			restaurant
+35.64899	139.63625	とりいちず			restaurant
+35.64890	139.63646	木原文具店				stationery
+35.64885	139.63643	笑店			restaurant
+35.64886	139.63622	べこたん			pub
+35.64878	139.63618	TANDOORI			restaurant							indian;nepalese;thai
+35.64872	139.63609	明月館			restaurant
+35.64860	139.63608	アンコロ			restaurant
+35.64856	139.63627	お好み焼き・鉄板バルアラタ			restaurant
+35.64834	139.63619	楽園			restaurant							indian
+35.64852	139.63607	佳羅奈夢				bakery
+35.64848	139.63605	ビジネスホテル経堂					hotel
+35.64847	139.63605	鳥貴族			pub
+35.64844	139.63604	ファミリーマート				convenience							24/7
+35.65154	139.63601	無印良品				variety_store
+35.64860	139.63216	新道橋								memorial
+35.64945	139.63132	経堂橋								memorial
+35.64967	139.63122	石仏橋								memorial
+35.65054	139.63747	居酒屋一体			pub
+35.64923	139.63701	Bar England			bar
+35.65138	139.63487	オオゼキ				supermarket
+35.65159	139.63561	ミスタードーナツ			fast_food							donut
+35.65274	139.63573	ほっともっと			fast_food							japanese
+35.64850	139.63557	しらかめ			restaurant							japanese
+35.65041	139.63696	ブックオフ				books
+35.65112	139.63732	香氣 四川麺条			restaurant							noodle
+35.65066	139.63721	ひじり家			restaurant							ramen
+35.65048	139.63734	花坊			restaurant							noodle
+35.65021	139.63706	四川料理 蜀彩			restaurant							chinese
+35.65236	139.63585	Paddbre			restaurant
+35.65202	139.63712	らぁめんや やしげる			restaurant							ramen
+35.65222	139.63677	清和堂				stationery
+35.65167	139.63753	あけぼの				confectionery
+35.65203	139.63728	寿矢			restaurant							sushi
+35.65187	139.63699	島田履物店				shoes
+35.65152	139.63595	叙々苑			restaurant							barbecue
+35.65150	139.63578	大戸屋		大戶屋	restaurant							japanese
+35.65152	139.63559	ロフト				variety_store
+35.65136	139.63447	デリス			restaurant
+35.65196	139.63709	ARPAJON				pastry
+35.65205	139.63697	亀屋				pastry
+35.65250	139.63630	ICHIMAN				pastry
+35.64906	139.63637	一っ久どーなつ経堂本店			fast_food							donut
+35.64899	139.63654	喫茶PONY			cafe							cake;coffee_shop;curry	"Mo,Th-Fr 08:00-19:00; Sa-Su 10:00-19:00"	世田谷区		経堂一丁目	6	10
+35.65243	139.63773	ファミリーマート				convenience
+35.65409	139.64268	村上薬局			pharmacy
+35.65131	139.63784	ピーコックストア				supermarket							Mo-Su 10:00-24:00
+35.65109	139.64296	吉亭			restaurant							japanese
+35.65094	139.63839	Ludique Umeda				jewelry							10:30-19:30; Tu off
+35.65112	139.63841	酒ワイン食堂 今日どう?			restaurant
+35.65167	139.64406	常徳院			place_of_worship
+35.65122	139.63775	サンマルクカフェ			cafe							coffee_shop	Mo-Su 07:00-23:00	世田谷区		宮坂二丁目	19	5
+35.65301	139.63798	ピアゴ				supermarket
+35.65069	139.63773	Cafe Kanoa			cafe								10:30-19:00
+35.65073	139.63773	居酒屋toys			pub							cake
+35.65077	139.64033	OSSE			cafe
+35.65060	139.64007	朝日屋			restaurant
+35.65053	139.64086	セブン-イレブン				convenience							24/7	世田谷区		宮坂一丁目	44	25
+35.65115	139.63819	豊後高田とり			restaurant
+35.65107	139.63864	牛繁			restaurant							steak_house
+35.65089	139.63945	かりん			pub
+35.65084	139.63964	井筒屋				clothes
+35.65207	139.63863	銚子丸			fast_food							sushi
+35.65141	139.63794	ダイソー				variety_store
+35.65129	139.63781	ノジマ				electronics
+35.65389	139.63781	大和橋								memorial
+35.65348	139.63850	皐月橋								memorial
+35.65341	139.63929	辺房谷橋								memorial
+35.65371	139.64267	常徳院橋								memorial
+35.65182	139.63851	セブン-イレブン				convenience							24/7
+35.65063	139.63774	鳥ぎん			restaurant
+35.65083	139.63776	C'bon				cosmetics
+35.65065	139.63792	Classics Cafe/Bar			cafe
+35.65234	139.63930	PIZZA SALVATORE CUOMO			restaurant							pizza
+35.65169	139.63766	五右衛門			restaurant
+35.65104	139.63856	IngoBingo			restaurant							german	"Tu-We, Fr 18:00-23:00; Sa-Su 15:00-23:00"
+35.65245	139.63812	ホットケーキ　つるばみ舍			cafe							ホットケーキ
+35.65695	139.61886	セブン-イレブン				convenience							24/7	世田谷区		船橋七丁目	7	3
+35.65950	139.62416	ローソン				convenience
+35.65646	139.61974	ナポリの窯			fast_food							italian
+35.65715	139.62302	サンヒルズ 希望ヶ丘				supermarket
+35.65974	139.62328	ファミリーマート				convenience
+35.66100	139.62145	八幡社			place_of_worship
+35.65664	139.62338	ファミリーマート				convenience							24/7
+35.65843	139.62369	セブン-イレブン				convenience							24/7	世田谷区		船橋六丁目	17	18
+35.65622	139.62312	希望丘大橋								memorial
+35.65937	139.61837	梶山橋								memorial
+35.65904	139.62794	土と農の交流園					museum
+35.65816	139.62636	ヨークマート				supermarket							Mo-Su 10:00-22:00
+35.65631	139.62621	西経堂教会			place_of_worship
+35.65889	139.62559	コロンボ (Colombo)			cafe
+35.65554	139.63037	弘楽			restaurant							chinese
+35.65822	139.62594	喜多方ラーメン			restaurant							ramen
+35.66134	139.62768	桜上水薬局			pharmacy
+35.65665	139.62890	セブン-イレブン				convenience							24/7	世田谷区		桜上水一丁目	21	11
+35.65558	139.63057	たんざわ文具店				stationery
+35.65655	139.62805	KITCHEN CLOWN			restaurant
+35.65736	139.62675	黒田薬店			pharmacy
+35.65750	139.62652	La vie Exquise				bakery
+35.65796	139.62594	ステーキハウスももの木			restaurant
+35.65788	139.62610	きのみ			restaurant
+35.65656	139.62831	さめかわ			restaurant
+35.66701	139.62360	Capriccio			restaurant
+35.66680	139.61798	きそば			restaurant							noodle;soba
+35.66685	139.61795	みずき薬局			pharmacy
+35.66796	139.62517	松沢教会			place_of_worship
+35.66790	139.62595	賀川豊彦記念松沢資料館					museum
+35.66268	139.63029	勝利八幡神社			place_of_worship
+35.66736	139.63018	ひまわり調剤薬局			pharmacy
+35.66241	139.62833	高鳥洋品店				clothes
+35.66286	139.62890	プロムナード薬局			pharmacy
+35.66278	139.62882	いがぐり			pub
+35.66271	139.62880	おとうふ				deli
+35.66155	139.63033	ローソン				convenience
+35.65664	139.63470	セブン-イレブン				convenience							24/7	世田谷区		宮坂三丁目	40	8
+35.65922	139.63703	光林山 持明院 西福寺			place_of_worship
+35.65668	139.63156	洋服の青山				clothes							Mo-Su 10:00-20:00	世田谷区		桜上水一丁目	25	18
+35.65699	139.63736	サンドラッグ			pharmacy	chemist							09:30-22:00
+35.66079	139.63621	福本薬品				chemist
+35.65700	139.63401	ファミリーマート				convenience							24/7
+35.65690	139.63277	かめ壱			restaurant							barbecue
+35.65689	139.63114	ミネ薬局			pharmacy								"Mo-We,Fr 09:00-19:00; Sa 09:00-18:00; Th,Su,PH off"
+35.65793	139.63502	増田屋			restaurant							noodle
+35.65519	139.63131	まいばすけっと				supermarket							08:00-24:00
+35.65651	139.63521	重助			restaurant							japanese
+35.65540	139.63133	印鑑				stationery
+35.65500	139.63167	アトリエ虹					gallery
+35.65511	139.63156	和孝				deli
+35.65513	139.63150	ヴェイン				books
+35.65494	139.63217	太田尻家			bar
+35.65742	139.63471	江下山橋								memorial
+35.65684	139.63522	赤鶴橋								memorial
+35.65606	139.63631	上新井橋								memorial
+35.65863	139.64380	三界寺			place_of_worship
+35.65903	139.63918	カトリック赤堤教会			place_of_worship
+35.65852	139.64323	六所神社			place_of_worship
+35.65778	139.63872	即法寺			place_of_worship
+35.65967	139.64217	セブン-イレブン				convenience								世田谷区		赤堤二丁目	43	10
+35.65997	139.64273	スーパーオオゼキ				supermarket
+35.65863	139.64163	でんきのフジカデン				electronics
+35.65996	139.64134	一玄			restaurant
+35.65978	139.64135	Patisserie Ensoleille				confectionery
+35.65992	139.64110	うなぎ 大和田			restaurant							eel
+35.65977	139.64148	レ・リース			restaurant							french
+35.65973	139.64173	ニューサラティー			restaurant							asian
+35.65969	139.64180	さくら			restaurant
+35.65955	139.64177	まいばすけっと				supermarket
+35.65779	139.64288	リズミ軽				shoes
+35.65722	139.64249	ドミノ・ピザ			fast_food							pizza
+35.65711	139.63901	ローソン				convenience							24/7
+35.65971	139.64293	つつじ薬局			pharmacy									世田谷区	赤堤	2丁目	43	15
+35.65969	139.64267	ココカラファイン			pharmacy	chemist								世田谷区	赤堤	2丁目	43	13
+35.66012	139.64197	松原							station
+35.65491	139.63758	新井橋								memorial
+35.66366	139.63430	百周年記念館								memorial
+35.66499	139.63751	飯田豆腐店				deli
+35.66694	139.63201	セブン-イレブン				convenience							24/7	世田谷区		桜上水五丁目	23	9
+35.66547	139.63596	月見湯温泉			public_bath
+35.66710	139.63338	義仲			pub
+35.66238	139.63712	薬局赤堤ファーマシー			pharmacy								"Mo-We,Fr 09:30-19:30; Th 09:30-19:00; Sa 09:30-16:00; Su,PH off"
+35.66488	139.63111	木々			restaurant							japanese
+35.66662	139.63182	だんらん			restaurant							sushi
+35.66656	139.63194	家帝			restaurant							indian
+35.66679	139.63189	劉邦			restaurant							chinese
+35.66718	139.63250	すき家			fast_food							beef_bowl
+35.66778	139.63237	Kitchen Court				supermarket
+35.66658	139.63250	まいばすけっと				supermarket
+35.66709	139.63194	ウッドペッカー				bakery
+35.66690	139.63222	福ちゃんで・ワッショイ			restaurant
+35.66619	139.63145	スマイル薬局			pharmacy
+35.66642	139.63161	ローソン				convenience
+35.66723	139.63251	桜道家			restaurant							noodle
+35.66764	139.63262	弥太兵衛			pub
+35.66769	139.63301	Rico de Kitchen			pub
+35.66493	139.63736	カナピナ			restaurant							indian
+35.66486	139.63710	靴のチトセ				shoes
+35.66483	139.63702	金蘭			restaurant							chinese
+35.66780	139.63645	栄龍			restaurant							noodle
+35.66502	139.63719	あずまや			fast_food
+35.66685	139.63220	bistro Zabu			restaurant
+35.66756	139.63201	桜上水							station
+35.66769	139.63260	ぎょうざのぶった			restaurant							japanese	Mo-Su 11:30-23:00
+35.66540	139.63876	セブン-イレブン				convenience							24/7	世田谷区		赤堤五丁目	30	15
+35.66686	139.64229	サガミ薬品			pharmacy
+35.66536	139.64079	The Big 東光				electronics
+35.66598	139.63988	康楽			restaurant							chinese
+35.66563	139.64125	安安			restaurant							barbecue
+35.66732	139.64129	ファミリーマート				convenience
+35.66356	139.64037	東京カベナント教会			place_of_worship
+35.66514	139.64104	たら福			pub
+35.66351	139.64156	ちゃぶ台			restaurant
+35.66264	139.64151	光慈堂薬局 公園通り店			pharmacy								Mo-Fr 09:00-18:30; Sa 09:00-13:30
+35.66693	139.64187	西友				supermarket
+35.66596	139.64071	下高井戸旭鮨総本店			restaurant							sushi
+35.66454	139.64164	セブン-イレブン				convenience							24/7	世田谷区		赤堤四丁目	37	8
+35.66616	139.64072	マツモトキヨシ			pharmacy	chemist
+35.66610	139.63926	ガスト			restaurant							western;japanese
+35.66577	139.63900	サイゼリヤ			restaurant							italian	11:00-24:00
+35.66553	139.63870	たつみや			fast_food
+35.66533	139.64042	天喜代			restaurant							japanese
+35.66593	139.63972	鳥ぎん			fast_food
+35.66587	139.64002	おふろ			pub
+35.66588	139.63959	ファミリーマート				convenience							24/7
+35.66560	139.64310	天正山 妙楽寺			place_of_worship
+35.66505	139.64111	くい亭			restaurant							barbecue
+35.66507	139.64114	貝満タン			pub
+35.66527	139.64115	エミー				clothes
+35.66577	139.64066	ココカラファイン			pharmacy	chemist
+35.66606	139.64048	オリジン弁当			fast_food							japanese	24/7
+35.66621	139.64054	せい家			restaurant							ramen
+35.66673	139.64085	coffee & roaster			cafe							coffee_shop	Tu-Su 11:30-20:00
+35.66767	139.64008	銀のさら			fast_food							sushi	Mo-Su 10:00-22:00	杉並区		下高井戸二丁目	1	6
+35.66611	139.64057	日高屋			fast_food							noodle
+35.66716	139.64137	海晴亭			restaurant
+35.66672	139.64157	風			pub
+35.66669	139.64157	三友			restaurant							seafood
+35.66652	139.64145	ミラン			restaurant							indian
+35.66633	139.64141	コロラド			cafe
+35.66626	139.64107	銀座コージーコーナー				confectionery
+35.66611	139.64063	三笠家				confectionery
+35.66603	139.64035	てこや			fast_food							takoyaki
+35.66590	139.64041	GOOD MOON				clothes
+35.66562	139.64057	さ加本そば店			restaurant							noodle;soba
+35.66555	139.64062	さか本			restaurant
+35.66530	139.64087	espoir				bakery
+35.66527	139.64092	相模屋				confectionery
+35.66466	139.64151	spacemangove				clothes
+35.66397	139.64146	山崎靴修理店				shoes
+35.66376	139.64155	富倉屋豆腐店				deli
+35.66347	139.64156	杉目庵			restaurant							noodle;soba
+35.66527	139.63840	スギ薬局			pharmacy	chemist
+35.66515	139.63800	児玉ふとん店				clothes
+35.66769	139.63855	ピザーラ			fast_food							pizza
+35.66767	139.63983	釜寅			restaurant
+35.66552	139.63858	たつみ			pub
+35.66594	139.64013	鳥貴族			pub
+35.66602	139.64032	QUEEN II				clothes
+35.66607	139.64009	CoCo壱番屋			restaurant							curry;japanese
+35.66678	139.64157	il tondo			restaurant
+35.66728	139.64066	らーめん大			restaurant
+35.66632	139.64159	たけ			restaurant
+35.66625	139.64162	ぱんや			restaurant
+35.66608	139.64013	珈琲館			cafe							coffee_shop
+35.66585	139.63951	キャンドゥ				variety_store
+35.66577	139.63929	松屋		松屋	fast_food							beef_bowl
+35.66576	139.63925	IF-PISSARRO				clothes
+35.66613	139.64159	下高井戸							station
+35.66590	139.64002	大阪王将		大阪王將	restaurant							japanese;chinese
+35.66592	139.64009	ラーメン豚山			restaurant							ramen
+35.66653	139.64087	バオバブの木自然食品の店				convenience							Mo-Sa 10:00-19:30; Su 10:30-19:00				2	1
+35.66683	139.64103	かもめ薬局			pharmacy
+35.66678	139.64316	Cafe Verde			cafe								"Mo-Tu,Su off; We-Sa 10:00-17:00"
+35.66606	139.64127	ローソン				convenience
+35.66606	139.64143	フラマンドール				bakery
+35.66610	139.64146	啓文堂書店				books
+35.66594	139.64101	スターバックス			cafe							coffee_shop
+35.66675	139.64207	ココカラファイン				chemist
+35.66615	139.63945	しまむら				clothes
+35.66589	139.64150	bluey			bar								18:00-26:00	世田谷区		赤堤四丁目	47
+35.64815	139.64488	ファミリーマート				convenience
+35.64509	139.65046	ローソン				convenience
+35.64280	139.65037	世田谷ホルモン			restaurant							japanese
+35.64239	139.64574	サイゼリヤ			restaurant							italian
+35.64259	139.64586	ユニクロ				clothes							"Mo-Fr 11:00-20:00; Sa,Su,PH 10:00-20:00"
+35.64302	139.64618	スーパーオオゼキ				supermarket
+35.64196	139.64484	セブン-イレブン				convenience							24/7	世田谷区		世田谷二丁目	13	1
+35.64301	139.64855	鹿港			restaurant							taiwanese
+35.64255	139.64697	Bistro ぷち　ぼぬーる			bar
+35.64255	139.65053	chuckwagon			restaurant							american
+35.64256	139.65032	三光				second_hand
+35.64260	139.64989	サニー			bar
+35.64282	139.64808	和子			restaurant
+35.64262	139.64983	でいご			pub
+35.64816	139.64469	たこやき			fast_food							takoyaki
+35.64485	139.64730	薬局 くすり箱			pharmacy
+35.64426	139.64715	Treasure			cafe
+35.64396	139.64712	ローソン				convenience							24/7
+35.64390	139.64706	大衆ビストロ モンスター			restaurant
+35.64384	139.64706	信華			restaurant							chinese
+35.64370	139.64702	みずほ薬局			pharmacy
+35.64341	139.64694	丸屋			restaurant							noodle;soba
+35.64334	139.64692	秋もと			restaurant
+35.64351	139.64671	ココカラファイン			pharmacy	chemist							Mo-Su 10:00-21:00
+35.64312	139.64740	上町薬局			pharmacy
+35.64312	139.64763	SAIGON			restaurant							curry
+35.64310	139.64770	SAIGON			restaurant							asian
+35.64299	139.64883	松の屋			restaurant							steak_house
+35.64290	139.64960	東鮨			restaurant							japanese;sushi
+35.64284	139.65018	NEWS				second_hand
+35.64259	139.64764	天祖神社			place_of_worship
+35.64325	139.64683	上町							station
+35.64783	139.64499	宮の坂							station
+35.64270	139.64873	よね屋			fast_food
+35.64678	139.64985	稲荷下橋								memorial
+35.64552	139.64884	城下橋								memorial
+35.64518	139.64742	青葉橋								memorial
+35.64520	139.64722	城向橋								memorial
+35.64637	139.64596	豪徳寺橋								memorial
+35.64675	139.64562	清涼橋								memorial
+35.64720	139.64506	玉橋								memorial
+35.64693	139.64586	CAFE AMANE			restaurant
+35.64264	139.65263	マツモトキヨシ			pharmacy	chemist
+35.64590	139.65365	セブン-イレブン				convenience							24/7	世田谷区		若林四丁目	31	8
+35.64216	139.65700	ぱぱす			pharmacy	chemist
+35.64188	139.65692	ガスト			restaurant							western;japanese	24/7
+35.64796	139.65240	青龍山 勝国寺			place_of_worship
+35.64219	139.65467	セブン-イレブン				convenience							24/7	世田谷区		世田谷一丁目	10	18
+35.64224	139.65653	土蛍			restaurant							japanese;monja;okonomiyaki;teppanyaki
+35.64451	139.65616	鶴の湯			public_bath
+35.64267	139.65384	サミット				supermarket
+35.64718	139.65612	松陰神社			place_of_worship
+35.64563	139.65364	ほっともっと			fast_food							japanese	Mo-Su 07:00-23:00	世田谷区		若林四丁目	31	6
+35.64738	139.65301	香苑レストラン			restaurant
+35.64719	139.65382	デイリーヤマザキ				convenience
+35.64392	139.65557	ニコラス精養堂				bakery
+35.64382	139.65554	炭火魚串　吉良			restaurant							japanese
+35.64241	139.65485	美の輪寿司			restaurant							japanese;sushi
+35.64351	139.65544	おでん屋おがわ屋			restaurant							japanese
+35.64286	139.65495	ALOHA BABY			restaurant
+35.64286	139.65502	ちいさなパンのレストランRegaretto			restaurant
+35.64321	139.65532	くすりのスターズ			pharmacy
+35.64366	139.65530	ココカラファイン			pharmacy	chemist
+35.64387	139.65537	オリジン弁当			fast_food	deli						japanese
+35.64340	139.65518	ＢＩＳＴＲＯ　Ｒｅｃｏｌｔe			restaurant
+35.64324	139.65515	ムーコレクション				clothes
+35.64317	139.65509	とみや			bar
+35.64311	139.65513	やきとり倶楽部			pub
+35.64309	139.65513	中華そばJIN			restaurant							noodle
+35.64267	139.65508	PORTLATE			cafe
+35.64283	139.65496	ALOHA BABY			restaurant
+35.64288	139.65514	cafe&diningbar penna			bar									世田谷区		若林	3-17-5
+35.64282	139.65514	蕎麦処近江家			restaurant
+35.64254	139.65360	一心			fast_food							noodle;ramen
+35.64212	139.65573	まいばすけっと				supermarket
+35.64238	139.65591	鶏 飯			restaurant
+35.64220	139.65453	冨士屋			restaurant							noodle;soba
+35.64222	139.65432	直し家				clothes
+35.64231	139.65310	石はら			restaurant							noodle;soba
+35.64242	139.65168	長崎ちゃんぽん			restaurant
+35.64244	139.65154	や亀や				deli
+35.64252	139.65100	なのはな薬局			pharmacy
+35.64248	139.65077	田中			restaurant
+35.64257	139.65348	まつもと			pub
+35.64269	139.65185	Used Clothing				clothes
+35.64267	139.65245	エビス参			pub
+35.64268	139.65252	大吉			restaurant							chinese
+35.64261	139.65278	いわ壽司			restaurant							japanese;sushi
+35.64260	139.65304	ごっつい			restaurant
+35.64260	139.65311	Cusina Felice				supermarket
+35.64258	139.65326	珠苑			restaurant							steak_house
+35.64251	139.65415	Arbois			restaurant
+35.64247	139.65452	日本調剤			pharmacy
+35.64241	139.65513	Cafe COLORADO			cafe
+35.64239	139.65570	八蔵			restaurant							noodle;ramen
+35.64239	139.65576	Gravy			restaurant							steak_house
+35.64232	139.65644	Foo			restaurant							chinese
+35.64223	139.65665	麺通			restaurant							noodle;ramen
+35.64394	139.65519	松陰神社前							station
+35.64351	139.65081	世田谷							station
+35.64827	139.65671	厚徳橋								memorial
+35.64791	139.65071	品川橋								memorial
+35.64374	139.65513	ivre			restaurant
+35.64353	139.65491	はなみち			pub
+35.64405	139.65510	Grand Arbre			pub
+35.64439	139.65541	ファミリーマート				convenience
+35.64426	139.65559	山下書店				books
+35.64401	139.65592	松波ラーメン店			restaurant
+35.64447	139.65567	シチューのお店 ヒポポタマス			restaurant
+35.64354	139.65542	De Carnero Caste			cafe
+35.64264	139.65495	Napoli Pizza			restaurant							pizza
+35.64255	139.65502	Lilycal				books
+35.64308	139.65521	Cafedict			cafe							hot_dog;coffee
+35.64475	139.65405	iRi Coffee Roasters			cafe							coffee_shop
+35.64460	139.65478	Gigio			restaurant
+35.64291	139.65517	Chinese Restaurant Tachinami			restaurant							chinese
+35.64353	139.65515	Bluem Coffee Counter			cafe							coffee_shop
+35.64352	139.65527	セブン-イレブン				convenience
+35.64256	139.65490	Wagyu Dining			restaurant
+35.64523	139.65561	Dominic			bar								Mo-Su 17:00-00:00
+35.65354	139.64685	豪徳寺							station
+35.65335	139.64679	ファミリーマート				convenience							24/7
+35.65044	139.64590	ローソンストア100				convenience
+35.65082	139.64509	乗泉寺 世田谷別院			place_of_worship
+35.65273	139.64969	Cucina tirolese per famiglie			restaurant							italian
+35.65461	139.64719	つるかめストア				supermarket
+35.65411	139.64714	ココカラファイン			pharmacy	chemist
+35.65424	139.64721	ファミリーマート				convenience
+35.65377	139.64720	サンマルクカフェ			cafe							coffee_shop	Mo-Su 07:00-22:00	世田谷区		豪徳寺一丁目	43	4
+35.65074	139.64418	ひまわり書店				books
+35.65374	139.64482	パナソニック テクニカルサービス 世田谷サービスセンター				electronics
+35.65380	139.64625	ローソン				convenience
+35.65085	139.64436	梶山米穀店				deli
+35.65352	139.64678	デニーズ			restaurant							western;japanese	24/7
+35.65341	139.64707	すき家			fast_food							beef_bowl	24/7
+35.65357	139.64721	Odakyu Shop				convenience
+35.65224	139.64684	セブン-イレブン				convenience							24/7	世田谷区		豪徳寺一丁目	19	4
+35.65467	139.64785	らったった			cafe
+35.65464	139.64777	とばり				toys
+35.65460	139.64770	近江家			pub
+35.65457	139.64763	石田屋			restaurant
+35.65439	139.64749	鶏ジロー			pub
+35.65461	139.64743	キッチンおとなり				deli
+35.65455	139.64739	ミツワ薬局			pharmacy
+35.65438	139.64731	直し家				clothes
+35.65428	139.64729	宝まち				confectionery
+35.65414	139.64740	八剣伝			pub
+35.65410	139.64735	靴専科				shoes
+35.65401	139.64709	Petit plum			cafe
+35.65398	139.64707	からあげ天			fast_food
+35.65330	139.64702	TANAKADO				books
+35.65307	139.64701	墨繪			restaurant								Mo-Su 08:00-20:00
+35.65305	139.64701	豪徳寺薬局			pharmacy
+35.65290	139.64697	L'Anguille			cafe
+35.65285	139.64699	靴の平和堂				shoes
+35.65286	139.64696	ブッダフード			fast_food
+35.65288	139.64702	HOLIC			cafe
+35.65259	139.64691	靴のお手入れ専門店				shoes
+35.65248	139.64687	車屋			restaurant							noodle;ramen
+35.65238	139.64684	youth			bar
+35.65301	139.64679	Penguin pastry				confectionery
+35.65272	139.64667	Parque				supermarket
+35.65258	139.64669	ココカラファイン			pharmacy	chemist
+35.65259	139.64661	魚民			pub
+35.65248	139.64672	One bar			bar
+35.65231	139.64666	なくも				watches
+35.65227	139.64654	鶴の湯			public_bath
+35.65204	139.64645	宮の坂薬局			pharmacy
+35.65206	139.64673	とどろき			cafe
+35.65202	139.64671	靖文堂				books
+35.65171	139.64651	エマージュ				clothes
+35.65169	139.64649	オンタ洋品店				clothes
+35.65144	139.64631	辣上帝			cafe							chinese
+35.65058	139.64596	福室庵			restaurant							noodle;soba
+35.65168	139.64627	ふくだ			restaurant
+35.65147	139.64613	ゆたかや				clothes
+35.65003	139.64578	いもと薬局			pharmacy
+35.65382	139.64652	山下							station
+35.65047	139.64607	丸長　豪徳寺店			restaurant							chinese
+35.65445	139.64719	山下橋								memorial
+35.65008	139.64685	旧尾崎テオドラ邸								building
+35.65384	139.64698	日高屋			fast_food							noodle
+35.65340	139.64700	味膳			restaurant							chinese
+35.65155	139.64640	RARASAND				pastry
+35.65190	139.64644	halo			restaurant
+35.65253	139.64691	大阪王将		大阪王將	restaurant							japanese;chinese
+35.65298	139.64679	AMAZING COFFEE			cafe
+35.65411	139.64687	Nerdy Dogs				second_hand							Mo-Su 12:00-20:00
+35.65418	139.64677	Picon Ber			cafe
+35.65418	139.65169	東京門跡別院 満足院			place_of_worship
+35.65335	139.65151	杓子稲荷神社			place_of_worship
+35.64918	139.65308	念空寺			place_of_worship
+35.65448	139.65284	泰平薬局			pharmacy								"Mo-Fr 09:00-19:00; Sa 09:00-14:00; Su,PH off"
+35.65431	139.65391	Jeico				clothes
+35.65294	139.65265	ファミリーマート (FamilyMart)				convenience
+35.64879	139.65606	杉大門橋								memorial
+35.64896	139.65522	山堰橋								memorial
+35.64913	139.65404	勝橋								memorial
+35.64935	139.65405	ローソン				convenience								世田谷区		梅丘二丁目	11	3
+35.64791	139.65783	たつみ			pub							japanese
+35.64622	139.65980	セブン-イレブン				convenience							24/7	世田谷区		若林四丁目	3	11
+35.64229	139.66135	ピーコックストア				supermarket							Mo-Su 07:00-23:00
+35.64637	139.66027	TOP若林店				supermarket
+35.64617	139.66054	Lua branca				variety_store
+35.64592	139.66014	カフェステップス			cafe
+35.64625	139.65934	mople marche				variety_store
+35.64650	139.65912	ピーターセン				bakery
+35.64290	139.66212	SITA-RA			restaurant							asian
+35.64277	139.66180	さくら薬局			pharmacy
+35.64344	139.66341	京和工藝				clothes
+35.64219	139.66015	enne			restaurant							italian
+35.64218	139.66010	ヤナギ				stationery
+35.64214	139.65998	パリの空の下				bakery
+35.64193	139.65923	セブン-イレブン				convenience
+35.64250	139.66018	ドン・キホーテ				variety_store							24/7
+35.64319	139.66211	CHANA			restaurant							curry
+35.64336	139.66266	杏乃			restaurant							noodle;soba;udon
+35.64343	139.66299	すし忠			restaurant
+35.64339	139.66308	Courier			cafe
+35.64595	139.65986	若林							station
+35.64654	139.66002	天神橋								memorial
+35.64773	139.65756	松陰橋								memorial
+35.64511	139.66046	若林天満宮			place_of_worship
+35.64809	139.66160	若林稲荷神社			place_of_worship
+35.64717	139.65844	ラトリエ　ガレット&キッシュ			restaurant							coffee_shop;crepe;french	"We-Su 11:00-14:30, 17:00-20:00; Mo 11:00-14:30"
+35.64215	139.66068	Junction Stand			cafe							coffee_shop
+35.64457	139.67020	西友				supermarket							24/7
+35.64323	139.66601	セブン-イレブン				convenience							24/7	世田谷区		太子堂四丁目	7	1
+35.64302	139.66544	日本ナザレン教団 三軒茶屋教会			place_of_worship
+35.64631	139.66995	すき家			fast_food							beef_bowl	24/7
+35.64343	139.66391	ナチュラルローソン				convenience
+35.64422	139.66991	カフェコロラド			cafe							coffee_shop
+35.64380	139.66933	Carrot Tower 26F					viewpoint
+35.64289	139.66608	ローソン				convenience							24/7
+35.64292	139.67013	ガスト			restaurant							western;japanese	Mo-Su 07:00-05:00
+35.64414	139.66992	セブン-イレブン				convenience							24/7	世田谷区		太子堂四丁目	22	6
+35.64449	139.66972	スターバックス			cafe							coffee_shop	"Mo-Fr 07:00-22:30; Sa-Su,PH 08:00-22:30"	世田谷区		太子堂四丁目	20	25
+35.64236	139.66884	セブン-イレブン				convenience							24/7	世田谷区		三軒茶屋二丁目	10	13
+35.64329	139.67004	ドトールコーヒーショップ			cafe							coffee_shop	"Mo-Fr 07:30-20:00; Sa-Su,PH 09:00-20:00"	世田谷区		三軒茶屋二丁目	14	13
+35.64315	139.66673	Bar Pon			bar
+35.64579	139.67003	サードバーガー			fast_food
+35.64342	139.66508	モスバーガー			fast_food							burger	Mo-Su 07:00-24:00	世田谷区		若林一丁目	1	27
+35.64774	139.66905	田辺薬局			pharmacy
+35.64671	139.66967	どないや			fast_food							takoyaki
+35.64443	139.66920	Mamehico			cafe							coffee_shop		世田谷区		太子堂四丁目	20	4
+35.64747	139.66889	Obscura Coffee Roasters				supermarket
+35.64264	139.66838	赤鬼			pub
+35.64700	139.66950	高級欧風菓子アーモンド				confectionery
+35.64391	139.66975	ドトールコーヒーショップ			cafe							coffee_shop	"Mo-Fr 06:50-21:30; Sa 07:30-21:30; PH,Su 08:00-21:30"	世田谷区		太子堂四丁目	1	1
+35.64646	139.66989	セブン-イレブン				convenience							24/7	世田谷区		太子堂二丁目	25	2
+35.64372	139.66944	東急ストア				supermarket
+35.64757	139.66917	ファミリーマート				convenience
+35.64267	139.66905	まいばすけっと				supermarket							Mo-Su 07:00-00:00
+35.64464	139.66968	いなせや			pub
+35.64726	139.66739	Baker Bounce			restaurant							american;burger	Mo-Fr 10:30-15:00; Sa-Su 10:30-19:00
+35.64387	139.66959	Bleu Bleuet GENERAL STORE				variety_store							Mo-Su 10:00-23:00	世田谷区	太子堂	4	1	1
+35.64598	139.66980	シバカリーワラ			restaurant							curry;indian	"11:45-14:30, 18:00-22:00"	世田谷区	太子堂	4	28	6
+35.64594	139.66981	五臓六腑 久 別館			pub								18:00-03:00	世田谷区	太子堂	4	28	6
+35.64527	139.66954	ファミリーマート				convenience							24/7	世田谷区		太子堂四丁目	18	14
+35.64577	139.66961	世田谷キリスト教会			place_of_worship									世田谷区		太子堂四丁目	17	10
+35.64289	139.66632	キッチンオリジン			fast_food							japanese
+35.64803	139.66862	伊万里			pub
+35.64788	139.66874	やきとり倶楽部			restaurant
+35.64776	139.66879	こうらん			restaurant							chinese
+35.64739	139.66902	くら嶋			restaurant							noodle;soba
+35.64721	139.66912	SCUDETTO			bar
+35.64715	139.66916	Harues Crape			fast_food							crape
+35.64668	139.66945	とりビア			pub
+35.64665	139.66947	玉川屋はきもの店				shoes
+35.64658	139.66952	リサイクルブティックＡＢＣ				clothes
+35.64662	139.66950	直し家				clothes
+35.64639	139.66948	しゅう			restaurant							japanese;shabushabu
+35.64609	139.66965	スマイル			pharmacy
+35.64613	139.66987	焼肉・ホルモン 田			restaurant							yakiniku
+35.64594	139.66993	Boulangerie Bonheur				bakery
+35.64568	139.67010	CoCo壱番屋			restaurant							curry;japanese
+35.64553	139.67017	中島薬局			pharmacy
+35.64543	139.67023	ZAX薬局			pharmacy
+35.64526	139.67027	お好み焼き			restaurant
+35.64697	139.66955	ミノリ薬局			pharmacy
+35.64737	139.66931	魚しん			restaurant							japanese;sushi
+35.64596	139.67020	TAKARABUNE				second_hand
+35.64329	139.66971	富士そば			fast_food							soba	24/7
+35.64302	139.66876	コルモピア				clothes
+35.64298	139.66816	阿里巴巴			restaurant							chinese
+35.64297	139.66810	三茶スニーカー				shoes
+35.64294	139.66716	コルテーゼ				clothes
+35.64290	139.66671	はんこ屋さん21				stationery
+35.64306	139.66520	セブン-イレブン				convenience
+35.64319	139.66735	おにぎり			fast_food
+35.64334	139.66543	まいばすけっと				supermarket
+35.64343	139.66422	Les 5 Sens				bakery
+35.64344	139.66438	らいえ			restaurant
+35.64344	139.66471	OBSCURA			cafe
+35.64341	139.66490	魚ぎょ			pub
+35.64314	139.66642	とんき			restaurant							japanese;tonkatu
+35.64323	139.66763	東京餃子櫻			restaurant
+35.64609	139.67010	およべ			restaurant							noodle;udon
+35.64607	139.67011	puan			restaurant							thai
+35.64603	139.67014	東京餃子櫻			restaurant
+35.64408	139.66993	伽羅			cafe
+35.64374	139.66935	TSUTAYA				books							Mo-Su 10:00-02:00					4-1-1
+35.64729	139.66935	Suns日の出				electronics
+35.64599	139.67018	幸の羽			pub
+35.64566	139.66995	来来来			restaurant							noodle
+35.64419	139.67029	アカツキ			bar
+35.64428	139.67027	いそげん			restaurant								We off
+35.64424	139.66967	フレッシュネスバーガー			fast_food							burger	Mo-Su 08:00-22:00
+35.64400	139.66953	かしわや			fast_food							soba;noodle;japanese	"Mo-Fr 07:00-22:00; Sa 07:00-20:00; Su,PH 08:00-19:00"
+35.64406	139.66907	三軒茶屋							station
+35.64459	139.66630	西太子堂							station
+35.64428	139.67013	無印良品				variety_store
+35.64489	139.66979	マルサラ飲食店			restaurant
+35.64640	139.66954	豚とバラの日々			pub
+35.64195	139.66948	しまむら				clothes
+35.64487	139.67026	アミー薬局			pharmacy								"Mo-Fr 09:30-20:00, Sa 09:30-18:00, Su 09:30-13:00"	世田谷区		太子堂四丁目	24	13
+35.64356	139.66903	Great view above Tokyo (on the 26th floor)					viewpoint
+35.64276	139.66748	らーめんラブル			restaurant							ramen	"Mo-Sa 11:30-24:00; Su, PH 11:30-21:00"	世田谷区	三軒茶屋	2丁目	16	6
+35.64429	139.66965	新時代			pub
+35.64448	139.66929	新SUN				bakery
+35.64445	139.66902	鮨つなぐ			restaurant							sushi
+35.64445	139.66867	il Pizzaiolo			restaurant							pizza
+35.64405	139.66781	新華楼			restaurant							chinese
+35.64602	139.66576	nomaru				bakery
+35.64312	139.66645	B2B Tokyo			bar
+35.64313	139.66643	glass onion			bar
+35.64431	139.66957	海街丼			restaurant							japanese;fish_bowl
+35.64455	139.66974	魚家 さんじゅうまる			restaurant
+35.64461	139.66971	安曇野			restaurant							japanese
+35.64485	139.66971	LONG WEEKEND			cafe
+35.64492	139.66957	いちびこ				bakery
+35.64499	139.66957	ヨーロッパ食堂			restaurant
+35.64501	139.66956	バックヤード			bar
+35.64503	139.66966	喜楽堂			restaurant							japanese	"Mo-Fr 14:00-22:00; Sa-Su,PH 13:00-22:00"
+35.64514	139.66968	かど。			restaurant
+35.64527	139.66965	たけや			restaurant							japanese	"Mo-Tu,Th-Fr 11:00-15:00,17:00-21:00; Sa-Su,PH 11:00-21:00"
+35.64529	139.66965	中華太華			restaurant							chinese	"Mo-We,Fr-Su 11:30-15:00,17:30-23:00"
+35.64546	139.66967	COSMOS			restaurant
+35.64574	139.66985	Nature			restaurant								"Mo-Fr 11:45-15:00,18:00-24:00; Sa-Su,PH 11:45-24:00"
+35.64769	139.66887	tacoyote			restaurant							mexican	Mo-Sa 18:00-02:00
+35.64735	139.66909	キクヤ			restaurant							indian
+35.64794	139.66894	ネオトーキョー 大衆酒場			bar
+35.64189	139.66471	大和橋								memorial
+35.64189	139.66534	水道橋								memorial
+35.64412	139.66996	デニーズ			restaurant							western;japanese
+35.64334	139.66990	ドトールコーヒーショップ			cafe							coffee_shop
+35.64424	139.67030	すし台所家			restaurant							sushi	"Mo-Su,PH 11:00-23:00"
+35.64727	139.66719	La Borsa				fashion_accessories
+35.64227	139.66908	武蔵野うどん じんこ 三軒茶屋店			restaurant							japanese
+35.64239	139.66980	Afuri			restaurant							ramen
+35.64367	139.66964	アンデルセン				bakery							Mo-Su 09:00-21:00
+35.64242	139.67030	築地銀だこ			fast_food							takoyaki
+35.64561	139.66976	Cherry Core Roaster+Bar			cafe							cake;coffee_shop	"Tu-We, Fr-Su 11:00-23:00; Th 11:00-18:00"
+35.64635	139.67007	Arca vintage				clothes
+35.64431	139.67028	Rainbow			bar								11:30-02:00
+35.64425	139.67000	Esther				clothes
+35.64423	139.66994	アライザラシ			pub
+35.64388	139.66971	アインズ&トルペ				cosmetics
+35.64364	139.66970	フロブレステージュ				confectionery
+35.64369	139.66965	バースデイ・バー				gift
+35.64373	139.66979	3COINS				variety_store							10:00-21:00
+35.64339	139.67018	横浜ラーメン 大塚屋			restaurant							ramen	11:00-02:00
+35.64340	139.67024	菱田文具				stationery							Mo-Sa 10:30-18:20; Su off
+35.64341	139.67028	いきなり！ステーキ			restaurant							steak_house	11:00-23:00
+35.64281	139.67010	マツモトキヨシ			pharmacy
+35.64324	139.67007	Gyoza Shack			restaurant							japanese;gyoza	"Mo-Th 16:00-23:00; Fr,Sa 16:00-25:00; Su 16:00-24:00"
+35.64412	139.66990	Marlowe				pastry
+35.64279	139.66936	ニューマリーナ			pub								Mo-Sa 19:00-01:00					２丁目１４一２０
+35.64245	139.66985	富喜製麺研究所 三軒茶屋店			restaurant							ramen;tsukemen	"Mo-Su 11:00-16:00,18:00-23:00"
+35.64329	139.67010	Xanadu			pub								Mo-Su 20:00-06:00	世田谷区		三軒茶屋二丁目	13	10
+35.65233	139.66054	フォルクス 世田谷代田店			restaurant								11:00-24:00
+35.65016	139.66339	セブン-イレブン				convenience							24/7	世田谷区		若林二丁目	32	15
+35.64849	139.66034	ロイヤルホスト			restaurant							japanese;italian;french
+35.65342	139.65996	齋田記念館					museum
+35.65129	139.66064	ガスト			restaurant							western;japanese	24/7
+35.65176	139.65748	レンガ屋			cafe								11:00-24:00; Mo off
+35.65157	139.65757	細谷菓子店				confectionery
+35.65113	139.65954	泰洋薬局			pharmacy								"Mo-Fr 09:00-18:30; Sa 09:00-13:30; Th,Su,PH off"
+35.65066	139.65950	さくらんぼ			restaurant								"11:30-14:00,17:00-21:00; Sa,Su,PH off"
+35.64992	139.65975	ひつじの			cafe
+35.64992	139.65968	Le Caprice				confectionery
+35.65069	139.66002	コジマ×ビックカメラ				electronics
+35.65400	139.66210	Bonheur Maison				bakery								世田谷区		代田一丁目	35	13
+35.65470	139.66302	文学の小路								memorial
+35.65473	139.66059	せせらぎ茶屋			restaurant
+35.65456	139.66289	代田の丘61号鉄塔由来碑（萩原朔太郎文学顕彰碑）								monument
+35.65327	139.66371	駒沢線№５９鉄塔								monument
+35.65439	139.66030	セブン-イレブン				convenience
+35.65389	139.66299	信濃屋 食品館				supermarket							Mo-Su 09:30-23:00
+35.65386	139.66363	鮨処 まる			restaurant
+35.65473	139.66083	寺前橋								memorial
+35.65464	139.66292	鶴ヶ丘橋								memorial
+35.65058	139.66710	サミット				supermarket							09:00-01:00
+35.64947	139.66767	清水湯			public_bath
+35.65374	139.66430	セブン-イレブン				convenience							24/7	世田谷区		代田一丁目	32	9
+35.65366	139.66823	Sante!			pub
+35.64961	139.66761	おもちゃのまるみ				toys
+35.65108	139.66849	そば處 三朝			restaurant
+35.64897	139.66824	大志堂薬局			pharmacy
+35.65046	139.66509	パンの杜代田木村屋				bakery
+35.65315	139.66516	世田谷邪宗門 ＝ アニメ 境界の彼方 （新堂写真館）			cafe		yes
+35.65305	139.66465	せざんぬ			cafe
+35.65472	139.66535	三好達治文学顕彰碑					information			memorial
+35.65466	139.66754	坂口安吾文学碑								memorial
+35.65416	139.66906	Vin Sante			restaurant							pasta;fine_dining;pizza;french	"Tu-Su 11:30-14:00,17:30-21:00"
+35.65368	139.66907	ピザハット			fast_food							pizza
+35.64967	139.66758	NUKUMUKU				bakery
+35.64915	139.66784	Bistro echo			restaurant
+35.64884	139.66813	HAPPY END BEANS COFFEE STAND			cafe
+35.64872	139.66819	北京飯店			restaurant							chinese
+35.64853	139.66833	たまや			restaurant
+35.65379	139.66391	廣田屋薬局			pharmacy
+35.65301	139.66525	Hi Monsieur			cafe
+35.65053	139.66619	富田屋			restaurant							noodle;soba
+35.65023	139.66434	甘露台本部			place_of_worship
+35.65465	139.66427	桜橋								memorial
+35.65475	139.66517	鎌倉橋								memorial
+35.65472	139.66642	二子橋								memorial
+35.65472	139.66710	橋場橋								memorial
+35.65445	139.66817	代沢橋								memorial
+35.65422	139.66966	一本橋								memorial
+35.65415	139.67026	稲荷橋								memorial
+35.65000	139.66485	勝光院別院			place_of_worship
+35.65048	139.66591	ビストロキンタ			restaurant							french	"Tu-Sa,Su[1,2,4] 18:00-23:00"
+35.65050	139.66599	トラヤ薬局			pharmacy								"Mo,We,Fr 09:00-17:30; Tu 09:00-18:30; Th,Sa 09:00-13:00"
+35.65043	139.66754	Beauties COFEE Club TOKYO			cafe
+35.64853	139.66822	Time			bar
+35.64832	139.66846	ROYAL THALI			restaurant							indian
+35.64977	139.66856	OCTOBRE				bakery
+35.65052	139.66523	HOMECOMING				pastry
+35.65084	139.66529	小林テレビ商会				electronics
+35.65066	139.66671	juice				clothes
+35.65065	139.66664	small world			bar
+35.65084	139.66661	TONOTO			bar
+35.64990	139.66723	Muttis Kuchen				bakery							Th-Su 10:00-18:00
+35.65642	139.64608	天理教 南豊島分教会			place_of_worship
+35.65678	139.64662	創価学会世田谷文化会館			place_of_worship
+35.65673	139.64758	セブン-イレブン				convenience								世田谷区		赤堤二丁目	3	8
+35.65707	139.64513	楽			restaurant
+35.65678	139.64848	泰洋薬局			pharmacy								"Mo-Fr 09:00-19:00; Sa 09:00-14:00; Su,PH off"
+35.65661	139.64849	野島電気商会				electronics
+35.65584	139.64915	Jackpot				second_hand
+35.65730	139.64423	火龍園			restaurant							chinese
+35.65601	139.64868	uneclef				bakery
+35.65577	139.64863	ダイアモンド			pub
+35.65566	139.64837	シスター洋装店				clothes
+35.65560	139.64832	大むら			restaurant							chinese
+35.65557	139.64826	いなた			restaurant
+35.65534	139.64828	東肥軒				confectionery
+35.65502	139.64812	代一元			restaurant							chinese
+35.65494	139.64806	ひゃくてん			restaurant
+35.65509	139.64796	TACOSTAR			restaurant
+35.65489	139.64779	ブックオフ				books
+35.65752	139.65029	梅ヶ丘病院改築記念碑								memorial
+35.65718	139.64975	世田谷区休日夜間薬局			pharmacy								"Mo-Fr 19:30-22:30; Sa 17:00-22:00; Su,PH 09:00-22:00"
+35.65547	139.64798	不動橋								memorial
+35.65606	139.64945	松竹橋								memorial
+35.66110	139.64780	茶そば　いな垣			restaurant							japanese;soba	"Mo-Fr 11:00-15:00,17:00-20:00; Sa-Su 11:00-20:00; We[-1,4],Th[-1,1,2,3,4] off"
+35.65618	139.65413	梅ヶ丘							station
+35.65563	139.65324	セブン-イレブン				convenience							24/7	世田谷区		梅丘一丁目	22	6
+35.65572	139.65313	マクドナルド			fast_food							burger	24/7
+35.65635	139.65242	ココカラファイン薬局			pharmacy
+35.66045	139.65195	ファミリーマート				convenience							24/7
+35.65616	139.65286	ファミリーマート				convenience							24/7
+35.65588	139.65300	Odakyu OX				supermarket							Mo-Su 10:00-23:45
+35.65624	139.65332	ワイズマート				supermarket							24/7
+35.65665	139.65213	コナカ				clothes
+35.65530	139.65406	Pratto			restaurant							italian
+35.65558	139.65417	寿司の美登利総本店 本館			restaurant							sushi	"Mo-Fr 11:00-14:30,17:00-21:00; Sa,Su 11:00-21:00"
+35.65561	139.65325	梅が丘ビストロ くるみ			cafe							cake	We-Tu 10:30-21:00
+35.65558	139.65326	二階苑			restaurant							korean
+35.65580	139.65384	寿司の美登利			restaurant							sushi
+35.65558	139.65309	東京味噌らーめん 萬馬軒			restaurant							ramen	"Mo,Tu,Th,Fr,Sa 09:00-20:00; Su,PH 10:00-18:00; We off"
+35.65564	139.65333	靴のマツバラ				shoes
+35.65567	139.65339	ココカラファイン			pharmacy	chemist
+35.65685	139.65240	いこま寿司			restaurant							sushi
+35.65684	139.65248	洋服の並木				clothes
+35.65597	139.65244	穂の香			restaurant
+35.66016	139.65416	稲荷神社			place_of_worship
+35.65549	139.65278	そば処 寿美吉			restaurant							noodle
+35.65544	139.65260	パラベッシュ			restaurant							indian	"11:00-15:00,17:00-02:00"
+35.65555	139.65253	炭火焼き やきとりの扇屋			pub
+35.65669	139.65323	little tree			cafe							pancake	11:00-19:00
+35.65638	139.65290	KAWAMURA GATEAUX			cafe
+35.65715	139.65306	Les Traces de MA			restaurant
+35.65681	139.65526	アイパーク駐車場梅ヶ丘第一			parking	outdoor
+35.65635	139.65469	オダクル梅ヶ丘第1			bicycle_parking	convenience
+35.65815	139.65394	中村汀女 句碑								memorial
+35.65638	139.65300	中華 東秀			restaurant
+35.66017	139.65413	保存樹木 イチョウ 指定第826号								monument
+35.65653	139.65314	古事記橋								memorial
+35.65617	139.65270	松屋梅ヶ丘店			restaurant
+35.65827	139.65337	玉石擁壁								building
+35.65744	139.65349	飛梅の碑								memorial
+35.65582	139.65395	モスバーガー			fast_food							burger	Mo-Su 07:00-23:00	世田谷区		梅丘一丁目	25	7
+35.65610	139.65490	ヒミツキチ			pub
+35.65620	139.65478	パン・ド・ラサ;信和不動産				bakery
+35.65591	139.65383	Tamura				bakery
+35.65598	139.65447	楽笑			pub
+35.65599	139.65408	車			cafe
+35.65571	139.65356	ARPAJON				pastry
+35.65569	139.65374	梅が丘薬局			pharmacy
+35.65598	139.65474	Theo			restaurant							italian
+35.65551	139.65284	梅丘洋品店				clothes
+35.65547	139.65265	シバサキテイ＋ 梅ヶ丘店			restaurant							noodle
+35.65558	139.65266	炭火串焼 鳥勢飛			pub
+35.65557	139.65263	カラオケ Coco スタジオ5			bar
+35.65559	139.65272	洋風料理店 TANAKA			restaurant
+35.65564	139.65289	クオール			pharmacy
+35.65609	139.65241	GILLIA			cafe
+35.65638	139.65254	カラオケスナック ろん			bar
+35.65658	139.65441	公園橋								memorial
+35.65647	139.65565	梅ヶ丘橋								memorial
+35.65618	139.65655	一之橋								memorial
+35.65672	139.65473	Fluglen			cafe							coffee_shop
+35.66790	139.64571	セブン-イレブン				convenience							24/7
+35.66349	139.64985	セブン-イレブン				convenience							24/7	世田谷区		松原五丁目	40	9
+35.66761	139.65054	ローソン				convenience							24/7
+35.66782	139.65029	ココカラファイン			pharmacy	chemist							10:00-22:15
+35.66719	139.64946	スプーンハウス			cafe
+35.66725	139.64852	カトリック松原教会			place_of_worship
+35.66716	139.64939	松葉			restaurant							japanese
+35.66773	139.65051	小暮洋服店				clothes
+35.66665	139.64958	まいばすけっと				supermarket							08:00-24:00
+35.66696	139.65051	まいばすけっと				supermarket							07:00-24:00
+35.66724	139.65044	田中靴店				clothes
+35.66796	139.64614	ロピア				supermarket
+35.66701	139.64953	キリスト教　朝顔教会			place_of_worship
+35.66694	139.64956	魚津			pub
+35.66297	139.65501	セブン-イレブン				convenience							24/7
+35.66237	139.65562	ローソン・スリーエフ				convenience
+35.66439	139.65172	伏見山 正法寺			place_of_worship
+35.66391	139.65189	勝林寺			place_of_worship
+35.66326	139.65187	浄徳寺			place_of_worship
+35.66379	139.65212	延重寺			place_of_worship
+35.66243	139.65585	でんきのおおみち				electronics							10:00-20:00
+35.66250	139.65589	萬来軒			restaurant							chinese
+35.66163	139.65432	ハルケ				supermarket							24/7
+35.66311	139.65515	PLUS ONE				electronics
+35.66295	139.65523	土俵の真ん中			restaurant							焼肉
+35.66288	139.65500	庄や			pub
+35.66321	139.65537	松原薬局北口店			pharmacy
+35.66165	139.65538	ハートフル調剤薬局			pharmacy
+35.66262	139.65498	リサイクルショップ 井戸端会議				clothes
+35.66250	139.65549	三昭薬品			pharmacy
+35.66249	139.65519	居間人			restaurant
+35.66258	139.65526	岡部電気				electronics
+35.66253	139.65500	東亜			cafe
+35.66255	139.65492	松原薬局			pharmacy
+35.66243	139.65541	菊屋				confectionery
+35.66260	139.65505	華				clothes
+35.66259	139.65513	鶏々舎			restaurant
+35.66269	139.65445	ティアラ				clothes
+35.66259	139.65446	巴屋			restaurant							noodle;soba
+35.66237	139.65628	お稲荷さん								memorial
+35.66197	139.65442	京あづま				confectionery
+35.66232	139.65693	暗渠								building
+35.66251	139.65500	珈琲専門店 東亜			cafe
+35.66188	139.65436	石野電気				electronics
+35.66264	139.65586	東松原							station
+35.65498	139.65986	ドミノ・ピザ			fast_food							pizza		世田谷区		代田三丁目	41	8
+35.65781	139.66068	セブン-イレブン				convenience							24/7	世田谷区		代田二丁目	19	13
+35.65623	139.66057	代田教会			place_of_worship
+35.65542	139.66092	円乗院			place_of_worship
+35.65894	139.66276	トロ コーヒーアンドベーカリー			cafe							bakery	We-Mo 10:30-17:00
+35.65819	139.66046	ローソン				convenience							24/7
+35.65824	139.66254	ヤマザキショップ				convenience							07:00-24:00
+35.65840	139.65976	まいばすけっと				supermarket								世田谷区		代田四丁目	1	18
+35.65829	139.66153	世田谷代田							station
+35.65776	139.66069	らくだ屋珈琲店			cafe							coffee_shop
+35.65973	139.66015	宮川			restaurant							japanese
+35.65843	139.65976	オリジン弁当			fast_food							japanese
+35.65780	139.66055	第一薬局				chemist
+35.65784	139.66177	第一薬局			pharmacy
+35.65843	139.66020	0001_design_office				variety_store
+35.65904	139.66021	BRASS				shoes
+35.65987	139.65983	環七市場			pub
+35.65967	139.65987	ポプラ				convenience
+35.65885	139.66033	KI・マメトラ菓子店			cafe							coffee_shop
+35.65787	139.66042	富士山の見える場所					viewpoint
+35.65776	139.66038	クワタ				variety_store
+35.65781	139.66085	WINE BAR ZERO			bar
+35.65529	139.66124	三峯神社			place_of_worship
+35.65791	139.66000	代田富士見橋					attraction
+35.65534	139.66259	東京電力 高圧線(駒沢線)　61号鉄塔								memorial
+35.65629	139.66244	河口慧海終焉の地								memorial
+35.65996	139.66017	代田のカレー屋en			restaurant
+35.66000	139.65981	SOUL麺			fast_food
+35.66046	139.65990	九州一番			fast_food
+35.65723	139.65963	日露戦争終戦碑								memorial
+35.65710	139.65934	代田八幡神社鳥居			place_of_worship
+35.65728	139.66015	ブルー＆スノーダイビング				sports
+35.65686	139.65975	代田八幡神社鳥居			place_of_worship
+35.66125	139.66034	麺通			restaurant
+35.65807	139.66181	小田急線世田谷代田駅旧跨線橋					viewpoint
+35.65980	139.66033	新寿湯			public_bath								Tu-Su 16:00-00:00
+35.65871	139.66034	Glaubell Coffee			cafe								"Fr, Sa 13:00-18:00; Su 14:00-17:00"
+35.65882	139.66104	Universal Bakes and Cafe			cafe	bakery							We-Su 08:30-18:00	世田谷区	代田	5	9	1
+35.65547	139.65906	四之橋								memorial
+35.65526	139.65979	宮前橋								memorial
+35.65508	139.66016	宮前橋								memorial
+35.65593	139.65740	二之橋								memorial
+35.65570	139.65822	三之橋								memorial
+35.65939	139.66027	Quarter Room			bar								Mo-Tu 18:00-12:00; Th-Su 18:00-01:00
+35.65816	139.66259	Light Up Coffee Shimokitazawa Store			cafe							coffee_shop	Mo-Su 10:00-18:00	世田谷区		2	29	12
+35.65898	139.66278	白髭のシュークリーム工房				pastry							"Mo,We-Su 10:30-18:00"
+35.65774	139.65960	Verace Panetteria Gastronomia				bakery							"Mo,Tu,Fr-Su 07:00-18:00"
+35.66015	139.66022	Curry-en			restaurant							indian
+35.65720	139.66017	Laboratorio			restaurant							italian
+35.66117	139.66772	マクドナルド			fast_food							burger	24/7
+35.65784	139.66757	セブン-イレブン				convenience							24/7	世田谷区		代沢五丁目	29	1
+35.65907	139.66733	餃子の王将			restaurant							chinese;gyoza
+35.66089	139.66851	クラップユアハンズ			fast_food
+35.65917	139.67026	日本キリスト教団 富士見丘教会			place_of_worship
+35.65611	139.66764	ローソン				convenience
+35.65590	139.66762	バーミヤン			restaurant							chinese
+35.65839	139.66809	まる吉			pub
+35.65547	139.66734	中華丸長			restaurant							chinese
+35.65986	139.66721	ツルハドラッグ			pharmacy	chemist
+35.65964	139.66639	茶話屋			restaurant							japanese
+35.65784	139.66804	海鮮丼屋			restaurant
+35.66017	139.66743	海鮮三崎港			fast_food							sushi
+35.66117	139.66750	元祖寿司			fast_food							sushi	Mo-Su 11:30-22:00
+35.66084	139.66749	松屋		松屋	fast_food							beef_bowl	24/7
+35.65843	139.66737	ファミリーマート				convenience							24/7
+35.65729	139.66783	トモズ			pharmacy	chemist							Mo-Su 10:00-22:00
+35.65932	139.66775	CoCo壱番屋			restaurant							curry;japanese	Mo-Su 11:00-24:00	世田谷区		北沢二丁目	1	9
+35.66013	139.66724	ミスタードーナツ			fast_food							donut	Mo-Su 07:00-01:00	世田谷区		北沢二丁目	17	13
+35.66083	139.66891	サイゼリヤ			restaurant							italian
+35.66063	139.66896	チカラめし			fast_food								24/7
+35.66105	139.66719	NIJUMARU			pub
+35.66095	139.66719	ダイソー				variety_store
+35.66092	139.66720	ユニクロ				clothes
+35.66107	139.66720	北海道			pub
+35.66114	139.66682	下北沢							station
+35.66138	139.66595	808LOUNGE			bar
+35.66126	139.66729	魚待夢			pub
+35.65993	139.66798	イタリアントマト			restaurant
+35.66015	139.66791	すぱじろう			restaurant							italian
+35.66116	139.66875	bio ojiyan cafe			cafe
+35.65901	139.66686	おっこんや			restaurant							savory_pancakes
+35.66006	139.66806	バーン キラオ 下北沢店 バーンキラオ下北沢店			restaurant							thai	Mo-Su 11:30-24:00
+35.65911	139.66760	comp.			bar
+35.66096	139.66854	シェリュイ			cafe	bakery
+35.66119	139.66583	CAFE ZINC			cafe
+35.66081	139.66541	Shimokitazawa bio ojiya cafe			restaurant
+35.66111	139.66578	Step				sports
+35.66101	139.66552	ダノイ下北沢			restaurant
+35.66055	139.66537	ミキ薬局			pharmacy
+35.66086	139.66784	B&B				books
+35.65973	139.66767	GOPAL			cafe
+35.65928	139.66725	鳥そば そると			restaurant							ramen
+35.65717	139.66779	スターバックス			cafe							coffee_shop	"Mo-Th 08:00-22:00; Fr,Sa 08:00-23:00; Su,PH 08:00-22:00"	世田谷区		代沢五丁目	8	13
+35.65973	139.66383	CAFE NOOKS			cafe
+35.66031	139.66468	東京都民教会			place_of_worship
+35.66130	139.66587	風鈴屋			pub
+35.66006	139.66793	HIROKI 廣島燒			restaurant							japanese	12:00-22:00	世田谷区		北沢二丁目	14	14
+35.66020	139.66671	うさぎカフェおひさま			cafe
+35.66055	139.66740	パンの田島				bakery
+35.65894	139.66767	Good Heavens			pub									世田谷区		代田五丁目	3	2
+35.65976	139.66609	オンザウェイ			cafe								We-Mo 10:00-19:00	世田谷区		北沢二丁目	16	2
+35.65953	139.66705	とりとんくん			restaurant
+35.65943	139.66681	CAFE DE SEPT 7			cafe
+35.65929	139.66719	NATSU HIBACHI			restaurant
+35.65925	139.66729	さかえ			restaurant
+35.65938	139.66732	IL SOLE				jewelry
+35.65940	139.66751	ゆくてい家			restaurant
+35.65959	139.66748	串だおれ			restaurant
+35.65963	139.66748	ABC MART				shoes
+35.65967	139.66747	お好み焼き			restaurant
+35.65971	139.66747	背脂ラーメン チャッチャ亭 下北沢店			restaurant							ramen
+35.65978	139.66748	丸亀製麺		丸亀製麵	fast_food							noodle
+35.65989	139.66744	俺ん家			restaurant
+35.65997	139.66744	ダイソー				variety_store
+35.66010	139.66743	MOLDIVE			cafe
+35.66014	139.66743	CoCo Fresh Tea & Juice			cafe							bubble_tea
+35.66004	139.66725	ASBee				shoes
+35.66034	139.66729	鳥貴族			pub
+35.66023	139.66744	ファミリーマート				convenience
+35.66040	139.66747	シモキタケバブ			fast_food
+35.66046	139.66750	南海			restaurant
+35.66056	139.66759	マツモトキヨシ			pharmacy	chemist
+35.66064	139.66760	鳥良商店			restaurant
+35.66072	139.66738	DORAMA				second_hand
+35.66090	139.66767	頭			restaurant							noodle
+35.66098	139.66769	シスコ				clothes
+35.66126	139.66776	すた丼			restaurant
+35.66123	139.66718	クオール			pharmacy
+35.65831	139.66700	ティッチャイ			restaurant							thai
+35.66142	139.66685	スターバックス			cafe							coffee_shop
+35.66131	139.66717	タイ料理研究所			restaurant							thai
+35.65916	139.66390	Why ___?			fast_food							juice
+35.66016	139.66812	ドン・キホーテ				variety_store
+35.66141	139.66800	Mikan shimokitazawa				department_store
+35.66074	139.66747	雷や			pub								Mo-Fr 16:30-23:00; Sa 12:00-23:30; Su 12:00-22:00; PH 12:00-22:00	世田谷区		北沢二丁目	19	13
+35.66096	139.66829	City Country City			cafe
+35.66140	139.66574	202 クリ			restaurant							curry
+35.65971	139.66743	超俺流餃子楼			restaurant							chinese
+35.65961	139.66730	Handsome			restaurant
+35.66115	139.66686	Wrapped Crepe korot			restaurant							crepe
+35.66131	139.66775	ガスト			restaurant							western;japanese	Mo-Su 06:00-05:00
+35.65925	139.66746	Vintage Shopping					attraction
+35.65927	139.66406	本屋B&B				books
+35.66095	139.66764	MOM’S TOUCH			fast_food							burger
+35.66091	139.66765	翔己			restaurant							ramen
+35.66111	139.66754	しんぱち食堂			restaurant
+35.66101	139.66766	すき家			fast_food							beef_bowl
+35.66050	139.66889	たんぽぽ				clothes
+35.65897	139.66777	古着屋KAKKO				clothes							Mo-Su 13:00-20:00
+35.66116	139.66901	Brooklyn Roasting Company [Shimo-Kitazawa]			cafe								Mo-Su 08:00-21:30
+35.66072	139.66646	Grass			cafe							cake	Mo-Su 09:00-21:00
+35.65924	139.66762	無添加薬膳スープカレー			restaurant							curry;japanese
+35.66006	139.66494	Et -THE CULTURAL COFFEEHOUSE			cafe							coffee_shop	Mo-Su 07:30-22:00
+35.65934	139.66442	TOGO SHIMOKITAZAWA			cafe
+35.65897	139.66811	RBL Cafe			cafe							coffee_shop	"We,Fr-Su 13:00-19:00"
+35.66008	139.66550	シモキタ園藝部ちゃや			cafe							coffee_shop	We-Su 14:00-19:00
+35.66021	139.66740	Nawod Curry			restaurant							curry;sri_lankan;japanese	"Mo,Th-Su 11:30-15:30,17:30-22:00; Tu 11:30-15:30"
+35.66104	139.66779	なおちゃんラーメン			restaurant
+35.66012	139.66695	焼肉トレロ下北沢			restaurant							japanese	"Tu-Su 12:00-14:30,17:00-23:00"
+35.65946	139.66748	肉とオムライス専門店 肉とたまご下北沢店			restaurant							japanese	Mo-Su 11:00-22:00
+35.65946	139.66751	韓国居酒屋 Han-Chef下北沢店			restaurant							korean	"Mo-Fr 11:30-15:00,17:00-23:00; Sa 11:30-23:00; Su 11:30-22:00"
+35.66105	139.66754	Pino Espresso & Beer bar			bar								Mo-Su 10:30-23:00
+35.65904	139.66835	魚真 下北沢店			restaurant							fish;izakaya;seafood	"Mo-Fr 17:00-23:00; Sa,Su 16:00-23:00"
+35.65946	139.66761	カレーの店・八月			restaurant							curry;japanese	"Mo-Th 11:30-15:30,17:00-20:30; Fr 11:30-15:30,17:00-21:30; Sa 11:00-21:30; Su 11:00-20:30"
+35.65913	139.66388	本の読める店fuzkue 下北沢			cafe							coffee_shop	Mo 12:00-19:00; Th-Su 12:00-22:00
+35.66235	139.66011	ファミリーマート				convenience
+35.66554	139.66341	下北沢オープンソース Cafe			cafe									世田谷区		代田六丁目	11	14
+35.66247	139.66016	CHERRY			cafe
+35.66251	139.66016	おかしバー新代田				confectionery
+35.66248	139.66010	鳥起			restaurant
+35.66594	139.66231	ダイダラボッチ伝説の地					attraction
+35.66494	139.65986	カレー屋			restaurant
+35.66267	139.65837	ホトケノザ						garden						世田谷区1-14
+35.66213	139.65729	手打ちパスタのお店 ティア・イッコ			restaurant
+35.66234	139.66197	代田連絡線 分岐点								ruins
+35.66575	139.65735	セブン-イレブン				convenience
+35.66185	139.66005	鯛cafe			cafe
+35.66296	139.66021	瀧伊			pub
+35.66363	139.66031	BASSANOVA			restaurant							noodle;ramen
+35.66213	139.66046	担々麺香家			fast_food							chinese
+35.66206	139.66005	ローソンストア100				convenience
+35.66639	139.65893	五十嵐豆腐店				deli
+35.66678	139.65952	おざわ			restaurant
+35.66699	139.65984	青龍			restaurant							chinese
+35.66724	139.66035	壽屋豆富店				deli
+35.66686	139.66336	薬膳食堂ちゃぶ膳			restaurant							ramen	Tu-Su 17:00-21:00
+35.66634	139.65936	宇田川湯			public_bath								Tu-Su 16:00-00:20
+35.66261	139.66062	新代田							station
+35.66564	139.65908	御嶽神社			place_of_worship
+35.66254	139.66564	セブン-イレブン				convenience							24/7
+35.66155	139.66598	ローソン				convenience							24/7
+35.66186	139.66656	無印良品				variety_store							Mo-Su 10:30-21:00
+35.66305	139.66721	スターバックス			cafe							coffee_shop	Mo-Su 08:00-22:00	世田谷区		北沢二丁目	30	6
+35.66423	139.66781	ローソン				convenience							24/7	世田谷区		北沢三丁目	27	4
+35.66166	139.66957	ローソン				convenience							24/7
+35.66208	139.66845	オオゼキ				supermarket							Mo-Su 09:30-22:00
+35.66272	139.66617	es Cafe / Dining			restaurant
+35.66414	139.66499	日本ナザレン教団 下北沢キリスト教会			place_of_worship
+35.66308	139.66819	すずらん薬局			pharmacy
+35.66439	139.66562	ローソン				convenience
+35.66593	139.67012	さくら			pub							japanese
+35.66289	139.66838	モスバーガー			fast_food							burger	Mo-Su 07:00-22:00	世田谷区		北沢二丁目	31	12
+35.66216	139.66745	シャノワール			cafe
+35.66196	139.66724	ファミリーマート				convenience							24/7
+35.66204	139.66702	三省堂書店				books
+35.66210	139.66733	清龍苑			restaurant							chinese
+35.66284	139.66578	Precious				clothes
+35.66380	139.66757	真龍寺			place_of_worship
+35.66231	139.66878	うしとら			pub
+35.66152	139.66627	CALERIE PITTORESQUE				clothes
+35.66149	139.66637	SPICIA			restaurant							indian
+35.66169	139.66550	PiZZERiA LABEFANA			restaurant							italian
+35.66206	139.66725	しまむら				clothes
+35.66189	139.66616	Natural House				supermarket							Mo-Fr 09:00-21:00; Sa-Su 09:00-20:00
+35.66185	139.66641	チチカカ				clothes
+35.66346	139.66856	カレー食堂 心			restaurant							curry	11:00-23:30
+35.66331	139.66735	ドクターベルツ				chemist
+35.66414	139.66753	Rescue Squad 04				clothes
+35.66431	139.66753	4番目の場所			restaurant
+35.66319	139.66853	かばんの家				stationery							We off
+35.66329	139.66857	牛繁			restaurant							barbecue
+35.66320	139.66870	やなか珈琲店			cafe
+35.66284	139.66855	青柳				confectionery						japanese
+35.66334	139.66875	うぶ			pub
+35.66322	139.66930	ツバサ電気商会				electronics
+35.66334	139.66905	広栄屋			restaurant							"noodle;soba,udon"
+35.66296	139.66860	Lush				cosmetics
+35.66240	139.66800	一心			restaurant
+35.66252	139.66804	三ツ矢堂製麺			restaurant							ramen
+35.66314	139.66801	おじゃが			restaurant							japanese
+35.66293	139.66817	洋服のサカゼン				clothes
+35.66311	139.66803	slick mist				clothes
+35.66299	139.66844	カリカチュア・ジャパン				gift
+35.66259	139.66951	太樹苑			restaurant							barbecue
+35.66260	139.66948	絶好調てっぺん			pub
+35.66252	139.66944	珉亭			restaurant							ramen
+35.66208	139.66879	Bears'				clothes
+35.66207	139.66881	肉人			restaurant							barbecue
+35.66201	139.66924	マエノ薬局			pharmacy								"09:00-19:00; Su,PH off"
+35.66210	139.66911	雑魚や			pub
+35.66221	139.66803	大庄水産			restaurant							seafood	24/7
+35.66542	139.67020	花びし			restaurant							japanese	Mo-Sa 17:00-23:00
+35.66245	139.66823	玉井屋				confectionery						japanese
+35.66203	139.66598	セブン-イレブン				convenience							24/7	世田谷区		北沢二丁目	26	6
+35.66247	139.66585	IMPORT PLAZA				clothes
+35.66169	139.66698	はんこ屋さん21				stationery
+35.66334	139.66558	バインミーバーバー下北沢店			restaurant							お好み焼き;vietnamese	Mo-Su 09:00-21:30
+35.66231	139.66588	一本堂				chemist
+35.66205	139.66601	Arco			cafe
+35.66187	139.66972	kate coffee			cafe							international	10:00-24:00
+35.66153	139.66610	Atico2			restaurant
+35.66147	139.66593	BUTTER CUP			bar
+35.66202	139.66675	スミレ			restaurant
+35.66195	139.66994	marusan&wacca			bar
+35.66479	139.66582	かざまん家			pub
+35.66171	139.66800	Palazzo			cafe
+35.66180	139.66810	ちゃぶとん			fast_food							ramen
+35.66177	139.66806	肉汁餃子製作所			pub							japanese;local;regional
+35.66301	139.66857	BARNS				clothes
+35.66326	139.66868	BLACK DIAMOND				clothes
+35.66263	139.66844	GIGGLE				clothes
+35.66272	139.66847	Tarte & Love				pastry
+35.66304	139.66859	RINKAN				clothes
+35.66253	139.66840	SOUL STYLE				clothes
+35.66281	139.66850	きくや				stationery
+35.66348	139.66871	ちょ美ひげ			restaurant
+35.66259	139.66843	プチコジョン				clothes
+35.66330	139.66869	ベースボール マリオ				sports
+35.66277	139.66848	五郎ちゃん			fast_food							noodle;ramen
+35.66318	139.66865	靴専科				shoes
+35.66399	139.66995	sunaga			pub
+35.66390	139.66993	スナック れい			bar
+35.66386	139.66992	夕の華			pub
+35.66315	139.66919	宮カギ			restaurant							おでん
+35.66480	139.66993	アーネストギャラリー				watches							"Tu,We[1],We[3],PH off; 11:30-19:00"	世田谷区	北沢	3丁目	17	1
+35.66495	139.66979	ディアログ			restaurant							french		世田谷区	北沢	三丁目	23	21
+35.66416	139.67001	ファミリーマート				convenience
+35.66157	139.66706	下北沢							station
+35.66153	139.66628	アイコアンドコー				clothes
+35.66155	139.66615	天華			restaurant							chinese
+35.66473	139.66980	コクボのまゝ			restaurant							japanese	18:00-23:00; Su off	世田谷区	北沢	三丁目	23	23
+35.66297	139.66664	WEGO				clothes
+35.66395	139.66811	New York Joe Exchange				clothes
+35.66256	139.66622	Desert Snow Vintage				clothes
+35.66258	139.66624	Mode off				clothes
+35.66242	139.66600	喫茶ネグラ			cafe							coffee_shop	"11:30-19:30; Mo,Tu off"	世田谷区		北沢二丁目	6	13
+35.66742	139.66597	Pole pole			restaurant							international;japanese
+35.66310	139.66696	プラッフィーカフェ			cafe								Mo-Su 11:00-20:00	世田谷区		北沢二丁目	29	16
+35.66167	139.66707	ベビーカステラ専門店 青いレンガ			cafe								We-Mo 11:00-19:00	世田谷区		北沢二丁目	25	4
+35.66241	139.66697	東洋百貨				clothes							Mo-Su 12:00-20:00	世田谷区		北沢二丁目	25	8
+35.66277	139.66698	Flipper's			cafe									世田谷区		北沢二丁目	26	20
+35.66267	139.66684	ミクモ				clothes								世田谷区		北沢二丁目	26	2
+35.66224	139.66691	THANK YOU MART				variety_store							Mo-Su 11:00-20:00	世田谷区		北沢二丁目	25	7
+35.66234	139.66752	3COINS				variety_store							Mo-Su 10:00-21:00	世田谷区		北沢二丁目	25	19
+35.66304	139.66554	アンドレア			cafe								Mo-Su 14:00-24:00			代田六丁目	5	25
+35.66487	139.66623	橘寿司			restaurant							sushi	Mo-Su 17:00-22:00	世田谷区		北沢三丁目	34	1
+35.66170	139.66902	Boutique Ghassoul				variety_store
+35.66283	139.66870	トレファクスタイル下北沢東口				clothes							11:00-21:00
+35.66297	139.66776	セカンドストリート				second_hand
+35.66286	139.66779	Segafredo			cafe							coffee_shop
+35.66484	139.66572	LOADED			bar
+35.66481	139.66571	Bullseye			restaurant
+35.66444	139.66668	島路			pub
+35.66430	139.66711	駅			restaurant
+35.66423	139.66725	とよんちのたまご				confectionery
+35.66419	139.66738	HONEY WOOD				clothes
+35.66399	139.66775	晴れ着の丸目				clothes
+35.66380	139.66804	魚王			pub
+35.66261	139.66568	ビアバー うしとら 壱号店			bar
+35.66479	139.66617	スパイスラーメン 点と線.下北沢店			restaurant							curry
+35.66396	139.66789	Bear Pond			cafe							coffee_shop
+35.66405	139.66796	NY Cupcakes				bakery
+35.66410	139.66792	Rose				clothes								世田谷区		北沢三丁目	27	2
+35.66353	139.66836	BURGERS TOKYO			restaurant							burger
+35.66213	139.66672	ブックオフ				books
+35.66172	139.66911	串カツ田中			fast_food
+35.66150	139.66591	タパシエスタ			bar							cake;coffee_shop;ice_cream;tapas;tea
+35.66309	139.66722	Dr. Martens				shoes
+35.66385	139.66805	フォーカフ				clothes
+35.66271	139.66704	Flamigo				clothes
+35.66313	139.66682	下北沢店			restaurant							curry	"Mo-Fr 11:30-15:30, 17:00-21:00; Tu off"	世田谷区	北沢	2丁目	29	16
+35.66303	139.66883	般ﾟ若			restaurant							curry
+35.66319	139.66941	Little Soul Café			bar								Mo-Su 19:00-02:00
+35.66354	139.66553	Little Bergen			cafe
+35.66259	139.66582	Joli Bisous				clothes
+35.66303	139.66779	ファミリーマート				convenience
+35.66312	139.66591	PostCoffee			cafe							coffee_shop	Mo-Su 09:00-19:00
+35.66274	139.66729	B.C Stock				clothes
+35.66301	139.66789	虹色CURRY食堂			restaurant							curry	Mo-Su 12:00-21:00	世田谷区		北沢二丁目	31	9
+35.66297	139.66728	シモキタ洋麺店			restaurant							pasta
+35.66335	139.66832	cedarmountainshop			pub
+35.66192	139.66594	ローソン				convenience
+35.66295	139.66633	the usual			cafe							coffee_shop	Mo-Su 10:00-19:00
+35.66325	139.66976	Ogawa Coffee Laboratory			cafe
+35.66368	139.67032	明天好好			restaurant							chinese
+35.66224	139.66604	Cafe Anthrop			cafe							sandwich;crepe;ice_cream
+35.66261	139.66813	Masako Jazz & Coffee			cafe
+35.66355	139.67016	400℃ Pizza Piu Shimokitazawa			restaurant							pizza	Th-Tu 11:00-20:00
+35.66283	139.66788	タリーズコーヒー 下北沢店			cafe							coffee_shop	Mo-Th 08:00-21:00; Fr-Su 08:00-22:00					２丁目３１一７
+35.66316	139.66816	下北沢			restaurant								Mo-Su 11:00-22:00
+35.66310	139.66863	Yummy Burger			restaurant							burger	Tu-Sa 11:30-20:30; Su 11:30-18:30
+35.66469	139.66980	ゲレロ			restaurant							italian;pizza;bistro	17:00-24:00; Mo off	世田谷区	北沢	三丁目	23	23
+35.66183	139.66877	Shisha Cafe & Bar muse SHIMOKITAZAWA			bar								Mo-Su 12:00-29:00		"2-9-2 Kitazawa ARISTO Shimokitazawa 5F, Setagaya 155-0031 Tokyo Prefecture"
+35.66167	139.66944	46ma			restaurant							japanese;curry	Mo-Su 11:00-22:00
+35.66192	139.66906	鳥友			restaurant							japanese;yakitori
+35.66317	139.66863	Gokuraku			bar
+35.66323	139.66904	Curry Planet			restaurant							curry
+35.66345	139.66941	GALLERY GIGOR				jewelry								世田谷区	北沢	三丁目	20	6
+35.66596	139.66974	カモンアップ 下北沢 アトリエ113					guest_house
+35.66272	139.67027	Bar Ghetto			bar
+35.66348	139.66782	オイシイカレー（通称）			restaurant							curry	"Mo,Tu 11:30-16:00; We-Fr 11:30-16:00,18:00-21:00; Sa,Su 11:30-20:00"
+35.66398	139.66981	Kissa Ray			cafe							coffee_shop
+35.66285	139.66888	Matchamon			cafe							coffee_shop
+35.66277	139.66566	Shang Dian (Shōten) 尚点			restaurant							chinese	Mo-Su 10:00-22:00
+35.66248	139.66940	Ponipirika			restaurant							curry
+35.66236	139.66924	焼鳥とお野菜 一等星			restaurant							izakaya;yakitori	Tu-Su 17:00-23:30
+35.66250	139.66635	Felice Domani Shimokitazawa			cafe								"Mo-Su 10:30-18:00,19:00-23:00"
+35.66279	139.66867	なかえ食堂			restaurant							japanese;breakfast	We-Su 08:00-23:00	世田谷区	北沢	北沢二丁目	32	8
+35.62147	139.67410	旭ベーカリー				bakery
+35.62122	139.67291	グリーンカフェ 八雲			cafe
+35.62659	139.67230	ファミリーマート				convenience
+35.62246	139.67337	つ久し				confectionery
+35.62598	139.67104	オニバスコーヒー八雲			cafe							coffee_shop	Mo-Fr 09:00-18:00
+35.62647	139.67137	成城石井				supermarket
+35.62237	139.67303	まいばすけっと				supermarket
+35.63422	139.67355	下馬福音教会			place_of_worship
+35.63382	139.67312	信濃屋 (Shinanoya)				supermarket
+35.63364	139.67305	トモズ			pharmacy	chemist							Mo-Su 10:00-21:00
+35.63261	139.67033	野沢稲荷神社			place_of_worship
+35.63281	139.67223	龍雲禅寺			place_of_worship
+35.63854	139.67331	ローソン				convenience							24/7
+35.64069	139.67435	ローソン＋スリーエフ				convenience							24/7	世田谷区		三軒茶屋一丁目	6	10
+35.63944	139.67500	Uguisu			restaurant								18:00-02:00; Mo off
+35.64080	139.67489	金寿司			restaurant							sushi
+35.64064	139.67449	たから薬局			pharmacy
+35.64080	139.67417	Ramen			restaurant							ramen
+35.64083	139.67411	伊勢元			pub
+35.64098	139.67372	セイムス			pharmacy
+35.64160	139.67316	ワイン食堂イナセヤキッチン			restaurant							italian	18:00-26:00
+35.64029	139.67217	正蓮寺			place_of_worship
+35.64111	139.67431	弘善湯			public_bath								Su-Fr 15:30-00:10
+35.63905	139.67133	狸の置物								memorial
+35.64163	139.67337	Togo			bar
+35.64018	139.67494	とこしえ			restaurant							teppanyaki	Mo-Su 17:00-24:00; Tu off
+35.64021	139.67491	Coffee and Toast			cafe								Mo-Su 09:00-15:00; PH off
+35.63860	139.67434	昭和橋								memorial
+35.63904	139.67286	明治橋								memorial
+35.63934	139.67143	三之橋								memorial
+35.63960	139.67039	二之橋								memorial
+35.64078	139.67388	Darts Bar Velos			restaurant								17:00-00:00	世田谷区		三軒茶屋一丁目	7	10
+35.64026	139.67446	桜樺苑			cafe							taiwanese;tea		世田谷区		三軒茶屋一丁目	5	9
+35.64054	139.67486	Okinawan Food			restaurant	cheese						japanese;okinawan
+35.64048	139.67490	cafecafe			cafe							coffee
+35.64090	139.67403	317			pub							curry		世田谷区	三軒茶屋	1丁目	７	12
+35.63565	139.67251	大阪王将		大阪王將	restaurant							japanese;chinese
+35.64105	139.67401	Swallow			cafe							coffee_shop		世田谷区	下馬	2	36	1
+35.64148	139.67327	Sally's Journey				clothes
+35.64160	139.67318	Karaageen Sangenjayaten			fast_food							japanese;chicken
+35.64167	139.67333	なんば			restaurant							japanese;takoyaki
+35.64078	139.67424	HeralDo				clothes							Mo-Su 14:00-21:00	世田谷区	三軒茶屋	1丁目	７
+35.64098	139.67361	thriftshop yuzuriha tokyobase				second_hand
+35.64080	139.67412	炭火焼肉モツ刺し 肉人（ニクンチュ）三軒茶屋店			restaurant							barbecue		世田谷区	三軒茶屋	1丁目	７	13
+35.64166	139.67061	Film Coffee and Things			cafe							bagel;coffee_shop
+35.64162	139.67335	ジャッキー小籠包 三軒茶屋			restaurant							chinese	Mo-Su 17:00-00:00
+35.64513	139.67061	the b sangenjaya					hotel
+35.64509	139.67063	ローソン				convenience							24/7
+35.64710	139.67214	富士見湯			public_bath
+35.64274	139.67280	オリジン弁当			fast_food							japanese	24/7
+35.64434	139.67234	まいばすけっと				supermarket
+35.64371	139.67217	ファミリーマート				convenience							24/7
+35.64352	139.67187	トモズ			pharmacy	chemist
+35.64399	139.67169	ファミリーマート				convenience							24/7
+35.64469	139.67401	ファミリーマート				convenience							24/7
+35.64453	139.67082	吉野家	吉野家	吉野家	fast_food							beef_bowl
+35.64303	139.67118	上島珈琲店			cafe							coffee_shop	"Mo-Sa 07:30-22:00; Su,PH 08:00-21:00"
+35.64377	139.67056	マクドナルド			fast_food							burger	24/7
+35.64380	139.67238	モスバーガー			fast_food							burger	Mo-Su 07:00-01:00	世田谷区		三軒茶屋一丁目	41	9
+35.64343	139.67144	ミスタードーナツ			fast_food							donut	Mo-Su 07:00-23:00	世田谷区		三軒茶屋一丁目	38	8
+35.64339	139.67144	コメダ珈琲店			cafe							coffee_shop		世田谷区		三軒茶屋一丁目	38	8
+35.64414	139.67102	洋服の青山				clothes							Mo-Su 10:00-20:00	世田谷区		太子堂二丁目	16	5
+35.64663	139.67125	ファミリーマート				convenience							24/7
+35.64651	139.67128	そうごう薬局			pharmacy								Mo-Fr 09:00-18:30; Sa 09:00-18:00; Su off
+35.64672	139.67195	token				clothes
+35.64653	139.67074	天ぷらフライ　天政				deli
+35.64648	139.67033	ニューマルコ			bar
+35.64657	139.67103	西川屋豆腐店				deli
+35.64408	139.67132	ピガール			bar
+35.64424	139.67066	キャンドゥ				variety_store
+35.64258	139.67307	イオン				supermarket
+35.64237	139.67090	松屋		松屋	fast_food							beef_bowl
+35.64246	139.67051	Seven			cafe							coffee_shop	Mo-Su 11:00-21:00	世田谷区	三軒茶屋	1丁目
+35.64180	139.67284	ココカラファイン			pharmacy	chemist
+35.64772	139.67348	K-HOUSE					guest_house							世田谷区		太子堂二丁目	4	29
+35.64381	139.67114	スシロー		壽司郎	fast_food							sushi
+35.64384	139.67108	サンドラッグ			pharmacy	chemist
+35.64479	139.67051	野郎ラーメン			restaurant							japanese
+35.64485	139.67047	日高屋			fast_food							noodle
+35.64386	139.67085	ケンタッキーフライドチキン			fast_food							chicken	Mo-Su 10:00-22:00
+35.64408	139.67136	五臓六腑 久			pub									世田谷区	太子堂	2	15	8
+35.64519	139.67033	TOKYO RUSK				confectionery
+35.64516	139.67034	abelia				clothes
+35.64501	139.67040	乃日田井			restaurant							noode;soba
+35.64416	139.67066	三恵				clothes
+35.64415	139.67059	淡路島と喰らえ			restaurant
+35.64397	139.67080	せい家			restaurant							noode;ramen
+35.64546	139.67050	リヴィエラ				clothes
+35.64542	139.67055	とらや			restaurant							japanese;tonkatu
+35.64539	139.67050	platinum Jupi				clothes
+35.64522	139.67059	ダンカン				clothes
+35.64504	139.67067	てけてけ			restaurant
+35.64444	139.67090	ココカラファイン薬局			pharmacy								Mo-Su 10:00-22:00
+35.64421	139.67099	CHAT NOIR			cafe
+35.64244	139.67309	セリア				variety_store
+35.64279	139.67280	中川薬局 Nakagawa Pharmacy			pharmacy
+35.64282	139.67274	緒駕多			restaurant							okonomiyaki
+35.64290	139.67279	*LUPOPO*			cafe
+35.64309	139.67284	SUSUCRIER				pastry
+35.64313	139.67285	三光薬局			pharmacy
+35.64371	139.67275	だるま			restaurant
+35.64374	139.67276	blus cafe			cafe
+35.64384	139.67268	SEPTIS				clothes
+35.64366	139.67201	三河屋			restaurant							japanese;sushi;unagi
+35.64351	139.67172	銀座アスター			restaurant							chinese
+35.64335	139.67129	てんや			fast_food							fries
+35.64329	139.67123	ジョリーパスタ			restaurant							pasta
+35.64323	139.67112	日高屋			fast_food							noodle
+35.64371	139.67066	ミネドラッグ			pharmacy								"Mo-Fr 10:00-19:00; Sa 10:00-17:00; Su,PH off"
+35.64378	139.67067	サンマルクカフェ			cafe							coffee_shop
+35.64452	139.67270	オカタ薬局			pharmacy
+35.64476	139.67312	茂木			restaurant							ramen;noodle
+35.64577	139.67487	油坊主			restaurant							noodle
+35.64581	139.67493	SHIROKUMA			cafe
+35.64206	139.67156	Blue Bottle Coffee		藍瓶咖啡	cafe							coffee_shop	Mo-Su 08:00-19:00	世田谷区		三軒茶屋一丁目	33	18
+35.64196	139.67240	れんげ食堂Toshu			restaurant							chinese	"Mo-Fr 11:00-23:00,Sa-Su 11:00-22:00"	世田谷区	三軒茶屋	1丁目	34	11
+35.64200	139.67233	お山のすぎの子			restaurant							japanese		世田谷区	三軒茶屋	1丁目	34	11
+35.64376	139.67049	靴の美容室				shoes
+35.64379	139.67039	王将			restaurant
+35.64392	139.67034	安安			restaurant
+35.64404	139.67047	四文屋			restaurant
+35.64494	139.67044	とんかつ川善			restaurant
+35.64355	139.67130	三軒茶屋							station
+35.64187	139.67323	SteakHouse Big Bear			restaurant
+35.64188	139.67263	セブン-イレブン				convenience							24/7
+35.64315	139.67143	鶏ジロー 三軒茶屋店			restaurant							chicken		世田谷区	三軒茶屋	1丁目	36	13
+35.64312	139.67134	Hiroki			restaurant							japanese;okonomiyaki		世田谷区	三軒茶屋	1丁目	36	12
+35.64314	139.67134	ゴーズバー			bar									世田谷区	三軒茶屋	1丁目	36	12
+35.64309	139.67147	赤うさぎ			bar									世田谷区	三軒茶屋	1丁目	36	14
+35.64182	139.67309	Qibao Maratann			restaurant							chinese;regional	Mo-Su 11:00-23:00	世田谷区	三軒茶屋	1丁目	35	1
+35.64397	139.67263	Kitchen Alex			restaurant							western
+35.64420	139.67313	ブックオフ				books							Mo-Su 10:00-22:00
+35.64431	139.67327	Hey Day			restaurant							pizza
+35.64344	139.67247	SUSHI SUMIBI			restaurant							sushi
+35.64199	139.67286	Shinichiro Pizza			restaurant
+35.64192	139.67279	Osakana Uoshiki			restaurant
+35.64178	139.67284	Smiling Beathoven			cafe
+35.64335	139.67257	Pero Wine			restaurant
+35.64302	139.67246	Korean Food B1F			restaurant							korean
+35.64306	139.67205	OIMO				pastry
+35.64315	139.67216	玉手羽香			restaurant
+35.64311	139.67174	パングワン				bakery
+35.64459	139.67040	セリア				variety_store
+35.64403	139.67035	鳥貴族			pub
+35.64384	139.67036	やよい軒			restaurant							japanese	24/7
+35.64407	139.67034	ダパイダン			restaurant							asian
+35.64211	139.67285	サードカフェ			cafe								Mo-Sa 13:00-17:30
+35.64578	139.67437	ベルクス				supermarket
+35.64206	139.67159	Blue Bottle Cafe			cafe							coffee_shop
+35.64340	139.67278	Gensuiton			restaurant							pork	"11:00-15:00, 17:00-21:30"	世田谷区		三軒茶屋一丁目	40	14
+35.64237	139.67305	Hwaian Cafe			restaurant
+35.64224	139.67251	Bar CERO			bar
+35.64320	139.67155	三軒茶屋薬局			pharmacy
+35.64178	139.67270	Hashiwaya			restaurant							liquor
+35.64238	139.67069	佐とう			restaurant							japanese;ラーメン
+35.64215	139.67199	Motsuyaki Center (Chiba Style Kitchen)			restaurant							japanese
+35.64213	139.67204	Kushi-ya Yokocho Sangenjaya			restaurant
+35.64407	139.67282	ウタとルリ			bar
+35.64398	139.67267	大珍厨房			restaurant							chinese
+35.64256	139.67044	Poteri				bakery
+35.64309	139.67125	パンとスイシ				bakery								世田谷区	三軒茶屋	1丁目	38	7
+35.64308	139.67114	アイセイ薬局			pharmacy
+35.64297	139.67285	Punto.t			restaurant							italian
+35.64220	139.67176	Sugidama			restaurant
+35.64245	139.67309	ダイソー				variety_store
+35.64315	139.67228	TURQUOISE SHOP&BAR				clothes								世田谷区	三軒茶屋	三軒茶屋一丁目	40	4
+35.64315	139.67137	MAISON FARMER			ice_cream									世田谷区		1丁目	36-12
+35.64308	139.67093	壱語屋			restaurant							焼肉		世田谷区		1丁目	37-8
+35.64220	139.67217	Sekkotumen Taizo				bag
+35.64217	139.67173	Kindl				clothes
+35.64224	139.67148	牛角			restaurant							barbecue
+35.64249	139.67084	Izakaya Jockey			restaurant								"Mo-Sa 16:00-00:00, Su 15:00-00:00"	世田谷区		1丁目	37	1 2F
+35.64653	139.67079	ひので			pub
+35.64642	139.67080	マルコ			pub
+35.64650	139.67051	まいばすけっと				supermarket							07:00-24:00
+35.64651	139.67116	ちる と Sake			pub
+35.64654	139.67082	OUVRA MARKET				clothes
+35.64677	139.67182	まるふく			restaurant							barbecue
+35.64682	139.67192	Mercatino				deli
+35.64263	139.67294	Waon vending machine- Drinks			restaurant
+35.64243	139.67294	Kirin Vending machine- Drinks			restaurant
+35.64260	139.67294	Waon Vending machine-drink			restaurant
+35.64371	139.67271	中元寺			restaurant							お好み焼き		世田谷区	三軒茶屋	三軒茶屋一丁目	41	14
+35.64234	139.67101	biople 三軒茶屋店				supermarket							Mo-Su 08:00-20:00
+35.64225	139.67318	Himuka			restaurant							japanese;うなぎ	Mo-Sa 17:00-24:00	世田谷区	太子堂	1丁目	14-14
+35.64304	139.67233	Jijimin go			restaurant							korean
+35.64299	139.67127	Obscura Coffee Roasters Home			cafe								Mo-Su 09:00-19:00
+35.64227	139.67192	三茶ユキツバキ			restaurant							izakaya	Mo-Sa 17:00-23:30
+35.65090	139.67424	三宿神社			place_of_worship
+35.65036	139.67488	セブン-イレブン				convenience							24/7	世田谷区		三宿一丁目	29	1
+35.64995	139.67439	とんかつ 三朝			restaurant							cutlet
+35.65476	139.67328	セブン-イレブン				convenience							24/7	世田谷区		代沢三丁目	12	21
+35.65021	139.67459	石塚商店				deli
+35.65217	139.67117	ばら商店				second_hand
+35.64992	139.67438	coneotde			cafe
+35.65298	139.67175	AMENO			restaurant							italian
+35.65394	139.67263	あおい			restaurant
+35.65349	139.67225	うなぎ やきとり 山崎			bar
+35.65401	139.67268	おぢや			restaurant
+35.65391	139.67261	ヤライテレビ				electronics
+35.65335	139.67214	卯の月			restaurant
+35.64968	139.67039	円泉寺			place_of_worship
+35.65410	139.67083	山下橋								memorial
+35.65403	139.67101	手づくり郷土賞								memorial
+35.65402	139.67159	福寿橋								memorial
+35.65384	139.67238	下代田橋								memorial
+35.65377	139.67304	大石橋								memorial
+35.65406	139.67467	早瀬橋								memorial
+35.65010	139.67439	Boulangerie Bonnet D'ane				bakery
+35.66101	139.67285	セブン-イレブン				convenience							24/7	世田谷区		代沢二丁目	46	7
+35.66117	139.67258	ファミリーマート				convenience							24/7
+35.66037	139.67297	スリーエフ				convenience							24/7	世田谷区		代沢二丁目	43	8
+35.66075	139.67274	EUREKA				clothes
+35.66025	139.67282	KAMAKURA			cafe
+35.65967	139.67290	KIMURA RESTAURANT			restaurant
+35.65931	139.67289	PUTTO			cafe
+35.65958	139.67289	SAWADA				electronics
+35.65953	139.67289	TIARA			restaurant
+35.66096	139.67268	ほてい薬局			pharmacy
+35.66031	139.67293	スリーコンカフェ			cafe								Mo-Su 07:00-19:00
+35.66024	139.67279	五郎			bar
+35.65978	139.67280	杉の子			bar
+35.65920	139.67271	セブン-イレブン				convenience							24/7	世田谷区		代沢二丁目	36	2
+35.65813	139.67281	Bar and Restaurant 食堂AO-ZOLA			restaurant							italian	"11:00-14:00,18:00-24:00"	世田谷区		代沢二丁目	7	13
+35.66051	139.67292	池ノ上							station
+35.66592	139.67326	ローソン				convenience							24/7
+35.66513	139.67250	東北沢							station
+35.66598	139.67340	みなと薬局			pharmacy
+35.66502	139.67168	大増			restaurant							japanese
+35.66490	139.67168	全日食かしわや				bakery
+35.66550	139.67273	Il Tramezzino			restaurant
+35.66707	139.67285	デリショップうちむら			restaurant							egyptian
+35.66691	139.67195	まいばすけっと				supermarket							08:00-24:00
+35.66776	139.67290	ヴォードール			restaurant							steak
+35.66714	139.67303	しなのや				deli
+35.66226	139.67068	マジックスパイス			restaurant							soup_curry	"Mo-Fr 11:30-15:00,17:30-23:00; Sa-Su 11:30-23:00"	世田谷区		北沢一丁目	40	15
+35.66697	139.67273	てっちょこ群馬			restaurant							japanese
+35.66534	139.67090	石川湯			public_bath			sauna					Tu-Su 15:30-23:45
+35.66428	139.67132	くらげ			bar
+35.66422	139.67108	Sidewalk Coffee			cafe							coffee_shop;bagel	Mo-Su 07:00-19:00
+35.66379	139.67047	Tokyo Vegan Bakes				bakery							Mo-Tu off; We-Su 08:30-18:00
+35.66249	139.67041	tonlist			cafe
+35.67497	139.59072	光母寺			place_of_worship
+35.67099	139.59766	ローソン				convenience							24/7
+35.67254	139.59475	ドミノ・ピザ			fast_food							pizza	24/7	世田谷区		北烏山九丁目	17	18
+35.67103	139.59712	松風苑			restaurant							chinese
+35.67122	139.59751	北烏山薬局			pharmacy
+35.67080	139.59784	すぱろー			restaurant
+35.67067	139.59793	あい調剤薬局			pharmacy
+35.67038	139.59816	千歳烏山薬局			pharmacy
+35.67026	139.59821	はんこ屋さん２１				stationery
+35.66800	139.59534	つ～んとこ			restaurant							noodle;ramen
+35.66836	139.59355	館			restaurant							chinese
+35.67082	139.59750	村上食堂			restaurant
+35.66837	139.59660	セブン-イレブン				convenience
+35.67114	139.59706	セブン-イレブン				convenience							24/7
+35.67372	139.59648	西沢つつじ園					viewpoint
+35.67105	139.59721	Taverna Callas			restaurant							spanish
+35.66893	139.59934	東秀 烏山西口店			restaurant							chinese
+35.66955	139.59903	玄品ふぐ			restaurant							japanese
+35.66915	139.60013	目利きの銀次			pub
+35.67027	139.60244	バーミヤン			restaurant							chinese	10:00-05:00
+35.67203	139.60178	フォレスト			cafe
+35.66976	139.60125	すみれ家			restaurant								"11:30-15:00,17:00-24:00"
+35.66928	139.60061	てんや			fast_food							fries	"Mo-Fr 11:00-22:00; Sa,Su,PH 11:00-21:40"
+35.66922	139.60063	ひのまる				clothes
+35.66984	139.60079	藪乃大作			restaurant							noodle
+35.66995	139.60065	葉山コーヒー(Hayama cafe)			cafe
+35.67209	139.60000	ファミリーマート				convenience							24/7
+35.66884	139.60105	ドトールコーヒーショップ			cafe							coffee_shop	"Mo-Fr 07:00-21:30; Sa 07:00-22:30; Su,PH 07:30-21:00"	世田谷区		南烏山四丁目	12	5
+35.67245	139.60036	まいばすけっと				supermarket							08:00-24:00
+35.66942	139.60081	カフェ・ベローチェ			cafe							coffee_shop	Mo-Su 07:00-23:00	世田谷区		南烏山四丁目	12	10
+35.67055	139.60380	サンクス				convenience
+35.67448	139.60131	ファミリーマート				convenience							24/7
+35.66908	139.60125	ダイソー				variety_store
+35.67000	139.59840	ぷくがり				bakery
+35.67003	139.59849	L'Arcobaleno			restaurant
+35.67006	139.59878	LE BAR MICHELLE			bar
+35.67004	139.59881	宗寿司			restaurant							japanese
+35.66999	139.59883	すくばり			restaurant							regional
+35.67011	139.59893	178			restaurant							chinese
+35.66986	139.59916	てんほう！			fast_food
+35.66979	139.59902	若竹			restaurant
+35.66972	139.59904	かなりや			bar
+35.66975	139.59923	CORNER'S GRILL			restaurant							steak_house
+35.67007	139.59897	BOND BAR			bar
+35.67022	139.59870	you			bar
+35.67018	139.59891	ターブル～			bar
+35.67033	139.59887	さんぱち食堂			restaurant
+35.67037	139.59900	串焼きBAR			bar
+35.67030	139.59908	エデル			bar
+35.67023	139.59919	PULCINO			restaurant
+35.66983	139.59951	業子			bar
+35.66981	139.59953	山ちゃん			pub
+35.66966	139.59969	忠や			restaurant
+35.66848	139.59958	かつーん			restaurant
+35.66853	139.59996	千秋楽			restaurant							chinese
+35.66846	139.59999	烏山書房				books
+35.66839	139.60009	あぶり屋			restaurant
+35.66830	139.60010	だんご美好			fast_food
+35.66826	139.60013	伊勢喜			restaurant							noodle;soba
+35.66803	139.60012	ドゥ・ピューレ			bar
+35.66799	139.60021	美濃味匠				deli
+35.66818	139.60061	深大寺門前そば			restaurant
+35.66821	139.60059	シグマ烏山				electronics
+35.66828	139.60072	カビール			restaurant							turkish
+35.66823	139.60051	セイジョー			pharmacy	chemist
+35.66827	139.60046	ケンタッキーフライドチキン			fast_food							chicken
+35.66835	139.60040	ヴィ・ド・フランス				bakery
+35.66852	139.60030	そうごう薬局			pharmacy
+35.66860	139.60024	東京靴流通センター				shoes							Mo-Su 10:00-20:00
+35.66857	139.60018	大戸屋		大戶屋	restaurant							japanese
+35.66905	139.60009	ファミリーマート				convenience							24/7
+35.66924	139.60003	サンドラッグ			pharmacy	chemist
+35.66933	139.59981	夢屋			fast_food
+35.66949	139.59965	ハロー薬局			pharmacy
+35.66943	139.59934	東京苑			restaurant							barbecue
+35.66930	139.59924	長寿庵			restaurant							noodle;soba
+35.66918	139.59912	CoCo壱番屋			restaurant							curry;japanese
+35.66913	139.59940	三松				cosmetics
+35.66901	139.59950	品香園			restaurant							chinese
+35.66892	139.59960	ファミリーマート				convenience
+35.66898	139.59958	08			bar
+35.66878	139.59949	手仕込みのやきとり 鬼金棒			restaurant							barbecue	We-Mo 17:30-00:00	世田谷区		南烏山6丁目	7	19
+35.66825	139.59956	男魚魚			restaurant
+35.66823	139.59959	仲屋			restaurant
+35.66832	139.59967	あすなろ			bar
+35.66827	139.59972	金羽			restaurant
+35.66826	139.60083	ABC				clothes
+35.66829	139.60090	竹屋			restaurant							noodle;ramen
+35.66832	139.60097	武蔵家			restaurant							noodle;ramen
+35.66831	139.60094	亀屋			restaurant							barbecue
+35.66856	139.60129	文具ハラジマ				stationery
+35.66867	139.60117	松屋		松屋	fast_food							beef_bowl
+35.66873	139.60114	ファミリーマート				convenience
+35.66883	139.60110	鳥貴族			pub
+35.66929	139.60082	新生堂			pharmacy
+35.66942	139.60053	アイン薬局			pharmacy
+35.66981	139.60052	靴専科				shoes
+35.67001	139.60065	BAZZSTORE				clothes
+35.67009	139.60059	まいばすけっと				supermarket
+35.67019	139.60049	ニコニコ薬局			pharmacy
+35.67017	139.60028	サランヘ			restaurant
+35.67036	139.60044	sun deco			cafe
+35.67043	139.60023	Tortuga			bar
+35.67068	139.60027	福満楼			restaurant
+35.67103	139.60045	元気心薬房			pharmacy
+35.66837	139.60144	とんかつ　さぼてん			restaurant
+35.66998	139.60157	ファッションリフォーム山崎				clothes
+35.67010	139.60206	丼丸			restaurant
+35.67027	139.60273	来っ亭			restaurant
+35.67123	139.60210	マツバ薬局			pharmacy
+35.67127	139.60187	珈琲びぃどろ			cafe
+35.67135	139.60182	宝石箱			cafe
+35.67263	139.60138	海南記			restaurant							chinese
+35.66947	139.59880	横浜ラーメン			restaurant							noodle;ramen
+35.66964	139.59947	こーひーめいかん			cafe
+35.67001	139.60169	紙風船				gift
+35.67040	139.60391	Pizza Hut			restaurant							pizza
+35.67053	139.60371	Hatchery				shoes
+35.67050	139.60420	華陀				clothes
+35.67060	139.60441	DAISEI				clothes
+35.66809	139.60061	松軒中華料理			restaurant							chinese
+35.66950	139.59878	TAKANARI			restaurant							chinese
+35.66917	139.60055	まるみや				bag
+35.66914	139.60036	ツルハドラッグ			pharmacy	chemist
+35.66908	139.60014	Cotton House Aya				clothes
+35.67010	139.60050	烏山小学校移転之跡								memorial
+35.66941	139.59855	モスバーガー			fast_food							burger
+35.66913	139.60094	オオゼキ				supermarket
+35.66911	139.60106	サーティワンアイスクリーム			ice_cream							ice_cream
+35.66800	139.60085	千歳烏山							station
+35.66834	139.59969	すみれ			bar
+35.66799	139.59996	からす屋			fast_food							noodle;ramen
+35.66805	139.60015	肉汁餃子製作所			restaurant
+35.66873	139.59955	カプセル薬局				toys
+35.66926	139.59909	さんきち酒場			pub
+35.66810	139.60050	Alice			bar
+35.66848	139.60186	スマイルタイランド			restaurant							thai	"11:00-15:00,17:00-22:30"				東京都世田谷区南烏山	4-10-3
+35.66915	139.59982	西友				supermarket							24/7
+35.66885	139.60005	成城石井				supermarket							Mo-Su 09:30-22:00
+35.67938	139.59795	玄照寺			place_of_worship
+35.67994	139.59470	永願寺			place_of_worship
+35.67540	139.59296	マックスバリュ				supermarket
+35.67983	139.59496	浄土宗霊照山蓮華院専光寺略誌								memorial
+35.67952	139.59474	都旧跡　喜多川歌麿墓								memorial
+35.67878	139.59561	Karasuyama Teramachi (temple town)					attraction
+35.67568	139.59832	妙高寺			place_of_worship
+35.67856	139.59875	ヤマザキショップ				convenience
+35.67701	139.60046	ローソン				convenience
+35.67278	139.60859	ファミリーマート				convenience
+35.67164	139.60908	セブン-イレブン				convenience							24/7	杉並区		上高井戸一丁目	20	9
+35.67438	139.61065	ヤマザキデイリーストア				convenience
+35.67003	139.60892	サミットストア				supermarket
+35.67084	139.60899	ARIMA				confectionery
+35.67097	139.60912	SHOES SHOP トーマ				shoes
+35.67103	139.60911	とり将軍			pub
+35.67114	139.60910	セイジョー			pharmacy	chemist
+35.67088	139.60912	マツオカ				toys
+35.67092	139.60912	栄来軒			restaurant							chinese
+35.67272	139.60889	国際文具				stationery
+35.67344	139.60585	スシロー		壽司郎	fast_food							sushi	"Mo-Th 10:30-23:00; Fr-Su,PH 10:30-23:30"	世田谷区		北烏山一丁目	9	4
+35.67071	139.60822	金衛門			pub
+35.67024	139.60856	ファミリーマート				convenience
+35.66975	139.61051	ヤマザキショップ				convenience
+35.67165	139.60667	多食味			pub
+35.67185	139.60969	スナック フェート			pub
+35.67169	139.60951	ローソンストア100				convenience
+35.67174	139.60982	一品香 芦花公園店			restaurant							chinese
+35.67105	139.61016	長泉寺			place_of_worship
+35.67153	139.60849	大衆割烹 弥彦			pub
+35.67160	139.60850	小料理 なお			restaurant
+35.66819	139.60837	成城石井				supermarket
+35.66907	139.60893	そば処 蘆花庵			restaurant
+35.66947	139.60924	レインボー薬局			pharmacy
+35.66954	139.60925	サンマロー			restaurant
+35.67075	139.60858	とんかついちふじ			restaurant							japanese;tonkatsu
+35.67077	139.60823	JUNKA			restaurant
+35.67173	139.60788	こけし			restaurant
+35.67176	139.60788	もっちゃん			pub
+35.67173	139.60798	秋刀鮪だし　宣久			restaurant
+35.67148	139.60696	立花苑			restaurant							steak_house
+35.67169	139.60724	金城次郎ギャラリー					gallery
+35.67058	139.60840	芦花公園							station
+35.66810	139.60578	御大典紀念樹								memorial
+35.66808	139.60567	招魂碑								memorial
+35.67094	139.60507	下山地蔵尊由来								memorial
+35.67096	139.60506	大橋場の跡								memorial
+35.66895	139.61668	ローソン				convenience							24/7
+35.67403	139.61193	医王寺			place_of_worship
+35.66999	139.61666	オオゼキ				supermarket
+35.66946	139.61362	藍屋			restaurant							japanese
+35.66967	139.61364	ガスト			restaurant							western;japanese
+35.67169	139.61722	セブン-イレブン				convenience							24/7	世田谷区		上北沢五丁目	13	3
+35.67024	139.61633	セブン-イレブン				convenience							24/7	杉並区		上高井戸一丁目	8	29
+35.66805	139.61298	スターバックス			cafe							coffee_shop	Mo-Su 06:00-02:00	世田谷区		南烏山一丁目	2	17
+35.67171	139.61377	ローソン				convenience							24/7
+35.66919	139.61359	マクドナルド			fast_food							burger	24/7
+35.67166	139.61484	まつこ			restaurant
+35.67166	139.61467	恵比須屋			restaurant
+35.67155	139.61452	鮨 新川			restaurant							sushi
+35.67079	139.61634	CoCo壱番屋			restaurant							curry;japanese
+35.67034	139.61633	れんげ食堂Toshu			restaurant							chinese
+35.67129	139.61637	ダンダダン酒場			pub
+35.67115	139.61636	ICHI			restaurant							pasta
+35.67161	139.61513	アンダンテ			restaurant
+35.67054	139.61631	キッチンオリジン			fast_food	deli						japanese
+35.67062	139.61631	八幡山薬局			pharmacy
+35.67059	139.61631	大野靴店				shoes
+35.67122	139.61636	松屋		松屋	fast_food							beef_bowl
+35.67044	139.61632	日本橋 山喜多			restaurant							japanese;motsuyaki
+35.67175	139.61631	三田製麺所 八幡山店			restaurant
+35.67176	139.61612	豊利乃			restaurant							japanese
+35.67000	139.61677	バーミヤン			restaurant							chinese	"Mo-Su,PH 10:00-23:30"
+35.67016	139.61612	鳥貴族			pub
+35.67026	139.61461	彦や			pub
+35.66988	139.61571	八幡山							station
+35.66893	139.61357	ドン・キホーテ				variety_store							24/7
+35.66866	139.61359	VICTORIA GOLF				sports
+35.66825	139.61359	キャスティング				sports
+35.67405	139.61344	CAFE STYLE RICO!			cafe
+35.66860	139.61680	中川薬局			pharmacy
+35.66882	139.61669	ファーコス薬局			pharmacy
+35.66890	139.61670	くるみ屋				deli
+35.66907	139.61661	クオール			pharmacy
+35.66914	139.61659	紅谷				confectionery
+35.66952	139.61647	ANTENDO			cafe
+35.67168	139.61670	魚河岸			restaurant							sushi
+35.67206	139.61379	楽らくだ			restaurant
+35.67166	139.61473	誠屋 八幡山本店			restaurant							noodle		杉並区	上高井戸	1丁目	5	17
+35.67154	139.61550	ほの杜			restaurant
+35.67138	139.61608	由良川			restaurant							unagi
+35.67130	139.61607	きりん薬局			pharmacy
+35.67146	139.61609	お好み焼き鉄板酒場 どろ			restaurant
+35.67168	139.61674	横浜家系			restaurant							noodle
+35.67130	139.61726	み			restaurant							天ぷら;tenpura
+35.67187	139.61537	土蛍			restaurant							regional
+35.67050	139.61632	たち呑み魚場			pub
+35.67073	139.61634	ぎょうざの満州			restaurant
+35.67141	139.61638	ファミリーマート				convenience
+35.67021	139.61592	中川薬局			pharmacy
+35.67036	139.61562	中華　佳燕			restaurant
+35.67970	139.60638	プラザ薬局			pharmacy
+35.67864	139.61425	すき家			fast_food							beef_bowl
+35.67756	139.61464	フォルクス			restaurant							steak_house	11:00-24:00
+35.67802	139.61461	くらうど			pub
+35.67997	139.61436	ファミリーマート				convenience
+35.67720	139.61528	江戸壱			fast_food							noodle;ramen
+35.67936	139.61596	高井戸講法院			place_of_worship
+35.67885	139.61212	明和八年銘　石造狛犬								memorial
+35.67905	139.61238	秋葉神社			place_of_worship
+35.67905	139.61238	白山神社			place_of_worship
+35.67905	139.61237	浅間神社			place_of_worship
+35.67905	139.61236	天祖神社			place_of_worship
+35.67905	139.61235	氷川神社			place_of_worship
+35.67906	139.61234	稲荷神社			place_of_worship
+35.67909	139.61205	日露戦没紀念碑								memorial
+35.66922	139.62373	ファミリーマート				convenience							24/7
+35.67085	139.62305	セブン-イレブン				convenience							24/7	世田谷区		上北沢五丁目	1	1
+35.66900	139.62419	サミット				supermarket
+35.66809	139.62436	Miyahara				confectionery
+35.66885	139.62329	上北沢							station
+35.67096	139.62216	吉野家	吉野家	吉野家	fast_food							beef_bowl
+35.67057	139.62236	らぁめん小池			restaurant							noodle		世田谷区	上北沢	4丁目	19	18
+35.67108	139.61876	長浜らーめん 世田谷店			restaurant							noodle		世田谷区	上北沢	4丁目	30	8
+35.67107	139.62554	セブン-イレブン				convenience							24/7	杉並区		下高井戸五丁目	2
+35.66845	139.62501	スマイル			pharmacy
+35.66813	139.62463	ファミリーマート				convenience
+35.66879	139.62467	セイジョー			pharmacy	chemist
+35.66834	139.62500	遊			restaurant							noodle	11:00-22:00
+35.66823	139.62500	ファミリーマート				convenience
+35.67068	139.62513	梨香苑			restaurant
+35.67061	139.62533	富士薬局			pharmacy
+35.67180	139.62514	杉田屋				deli
+35.67017	139.62829	ファミリーマート				convenience
+35.66947	139.62992	和食さと			restaurant							japanese
+35.67026	139.62476	麺屋新創			fast_food
+35.66813	139.62547	東寿司			restaurant							sushi
+35.66815	139.62503	coffee&wineかもめカフェ			cafe
+35.67523	139.63042	八幡神社			place_of_worship
+35.67881	139.62485	柏の宮稲荷神社			place_of_worship
+35.67963	139.62881	NA-CHO			restaurant							italian
+35.67974	139.62909	ハマヤマ			pub								17:30-02:30
+35.67824	139.63009	招福不動尊			place_of_worship
+35.67931	139.62897	栗山そば 大橋家			restaurant							noodle;soba
+35.66916	139.63429	いなげや				supermarket
+35.66806	139.63725	ファミリーマート				convenience							24/7
+35.66938	139.63320	セブン-イレブン				convenience							24/7	杉並区		下高井戸三丁目	1	5
+35.66878	139.63530	マクドナルド			fast_food							burger	24/7
+35.66943	139.63308	モスバーガー			fast_food							burger	Mo-Su 07:00-24:00	杉並区		下高井戸三丁目	2	12
+35.66810	139.63278	ココカラファイン			pharmacy	chemist
+35.66968	139.63310	桜ヶ丘教会			place_of_worship
+35.66893	139.63316	あぶらーめん 桜上水店			restaurant							raumen
+35.66877	139.63279	ファミリーマート				convenience
+35.66869	139.63297	toshu			restaurant
+35.66868	139.63300	Bar Six			pub
+35.66824	139.63281	Tiffany			restaurant								Tu-Su 11:30-22:00
+35.66798	139.63272	ドトールコーヒーショップ			cafe							coffee_shop	"Mo-Sa 07:00-02:00, Su,PH 08:00-20:00"	世田谷区		桜上水四丁目	17	4
+35.66881	139.63302	松屋		松屋	fast_food							beef_bowl
+35.66886	139.63300	進京亭			restaurant							ramen
+35.66817	139.63261	桜上水調剤薬局			pharmacy
+35.66860	139.63273	まつもと薬局			pharmacy
+35.66848	139.63269	イトウ文具				stationery
+35.66920	139.63211	叙々苑 桜上水店			restaurant							korean
+35.66932	139.63343	Arancini			restaurant							italian
+35.66983	139.63146	魚屋路			restaurant							sushi
+35.66969	139.63190	匯香苑			restaurant							chinese
+35.66841	139.63631	GOLF EFFORT				sports
+35.66845	139.63454	柿家鮨			restaurant
+35.66963	139.63225	もっちゃん			restaurant
+35.66882	139.63357	新井製麺			restaurant							noodle
+35.66857	139.63289	KANAI				jewelry
+35.66940	139.63333	CoCo壱番屋			restaurant							curry;japanese
+35.66945	139.63299	ドミノ・ピザ			fast_food							pizza
+35.66992	139.64229	ファミリーマート				convenience							24/7
+35.67225	139.64411	永福寺			place_of_worship
+35.67257	139.64282	永福稲荷神社			place_of_worship
+35.66918	139.64204	本応寺			place_of_worship
+35.67428	139.64288	末廣鮨			restaurant
+35.67428	139.64310	双葉園				deli
+35.66859	139.64329	善照寺			place_of_worship
+35.66859	139.64287	法照寺			place_of_worship
+35.66860	139.64270	栖岸院			place_of_worship
+35.67387	139.64275	伊神薬品			pharmacy
+35.66850	139.63820	小栄橋								memorial
+35.67022	139.64234	少年像								memorial
+35.67848	139.63538	セブン-イレブン				convenience							24/7	杉並区		永福三丁目	35	5
+35.67935	139.63573	法華宗 理性寺			place_of_worship
+35.67870	139.63598	西永福山本薬局			pharmacy
+35.67892	139.63615	すき家			fast_food							beef_bowl	24/7
+35.67835	139.63599	サミット衣料館コルモピア				clothes
+35.67922	139.63728	サミットストア				supermarket
+35.67868	139.63612	ファミリーマート				convenience							24/7
+35.67910	139.63507	世界真光文明教団 杉並永福道場			place_of_worship
+35.67915	139.63631	PANYA komorebi				bakery
+35.67891	139.63605	fermata			restaurant							italian
+35.67883	139.63609	伊藤靴店				shoes
+35.67948	139.63666	大江戸そば			restaurant							soba;udon
+35.67944	139.63659	篠原薬局			pharmacy
+35.67960	139.63679	西永福薬局			pharmacy
+35.67875	139.63616	EAGA			cafe
+35.67997	139.63721	EVELEST DINING			restaurant							asian
+35.67935	139.63666	まーさん			restaurant							yakiniku
+35.67899	139.63635	ウェルシア薬局			pharmacy
+35.67931	139.63661	ファッション トミー				clothes
+35.67945	139.63679	光進電機				electronics							09:00-19:30; Su off
+35.67896	139.63631	手打ちそば 天ほう			restaurant							noodle;soba;udon;
+35.67861	139.63615	魚民			pub
+35.67968	139.63730	トモズ			pharmacy	chemist							Mo-Sa 09:00-22:00
+35.67953	139.63697	ローソン				convenience							24/7
+35.67866	139.63517	100 Yen Shop				variety_store
+35.67848	139.63511	Beans			cafe
+35.67843	139.63509	Atelier Rocky			cafe
+35.67828	139.63511	はなの舞			pub
+35.67844	139.63553	すし三崎丸			restaurant							sushi
+35.67845	139.63548	薬ヒグチ			pharmacy
+35.67864	139.63532	睦海			pub
+35.67838	139.63568	博多ラーメン 長浜や			restaurant							ramen
+35.67877	139.63496	あしや			pub
+35.67870	139.63518	波田野			restaurant
+35.67798	139.63569	FURUTA CAFE			cafe
+35.67807	139.63557	花見煎餅				confectionery
+35.67794	139.63480	神の川教会			place_of_worship
+35.67870	139.63554	西永福							station
+35.67960	139.63678	おいしい　KEBAB RISE			fast_food							kebab
+35.67916	139.63493	遊食家あら川			pub
+35.67890	139.63549	GROOVIN‘			cafe
+35.67894	139.63616	Darts Bar UNDERGROUND			bar
+35.67897	139.63618	上々や			pub
+35.67894	139.63629	vivo daily stand			bar
+35.67885	139.63638	イタリア酒場and			restaurant							italian
+35.67879	139.63628	飲み屋ハナちゃん			pub
+35.67872	139.63638	スぺキエ			restaurant							indian
+35.67871	139.63642	西永福の煮干箱			restaurant							ramen
+35.67865	139.63648	お魚大帝			pub
+35.67863	139.63652	はな籠屋			restaurant
+35.67894	139.63655	アジアンカレー　ハバカーる。			restaurant							indian
+35.67511	139.64322	ファミリーマート				convenience							24/7
+35.67624	139.64401	永福町 大勝軒			restaurant							noodle
+35.67593	139.64140	日本キリスト教団 永福教会			place_of_worship
+35.67840	139.63980	セブン-イレブン				convenience							24/7	杉並区		永福四丁目	17	20
+35.67595	139.64383	ケンタッキーフライドチキン			fast_food							chicken	10:00-22:00
+35.67873	139.63933	ロイヤルホスト			restaurant							japanese;italian;french
+35.67620	139.64341	トモズ			pharmacy	chemist							Mo-Sa 10:00-21:00
+35.67604	139.64388	ドトールコーヒーショップ			cafe							coffee_shop	"Mo-Fr 07:30-21:00; Sa-Su,PH 08:00-20:00"	杉並区		和泉三丁目	4	2
+35.67633	139.64406	ミニストップ				convenience							24/7	杉並区		和泉三丁目	5	4
+35.67656	139.64342	ウエルシア薬局			pharmacy
+35.67591	139.64409	アオキ				stationery
+35.67612	139.64227	Lefreis				bakery
+35.67505	139.64341	ウエストリバー				deli
+35.67501	139.64339	Jacob			cafe
+35.67496	139.64338	珍来亭			restaurant							chinese
+35.67571	139.64350	GINZA PARIS				jewelry
+35.67594	139.64286	萬福飯店			restaurant							chinese
+35.67518	139.64346	ケン薬局			pharmacy								"Mo,Tu,Th,Fr 09:00-19:00; We 09:00-18:00; Sa 09:00-15:00; Su,PH off"
+35.67529	139.64350	千歳			restaurant
+35.67630	139.64404	てけてけ			pub
+35.67615	139.64219	ローソン				convenience							24/7
+35.67578	139.64329	吉野			restaurant
+35.67619	139.64405	三河屋			restaurant							sushi
+35.67643	139.64393	ダンダダン酒場 永福町店			pub
+35.67558	139.64372	ココカラファイン			pharmacy
+35.67574	139.64341	ズッケロ			restaurant
+35.67576	139.64335	然				bakery
+35.67991	139.64147	ブルーメンハイム					apartment							杉並区		永福四丁目	27	7
+35.67563	139.64337	すき家			fast_food							beef_bowl
+35.67558	139.64336	塩田精米店				convenience
+35.67542	139.64331	Nakajima				clothes
+35.67484	139.64307	松月庵			restaurant							noodle;soba
+35.67664	139.64256	CURE GREEN PHARMACY			pharmacy
+35.67657	139.64271	龍王			restaurant
+35.67624	139.64332	KITCHEN COURT				supermarket
+35.67769	139.64057	Rise				clothes
+35.67626	139.64264	永福町							station
+35.67843	139.63914	ネパーリチューロ			restaurant							indian
+35.67000	139.65061	ファミリーマート				convenience							24/7
+35.66905	139.65003	スターバックス			cafe							coffee_shop	Mo-Su 07:30-22:00	世田谷区		松原二丁目	46	5
+35.66916	139.64976	ファミリーマート				convenience
+35.66819	139.64911	宮古			restaurant							okinawa
+35.66953	139.65065	ガスト			restaurant							western;japanese
+35.66891	139.65015	啓文堂書店				books
+35.66998	139.65047	とんかつ 車			restaurant							japanese
+35.66928	139.65004	なか卯			fast_food							udon	24/7
+35.66990	139.65046	ゆうやけこやけ			pub
+35.66879	139.65005	ドトールコーヒーショップ			cafe							coffee_shop	"Mo-Sa 07:00-22:00; Su,PH 07:30-21:30"	世田谷区		松原二丁目	46	2
+35.66982	139.65041	沖縄料理 宮古			restaurant							regional		世田谷区		松原二丁目	41
+35.66988	139.65047	盛華らーめん			fast_food							noodle	"Mo-Sa 11:30-14:30, 17:00-22:00"
+35.66891	139.65028	C&Cカレー			fast_food
+35.66904	139.64977	マクドナルド			fast_food							burger	24/7
+35.66948	139.65065	炭火焼肉酒房あぶり			restaurant
+35.66998	139.65049	すが田			fast_food							ramen
+35.66843	139.65043	明大前							station
+35.66873	139.64898	KUU			restaurant
+35.66875	139.64903	LIVRE			bar
+35.66872	139.64895	中華そば きび			restaurant							ramen	"Tu-Su 11:30-15:00, 17:00-22:00"
+35.66873	139.64904	Tatre 明大前洋菓子店				confectionery
+35.66879	139.64438	真教寺			place_of_worship
+35.67223	139.65022	和泉村地蔵墓地								memorial
+35.67031	139.64983	横浜家系			restaurant
+35.66941	139.64977	クローバー薬局			pharmacy
+35.66861	139.64957	もん			cafe
+35.66896	139.64904	HACHI			restaurant							japanese
+35.66928	139.65057	KOHINOOR			restaurant							indian;thai
+35.66845	139.64991	Hokuo				bakery
+35.66884	139.65023	京王ストアエクスプレス				supermarket
+35.66885	139.64955	Hefkcha			cafe							tea
+35.66887	139.64954	Fracha			cafe
+35.66885	139.65021	Wired Cafe			cafe
+35.66898	139.65028	Soup Stock Tokyo			restaurant							soup
+35.66888	139.65030	Sweets Mode				confectionery
+35.67046	139.64735	ファミリーマート				convenience
+35.66844	139.64992	ラーメン鷹の目			restaurant							ramen	"11:00-15:00, 17:00-22:00"	世田谷区	松原	2丁目	45	2
+35.66830	139.64995	ケンタッキーフライドチキン			fast_food							chicken	10:00-22:00
+35.66832	139.64995	餃子酒場			pub								24/7
+35.66922	139.65063	がぶりチキン			pub							chicken
+35.66927	139.65058	コヒヌール			restaurant							thai;indian
+35.66933	139.65057	Asiana			restaurant							barbecue
+35.66837	139.65018	京樽			restaurant	deli						sushi
+35.66841	139.65029	高輪そば			restaurant							noodle
+35.66844	139.65037	セブン-イレブン				convenience
+35.66862	139.65030	サーティワンアイスクリーム			ice_cream							ice_cream
+35.67048	139.64729	三省堂書店				books							Mo-Fr 10:00-17:30; Sa-Su off
+35.66928	139.65012	牛繁			restaurant							barbecue
+35.66839	139.64989	明大まぜそば鶴			restaurant							ramen
+35.66896	139.65064	やきとり家すみれ			pub
+35.66939	139.65056	武蔵野アブラ學会			restaurant							ramen
+35.66934	139.65057	ハイチャイナセカンド			pub
+35.66938	139.65054	SESSION				clothes
+35.66961	139.65059	串カツな田中			pub
+35.66966	139.65058	魚売街			pub
+35.66968	139.65056	卓球ファインコート				sports
+35.66925	139.65059	肉屋の台所			pub
+35.66898	139.64868	花見煎餅				confectionery
+35.66900	139.65028	文明堂				confectionery
+35.66889	139.65143	ファミリーマート				convenience							24/7
+35.66870	139.65100	ダンダダン			pub
+35.67245	139.65167	ガスト			restaurant							western;japanese	09:00-03:00
+35.67253	139.65135	ミニストップ				convenience							24/7	杉並区		和泉二丁目	21	37
+35.66868	139.65076	AZUMA				supermarket
+35.66853	139.65145	くろかん			pub
+35.66864	139.65077	松屋		松屋	fast_food							beef_bowl
+35.66873	139.65106	牛角			restaurant							barbecue
+35.66872	139.65140	由紀				clothes
+35.67061	139.65482	GOLF CRAFT KINGPIN				sports
+35.67053	139.65447	そば処 若松			restaurant							noodle;soba
+35.67093	139.65599	心園			restaurant							chinese
+35.66878	139.65075	吉野家	吉野家	吉野家	fast_food							beef_bowl
+35.66929	139.65070	相州屋			restaurant
+35.66944	139.65131	むらさき			restaurant							japanese
+35.67055	139.65127	ハイ！ママヨシ				deli
+35.66871	139.65147	はちいち			restaurant
+35.66897	139.65121	クローバー薬局			pharmacy
+35.67007	139.65083	元祖 中華つけ麺 大王			restaurant							noodle	"Mo-Sa 11:30-16:00,18:30-23:00"
+35.66875	139.65110	明大前肉流通センター			restaurant							barbecue
+35.66939	139.65071	ダイソー				variety_store
+35.67139	139.65150	久左衛門橋								memorial
+35.66997	139.65217	ビアガレージHOOK			pub
+35.66906	139.65124	Rico’s				supermarket							24/7
+35.66908	139.65080	ラーメン極味屋			restaurant							ramen	11:00-01:00
+35.66906	139.65066	セブン-イレブン				convenience
+35.66880	139.65130	マーメイドコーヒー			cafe							coffee_shop
+35.66865	139.65079	松のや			restaurant							japanese;トンカツ
+35.66863	139.65073	ステーキ松			restaurant							steak_house
+35.66885	139.65115	フクウロ				clothes
+35.66884	139.65101	NIKSEN			bar
+35.66881	139.65097	セカンドストリート				second_hand
+35.66879	139.65086	vivo daily stand			bar
+35.66888	139.65068	CoCo壱番屋			restaurant							curry;japanese
+35.66899	139.65067	伝説のすた丼屋			restaurant									世田谷区		松原一丁目	37	20
+35.66834	139.65172	Yuki				bakery
+35.66902	139.65080	斉藤時計店				watches
+35.66890	139.65081	ミネドラッグ				chemist
+35.66928	139.65074	みやび屋			pub
+35.67645	139.64413	マツモトキヨシ			pharmacy
+35.67858	139.64553	セブン-イレブン				convenience							24/7	杉並区		和泉三丁目	31	5
+35.67558	139.64537	生活クラブ館				supermarket
+35.67687	139.64437	稲毛屋			restaurant							eel
+35.67904	139.64566	平沼文具店				stationery
+35.67961	139.64577	ローソン100				convenience
+35.67974	139.64610	スリーエイト				convenience
+35.67627	139.64818	熊野神社			place_of_worship
+35.67746	139.64454	モスバーガー			fast_food							burger	Mo-Su 07:00-00:00	杉並区		和泉三丁目	13	19
+35.67584	139.64423	オリジン弁当			fast_food							japanese	24/7
+35.67654	139.64420	ほっと屋			pub
+35.67997	139.64598	山本				deli
+35.67990	139.64595	太陽			restaurant							chinese
+35.67993	139.64619	つばさ薬局			pharmacy								"Mo,Tu,Th,Fr 09:00-12:30,16:00-19:00; We,Sa 09:00-12:30; Su,PH off"
+35.67695	139.64425	スマイル			pharmacy
+35.67712	139.64435	ベリーベリースープ			fast_food
+35.67702	139.64430	三河屋			restaurant							japanese
+35.67691	139.64424	錠すし				deli						sushi
+35.67729	139.64448	OKKOホビーショップ				toys
+35.67719	139.64440	TSUKUSHI			restaurant							italian
+35.67722	139.64440	ハングリーアイ			restaurant							asian
+35.67725	139.64443	小泉靴店				shoes
+35.67777	139.64476	ぷろーすと			restaurant							german
+35.67797	139.64486	leaf				clothes
+35.67866	139.64524	NOA				clothes
+35.67988	139.64594	LL			cafe
+35.67849	139.64651	和泉教会			place_of_worship
+35.67680	139.64630	Cono-Hana Biyori 木花日和			restaurant
+35.67894	139.65706	セブン-イレブン				convenience							24/7	杉並区		和泉四丁目	1	20
+35.67705	139.65283	和泉福音教会			place_of_worship
+35.67914	139.65706	ドミノ・ピザ			fast_food							pizza
+35.67932	139.65700	そば処			restaurant							noodle
+35.67995	139.65339	ギャラリーniue					gallery
+35.66917	139.66367	ローソン				convenience							24/7
+35.67225	139.66038	ミニストップ				convenience							24/7	世田谷区		大原二丁目	23	15
+35.66882	139.65921	セブン-イレブン				convenience							24/7	世田谷区		羽田木二丁目	4	15
+35.66824	139.65769	羽根木神社			place_of_worship
+35.67248	139.66126	お食事処 布美よし			restaurant
+35.67248	139.66142	ビストロ ミルエテ			restaurant
+35.67176	139.65880	京王ストア				supermarket
+35.67185	139.65877	楽だ			restaurant
+35.67164	139.65858	くりはし				chemist
+35.67148	139.65859	クラウン堂				stationery
+35.67154	139.65861	ローソン				convenience							24/7
+35.67117	139.65856	きんせい			restaurant							おでん;焼き鳥
+35.67108	139.65858	ときそば			fast_food							noodle;ramen
+35.67065	139.65865	ファミリーマート				convenience
+35.67095	139.65845	肉汁餃子製作所			restaurant
+35.67111	139.65856	味の花			restaurant							sushi
+35.67095	139.65813	鉄っぺい			pub
+35.67333	139.66275	ファミリーマート				convenience
+35.67414	139.66368	パラベッシュ			restaurant							indian
+35.67265	139.65834	いじゅん				convenience
+35.67259	139.65839	ゆう			pub
+35.67315	139.66016	家帝			restaurant
+35.67265	139.65845	第一食堂			restaurant							chinese
+35.67269	139.65832	首里製麺			restaurant
+35.67219	139.66009	富陽			restaurant									世田谷区
+35.67218	139.66004	キッチンコアット			restaurant									世田谷区
+35.67072	139.65890	おかず館				deli
+35.67071	139.65879	コント			fast_food							noodle;ramen
+35.67073	139.65899	絹屋呉服店				clothes
+35.67325	139.66239	業務スーパー				supermarket								渋谷区	笹塚	2	26	2
+35.67068	139.65964	やみや			cafe							crepe
+35.67044	139.65992	山王スポーツ				sports
+35.67039	139.65973	しま			pub
+35.67176	139.65864	ダイソー				variety_store
+35.67158	139.65845	THREE KON CAFE			cafe
+35.67118	139.65843	かぶら屋			pub
+35.67104	139.65844	伊藤薬局			pharmacy
+35.67095	139.65838	チャオサイゴン			restaurant							asian
+35.67103	139.65860	HAMASAN			fast_food
+35.67105	139.65860	友蔵			pub
+35.67119	139.65869	ココカラファイン			pharmacy	chemist
+35.67215	139.65994	太陽食堂			restaurant
+35.67276	139.66252	元気屋			restaurant							noodle;ramen
+35.67047	139.65870	代田橋薬局			pharmacy
+35.67040	139.65873	カクシン電機				electronics
+35.66919	139.66112	イワカタデンキ				electronics
+35.66928	139.66126	Cigogne			cafe
+35.67402	139.65952	満天			pub
+35.67282	139.66071	セブン-イレブン				convenience
+35.67227	139.65865	沖縄タウン					viewpoint
+35.67096	139.65875	代田橋							station
+35.67148	139.66616	セブン-イレブン				convenience							24/7	世田谷区		北沢五丁目	43	7
+35.67378	139.66669	セブン-イレブン				convenience							24/7	渋谷区		笹塚一丁目	57	22
+35.67404	139.66698	ライフ				supermarket							Mo-Su 09:30-01:00	渋谷区		笹塚一丁目	57	10
+35.67422	139.66745	もーとん			restaurant							焼肉	17:00-05:00
+35.67417	139.66729	豪快			fast_food							noodle;ramen
+35.67382	139.66603	なか卯			fast_food							udon
+35.67384	139.66609	博多長浜ラーメン			fast_food							noodle;ramen
+35.67366	139.66560	CoCo壱番屋			restaurant							curry;japanese
+35.67358	139.66515	らあめん花月嵐笹塚店			fast_food							noodle;ramen
+35.67356	139.66508	喜多方ラーメン			fast_food							noodle;ramen
+35.67327	139.66421	明治堂薬局			pharmacy
+35.67337	139.66452	笹塚キリスト教会			place_of_worship
+35.67448	139.66451	三代目 魚保			pub
+35.67300	139.66732	ローソン				convenience
+35.67325	139.66716	エクセルシオール カフェ			cafe							coffee_shop	"Mo-Fr 07:00-21:00; Sa 07:30-21:00; Su,PH 07:30-20:00"	渋谷区		笹塚一丁目	29	10
+35.67371	139.66404	ファミリーマート				convenience
+35.67351	139.66799	フレンテ笹塚				mall
+35.67359	139.66782	ドトールコーヒーショップ			cafe							coffee_shop	"Mo-Sa 07:00-22:00; Su,PH 07:30-21:00"	渋谷区		笹塚一丁目	47	1
+35.67338	139.66804	モスバーガー			fast_food							burger	Mo-Su 07:00-23:00	渋谷区		笹塚一丁目	47	1
+35.67448	139.66671	セブン-イレブン				convenience							24/7	渋谷区		笹塚二丁目	15	1
+35.67427	139.66810	セブン-イレブン				convenience
+35.66854	139.66805	Aceboon Tokyo			pub
+35.66855	139.66856	Le Pommier				bakery
+35.67368	139.66591	天空のアジト;マルシンスパ			public_bath
+35.67368	139.66723	笹塚							station
+35.67396	139.66820	フロレスタ 京王クラウン街笹塚店			cafe								Mo-Su 10:00-20:00
+35.67356	139.66978	うさぎや			pub
+35.67332	139.66899	ワッツ				variety_store
+35.67353	139.66963	にくる			restaurant
+35.67355	139.66970	BAP			restaurant							italian
+35.67333	139.66701	南北橋								memorial
+35.67272	139.66585	にごうはし								memorial
+35.67326	139.66757	麦と卵			restaurant							italian	Mo-Su 11:00-22:00
+35.67351	139.66720	soup curry C&C			restaurant							curry
+35.67316	139.66861	杉玉			pub
+35.67364	139.66735	宮武讃岐うどん			restaurant							japanese
+35.67327	139.66410	OLA Sweets			restaurant							crepe;スイーツ;フルーツサンド		渋谷区	笹塚	1丁目	60-7
+35.67005	139.66744	Convivialite				bakery							Tu-Fr 10:00-19:00; Sa-Su 09:00-19:00
+35.67362	139.66867	クイーンズ伊勢丹　笹塚店				supermarket							Mo-Su 09:30-21:30	渋谷区		笹塚一丁目	48	14
+35.67427	139.66771	Kario Sasazuka Terrace					hotel
+35.67412	139.66756	Jia Hind Sasazuka			restaurant							indian	"Mo-Su 11:00-14:30, 17:00-22:30"
+35.66863	139.66783	Vegan Soba Tokyo Ayler			restaurant							soba	"Mo 12:00-17:30; Tu 12:00-16:00,19:30-23:30; We 12:00-16:30,19:30-23:30; Th 12:00-17:30; Fr 12:00-16:30,19:30-23:30; Sa 12:30-17:30; Su 12:30-16:30,19:30-24:00"
+35.67712	139.65872	ドン・キホーテ				variety_store							10:00-05:00
+35.67613	139.66183	セブン-イレブン				convenience							24/7	杉並区		方南一丁目	21	1
+35.67645	139.65846	いすみ薬局			pharmacy
+35.67602	139.65735	大黒湯			public_bath								Th-Mo 16:00-23:00
+35.67854	139.66089	ファミリーマート				convenience							24/7
+35.67488	139.66801	ミネ薬局d			pharmacy
+35.67734	139.66919	BHARAT			restaurant							asian
+35.67920	139.66911	セブン-イレブン				convenience							24/7	渋谷区		笹塚三丁目	41	1
+35.67542	139.67001	ローソン				convenience							24/7
+35.67521	139.66843	秀ちゃん			pub
+35.67549	139.67028	老大房			restaurant							chinese
+35.67521	139.66848	雅			cafe
+35.67521	139.66839	麦の家			pub
+35.67522	139.66801	おかしのまちおか				confectionery
+35.67538	139.66816	スマイル			pharmacy
+35.67532	139.66793	男の台所			pub
+35.67485	139.66962	酒菜おたま			pub
+35.67598	139.66794	味咲屋				deli
+35.67618	139.66778	松屋		松屋	fast_food							beef_bowl
+35.67603	139.66780	電気のケイオー				electronics
+35.67620	139.66780	Rim Shot			bar
+35.67627	139.66776	ヤキタ				shoes
+35.67619	139.66775	鉄板ベイビー			restaurant
+35.67520	139.66921	CHANTI-DUE			restaurant
+35.67950	139.66989	台湾美食屋			restaurant							chinese
+35.67741	139.66963	Restaurant asa			restaurant
+35.67689	139.66823	名物串カツ田中			pub
+35.67638	139.66681	ローソン・スリーエフ				convenience
+35.67566	139.66868	渋谷笹塚温泉 栄湯			public_bath			sauna					"Mo-Tu,Fr-Sa 15:00-24:00; We-Th off; Su 14:00-24:00"
+35.67649	139.66772	おむす人 笹塚店			fast_food							onigiri;japanese	Mo-Su 10:00-21:00
+35.67692	139.66762	Mil Tacos			restaurant							mexican	"Tu-Fr 11:00-15:00,17:00-23:00; We 17:00-23:00; Sa 11:00-23:00; Su 12:00-23:00"
+35.67862	139.66582	大吉			restaurant							japanese
+35.67867	139.66584	オステリアニコリ			restaurant							italian
+35.67634	139.66776	漫画と珈琲			cafe							coffee_shop	Mo-Su 09:00-02:00					〒151-0073
+35.67485	139.66786	サミット笹塚店				supermarket							Mo-Su 09:00-21:00	渋谷区	笹塚	2丁目	12	11
+35.67423	139.67196	セブン-イレブン				convenience							24/7	渋谷区		幡ヶ谷一丁目	11	11
+35.67002	139.67221	ローソン				convenience							24/7
+35.66836	139.67255	ディリーヤマザキ				convenience
+35.67414	139.67142	CHIANTI CAFE			cafe
+35.66801	139.67279	精進蕎麦あさひ			restaurant
+35.66825	139.67275	カジュアルダイニングY			restaurant							italian
+35.66812	139.67288	Maharaja Biryani			restaurant							pakistan		世田谷区		北沢四丁目	33	11
+35.67003	139.67272	四條橋								memorial
+35.67043	139.67272	五條橋								memorial
+35.67086	139.67275	六條橋								memorial
+35.67220	139.67302	常盤橋								memorial
+35.67682	139.67470	富岡印房				stationery
+35.67670	139.67434	ALBORE			bar
+35.67633	139.67311	チャイナクイック				deli
+35.67671	139.67440	壽々木屋			restaurant							noodle;soba
+35.67649	139.67369	大上海			restaurant							chinese
+35.67663	139.67416	幡ヶ谷小町食堂			restaurant								24/7
+35.67574	139.67101	満園			restaurant							chinese
+35.67535	139.67121	道供養塔								memorial				渋谷区	幡ヶ谷	1丁目	10
+35.67845	139.67043	デニーズ			restaurant							western;japanese
+35.67631	139.67449	幡ヶ谷のらんぽう			pub
+35.67617	139.67400	ステーキてっぺい			restaurant							steak_house
+35.67557	139.67210	ぼたん			fast_food							noodle
+35.67686	139.67483	Boulangerie Rue de Berri				bakery
+35.67744	139.67496	クォール薬局			pharmacy
+35.67671	139.67412	PONすけ			bar
+35.67766	139.67099	鍋家			restaurant
+35.67748	139.67059	串揚げ研究所			pub
+35.67721	139.67069	サンディ				supermarket
+35.67738	139.67061	Wine食堂			restaurant
+35.67916	139.67412	らあめん彩華			fast_food							ramen
+35.67834	139.67214	Featherheart Books				books							We-Fr 11:00-19:00; Sa-Su 10:00-20:00
+35.62609	139.59168	セブン-イレブン				convenience							24/7	狛江市		岩戸南四丁目	15	15
+35.62519	139.59156	平川戸児童遊園						park
+35.63034	139.59025	はなみずき児童遊園						park
+35.63050	139.59152	相の原児童遊園						park
+35.64102	139.58904	きたみふれあい広場						park					"Jan-Mar,Oct-Dec 06:30-17:30; Apr-Sep 06:30-19:30"
+35.63366	139.59172	滝下橋緑道						park
+35.64189	139.59021	成城四丁目十一山市民緑地						park					"Mo-Sa 09:00-16:00 ""or 17:00"""	世田谷区	成城	4丁目		20
+35.64134	139.59102	成城みつ池(公開部分)						park					"Tu-Su 9:00-16:00 ""or 17:00"""	世田谷区	成城	4丁目
+35.62067	139.59997	宇奈根龍王公園						park
+35.62119	139.60242	世田谷区立 宇奈根台口公園						park
+35.62040	139.60080	宇奈根龍王公園						park
+35.62255	139.59831	喜多見1・4遊び場						park
+35.62745	139.59673	稲荷塚古墳						park
+35.62719	139.59266	稲荷森児童遊園						park
+35.62349	139.59505	喜多見まちかど公園						park
+35.62163	139.60914	ファミリーマート				convenience
+35.63048	139.62031	砧公園						park
+35.63014	139.61248	大蔵運動公園						park
+35.63068	139.61816	ファミリーパーク						park
+35.62188	139.60765	宇奈根東部記念公園						park
+35.62204	139.61808	岡本民家園					museum
+35.62226	139.61767	岡本公園						park
+35.62544	139.60948	永安寺			place_of_worship
+35.62514	139.61125	大蔵氷川神社社務所			place_of_worship
+35.62384	139.60891	ローソン				convenience
+35.62509	139.61153	大蔵氷川神社			place_of_worship
+35.63412	139.59718	成城さくら公園						park
+35.62885	139.59212	オナガ児童遊園						park
+35.62990	139.59190	もみの木児童遊園						park
+35.62962	139.59333	みやっぱら公園						park
+35.63304	139.59398	喜多見野田広場						park
+35.63390	139.59192	くら寿司			fast_food							sushi
+35.63446	139.59363	滝下橋緑道						park					24/7	世田谷区	喜多見	7丁目
+35.63456	139.59962	成城三丁目緑地						park
+35.63527	139.59981	明正公園						park
+35.63426	139.59866	成城三丁目緑地						park
+35.64016	139.59914	成城corty				mall
+35.63540	139.59303	喜多見八丁目公園						park
+35.64067	139.59281	成城みつ池(公開部分)						park					24/7	世田谷区	成城	4丁目
+35.64011	139.59266	旧山田家住宅					museum						09:30-16:30; Mo off; Dec 29-Jan 03 off	世田谷区	成城	4丁目		20-25
+35.64072	139.59923	成城石井				supermarket							Mo-Su 09:30-23:00	世田谷区		成城六丁目	11	4
+35.63243	139.60892	大蔵三丁目公園						park
+35.63154	139.61644	バードサンクチュアリー						nature_reserve			wood
+35.63521	139.61440	味の民芸			restaurant							japanese
+35.63938	139.60709	区立 砧八丁目児童遊園						park
+35.63835	139.60652	砧七丁目公園						park
+35.63762	139.60896	砧大根公園						park
+35.63751	139.61002	砧五丁目公園						park
+35.63917	139.61002	砧五丁目北公園						park
+35.64064	139.61218	世田谷区立草山公園						park
+35.63876	139.61419	区立観音公園						park
+35.63640	139.61438	日本基督教団砧教会			place_of_worship
+35.63593	139.61458	砧町公園						park
+35.64079	139.61334	三峯神社			place_of_worship
+35.64386	139.58998	成城四丁目発明の杜市民緑地						park					"Mo-Fr 09:00-17:00 ""or 16:00"""	世田谷区	成城	4丁目		19-10
+35.64394	139.59010	樫尾俊雄発明記念館					museum
+35.65353	139.59143	セブン-イレブン				convenience							24/7	調布市		入間町一丁目	39	1
+35.65133	139.59076	稲荷大明神			place_of_worship
+35.65011	139.59006	麺処 絢			restaurant							ramen
+35.65414	139.60216	上祖師谷パンダ公園						park
+35.64185	139.61065	公開緑地						park
+35.64620	139.61622	笠森公園						park
+35.64776	139.61251	東公園						park
+35.64678	139.61690	笠森公園						park
+35.64257	139.61208	西山野公園						park							砧	6丁目	12	1
+35.64562	139.61564	千歳台一丁目アパート公園						park
+35.64834	139.60973	中央公園						park
+35.65287	139.60582	つりがね池公園						park
+35.64888	139.60970	中央北公園						park
+35.64962	139.61340	廻沢南公園						park
+35.65193	139.61409	希望丘南公園						park
+35.65449	139.61421	世田谷区立 希望丘記念公園						park
+35.65278	139.61274	ファミリーマート				convenience							24/7
+35.65985	139.59685	世田谷区立大道北三十三志公園						park
+35.65680	139.59681	上祖師谷神明公園						park
+35.65675	139.59715	神明社			place_of_worship
+35.66088	139.59623	世田谷区立上祖師谷六丁目公園						park
+35.65534	139.60368	祖師谷六丁目南公園						park
+35.65835	139.60393	廻沢西公園						park
+35.65957	139.60233	世田谷区立上祖師谷二丁目公園						park
+35.66803	139.60185	Shimizuya				supermarket
+35.66197	139.59384	Qs-GARDEN						park
+35.66252	139.59213	六所神社			place_of_worship													世田谷区給田1-3-7
+35.66187	139.59228	給田松の香公園						park
+35.66390	139.59919	上祖師谷広場						park
+35.66689	139.60091	ライフ				supermarket
+35.66597	139.60233	千歳烏山南公園						park
+35.66641	139.60069	薬局ランタン			pharmacy
+35.65539	139.60769	世田谷区立 塚戸公園						park
+35.66051	139.60794	セブン-イレブン				convenience							24/7	世田谷区		粕谷三丁目	19
+35.65699	139.60501	千歳台三角公園						park
+35.65635	139.61422	希望丘中公園						park
+35.65702	139.61305	世田谷区 廻沢公園						park
+35.66129	139.61229	蘆花恒春園						park
+35.65873	139.61775	希望丘公園						park
+35.66792	139.60583	烏山神社			place_of_worship
+35.66230	139.61123	徳冨蘆花記念館					museum
+35.66200	139.61116	徳冨蘆花旧宅								building
+35.66724	139.60817	泉橋公園						park
+35.66272	139.60729	カフェプラゼール			cafe									世田谷区	粕谷	1	15	6
+35.66465	139.61536	世田谷区 八幡山西公園						park
+35.66276	139.61207	八幡神社			place_of_worship
+35.62191	139.61880	岡本静嘉堂緑地						park
+35.62781	139.63101	オーケーストア				supermarket							"Mo-Fr 08:30-21:30; Sa,Su,PH 08:00-21:30"
+35.62848	139.62647	いらか道 市民農園						park
+35.62123	139.63557	瀬田三丁目公園						park
+35.62583	139.63718	コジマ×ビックカメラ				electronics
+35.62772	139.63697	用賀神社			place_of_worship
+35.62821	139.63187	無量寺			place_of_worship
+35.62602	139.63655	ピッツェリア・マルデナポリ 世田谷本店			restaurant							pizza;italian	Mo-Sa 11:00-24:00	世田谷区		用賀二丁目	29	20
+35.62709	139.63672	用賀2丁目公園						park						世田谷区		用賀二丁目
+35.62795	139.64317	長谷川町子記念館					museum
+35.63328	139.62107	中央卸売市場世田谷市場			marketplace
+35.63022	139.62930	上用賀三丁目公園						park
+35.63663	139.63334	馬事公苑						park
+35.64188	139.61969	桜丘すみれば自然庭園						park
+35.64178	139.62193	世田谷区立 桜丘農業公園						park					"Mar-Oct 09:00-17:00 ""except year-end/New Year""; Nov-Feb 09:00-16:30 ""except year-end/New Year"""	世田谷区		桜丘4丁目	19番	10号
+35.64040	139.62118	きたっぱら公園						park
+35.64096	139.63084	レストランすずしろ			restaurant
+35.63829	139.62916	上用賀公園						park					sunrise-sunset
+35.63086	139.63916	創価学会			place_of_worship									世田谷区		用賀三丁目
+35.63091	139.64204	まいばすけっと				supermarket							Mo-Su 08:30-24:00
+35.63756	139.63785	JRA弦巻公園						park
+35.63537	139.63640	馬事公苑						park
+35.63890	139.63688	桜三丁目公園						park
+35.63557	139.63947	ファミリーマート				convenience							24/7
+35.64127	139.64291	世田谷2丁目ふれあい公園						park
+35.64128	139.63808	荼枳尼天			place_of_worship
+35.63812	139.63999	松丘公園						park
+35.62519	139.66087	駒沢オリンピック公園総合運動場		駒澤奧林匹克公園				park
+35.62152	139.66092	深沢二丁目広場						park
+35.62867	139.66714	東根公園						park
+35.62722	139.65872	円形花壇						garden
+35.62232	139.65964	生産緑地地区						garden
+35.62297	139.65959	コメダ珈琲			cafe
+35.62304	139.66863	衾町公園						park
+35.62584	139.66482	大刈込						garden
+35.62930	139.64868	久富稲荷神社			place_of_worship
+35.63218	139.65334	駒沢緑泉公園 (Komazawaryokusen Park)						park
+35.63237	139.65260	駒沢はらっぱプレーパーク						park						世田谷区	駒沢	3	3	21
+35.63388	139.65348	世田谷区立弦巻二丁目広場						park
+35.63065	139.65320	雪うさぎ			cafe							かき氷
+35.63713	139.64525	どんぐり山公園						park
+35.63769	139.65664	小泉公園						park
+35.62984	139.66228	駒沢一丁目公園						park
+35.62929	139.66016	サクラハウス 駒沢大学					guest_house
+35.62985	139.66636	芳窪街かど公園						park
+35.63347	139.66517	野沢児童遊園						park
+35.63941	139.67032	ローソン				convenience
+35.64174	139.66866	三軒茶屋二丁目公園						park
+35.64178	139.66891	サンタワー広場						park
+35.63072	139.67065	サミット				supermarket							09:00-24:00	世田谷区	野沢	4	2	19
+35.63912	139.66114	上馬4丁目公園						park
+35.64033	139.66083	駒留公園						park
+35.63815	139.65997	感応寺			place_of_worship
+35.64099	139.65753	Hmlet Setagaya Kamiuma					apartment
+35.64131	139.66613	丸山公園						park
+35.63789	139.66844	日本基督教団駒澤教会			place_of_worship
+35.63821	139.66812	NATIVO			restaurant							italian
+35.63797	139.66500	上馬塩田緑地						park
+35.64409	139.62151	西原公園						park
+35.64675	139.62421	稲荷神社			place_of_worship
+35.64828	139.62993	南公園						park
+35.64996	139.63115	石仏公園						park
+35.64593	139.63086	長島大榎公園						park
+35.64898	139.62338	きのこの			pub
+35.65311	139.62871	世田谷区立経堂けやき公園						park
+35.64769	139.63682	経堂大橋公園						park
+35.64260	139.63643	桜みんなの公園						park
+35.64374	139.64130	桜一丁目公園						park
+35.64701	139.64222	補助１２８号線道路代替地						garden
+35.64472	139.64283	世田谷区立桜木ふれあい緑地						park
+35.65469	139.63705	山下西公園						park
+35.64873	139.64455	世田谷八幡宮			place_of_worship
+35.65345	139.63608	経堂児童遊園						park
+35.64959	139.63676	もつ焼きエビス参			fast_food
+35.65143	139.63575	Kyodo Corty				mall
+35.65030	139.63749	FineTime Coffee Roaster			cafe											一丁目	12	15
+35.64957	139.63281	セブン-イレブン				convenience								世田谷区	経堂	経堂一丁目	33	16
+35.65315	139.64163	山下公園						park
+35.65233	139.64255	環境広場						park
+35.65793	139.62265	世田谷区立 葭根公園						park
+35.66158	139.62892	幽谿山 密蔵院			place_of_worship
+35.66814	139.61923	レストラン			restaurant
+35.66359	139.62263	松沢公園						park
+35.66323	139.61930	八幡山公園						park
+35.66549	139.62186	将軍池公園						park
+35.65904	139.63354	桜上水三丁目広場						park
+35.66817	139.63989	玉川上水第三公園						park
+35.66131	139.64137	赤松公園						park
+35.66802	139.64317	玉川上水永泉寺緑地						park
+35.66472	139.63603	ミルクホール石川			cafe							japanese	Mo-Sa 12:00-18:00	世田谷区 (Setagaya)				赤堤5-34-1
+35.66365	139.63272	ヒーリングガーデン						garden
+35.66487	139.63110	木々			restaurant
+35.66426	139.63222	コミュニティガーデン						garden
+35.66495	139.63160	シーズンズガーデン						garden
+35.66527	139.63266	ビンテージガーデン						garden
+35.66454	139.63280	スクエアガーデン						garden
+35.64601	139.64749	世田谷城阯公園						park
+35.64784	139.64490	電車車両					attraction			railway_car
+35.64313	139.65087	円光院			place_of_worship
+35.64371	139.65555	婦人服セリオ				clothes
+35.64868	139.64731	豪徳寺			place_of_worship								Mo-Su 06:00-17:00	世田谷区		豪徳寺二丁目	24	7
+35.65472	139.65726	すみれ公園						park
+35.64745	139.65514	世田谷区立若林公園						park
+35.64958	139.65035	やまぼうし公園						park
+35.64862	139.64764	招き猫のお供え物店		招财猫供奉店		gift
+35.65053	139.64871	豪徳寺一丁目たまにゃん公園						park
+35.64847	139.64702	招福猫児奉納所					attraction
+35.64852	139.64711	招福猫児奉納所					attraction
+35.64684	139.66339	若林ふれあい広場						park
+35.64631	139.66094	ファミリーマート				convenience
+35.64227	139.66409	三軒茶屋公園						park
+35.64421	139.66671	西太子堂公園						park
+35.64422	139.66852	ファミリーマート				convenience							24/7
+35.64756	139.66504	太子堂八幡神社			place_of_worship
+35.64732	139.66546	太子堂八幡 児童公園						park						世田谷区	太子堂	5	23	41
+35.64488	139.66788	最勝寺			place_of_worship								Mo-Su 08:00-17:00	世田谷区		太子堂四丁目	15	1
+35.64991	139.67020	円泉が丘公園						park
+35.65262	139.66067	世田谷区立代田南広場						park
+35.65034	139.66835	Taishidō Junior High School Front Square						park
+35.65288	139.66975	代沢四丁目広場						park
+35.65930	139.64839	赤松ぼっくり庭園緑地						park
+35.65617	139.64595	善性寺			place_of_worship
+35.65802	139.65319	茶室			cafe							teahouse
+35.66006	139.65544	児童遊園						park
+35.65654	139.65269	北沢川緑道 橋詰広場						park
+35.66297	139.64885	世田谷区立 松原公園						park
+35.66515	139.64639	菅原神社			place_of_worship
+35.66621	139.64499	弁天児童遊園						park
+35.66277	139.65286	赤羽根公園						park
+35.66709	139.65243	松原一丁目日章館亀井邸					attraction
+35.65638	139.66243	代田１－１４子供の遊び場						park
+35.65715	139.65950	代田八幡神社			place_of_worship
+35.66120	139.65978	成田山不動尊			place_of_worship
+35.65917	139.65923	世田谷中原教会			place_of_worship
+35.66015	139.65987	鶴賀屋			restaurant							japanese
+35.65746	139.65855	代田富士356広場						park					24/7	世田谷区		代田三丁目	56	18
+35.65851	139.66272	土管公園						park
+35.65787	139.66021	カフェ カルディーノ				bakery							"Mo-Fr 08:00-20:00; Sa,Su 08:00-18:00"
+35.65583	139.66955	北沢八幡児童遊園						park
+35.65622	139.66974	北澤八幡神社			place_of_worship
+35.66090	139.66708	Recipe SHIMOKITA				mall
+35.66048	139.66475	東京都民教会			place_of_worship
+35.65664	139.66856	森巖寺			place_of_worship
+35.65723	139.66756	Coaster Craft Beer and Kitchen			bar							burger	Mo-Su 12:00-24:00
+35.65976	139.66497	シモキタ雨庭広場						park						世田谷区		代沢五丁目	34	11
+35.65798	139.66852	代沢草の丘広場						park
+35.66025	139.66548	北沢ののはら広場						garden
+35.66484	139.66857	世田谷区 一本松公園						park						世田谷区	北沢	三丁目	24
+35.66429	139.66873	どんぐりひろば公園						park						世田谷区	北沢	三丁目	26
+35.66581	139.66976	えごのき広場						park						世田谷区	北沢	四丁目	10	16
+35.66759	139.66905	あおぞら公園						park
+35.61994	139.67404	常圓寺			place_of_worship									目黒区	八雲	1丁目	2	10
+35.62046	139.67454	柿の木坂北野神社			place_of_worship									目黒区	柿の木坂	1丁目	32
+35.61966	139.67299	東光寺			place_of_worship									目黒区	八雲		9	11
+35.62884	139.67138	目黒生産緑地地区						garden
+35.62765	139.67295	第二曽根児童遊園						park
+35.63329	139.67086	世田谷区立鶴が久保公園						park
+35.64174	139.67352	太子堂一丁目公園						park
+35.64176	139.67272	Liquor Hashiwaya			restaurant
+35.64178	139.67245	栄心稲荷神社			place_of_worship
+35.64178	139.67265	Binwan			bar								12:00-23:00
+35.64181	139.67259	7-11				convenience								世田谷区		三軒茶屋一丁目
+35.64089	139.67395	目黒五十番			restaurant							肉まん;chinese	Mo-Su 11:30-18:00	世田谷区	三軒茶屋	1丁目	７	12
+35.64153	139.67321	藤や			restaurant
+35.64149	139.67324	いなせやHANARE			restaurant
+35.64048	139.67461	ファミリーマート				convenience								世田谷区	三軒茶屋	1	5
+35.64084	139.67389	Bricca			restaurant							italian
+35.64078	139.67389	Darts Bar Velos			restaurant									世田谷区		三軒茶屋一丁目	7	10
+35.64053	139.67443	沖縄料理 てぃださんさん			restaurant							japanese
+35.64049	139.67442	Vineria il Chiasso イル キアッソ			restaurant							italian
+35.64218	139.67163	牛角			restaurant							barbecue
+35.64374	139.67083	チヨダ				shoes							Mo-Su 10:30-21:00
+35.64251	139.67274	Nampu's ナンプズ　タイダイニング			restaurant							thai		世田谷区	三軒茶屋	1丁目	35	23
+35.64259	139.67051	鳥貴族			pub
+35.64218	139.67176	鮨・酒・肴 杉玉 三軒茶屋			restaurant							japanese;sushi
+35.64215	139.67185	大衆焼肉居酒屋 にくにくシゲル三軒茶屋			restaurant							japanese;grill	"Mo-Fr 06:00-00:00, Sa-Su 17:00-00:00"	世田谷区		1丁目	33	20
+35.64253	139.67085	Izakaya Jockey			restaurant								"Mo-Sa 16:00-00:00, Su 15:00-00:00"	世田谷区		1丁目	37	1
+35.64249	139.67119	And Co.ffee			cafe							coffee_shop	Mo-Su 12:00-20:00	世田谷区	三軒茶屋	1丁目	36	ビル1
+35.64221	139.67216	Sekkotumen Taizo			restaurant							japanese
+35.64193	139.67279	Osakana Uoshiki			restaurant							seafood;japanese;fish	17:00-22:00
+35.64191	139.67288	ちよだ鮨			fast_food							sushi
+35.64349	139.67277	JAM			restaurant							thai
+35.64299	139.67237	L'Arte			restaurant							pizza;italian
+35.64305	139.67208	VoiVoi			restaurant							pancake;shaved_ice		世田谷区	三軒茶屋	1丁目	35	15
+35.64203	139.67293	Ebara Shokudo			restaurant							japanese
+35.64200	139.67285	Shinichiro Pizza			restaurant							pizza	"Tu-Su 12:00-14:30,18:00-23:00"
+35.64216	139.67080	ゆきはなび			restaurant
+35.64532	139.67108	世田谷区立トンボひろば公園						park
+35.64267	139.67089	セブン-イレブン				convenience
+35.64572	139.67431	ベルクス				supermarket
+35.65232	139.67125	YELLOW CAFE			cafe
+35.65120	139.67338	三宿の森緑地						park
+35.65391	139.67126	代沢せせらぎ公園						park
+35.64927	139.67203	したのやばし公園						park
+35.66082	139.67263	まいばすけっと				supermarket
+35.65691	139.67191	東京聖三一教会			place_of_worship
+35.66672	139.67248	北沢公園						park						世田谷区	北沢	三丁目	4	1
+35.66262	139.67070	カトリック世田谷教会			place_of_worship
+35.66438	139.67134	Mustard Hotel					hotel							世田谷区	北沢	三丁目	9
+35.66444	139.67129	北沢さんきゅう広場						park						世田谷区	北沢	三丁目	9
+35.66609	139.67399	大山みはらし広場						park
+35.66619	139.67067	北沢三丁目公園						park						世田谷区	北沢	三丁目	14	9
+35.67165	139.59090	給田4丁目緑地						park
+35.67361	139.59165	世田谷区立 北烏山えのき公園						park
+35.67541	139.59073	もぐら公園						park
+35.67873	139.59004	セブン-イレブン				convenience							24/7	世田谷区		北烏山八丁目	23	15
+35.67252	139.59719	西之谷公園						park
+35.67254	139.59377	北烏山９丁目公園						park
+35.66909	139.59475	NEWS				second_hand
+35.67358	139.59660	烏山つつじ緑地						park
+35.66901	139.60330	なみき洋菓子店				pastry
+35.66895	139.60315	Miku				toys
+35.66861	139.60290	千歳烏山 光の子聖書教会			place_of_worship
+35.67079	139.60307	南烏山りんれい広場						park
+35.66851	139.60074	烏山地下自転車場						park
+35.67743	139.59759	多聞院			place_of_worship
+35.67939	139.59585	永隆寺			place_of_worship
+35.67903	139.59619	妙祐寺			place_of_worship
+35.67868	139.59654	存明寺			place_of_worship
+35.67815	139.59701	源正寺			place_of_worship
+35.67783	139.59562	幸龍寺			place_of_worship
+35.67986	139.59504	専光寺			place_of_worship
+35.67719	139.60171	木の公園						park
+35.67352	139.60996	はるかぜ緑地						park
+35.66854	139.60844	天理教千山分教会			place_of_worship
+35.67367	139.61406	ヤマダデンキ				electronics
+35.66998	139.61611	京王リトナード				mall
+35.67094	139.61266	上高井戸南公園						park
+35.67239	139.61239	上高井戸宿公園						park
+35.67493	139.61798	杉並区立 上高井戸東公園						park
+35.68043	139.60802	昭栄公園						park
+35.67795	139.60632	北烏山一丁目公園						park
+35.67941	139.61069	高井戸みどり公園						park
+35.67895	139.60678	浅間橋公園						park
+35.67483	139.60545	世田谷区立烏山公園						park
+35.67847	139.60631	上高井戸西原緑地						park
+35.67642	139.60764	つばき緑地						park
+35.67506	139.61646	そよかぜ緑地						park
+35.67735	139.61739	新栄緑地						park
+35.67704	139.61654	杉並区立 ひかり公園						park
+35.67891	139.61214	第六天神社			place_of_worship
+35.67398	139.62285	下高井戸西公園						park
+35.66877	139.62120	上北沢公園						park
+35.67422	139.61834	はなみずき 緑地						park
+35.67120	139.62732	玉川上水第二公園						park
+35.66996	139.63026	下高井戸仲町緑地						park
+35.67084	139.62514	玉川上水第二公園						park
+35.67121	139.62770	喜花公園						park
+35.67054	139.63002	宗源寺			place_of_worship
+35.67555	139.62517	塚山公園						park
+35.67832	139.62570	柏の宮公園						park					24/7
+35.67558	139.62057	身代わり不動尊			place_of_worship
+35.67127	139.63002	玉川上水第二公園						park
+35.67996	139.62269	三井の森公園						park
+35.67961	139.62174	乙女橋緑地						park
+35.68004	139.62046	三泉淵第二公園						park
+35.67705	139.61906	うめの木緑地						park
+35.67589	139.61975	スーパーバリュー				supermarket
+35.67746	139.61992	堂の上公園						park
+35.67961	139.62091	三泉淵緑地						park
+35.67953	139.63032	浜田山一丁目公園						park
+35.67573	139.62986	藤和緑地						park
+35.67048	139.63220	玉川上水第二公園						park
+35.66985	139.63387	玉川上水第三公園						park
+35.67056	139.63577	下高井戸公園						park
+35.67026	139.63178	覚蔵寺			place_of_worship
+35.67076	139.64138	杉並区立 永福中央公園						park
+35.66936	139.64226	ひまわり公園						park
+35.67094	139.63898	永福南公園						park
+35.66977	139.64369	ビーチコート									beach
+35.66977	139.64239	ファミリーマート永福一丁目店				convenience
+35.66874	139.63790	玉川上水第三公園						park
+35.66939	139.63606	玉川上水第三公園						park
+35.67104	139.63782	下高井戸おおぞら公園						park
+35.67771	139.63666	西永福公園						park
+35.67715	139.63247	浜田山南公園						park
+35.66893	139.65019	フレンテ明大前				mall
+35.67096	139.64529	どんぐり緑地						park
+35.67126	139.65197	玉川上水公園						park
+35.67192	139.65159	まいばすけっと				supermarket							07:00-23:00	杉並区		和泉二丁目	6	9
+35.66908	139.65444	松原つみき公園						park
+35.67080	139.65049	玉川上水公園						park
+35.67458	139.65011	和泉二丁目緑地						park
+35.67724	139.64978	和泉二丁目公園						park
+35.67989	139.64754	和泉西公園						park
+35.67957	139.65101	一本橋公園						park
+35.68001	139.65099	和泉緑地						park
+35.67989	139.65253	和泉がけ公園						park
+35.67935	139.65229	文殊院			place_of_worship
+35.67295	139.66353	ブーゲンビリア新宿					hotel							渋谷区		笹塚一丁目	61	8
+35.67070	139.66078	玉川上水緑道						park
+35.67077	139.65787	大原稲荷神社			place_of_worship
+35.67156	139.66794	2000ねん公園						park
+35.66843	139.66937	北沢4-26遊び場						park
+35.66840	139.66792	北沢やまもも広場						park
+35.66844	139.66769	もみじ広場						park
+35.67099	139.66277	玉川上水緑道						park
+35.67440	139.66205	笹塚二丁目遊び場						park
+35.67932	139.65993	方南中央公園						park
+35.67493	139.66345	十三号通り公園						park
+35.67657	139.66930	渋谷区立笹塚東公園						park
+35.67575	139.66643	福徳稲荷神社			place_of_worship
+35.68011	139.66843	笹塚北児童遊園地						park
+35.67717	139.66621	笹塚公園						park
+35.67718	139.66973	九号通り公園						park
+35.67175	139.67561	代々木大山公園						park
+35.67380	139.67435	玉川上水旧水路 幡ヶ谷緑道						park
+35.67467	139.67172	幡ヶ谷第一公園						park
+35.67796	139.67114	幡ヶ谷第三公園						park
+35.67913	139.67159	幡ヶ谷第二公園						park
+35.67901	139.67475	七号通り公園						park
+35.67806	139.67448	幡ヶ谷ひだまり公園						park
+35.62444	139.59562	喜多見公園						park
+35.63057	139.60081	次大夫堀公園						park
+35.65346	139.60015	東京都立 祖師谷公園						park
+35.62452	139.64900	呑川親水公園						park
+35.64684	139.61851	弁天公園						park
+35.65902	139.65474	羽根木公園						park					24/7

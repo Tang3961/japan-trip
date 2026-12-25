@@ -1,0 +1,701 @@
+33.55009	130.37716	大日堂			place_of_worship								24/7
+33.55265	130.37706	お好み焼き鈴凜			restaurant
+33.55006	130.37733	ホテルパティオ			love_hotel		hotel
+33.55104	130.38883	きんたろううどん			restaurant							udon
+33.55249	130.37862	ケンタッキーフライドチキン			fast_food							chicken
+33.55267	130.37743	福来る屋				second_hand
+33.55574	130.37861	TSUTAYA				books
+33.55552	130.37869	業務用スーパー				supermarket
+33.55590	130.37865	ABCマート				shoes
+33.55571	130.37977	まるまる屋				pastry
+33.55236	130.38201	パン工房ラ・ムーナ				bakery							"Tu,Sa 11:15-19:00"
+33.55307	130.38945	珊瑚珈琲			cafe
+33.55278	130.38854	炭火焼肉やんにょん			restaurant
+33.55310	130.38437	とんかつ翁			restaurant
+33.55307	130.38963	うどん屋			restaurant							noodle
+33.55307	130.38956	魚頂天			pub
+33.55312	130.38457	たていし			pub
+33.55321	130.38678	作業服				clothes
+33.55185	130.38834	麺工房はいど			restaurant							ramen
+33.56459	130.37730	コメダ珈琲店			cafe							coffee_shop
+33.56486	130.37632	無印良品				variety_store
+33.56438	130.37716	ドムドムバーガー			fast_food
+33.56441	130.37721	ミスタードーナツ			fast_food							donut
+33.56446	130.37721	おむらいす亭			restaurant
+33.56454	130.37722	リンガーハット			restaurant							japanese
+33.56423	130.37786	大賀薬局			pharmacy
+33.56352	130.38954	ウエスト 小笹店			restaurant
+33.56841	130.37927	うちだ屋			restaurant							noodle
+33.56513	130.37840	エディオン				electronics
+33.56819	130.37990	ドミノ・ピザ			fast_food							pizza
+33.57005	130.39042	花木園Ｂ					attraction
+33.57016	130.38986	野草園					attraction
+33.57035	130.39040	郷土樹木園					attraction
+33.56606	130.38789	サニー小笹店				supermarket
+33.57063	130.38671	Lawson				convenience
+33.55261	130.39593	フレッシュネスバーガー			fast_food							burger
+33.55286	130.39471	北野珈琲			cafe
+33.55311	130.39149	ラーメン清陽軒			restaurant							noodle
+33.55258	130.39628	しあわせの王さま			restaurant
+33.55367	130.39650	パタゴニアの南			cafe
+33.55739	130.40172	穴観音 (興宗寺)			place_of_worship
+33.55635	130.40020	サイラー				bakery							Mo-Fr 08:00-17:30; Sa-Su 07:00-17:30
+33.55285	130.39863	風見鶏			restaurant
+33.55281	130.39740	磯はん			restaurant
+33.55329	130.40278	MOVE			cafe
+33.55260	130.39782	串てつ			pub
+33.55260	130.39771	焼鳥長住			pub
+33.55263	130.39963	ここからあげ			fast_food							fried_chicken
+33.55262	130.39794	リンガーハット自動販売機			fast_food								24/7
+33.55347	130.40626	パセオ 野間大池				supermarket
+33.55453	130.40798	妙行寺			place_of_worship
+33.55585	130.40696	やきとり大吉			pub
+33.55620	130.40839	おべんとう花の花				deli
+33.55406	130.40675	Starbucks			cafe							coffee_shop
+33.55560	130.41474	ファミリーマート				convenience
+33.55737	130.41070	無法松				clothes
+33.55475	130.41336	若久 住吉神社			place_of_worship
+33.55944	130.39440	鴻巣山									peak
+33.56972	130.39270	温室					attraction
+33.56990	130.39228	花壇・バラ園					attraction
+33.56979	130.39154	花木園Ｃ					attraction
+33.56995	130.39081	モデル庭園					attraction
+33.57023	130.39129	花木園Ａ					attraction
+33.57064	130.39197	庭木園					attraction
+33.56583	130.39062	牛作			restaurant
+33.56966	130.39729	SAULT				pastry
+33.56949	130.39824	THE CITY BAKERY 平和				bakery
+33.56153	130.41423	ローソン				convenience							24/7
+33.56404	130.41577	セブン-イレブン				convenience
+33.56029	130.41306	あるちざん			pub
+33.56036	130.41546	モスバーガー			fast_food							burger
+33.55987	130.41551	ｍｋレストラン			restaurant
+33.55926	130.41240	花の木			restaurant							chinese
+33.55915	130.41192	うどん兎屋			restaurant							noodle
+33.56397	130.41584	魚っ！			pub
+33.55870	130.41232	我夢者羅			restaurant							noodle
+33.55890	130.41178	なの花			restaurant
+33.55909	130.41190	篠原時計店				watches
+33.55885	130.41228	焼き鳥　ミンちゃん			restaurant							焼き鳥	17:00-23:00
+33.56412	130.41590	泰平			restaurant							japanese
+33.56902	130.40659	セブン-イレブン				convenience
+33.56439	130.41654	ほっともっと				convenience
+33.56656	130.41431	セブン-イレブン				convenience
+33.56791	130.41307	ローソン				convenience
+33.56612	130.41594	ローソン				convenience
+33.56610	130.41566	Cafe Rose			restaurant								Mo-Sa 11:00-20:00
+33.56700	130.41464	にしてつストア				supermarket							Mo-Su 07:00-23:59
+33.56636	130.41490	Seria				variety_store
+33.56623	130.41550	Coffee Room Monde			restaurant
+33.56429	130.41589	TRENT				clothes
+33.56580	130.41654	まつ			pub
+33.56464	130.41618	居酒屋ニパチ			pub
+33.56456	130.41608	L'OISEAU BLEU				clothes
+33.56724	130.41450	高宮							station
+33.56586	130.41619	まるに食堂			pub								17:00-01:00
+33.56736	130.41459	高宮飯店			pub
+33.57014	130.41650	ワークマン				clothes
+33.56553	130.41628	ハニー珈琲			cafe							coffee_shop	10:00-19:00
+33.55161	130.42159	Cafe 7GoShitsu			cafe
+33.55571	130.42799	自由鳥 freebird			restaurant							chicken	17:30-01:00	福岡市	大橋	4丁目	12	28
+33.55707	130.42839	うどんのウエスト			restaurant							japanese
+33.55231	130.42826	交差点			cafe
+33.55741	130.42691	洋食屋 ちと			restaurant
+33.55630	130.42712	汁なし専門 男のLL			restaurant							ramen	"11:00-14:00, 18:00-22:00; We off"	福岡市	大橋	4丁目	13	13
+33.55312	130.42822	yakichi			restaurant							sandwich		福岡市南区		大楠4丁目	5番	6号
+33.55716	130.42830	アプロ			restaurant							korean
+33.55640	130.42892	和食たかもと			restaurant									福岡市		大橋	２丁目１３－９
+33.55590	130.42883	ラ・モネタ			restaurant							pizza;italian		福岡市	大橋	2	14-8
+33.55546	130.42514	HI.BI.KI.			restaurant							ステーキ
+33.55681	130.42704	zhang			restaurant							chinese
+33.55634	130.42702	やきにくのバクロ			restaurant							japanese
+33.55232	130.42710	セブンイレブン				convenience
+33.55731	130.42885	【ミドリストア】Phoenix Saoji Bhojnalay			restaurant							indian	Tu-Su 12:00-15:00; Tu-Fr 18:00-21:00
+33.55272	130.44059	M&M			bar
+33.55354	130.44225	Sharely Style Hakata					guest_house
+33.56298	130.41789	セカンドストリート高宮通り店				second_hand
+33.55996	130.42299	めんちゃんこ亭			restaurant							noodle
+33.56155	130.41896	カフェマルゴ向野店			cafe							coffee_shop;cake		福岡市	向野	1	22	25
+33.56273	130.41812	ファミリーマート福岡高宮通り店				convenience								福岡市		1	28	7
+33.55857	130.42925	フタタ				clothes
+33.55887	130.42887	ファミリーマート				convenience
+33.56037	130.42849	カフェ・ド・トワレ			bar								18:00-01:00	福岡市	塩原	4丁目	12	17
+33.55805	130.42608	奴寿司			restaurant							sushi
+33.55837	130.42484	セブン-イレブン				convenience
+33.55842	130.42472	Foods market				convenience
+33.55817	130.42739	サイゼリヤ			restaurant							italian	11:00-23:00	福岡市	大橋	1	9	16
+33.55835	130.42670	タカラ薬局			pharmacy
+33.56118	130.42546	木曽路			restaurant							japanese
+33.56071	130.42631	ベスト電器				electronics
+33.56099	130.42584	洋服の青山				clothes
+33.55983	130.42893	ライトハウスコーヒー			cafe									福岡市	塩原	4	13	15
+33.56307	130.42365	セブン-イレブン				convenience
+33.56287	130.42361	炭焼スペイン料理BRASERIA ハセガワ			restaurant								Mo-Sa 16:00-23:30
+33.56085	130.42692	ボンジュール食堂			restaurant							french
+33.56016	130.42878	手音			cafe							coffee_shop	Mo-Su 11:00-20:00
+33.55920	130.42647	大橋							station
+33.55835	130.42889	九重珈琲 大橋店			cafe							coffee_shop	10:30-21:00		大橋	2	2-1
+33.55994	130.42824	Jolly Pasta			restaurant							pasta
+33.55786	130.42633	博多玉			restaurant							ramen
+33.55903	130.42736	RE coffee			cafe							coffee_shop
+33.56031	130.42903	Manly			fast_food
+33.55991	130.42713	TRANDOR				bakery							07:00-20:00
+33.56284	130.42918	じゅん家			restaurant							japanese
+33.55922	130.42665	McDonald's			fast_food							burger
+33.56901	130.41931	ほっともっと			fast_food							japanese
+33.56817	130.41812	福芳亭			restaurant							japanese
+33.56823	130.41815	文治			pub
+33.56900	130.41851	とんかつ　かつ新			restaurant							japanese
+33.57039	130.42049	ごはん亭			restaurant
+33.56721	130.41789	いわくま			cafe							coffee_shop
+33.56917	130.42496	ドラッグイレブン			pharmacy
+33.56795	130.42596	ローソン				convenience
+33.56915	130.42586	マルキョウ				supermarket
+33.56460	130.42556	いってつ			restaurant							ramen	Mo-Su 11:00-23:00
+33.56772	130.42577	patisserie yoshika			cafe							cake
+33.56121	130.43522	セブン-イレブン				convenience
+33.56298	130.43243	リサイクルマート大橋				variety_store
+33.56092	130.43527	セカンドストリート				second_hand
+33.56339	130.44214	ファミリーマート　博多諸岡三丁目店				convenience
+33.56403	130.43955	九州博多　大吉寿司			restaurant							sushi
+33.56400	130.43952	伊右衛門カフェ			cafe
+33.56394	130.43914	宍道湖しじみ中華蕎麦 琥珀			restaurant							ramen						23-1
+33.56403	130.43929	わっぱ定食堂			restaurant
+33.56391	130.43897	ぶどうの樹			restaurant
+33.56407	130.43936	鶏山劇場			restaurant
+33.56407	130.43940	カルビ焼肉重　ミツボシ			restaurant							barbecue
+33.56408	130.43943	肉肉うどん			restaurant
+33.56409	130.43946	WAGYU BURGER OJ			fast_food							burger
+33.56403	130.43895	無印良品				variety_store
+33.56185	130.43684	達			restaurant							ramen
+33.56413	130.44269	星まつり			restaurant							japanese
+33.56952	130.43422	デイリーヤマザキ				convenience
+33.56973	130.43200	大賀薬局			pharmacy
+33.56865	130.43147	竹下							station
+33.56968	130.43308	Ａ−プライス				supermarket
+33.56933	130.43206	大賀薬局			pharmacy
+33.56815	130.43265	福万来			restaurant							barbecue
+33.56987	130.43162	しゃぽー			restaurant								Mo-Fr 11:30-14:30
+33.56815	130.43328	セブン-イレブン				convenience
+33.56711	130.43983	ハニー珈琲			cafe							coffee_shop	Mo-Su 09:00-19:00					6 Chome-1-37
+33.56530	130.44105	倉式珈琲			cafe							coffee_shop
+33.55044	130.44318	井尻商店街				mall
+33.55092	130.44464	こまどりうどん 井尻店			restaurant							udon		福岡市南区	井尻	4丁目	20
+33.55146	130.44351	マクドナルド			fast_food							burger
+33.55206	130.44361	ローソン・ポプラ				convenience								福岡市南区				40-10
+33.55158	130.44785	セブン-イレブン				convenience								福岡市南区				21-21
+33.55550	130.44491	セブン-イレブン				convenience
+33.55292	130.44892	笹原							station
+33.55138	130.44428	あれん			pub
+33.55206	130.44334	井尻							station
+33.55381	130.44401	ほっともっと			fast_food							japanese
+33.55131	130.44561	セリア				variety_store
+33.55177	130.44343	セブン-イレブン				convenience
+33.56020	130.44872	セブン-イレブン				convenience
+33.56001	130.44836	すし大臣			restaurant
+33.56278	130.44600	ほっともっと			fast_food							japanese
+33.55940	130.44897	リンガーハット			restaurant							japanese
+33.56167	130.44711	ファミリーマート				convenience
+33.56410	130.44386	バーミヤン博多ミスト店			restaurant							chinese
+33.56375	130.44396	ハードオフ博多ミスト店				second_hand							Mo-Su 10:00-20:00
+33.56447	130.44351	ガスト筑紫通弓田店			restaurant								Mo-Su 08:00-02:00
+33.56490	130.44492	セブン-イレブン				convenience
+33.57716	130.37724	サブウェイ			fast_food							sandwich	07:00-21:00
+33.57713	130.37697	五穀			restaurant								"Mo,Tu[1,3] off; Tu-Su 11:00-22:00"
+33.57699	130.37658	竹乃屋　六本松店			pub
+33.57675	130.37615	西公園　今屋のハンバーガー			fast_food							hot_dog	"11:00-15:00,17:00-23:00; Tu off"
+33.57716	130.37709	因幡うどん			restaurant							japanese
+33.57708	130.37683	ピザハット			fast_food							pizza
+33.57705	130.37677	すき家			fast_food							beef_bowl
+33.57690	130.37596	大阪王将		大阪王將	restaurant							japanese;chinese
+33.57558	130.37531	焼肉かわむら			restaurant							barbecue
+33.57713	130.37725	シアトルズベストコーヒー			cafe							coffee_shop
+33.57721	130.37718	ファミリーマート				convenience
+33.57765	130.37698	マクドナルド			fast_food							burger
+33.57742	130.37707	六本松							station
+33.57818	130.37688	ローソン				convenience							24/7
+33.57798	130.37697	モスバーガー			fast_food							burger
+33.57753	130.37572	マツモトキヨシ			pharmacy
+33.57821	130.37716	めんちゃんこ亭			pub								"Mo-Th,Su 11:00-02:00; Fr-Sa 11:00-03:00"
+33.57735	130.37793	福岡市科学館					museum
+33.57448	130.37788	ろっぽんぽん			pub
+33.57468	130.37789	うどん日和			restaurant							noodle
+33.57491	130.37971	Nico Patisserie				pastry							10:00-19:30
+33.57406	130.37832	Tortue à pied			restaurant
+33.57413	130.37831	Coffeeman			cafe	coffee							Tu-Su 08:00-20:00
+33.57410	130.37815	マツパン				bakery							Tu-Su 08:00-18:00
+33.57514	130.37959	恵味うどん			restaurant							regional	"Tu-Su 11:00-15:15,17:00-21:00"
+33.57494	130.37968	Sake Tomo			bar								20:00-00:00
+33.57614	130.37955	Baguette			bar								19:00-01:00
+33.57716	130.37793	ドラッグイレブン			pharmacy
+33.57422	130.38018	藤棚						garden
+33.57466	130.37797	本と羊				books
+33.57667	130.37811	Garden Kitchen			restaurant
+33.57216	130.38921	マレー熊					attraction
+33.57233	130.39019	アジアゾウ					attraction
+33.57215	130.38942	ヒョウ					attraction
+33.57222	130.38934	カササギサイチョウ					attraction
+33.57395	130.38962	アミメキリン					attraction
+33.57384	130.38930	アミメキリン					attraction
+33.57213	130.38896	シワコブサイチョウ					attraction
+33.57130	130.39007	福岡市上水道平尾浄水場跡								memorial
+33.57223	130.38940	シワコブサイチョウ					attraction
+33.57226	130.38948	シシオザル					attraction
+33.57228	130.38952	ビントロング					attraction
+33.57215	130.38959	ビルマニシキヘビ					attraction
+33.57231	130.38963	ベンガルヤマネコ					attraction
+33.57229	130.38966	カワウソ					attraction
+33.57232	130.38971	シロテテナガザル					attraction
+33.57234	130.38979	オランウータン					attraction
+33.57292	130.39028	ペンギン					attraction
+33.57343	130.38991	ゴリラの彫刻								memorial
+33.57329	130.38917	ニホンツキノワグマ					attraction
+33.57383	130.38994	チンパンジー					attraction
+33.57392	130.39011	マレーバク					attraction
+33.57409	130.39034	休憩所					attraction
+33.57422	130.39007	タテガミヤマアラシ					attraction
+33.57426	130.39022	バーバリーシープ					attraction
+33.57451	130.39032	休憩所					attraction
+33.57369	130.39032	旧ゴリラ舎					attraction
+33.57417	130.39040	キョン					attraction
+33.57466	130.38959	ニホンザル					attraction
+33.57326	130.38946	旧マレーグマ舎					attraction
+33.57436	130.39001	ダイアナモンキーブラックグエノン					attraction
+33.57210	130.38726	コウノトリ					attraction
+33.57198	130.38744	ツシマジカ					attraction
+33.57210	130.38760	ハヤブサ・フクロウ					attraction
+33.57209	130.38787	ライオン					attraction
+33.57209	130.38808	トラ					attraction
+33.57228	130.38790	コンドル・ワシ					attraction
+33.57231	130.38809	カンガルー					attraction
+33.57232	130.38821	エミュー					attraction
+33.57228	130.38831	ヒクイドリ					attraction
+33.57270	130.38936	アラビアオリックス					attraction
+33.57267	130.38690	カバ					attraction
+33.57283	130.38716	ウンピョウ					attraction
+33.57269	130.38848	インコ					attraction
+33.57250	130.38861	ヤギ					attraction
+33.57259	130.38900	クジャク					attraction
+33.57367	130.38493	南公園西展望台					viewpoint
+33.57727	130.38686	桜坂							station
+33.57953	130.38062	Foods bar			pub
+33.57897	130.37945	ブックオフ				books							11:00-20:00	福岡市	六本松	2	2	11
+33.57748	130.37808	ボンラパス トレゾ				supermarket
+33.57774	130.37812	ベツ・バラーレ12号			restaurant
+33.57769	130.37799	Graind'or+				bakery
+33.57771	130.37820	いっかく食堂			restaurant							regional;hambagu		福岡市		六本松4	2	1
+33.57753	130.37789	スターバックス			cafe							coffee_shop
+33.57745	130.37805	TSUTAYA				books							Mo-Su 09:00-22:00
+33.57815	130.37875	「青陵の泉」像								memorial
+33.57782	130.38003	Fusuku Coffee			cafe								07:00-18:00
+33.57872	130.37913	セブン-イレブン				convenience
+33.57776	130.37844	和光六本松青陵薬局			pharmacy
+33.57873	130.37987	ローソン				convenience							24/7
+33.57910	130.38238	アトリエてらた			restaurant								"Mo-Su,PH 12:00-15:00,17:00-01:00"
+33.57829	130.37756	吉野家	吉野家	吉野家	fast_food							beef_bowl
+33.57963	130.37880	縁側文庫				books							"Tu,Sa,Su 13:00-18:00, Fr 13:00-17:00"
+33.57844	130.37834	バーガーキング			fast_food							burger
+33.57753	130.37925	とんかつ　にしなか			restaurant
+33.57760	130.37928	-PASTA:glad-			restaurant							italian
+33.57755	130.37927	台所タカマチ			restaurant
+33.57772	130.37931	CAFE Canvas			cafe
+33.57814	130.37937	五鉄			pub
+33.57813	130.37935	ますます屋			pub
+33.57865	130.37806	おれんじきっど			pub
+33.57875	130.37812	岩瀬串店SUWARI			pub
+33.57892	130.37832	BAR モア			bar
+33.57889	130.37837	スナックさちこ			bar
+33.57898	130.37838	紅ね屋			pub
+33.57889	130.37840	てふてふ			bar
+33.57895	130.37840	フジスエ珈琲			cafe
+33.57895	130.37837	蛍茶屋			pub
+33.57889	130.37834	焼とり家族			pub
+33.57897	130.37835	Kitchen KUMA			pub
+33.57851	130.37810	ちゃりき			pub
+33.57849	130.37814	秀			pub
+33.57895	130.37750	喫茶こめや			cafe
+33.57895	130.37755	鉄板焼松村			restaurant
+33.57882	130.37764	您好! 朋友			restaurant							chinese
+33.57841	130.37815	サーティワンアイスクリーム			ice_cream
+33.57741	130.37983	一天門			restaurant							ramen
+33.57803	130.37968	東筑軒			restaurant
+33.57854	130.37835	食堂　お菜			restaurant
+33.57837	130.38755	セブン-イレブン				convenience
+33.57819	130.38974	Taco Yaki Stand			fast_food
+33.57260	130.39169	Fukuoka Japan Temple			place_of_worship
+33.57135	130.39176	展望台カフェ			cafe
+33.57443	130.39054	ツシマヤマネコ					attraction
+33.57426	130.39087	ホンドタヌキ					attraction
+33.57408	130.39111	シロサイ					attraction
+33.57400	130.39053	インコ					attraction
+33.57386	130.39083	ダチョウ					attraction
+33.57376	130.39089	シマウマ					attraction
+33.57363	130.39057	フラミンゴ					attraction
+33.57442	130.39064	ツシマテン					attraction
+33.57102	130.39142	芝生広場					attraction
+33.57124	130.39090	針葉樹林園					attraction
+33.57090	130.39198	広葉樹園					attraction
+33.57102	130.39075	水生植物園					attraction
+33.57426	130.39096	ニホンイノシシ					attraction
+33.57426	130.39082	ホンドテン					attraction
+33.57434	130.39355	Cacao Romance			cafe
+33.57691	130.39603	サークルプレイス						park					24/7
+33.57706	130.39601	浄水の丘						park
+33.57361	130.39061	カワウ					attraction
+33.57427	130.39092	ホンドギツネ					attraction
+33.57293	130.39083	Gift Shop Petit Monde				gift
+33.57302	130.39090	Café Rassembler			cafe
+33.57538	130.39549	Trente Trois				bakery							Th-Sa 12:00-16:00; Su 11:00-15:00
+33.57182	130.39997	Ishimura				bakery							Mo-Su 09:00-21:00
+33.57643	130.40321	ローソン				convenience
+33.57593	130.40071	博多水たき発祥の店 水月			restaurant							japanese;chicken;fine_dining	Mo-Su 17:00-22:00
+33.57557	130.40237	ウエスト　うどん			restaurant							noodle	24/7
+33.57227	130.39977	ローソン				convenience
+33.57694	130.39824	モモトセ			restaurant													平尾3-19-20
+33.57595	130.40267	麺や麟道			restaurant							ramen	"Mo,We-Su 11:00-14:00,16:00-17:15; Tu off"
+33.57716	130.40169	うどんこまる			restaurant								"11:30-15:00,17:00-21:00"
+33.57907	130.39583	Trip			bar
+33.57931	130.39548	The Roots				bakery							"Mo-Su,PH 09:00-19:00; Mo off"			薬院4	18	7
+33.57826	130.39330	ローソン				convenience							24/7
+33.57831	130.39597	REC coffee			cafe									福岡市	浄水通	４−１３−６０
+33.57751	130.40050	Abeki			cafe							coffee_shop
+33.57825	130.39984	とどろき酒店薬院stand!			restaurant
+33.57826	130.39802	セブン-イレブン				convenience
+33.57890	130.39961	うなぎ処　山道			restaurant							japanese
+33.57806	130.39984	鉄板屋ばさろ			restaurant
+33.57945	130.39884	キッチン夢や			restaurant							japanese;teishoku	"Mo-Su 11:00-15:30,17:00-20:30"
+33.57815	130.39965	くだものだもん			cafe
+33.57982	130.39822	餃子のテムジン			restaurant							chinese
+33.57966	130.39798	調剤薬局ツルハドラッグ			pharmacy								Mo-Fr 09:00-17:45
+33.57953	130.39805	ツルハドラッグ			pharmacy								Mo-Su 09:00-22:00
+33.57789	130.39956	焼鳥高宮			pub
+33.57787	130.39954	キングコングダイナー			bar
+33.57776	130.40014	メグスナ			bar
+33.57751	130.40046	ひげから			pub
+33.57791	130.39909	うなぎ処山道			restaurant							japanese;eel
+33.57812	130.39994	サムギョプサル 韓国料理小さな韓国あぷろ薬院店			restaurant							korean	Mo-Su 17:00-24:00	中央区	薬院	3	7	27
+33.57511	130.40359	まるげん			restaurant							ramen
+33.57398	130.40597	西鉄平尾							station
+33.57647	130.40462	宇賀神社			place_of_worship
+33.57536	130.40383	Beer & Wine ドードー			pub
+33.57528	130.40376	BOTTEGA MI:NO			restaurant							italian
+33.57610	130.41435	セブン-イレブン				convenience
+33.57202	130.41543	OGHA Pharmacy			pharmacy
+33.57310	130.41443	くら寿司			fast_food							sushi	Mo-Su 11:00-23:59
+33.57588	130.41149	パンジャビ			restaurant							indian
+33.57709	130.41109	ファミリーマート				convenience
+33.57303	130.41450	アガペ			pharmacy
+33.57346	130.41376	あけぼの薬局			pharmacy
+33.57564	130.41178	かに本家			restaurant							seafood;japanese
+33.57736	130.41646	セブン-イレブン				convenience
+33.57695	130.41339	麺処eight			restaurant							ramen	"11:00-14:30,17:00-21:00"
+33.57726	130.41259	ドラッグイレブン			pharmacy
+33.57667	130.41144	田中田			restaurant							japanese		福岡市		清川三丁目	16	19
+33.57595	130.41331	バソキ屋			restaurant							ramen
+33.57801	130.40953	ローソン				convenience
+33.57889	130.40818	酒の屋すずろ			pub
+33.57834	130.40535	白金茶房			cafe								Mo-Fr 10:00-17:00; Sa-Su 08:00-17:00
+33.57982	130.40816	Reflex			bar									Fukuoka City
+33.57913	130.40558	桃川菓子店				confectionery												白金1-6-3
+33.57839	130.40573	和食 並木屋			pub								Mo-Sa 18:00-24:00; Su off				福岡市中央区白金	1-1-19
+33.57805	130.40572	area coffie			cafe							coffee_shop	"Mo,We-Su 12:00-22:00; Tu off"
+33.57838	130.40524	白金中華　星期菜			restaurant							chinese
+33.57830	130.40521	永野酒店			pub
+33.57822	130.40514	創作フレンチ　Watahan			restaurant							french
+33.57971	130.40569	Pizzeria Grande			restaurant							pizza
+33.57791	130.40610	ファミリーマート				convenience
+33.57897	130.40888	JWT cafe			cafe							coffee_shop
+33.57828	130.40504	Momidare Yakiniku Shishiro Shirogane			restaurant							barbecue
+33.57919	130.40650	ローソン				convenience
+33.57746	130.40649	Coffee and Up			cafe								Mo-Su 08:00-18:00
+33.57261	130.42212	福福			restaurant							japanese
+33.57639	130.41959	サニー				supermarket
+33.57143	130.42368	セブン-イレブン				convenience
+33.57576	130.42909	キャンドゥ				variety_store
+33.57486	130.42764	マナカマナ			restaurant							indian	Tu-Su 11:00-22:30
+33.57946	130.42045	ビリヤード＆ダーツ・バー			bar
+33.57775	130.41840	Haneuo			pub
+33.57966	130.41680	ドラッグセガミ				chemist							Mo-Su 10:00-21:00
+33.57943	130.41963	ローソン				convenience
+33.57974	130.41674	かどや食堂			restaurant								Mo-Sa 09:00-18:00
+33.57913	130.41915	ミスターマックス				supermarket							24/7
+33.57839	130.41800	中華そば さくら			restaurant							ramen
+33.57913	130.41943	モスバーガー			fast_food
+33.57597	130.43465	ドラッグ・ストア			pharmacy
+33.57712	130.43035	ほっともっと			fast_food							japanese
+33.57684	130.42999	ラーメン鷹味屋			restaurant							ramen
+33.57692	130.43011	てっちゃん博多餃子			restaurant
+33.57695	130.43013	スリランカレストラン			restaurant
+33.57702	130.43021	舌舞　餃子			restaurant							chinese
+33.57727	130.43053	あげてん家			restaurant
+33.57703	130.43227	一膳や			restaurant
+33.57569	130.43614	セブン-イレブン				convenience
+33.57693	130.43608	ドン・キホーテ				variety_store							Mo-Su 09:00-03:00	福岡市		東光寺町２丁目	6	40
+33.57300	130.43815	マクドナルド			fast_food							burger	24/7
+33.57529	130.43645	吉野家	吉野家	吉野家	fast_food							beef_bowl
+33.57413	130.44022	サイゼリヤ			restaurant							italian	10:00-23:00	福岡市	東那珂	1	14	46
+33.57418	130.43956	ルミエール				supermarket
+33.57393	130.43971	ミスタードーナツ			fast_food							donut	Mo-Su 09:00-22:00
+33.57489	130.44259	ドラッグストア モリ				convenience
+33.57474	130.43760	かつや		吉豚屋	fast_food							fried_food	Mo-Su 10:30-23:30
+33.57785	130.43491	ローソン				convenience
+33.57750	130.43082	蘭州拉麺			restaurant
+33.57771	130.43108	18ラーメン 博多駅南店			restaurant							ramen
+33.57495	130.44595	セブン-イレブン				convenience
+33.55227	130.37621	ドラッグイレブン				chemist
+33.55238	130.37661	すき家			fast_food							beef_bowl
+33.55213	130.37512	マクドナルド			fast_food							burger
+33.55036	130.38917	焼肉精香園			restaurant							beef
+33.55218	130.37913	サニー				supermarket
+33.55277	130.37787	ファミリーマート				convenience
+33.55252	130.38022	黒田屋			restaurant
+33.55759	130.37909	Patisserie Bon				pastry
+33.55290	130.37990	麹カフェ レッドクローバー			cafe
+33.55572	130.37860	長尾センタープラザ				mall
+33.55153	130.38074	島廻公園						park
+33.55450	130.37900	リサイクルマート片江店				second_hand
+33.55525	130.38166	下長尾中央公園						park
+33.55332	130.38791	ロイヤルホスト			restaurant							japanese;italian;french
+33.55328	130.38830	ミスタードーナツ			fast_food							donut
+33.55287	130.38838	AOKI				clothes
+33.55335	130.39037	吉野家		吉野家	fast_food							beef_bowl
+33.55755	130.38705	サニー				supermarket
+33.55732	130.38497	ハローデイ				supermarket
+33.55302	130.38924	福神茶楼カフェ			cafe
+33.55720	130.38536	大賀薬局			pharmacy
+33.55432	130.38759	セブン-イレブン				convenience
+33.55299	130.39015	ほっともっと			fast_food							japanese
+33.55330	130.38946	レザン				bakery
+33.55145	130.38808	カフェファディーズ				supermarket
+33.55223	130.38855	キッチンよい一日			restaurant
+33.56055	130.37551	マックスバリュ				supermarket
+33.56278	130.37633	友泉亭公園						park					Mo off; Tu-Su 09:00-17:00
+33.55850	130.37710	スシロー		壽司郎	fast_food							sushi
+33.56502	130.37691	イオンスタイル笹丘				supermarket
+33.55827	130.38310	ほっかほっか亭			fast_food							japanese
+33.55867	130.38323	コスモス			pharmacy
+33.55954	130.38050	セブン-イレブン				convenience
+33.55793	130.37834	ローソン				convenience
+33.56037	130.38005	下長尾北公園						park
+33.56062	130.37919	ユニクロ				clothes
+33.56192	130.37896	ヤマダ電機				electronics
+33.56238	130.37900	ヤマダ電機				electronics
+33.56263	130.37846	リンガーハット			restaurant							japanese
+33.56210	130.38846	小笹南公園						park
+33.56104	130.38865	かめ公園						park
+33.57049	130.39122	福岡市植物園					theme_park	garden
+33.56888	130.37794	ドラッグセイムス			pharmacy
+33.56554	130.37818	モスバーガー			fast_food							burger
+33.57053	130.37958	輝国公園						park
+33.56807	130.37835	セブン-イレブン				convenience
+33.56593	130.38982	小笹公園						park
+33.56748	130.38659	小笹中央公園						park
+33.56484	130.38976	マルキョウ				supermarket
+33.56467	130.38601	小笹1号公園						park
+33.55108	130.39908	長住北公園						park
+33.55049	130.39308	鹿助公園						park
+33.55302	130.39230	ファミリーマート				convenience
+33.55296	130.39583	かっぱ寿司			fast_food							sushi
+33.55544	130.39655	セブン-イレブン				convenience							"PH,Mo-Su 00:00-24:00"
+33.55575	130.39623	焼肉ヌルボン庵			restaurant
+33.55340	130.39192	焼肉ヌルボン　ガーデン			restaurant
+33.55342	130.39067	セブン-イレブン				convenience
+33.55285	130.39671	ぶたまん屋さん				deli
+33.55336	130.39272	博多焼肉　うしお			restaurant
+33.55307	130.39276	麹屋			restaurant
+33.55726	130.40322	ジョイフル			restaurant							western
+33.55744	130.40279	ファミリーマート				convenience
+33.55327	130.40055	ブックオフ				books
+33.55678	130.40045	ローソン				convenience
+33.55702	130.40287	東京靴流通センター				shoes
+33.55359	130.40264	金龍			restaurant							noodle
+33.55342	130.40336	長住うどん			restaurant							noodle
+33.55381	130.39981	ドラッグストアモリ 長丘店			pharmacy
+33.55125	130.40749	柳河内公園						park
+33.55426	130.40585	野間大池公園						park
+33.55559	130.40638	マクドナルド			fast_food							burger
+33.55539	130.40620	リンガーハット			restaurant							japanese
+33.55517	130.40595	濱かつ			restaurant
+33.55612	130.40906	セブン-イレブン				convenience
+33.55596	130.40856	さとう薬局			pharmacy
+33.55734	130.41571	セブン-イレブン				convenience
+33.55668	130.41045	グリーンコープ				supermarket
+33.55383	130.41255	若久4号公園						park
+33.57009	130.39174	Rose Garden						garden
+33.56809	130.39516	平尾大池公園						park
+33.56635	130.39309	セブン-イレブン				convenience
+33.56569	130.39076	小笹緑地						park
+33.57065	130.40076	ファミリーマート				convenience
+33.56935	130.39730	makii				supermarket							24/7	福岡市
+33.56323	130.40923	fattoria da Cosimo			restaurant							coffee_shop		fukuoka	takamiya	4	14	6
+33.56055	130.41359	サニー				supermarket							24/7	福岡県福岡市南区野間3-10-30
+33.55856	130.41129	セブン-イレブン				convenience								福岡市南区				1-1
+33.55821	130.41126	サーティワンアイスクリーム			ice_cream							ice_cream
+33.55786	130.41090	マツモトキヨシ			pharmacy
+33.55977	130.41277	台湾飯店			restaurant							chinese
+33.55940	130.41259	焼肉　梨翔			restaurant
+33.56364	130.41505	BOLDEN			cafe
+33.57072	130.40728	moropain			restaurant							bakery		fukuoka	takamiya	1	17	5
+33.56825	130.41548	磐瀬公園						park
+33.56767	130.41428	セブン-イレブン				convenience
+33.56440	130.41598	まつの			restaurant
+33.56481	130.41587	松葉屋				stationery
+33.56638	130.41601	ラーメン　はや川			restaurant							ramen		fukuoka	tamakawa	11
+33.55723	130.41906	筑紫丘中央公園						park
+33.55647	130.41824	筑紫丘公園						park
+33.55693	130.42876	haguru cafe			restaurant							curry
+33.55640	130.42805	マックスバリュエクスプレス大橋店				supermarket								福岡市	大橋	1	27	8
+33.55711	130.42741	凛家			restaurant							japanese
+33.55716	130.42731	どんたく			restaurant							japanese
+33.55445	130.42860	ネパール・インド料理レストラン　マカル			restaurant							indian
+33.55657	130.42709	タイ屋台料理＆ヌードルオシャ			restaurant							thai
+33.55685	130.42681	や台ずし　大橋駅西口町			restaurant							japanese
+33.55761	130.42581	ローソン				convenience							24/7	福岡市	大橋	1丁目	20	24
+33.55715	130.42831	スタミナ鉄板　蜃気楼			restaurant							鉄板	"11:00-14:00,17:00-01:00"	福岡市	大橋	1	11	6
+33.55645	130.42879	ちゃんぽん亭　コシキ　大橋店			restaurant							noodle	"11:30-15:00,17:00-22:00"	福岡市	大橋	2	13	9
+33.55040	130.44140	井尻公園						park
+33.55058	130.43884	ローソン				convenience								福岡市南区				14-2
+33.55531	130.43096	セブン-イレブン				convenience
+33.55692	130.43087	大橋東公園						park
+33.55661	130.43081	大橋西公園						park
+33.55635	130.43312	大橋1号公園						park						Fukuokasi	大橋団地
+33.55706	130.43482	高木公園						park					24/7
+33.55159	130.43870	セブン-イレブン				convenience								福岡市南区				10-20
+33.55625	130.43718	ローソン				convenience
+33.55580	130.44151	宮竹公園						park
+33.55660	130.44013	井尻小公園						park
+33.55625	130.44052	井尻1丁目公園						park					24/7
+33.56061	130.42197	ケンタッキーフライドチキン			fast_food							chicken
+33.56275	130.42220	パンや日乃光			restaurant							bread
+33.56169	130.42107	セブン-イレブン				convenience
+33.56385	130.42362	ロイヤルホスト			restaurant							japanese;italian;french
+33.56027	130.42799	ココス			restaurant							western;japanese
+33.55914	130.42497	ブックオフ				books							10:00-21:30	福岡市	大橋	1	17	1
+33.56038	130.42683	リンガーハット			restaurant							japanese
+33.56196	130.42458	やま中			restaurant
+33.55835	130.42850	一九ラーメン 大橋本店			restaurant							ramen	We-Mo 11:30-22:00	福岡市	大橋	1	4-15
+33.55798	130.42572	ニパチ大橋店			restaurant							pizza;chicken;japanese;drinking	Mo-Su 17:00-23:00
+33.56217	130.42847	セブン-イレブン				convenience
+33.55882	130.42553	やよい軒			restaurant							japanese		福岡市	大橋	1	16	1
+33.55797	130.42621	ごっつ本店			pub										大橋	1	14	11
+33.56401	130.42617	一風堂		一風堂	restaurant							ramen
+33.55794	130.42748	ちゃってん			restaurant							japanese
+33.55785	130.42764	ミニストップ				convenience
+33.55900	130.42517	快活CLUB　福岡大橋駅西口町			cafe
+33.55850	130.42721	炭でやくばい			restaurant							焼肉	"11:30-15:00 ""ランチ"",17:00-24:00 ""ディナー"""	福岡市	大橋	1	8-8
+33.57059	130.42256	清水中央公園						park						福岡市
+33.56861	130.41776	AOKI				clothes
+33.56982	130.41931	セブン-イレブン				convenience
+33.56769	130.41801	ファミリーマート				convenience
+33.56683	130.42047	ローソン				convenience
+33.56958	130.41993	焼肉きんぐ			restaurant							japanese
+33.56598	130.42495	塩原中央公園						park
+33.57018	130.42383	ファミリーマート				convenience
+33.56806	130.42588	Tometeba			restaurant							chicken;motsumabe
+33.56752	130.42691	Hokahokatei			restaurant							bentou
+33.56460	130.42677	ユニフォームのチヨダ 別館				clothes								福岡市	塩原	3	10-26
+33.56614	130.42820	bukukkabakery			restaurant							sandwich
+33.56162	130.43596	くら寿司			fast_food							sushi	11:00-23:00	福岡市	高木	1	9	9
+33.56099	130.44071	五十川公園						park
+33.56865	130.43554	那珂中央公園						park
+33.56918	130.43184	にしてつストア				supermarket
+33.56561	130.43178	塩原公園						park						福岡市	塩原	1	26
+33.56678	130.43059	正屋・5Cafe			cafe									福岡市	塩原	1	14-4
+33.56665	130.44083	セブン-イレブン				convenience
+33.56698	130.44170	コスモス				supermarket
+33.55094	130.44338	麺屋じゃらじゃら堂			restaurant							noodle		福岡市	井尻	4丁目	2	49
+33.55012	130.44317	インド＆ネパールレストランTHAMEL BAZZAAR			restaurant							curry	11:00-23:00	福岡市南区	井尻	4丁目	2番	40号
+33.55612	130.44926	親水溜池 (諸岡池)						park
+33.55118	130.44399	マックスバリュエクスプレス				supermarket							09:00-24:00	福岡市南区	井尻	4	1	32
+33.55126	130.44565	マルキョウ 井尻店				supermarket							Mo-Su 09:30-22:30
+33.55219	130.44922	ローソン				convenience								福岡市南区		井尻三丁目	18	15
+33.55413	130.44556	牟田原中公園						park
+33.55236	130.44658	ラーメンてんてん			restaurant							ramen	11:30-22:00	福岡市南区	井尻	3	14	33
+33.55181	130.44729	菓子工房ドワーフ			restaurant							dessert	10:00-20:00	福岡市南区	井尻	3	14	12
+33.55508	130.44321	アーベインルネス井尻公園						park					24/7
+33.55312	130.44445	Laalteen Restaurant			restaurant							curry;ナン	11:00-23:00	福岡市南区	井尻	2丁目	49	31
+33.56139	130.44673	ミニストップ				convenience
+33.56076	130.44742	フタタ				clothes
+33.57128	130.44459	御笠川浄化センター 屋上広場						park
+33.56504	130.44490	セブン-イレブン				convenience
+33.56471	130.44627	マルショク				supermarket
+33.56587	130.44810	板付中央公園						park
+33.57435	130.37703	野球工房M				sports
+33.57415	130.37651	サニー梅光園店				supermarket							24/7
+33.57623	130.37741	六本松公園						park
+33.57915	130.37683	六本松2号公園						park
+33.57530	130.37988	セブン-イレブン				convenience
+33.57402	130.38025	谷公園						park
+33.57276	130.38300	Hilltop resort Fukuoka					hotel
+33.57538	130.38287	谷緑地						park
+33.57255	130.38769	動物科学館					museum
+33.57326	130.38901	福岡市動植物園					zoo
+33.57843	130.37920	コメダ珈琲店			cafe							coffee_shop	"Mo-Su,PH 07:00-23:00"
+33.57361	130.39290	浄水緑地						park
+33.57656	130.39566	ガーデンシティ芝生広場						park					Mo-Su 10:00-20:00
+33.57696	130.39462	浄水通り公園						park
+33.57180	130.39768	平尾山荘						park
+33.57662	130.39702	ガーデンシティ遊歩道出入口						park
+33.57888	130.39363	KKRホテル博多					hotel
+33.57959	130.39313	マクドナルド			fast_food							burger
+33.57768	130.39555	ガーデンシティ施設棟			cafe							coffee_shop	Mo-Su 09:00-21:00
+33.57970	130.39588	セブン-イレブン				convenience
+33.57887	130.39920	薬院公園						park
+33.57910	130.39805	セブン-イレブン				convenience							24/7
+33.57513	130.40955	ウエスト　うどん			restaurant							noodle
+33.57534	130.40864	吉野家	吉野家	吉野家	fast_food							beef_bowl
+33.57521	130.40791	セブン-イレブン				convenience
+33.57492	130.40654	ロイヤルホスト			restaurant							japanese;italian;french
+33.57308	130.40583	ファミリーマート				convenience
+33.57489	130.40835	ウエスト			restaurant							japanese;udon	24/7	fukuoka	nanokawa	2	5	1
+33.57357	130.40866	堀川公園						park
+33.57650	130.40498	一本木公園						park
+33.57365	130.40516	TSUBAME DONUT			cafe							coffee_shop
+33.57119	130.40752	CHOCOLATE BAR			cafe
+33.57693	130.40845	cotty			cafe
+33.57395	130.40538	スタミナ鉄板　博多アイアンマン平尾店			restaurant							barbecue	"Mo-Su 11:30-14:00, 18:00-22:45"	福岡市	平尾	2丁目	4番地
+33.57646	130.40404	セブン-イレブン				convenience
+33.57467	130.40761	ココカラファイン			pharmacy
+33.57487	130.41239	博多拉担麺まるたん			restaurant							ramen
+33.57483	130.41246	一蘭			restaurant							ramen
+33.57442	130.41344	セブン-イレブン				convenience
+33.57372	130.41337	マクドナルド			fast_food							burger
+33.57148	130.41524	ファミリーマート				convenience
+33.57620	130.41468	はかたや			restaurant							noodle
+33.57245	130.41100	ミニストップ				convenience
+33.57265	130.41632	ファミリーマート				convenience
+33.57322	130.41184	大楠公園						park
+33.57361	130.41639	大楠1号公園						park
+33.57325	130.41455	"Kura Zushi, Ogusu"			restaurant							sushi
+33.57259	130.41529	マクドナルド			fast_food							burger
+33.57553	130.41681	永楽公園						park
+33.57462	130.40989	サニー				supermarket
+33.57864	130.40682	GOOD UP COFFEE			cafe							coffee_shop
+33.57818	130.41256	清川公園						park
+33.57439	130.42026	Tendai Park						park
+33.57645	130.42069	friday plus			restaurant							japanese
+33.57562	130.42811	すき家			fast_food							beef_bowl
+33.57581	130.42919	ドラッグイレブン 竹下店				chemist
+33.57270	130.42627	セブン-イレブン				convenience
+33.57210	130.42901	セブン-イレブン				convenience
+33.57785	130.42124	美野島公園						park
+33.58032	130.42040	東領公園						park
+33.57882	130.42160	ファミリーマート				convenience
+33.57966	130.42205	博多駅南公園						park						福岡市博多区	博多駅南	3丁目27
+33.57805	130.42637	比恵遺跡跡						park
+33.57825	130.42810	春住中公園						park						博多区		5丁目	5
+33.57619	130.43578	はかたや			restaurant
+33.57696	130.43164	レッドキャベツ				supermarket
+33.57428	130.43988	フォレオ				mall							10:00-23:00	福岡市	東那珂	1	14	46
+33.57685	130.43601	コマーシャルモール博多				mall								福岡市		東光寺町２丁目	6	40
+33.57735	130.43252	ファミリーマート				convenience
+33.57810	130.43609	扇町公園						park
+33.57798	130.43155	ローソン				convenience
+33.57835	130.43186	スシロー		壽司郎	fast_food							sushi
+33.57859	130.43217	しゃぶ葉			restaurant							buffet
+33.57795	130.43169	福岡ユースホステル					hostel
+33.57861	130.43431	モスバーガー			fast_food							burger
+33.57592	130.44304	コメダ珈琲店福岡東那珂店			cafe							coffee_shop
+33.57815	130.44549	魁龍			restaurant							ramen
+33.57843	130.44810	雀居須賀神社			place_of_worship
+33.57282	130.38962	南公園						park

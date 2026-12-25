@@ -1,0 +1,171 @@
+32.78423	130.67800	ケンタッキーフライドチキン			fast_food							chicken
+32.78429	130.67590	龍角寺の石碑								memorial
+32.78384	130.67693	田崎市場開場50周年記念碑								memorial
+32.78356	130.67730	木村のあられ			marketplace
+32.78280	130.67730	Hanmen（カレーハウス）			restaurant
+32.78267	130.67755	株式会社サカモト			marketplace
+32.78192	130.67695	大海水産			marketplace
+32.78397	130.67808	味千拉麵			restaurant							noodle	Mo-Su 11:00-22:00
+32.78355	130.67840	ダイソー イオンタウン熊本田崎店				supermarket							Mo-Su 09:00-21:00					380
+32.77076	130.69335	かつや		吉豚屋	fast_food							fried_food
+32.77545	130.67934	ザ・ビッグエクスプレス 新土河原店				supermarket							Mo-Su 09:00-23:00					２−２０
+32.77569	130.68055	すき家 熊本野中店			fast_food							beef_bowl	Mo-Su 04:00-03:00					6-12
+32.77398	130.69023	蓮台寺			place_of_worship
+32.78438	130.67895	やよい軒 熊本田崎店			restaurant							japanese	Mo-Su 10:00-23:00					80-17
+32.78412	130.68338	ドラッグストアコスモス 田崎店				supermarket							Mo-Su 10:00-21:00					1-7
+32.78400	130.68268	TSUTAYA 田崎店				books							Mo-Su 09:00-23:00					340-23
+32.78370	130.68873	ジョイフル 二本木店			restaurant							japanese	24/7					515-2
+32.78333	130.68885	らーめん食堂 ろくの家 熊本二本木店			restaurant							ramen	Mo-Su 11:00-22:00					7-23
+32.77138	130.69766	嘆き								memorial
+32.77658	130.69625	ラーメン一風堂			restaurant							noodle	Mo-Su 11:00-21:00
+32.77316	130.69308	うな専			restaurant
+32.77241	130.69477	金龍			restaurant							ramen
+32.77648	130.69560	GU				clothes
+32.77987	130.69768	しまむら				clothes
+32.78057	130.69758	ゴルフ5 熊本十禅寺店				sports
+32.77853	130.69533	農道改修記念碑								memorial
+32.78423	130.69710	米乃家			restaurant							barbecue
+32.78205	130.69865	新聞博物館					museum
+32.79048	130.67195	お菓子のあさい				pastry
+32.78472	130.67395	Seria				variety_store
+32.78480	130.67956	リンガーハット 熊本田崎店			restaurant							japanese	Mo-Su 10:30-23:00					21-13
+32.78488	130.68073	ほっともっと 田崎店			restaurant							japanese	Mo-Su 09:00-22:00					19-43
+32.78955	130.68856	ミスタードーナツ			fast_food							donut
+32.79032	130.68897	熊本							station
+32.78611	130.69180	熊本ラーメン　黒亭		黑亭拉麵	restaurant							ramen	Mo-Su 10:30-20:30; Th off
+32.78976	130.68795	キャンドゥ				variety_store
+32.78568	130.68791	スーパーキッド				supermarket
+32.79077	130.69162	ホテルルートイン熊本駅前					hotel
+32.78839	130.69031	licht coffee & cakes			cafe								Fr-We 07:30-18:30
+32.78731	130.68995	黒龍紅ラーメン			restaurant								"Mo-Sa 11:00-14:00,17:00-24:00"
+32.79050	130.68852	ファミリーマート				convenience
+32.79013	130.68908	スターバックス			cafe							coffee_shop
+32.79007	130.69177	石塘堰								memorial
+32.79013	130.69166	石塘堰								memorial
+32.78856	130.68878	味千拉麵			restaurant							noodle	Mo-Su 10:00-20:00
+32.78966	130.68821	天外天			restaurant							noodle	Mo-Su 11:00-22:00
+32.78985	130.68798	桂花ラーメン			restaurant							noodle	Mo-Su 11:00-21:30
+32.79041	130.68862	熊本							station
+32.78942	130.68907	ハンズビー				variety_store								熊本市	春日	3丁目	15	26
+32.78605	130.68967	ホテル五番館					hotel
+32.79418	130.68047	万日山									peak
+32.79659	130.68634	花岡山									peak
+32.79297	130.69165	北岡神社			place_of_worship
+32.79102	130.68973	ビックカメラ				electronics
+32.78818	130.69694	園田神社								monument
+32.78923	130.69471	Your Room 熊本駅					hotel
+32.79532	130.69831	かんかん			restaurant
+32.79362	130.69457	細工町薬局			pharmacy
+32.79717	130.69745	朝日ごふく薬局			pharmacy
+32.79647	130.69610	源ZO-NE			restaurant							japanese
+32.79656	130.69891	セブン-イレブン				convenience
+32.79333	130.69864	殿下石								memorial
+32.79679	130.69919	つけ麺　炎馬			restaurant							noodle	"Tu-Sa 11:30-14:30,18:00-21:30"
+32.79535	130.69901	スーパーホテル 熊本商工会議所前					hotel
+32.80154	130.69108	横手小学校跡								memorial
+32.80887	130.68055	石神山									peak
+32.80973	130.68607	島田美術館					museum
+32.79877	130.69815	Dyeing and Hostel Nakashimaya (中島屋)					hostel
+32.80283	130.69677	ローソン				convenience
+32.79915	130.69963	船場橋					attraction
+32.79770	130.69853	船場神社之碑								memorial
+32.79869	130.69909	T's Barista School x Coffee Shop			cafe								Mo-Su 07:30-18:00
+32.80658	130.69515	Seven Eleven				convenience
+32.80440	130.69664	Seven Eleven				convenience
+32.80862	130.69934	熊本市立熊本博物館					museum
+32.81702	130.68882	Honmyoji			place_of_worship
+32.81698	130.68713	Minshuku Hiroshimaya			restaurant
+32.81788	130.68413	Kato Kiyomasa								monument
+32.81720	130.68672	本妙寺			place_of_worship
+32.81781	130.69924	上熊本							station
+32.81831	130.69942	ブックオフ				books							09:30-20:30	熊本市	上熊本	2	18	1
+32.81841	130.69989	上熊本							station
+32.77641	130.67253	しまむら				clothes
+32.77369	130.67715	教恩寺			place_of_worship
+32.78268	130.67266	ブックオフ				books							10:00-21:00	熊本市	上代	1	21	10
+32.78145	130.67371	セブン-イレブン				convenience
+32.78087	130.67355	ココス 熊本上代店			restaurant							western;japanese	Mo-Su 10:00-00:00					2-7
+32.78408	130.67797	コメダ珈琲店			cafe							coffee_shop
+32.78375	130.67836	イオン				supermarket
+32.78403	130.67754	殿さま蓮根			restaurant
+32.78303	130.67756	馬刺し　三協グループ			restaurant							regional
+32.77841	130.67445	グループホーム響き上代			place_of_worship
+32.77133	130.69784	BABY FACE Planet's 熊本けやき通り店			restaurant
+32.77542	130.67977	ジョイフル 熊本新土河原店			restaurant							japanese	24/7					2-53
+32.77434	130.68010	コスモス				chemist
+32.77513	130.68017	ファミリーマート				convenience
+32.77596	130.67968	セブン-イレブン				convenience
+32.77487	130.68399	蓮台寺公園						park
+32.77567	130.68388	蓮台寺公園						park
+32.77195	130.68867	八反公園						park
+32.77697	130.69613	ローソン				convenience							24/7
+32.77569	130.69681	ユニクロ				clothes
+32.77452	130.69271	平田　毘沙門天堂			place_of_worship
+32.77443	130.69295	平田町公園						park
+32.78003	130.69861	ケーズデンキ				electronics
+32.78020	130.69825	ショッピングモールさくらの森 十禅寺				mall
+32.77405	130.69836	平田2丁目公園						park
+32.78435	130.69874	さわき			restaurant							ramen	Mo-Su 11:00-22:00; We off
+32.78215	130.69535	世安公園						park
+32.78249	130.69727	ピザポケット			fast_food							pizza
+32.78289	130.69738	ゴルフつるや				sports
+32.78321	130.69746	セブン-イレブン				convenience							24/7
+32.77863	130.69515	焼き鳥炭屋			pub							chicken
+32.77839	130.69298	日吉神社			place_of_worship
+32.78205	130.69724	ウエスト			fast_food							noodle:udon	24/7
+32.78418	130.69987	スシロー		壽司郎	fast_food							sushi	"Mo-Fr 11:00-23:00; Sa-Su,PH 10:30-23:00"
+32.78483	130.67423	コープ				supermarket
+32.78496	130.67677	ヤマダデンキ Tecc LIFE SELECT 熊本春日店				electronics							Mo-Su 10:00-21:00					25-40
+32.81052	130.67968	石神山公園						park
+32.78830	130.68920	東横イン					hotel
+32.79093	130.69059	ザ・ニューホテル熊本					hotel
+32.79312	130.68726	セブン-イレブン				convenience
+32.79652	130.68594	仏舎利塔			place_of_worship					monument
+32.79282	130.68774	春日神社			place_of_worship
+32.78482	130.69498	世安神社			place_of_worship
+32.78479	130.69485	無漏寺			place_of_worship
+32.79026	130.69917	デイリーヤマザキ				convenience
+32.79350	130.69669	熊本全日空ホテル ニュースカイ					hotel
+32.79438	130.69539	教厳寺			place_of_worship
+32.79462	130.69570	西流寺			place_of_worship
+32.79658	130.69654	正龍寺			place_of_worship
+32.79691	130.69674	心光寺			place_of_worship
+32.79721	130.69505	西福寺			place_of_worship
+32.79628	130.69507	松音寺			place_of_worship
+32.79577	130.69522	明教寺			place_of_worship
+32.79549	130.69508	西顕寺			place_of_worship
+32.79535	130.69493	浄影寺			place_of_worship
+32.79583	130.69480	西光寺			place_of_worship
+32.79573	130.69412	聖光寺			place_of_worship
+32.79512	130.69427	阿弥陀寺			place_of_worship
+32.79433	130.69389	宗禅寺			place_of_worship
+32.79356	130.69514	普賢寺			place_of_worship
+32.79630	130.69699	ごふく薬局			pharmacy
+32.79598	130.69784	Kish Cafe			cafe
+32.79695	130.69569	和久田			restaurant							japanese	"Mo-Su 11:30-14:00,Mo-Su 18:00-22:00"	熊本市	細工町	1	38	1
+32.79679	130.69613	セブン-イレブン				convenience
+32.80386	130.69093	イワサキエース島崎店				supermarket
+32.80224	130.68914	ローソン				convenience
+32.80194	130.69018	セブン-イレブン				convenience
+32.80123	130.68705	ほっともっと			fast_food							japanese
+32.80064	130.68806	コスモス				chemist
+32.80200	130.68631	四方池公園						park
+32.81034	130.69135	島崎2丁目公園						park
+32.80907	130.69177	ゆめマート島崎店				supermarket							09:00-22:00	熊本市	島崎	2	12-1
+32.80700	130.68352	セブンイレブン				convenience
+32.80341	130.69390	島崎1丁目公園						park
+32.79762	130.69666	珈琲回廊			cafe								"Mo-Su,PH 09:00-17:00"
+32.79840	130.69362	下馬神社			place_of_worship
+32.79812	130.69347	セブン-イレブン				convenience
+32.80327	130.69942	ファミリーマート				convenience
+32.80150	130.69920	古城堀端公園						park
+32.79773	130.69857	船場菅原神社			place_of_worship
+32.80954	130.69803	三の丸公園						park
+32.80862	130.69588	ファミリーマート				convenience
+32.80719	130.69539	段山公園						park
+32.80717	130.69444	コスモス				chemist
+32.80944	130.69964	旧細川刑部邸 (Hosokawa Gyōbutei)					attraction			other values
+32.81156	130.67630	岳林寺			place_of_worship
+32.81422	130.69724	セブン-イレブン				convenience
+32.81839	130.69512	Iwasaki Ace Hanazono				supermarket							Mo-Su 09:30-20:00
+32.81749	130.69572	Cosmos				chemist

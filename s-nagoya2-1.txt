@@ -1,0 +1,592 @@
+35.11353	136.86212	鮨亀			restaurant							sushi
+35.11390	136.86226	鳥貴族			pub
+35.11525	136.86219	ピアゴ				supermarket
+35.11600	136.86222	セブン-イレブン				convenience
+35.11353	136.86341	おもと調剤薬局			pharmacy
+35.11354	136.86271	カトウ薬局			pharmacy
+35.11386	136.86425	ヤマダ珈琲店			cafe
+35.11386	136.86432	居酒屋ゆう			pub							japanese
+35.11386	136.86413	鑫福			restaurant							chinese
+35.11609	136.86193	スギ薬局				chemist
+35.11554	136.86494	明徳寺			place_of_worship
+35.11345	136.86137	ファミリーマート				convenience
+35.11407	136.86301	ファミリーマート				convenience
+35.11462	136.86272	港北							station
+35.11396	136.86036	買取王国				second_hand
+35.11043	136.87158	如意寺			place_of_worship
+35.11022	136.87569	ファミリーマート				convenience							24/7
+35.11052	136.87195	龍神社			place_of_worship
+35.11635	136.86983	ファミリーマート				convenience							24/7
+35.11345	136.86984	五右衛門			restaurant							italian	Mo-Su 11:00-22:30
+35.11267	136.86983	千琇			restaurant							chinese
+35.11339	136.86978	星乃珈琲店			cafe							coffee_shop	Mo-Su 07:00-21:30
+35.11519	136.87007	吉野家			fast_food							beef_bowl	24/7
+35.11387	136.86973	ラーメン福			restaurant							noodle	Mo-Su 11:00-23:00; Tu off
+35.11519	136.86909	サガミ			restaurant							japanese	Mo-Su 11:00-24:00
+35.11429	136.86981	快活クラブ			cafe
+35.11603	136.86915	すき家			fast_food							beef_bowl	24/7
+35.11386	136.86587	松屋			fast_food							beef_bowl	24/7
+35.11393	136.87025	CoCo壱番屋			fast_food							japanese	Mo-Su 11:00-24:00
+35.11679	136.86917	ラ・セーヌ			cafe
+35.11394	136.87005	Workman				clothes
+35.11390	136.87040	プルコギ亭			restaurant
+35.11638	136.86887	Cat's Cafe			cafe
+35.11390	136.86782	ガスト			restaurant							western;japanese
+35.11403	136.86866	みみの家			cafe							coffee_shop
+35.11551	136.86889	セブン-イレブン				convenience
+35.11624	136.86886	まるさ水産			pub
+35.11388	136.86922	一鶴			restaurant							noodle;ramen
+35.11391	136.86749	サーティワンアイスクリーム			ice_cream								Mo-Su 10:00-21:00	名古屋市		川西通４丁目	５	５
+35.11372	136.87543	美濃路			pub
+35.11451	136.87817	ケーズデンキ				electronics
+35.11236	136.87577	本覚寺			place_of_worship
+35.11176	136.87386	浄専寺			place_of_worship
+35.11623	136.87436	素盞鳴神社			place_of_worship
+35.11538	136.87746	はま寿司			fast_food							sushi
+35.11429	136.87743	スギ薬局			pharmacy								10:00-21:00
+35.11485	136.87739	Ministop				convenience							24/7
+35.11645	136.87540	ファミリーマート				convenience
+35.11738	136.88214	マックスバリュ				supermarket
+35.11370	136.87862	まんぷく太郎			restaurant
+35.11293	136.88241	誓成寺			place_of_worship
+35.11330	136.87909	POLA				cosmetics
+35.11369	136.88574	ファミリーマート				convenience
+35.11371	136.88644	ローソン100				convenience
+35.11321	136.88542	マラガ			cafe
+35.11716	136.88725	パナス			restaurant							indian
+35.11692	136.88636	来来亭		来来亭	restaurant							ramen
+35.11314	136.88721	弘禅寺			place_of_worship
+35.11704	136.88916	セブン-イレブン				convenience
+35.11741	136.89129	西友				supermarket
+35.11742	136.88650	らぁめんせんり			restaurant							ramen
+35.11747	136.88780	アベイル				clothes
+35.11620	136.88695	みどり調剤薬局			pharmacy
+35.11711	136.88647	亀屋芳広				confectionery
+35.11685	136.88636	ひなり			pub
+35.11743	136.89077	レインボー薬局			pharmacy
+35.11347	136.88600	東海通							station
+35.11740	136.88651	TURKUAZ RESTAURANT			restaurant							turkish
+35.12257	136.86089	ファミリーマート				convenience							24/7
+35.12275	136.86207	神明社			place_of_worship
+35.12052	136.86101	神明社			place_of_worship
+35.12370	136.86454	マックスバリュ				supermarket
+35.12419	136.86035	伝串 新時代			pub
+35.12471	136.86025	洋服の青山				clothes
+35.12521	136.86143	中島							station
+35.13196	136.86164	南荒子		南荒子					station
+35.13970	136.86127	ザ・ビッグエクスプレス				supermarket							Mo-Su 07:00-23:00
+35.13845	136.86390	ウエルシア			pharmacy
+35.13868	136.86407	ミニストップ				convenience
+35.13804	136.86502	ほっともっと			fast_food							japanese
+35.12138	136.86897	しゃぶ葉			restaurant							buffet	"Mo-Su 00:00-02:00,08:00-24:00"
+35.12065	136.86951	みたけ			cafe
+35.11985	136.86975	ローソン				convenience
+35.12281	136.86776	神明社			place_of_worship
+35.12352	136.86857	あいうえお			pub
+35.12326	136.86665	風船			cafe							coffee_shop
+35.12263	136.86694	シクレ			pub
+35.11943	136.87004	ヤマダ電機				electronics
+35.12387	136.87159	法念寺			place_of_worship
+35.12288	136.87043	神明社			place_of_worship
+35.12199	136.86888	韓丼 中川小碓通店			fast_food							korean	Mo-Su 11:00-23:30	名古屋市	小碓通	3	19
+35.12255	136.87774	ファミリーマート				convenience
+35.12361	136.87816	ゲンキー				chemist
+35.12325	136.87764	コメダ珈琲店			cafe							coffee_shop
+35.12251	136.87210	天年寺			place_of_worship
+35.12383	136.87237	知立神社			place_of_worship
+35.12195	136.87519	金山神社			place_of_worship
+35.11903	136.87825	キャナルリゾート			public_bath
+35.12830	136.86780	セブン-イレブン				convenience							24/7
+35.12717	136.86937	魚忠			fast_food							sushi
+35.12515	136.86967	わか			restaurant							chinese
+35.12862	136.87046	ザ・チャレンジハウス				supermarket
+35.12519	136.87069	リンガーハット			restaurant							japanese
+35.12516	136.86938	太平楽			restaurant
+35.12505	136.86717	コメダ珈琲店			cafe							coffee_shop
+35.12668	136.86937	ラーメン福			restaurant
+35.12806	136.86935	町田商店			restaurant							noodle;ramen
+35.12692	136.86932	ダフネ			cafe
+35.12768	136.87097	善福寺			place_of_worship
+35.12554	136.87047	太平湯			public_bath								Su-Fr 15:30-21:30
+35.12947	136.87483	マックスバリュ				supermarket
+35.12658	136.87236	神明社			place_of_worship
+35.12479	136.87825	青樹			cafe
+35.12529	136.87805	あみやき亭			restaurant
+35.12585	136.87556	和匠幸			restaurant							japanese	Tu-Su 11:00-14:30					4丁目1-43
+35.12379	136.88268	吉野家			fast_food							beef_bowl
+35.12217	136.88075	八剱社			place_of_worship
+35.12218	136.88410	宝田社			place_of_worship
+35.12354	136.88486	中日調剤薬局			pharmacy
+35.11766	136.88749	エディオン				electronics
+35.12348	136.88976	セブン-イレブン				convenience							24/7
+35.12360	136.88742	ファミリーマート				convenience
+35.11977	136.88523	ファミリーマート				convenience
+35.12362	136.88891	これや			pub
+35.12364	136.88935	こうしま薬局			pharmacy
+35.12364	136.88920	CoCo壱番屋			fast_food							japanese
+35.12050	136.88785	ジャンプ			cafe
+35.11812	136.88746	支留比亜珈琲店			cafe
+35.11884	136.88670	モスバーガー			fast_food							burger
+35.11896	136.88687	ローソン				convenience
+35.12211	136.88742	神明社			place_of_worship
+35.12010	136.88884	白毫寺			place_of_worship
+35.12179	136.88813	下山薬局			pharmacy
+35.11766	136.88781	しまむら				clothes
+35.11748	136.88739	スギ薬局				chemist
+35.12354	136.88852	Mum Kitchin King			restaurant							indian
+35.12362	136.88899	風来坊			pub
+35.11963	136.88702	若葉書店				books
+35.11891	136.88669	亜熱帯			cafe								24/7
+35.12253	136.88857	花月苑			restaurant							korean;barbecue
+35.12864	136.88015	セブン-イレブン				convenience
+35.12464	136.88123	マクドナルド			fast_food							burger
+35.12442	136.88181	すき家			fast_food							beef_bowl
+35.12771	136.87939	ファミリーマート				convenience							24/7
+35.12709	136.87892	光明寺			place_of_worship
+35.12569	136.87898	八剱秋葉神社			place_of_worship
+35.12485	136.88046	ファミリーマート				convenience
+35.12405	136.88740	ローソン100				convenience
+35.12417	136.88932	ナフコ				supermarket
+35.12406	136.88984	龍			restaurant							chinese
+35.12404	136.88761	峰			cafe
+35.12840	136.88746	ファミリーマート				convenience
+35.13005	136.88877	ピアゴラフーズコア				supermarket							Mo-Su 09:00-21:00
+35.12799	136.88586	古新神社			place_of_worship
+35.12417	136.88569	専光寺			place_of_worship
+35.12498	136.88759	観音堂			place_of_worship
+35.12407	136.88836	六番町							station
+35.12468	136.88905	つむぎこむぎ				bakery
+35.12404	136.88945	ブーランジェリー ベンケイ 蟹江店熱田出張所				bakery
+35.12518	136.88970	恵			pub
+35.12521	136.88970	もも			pub
+35.13380	136.86928	ステーキガスト			restaurant							steak	"Mo-Fr 11:00-24:00; Sa,Su 10:00-24:00"
+35.13423	136.86889	ケンタッキーフライドチキン			fast_food							chicken	"Mo-Fr 11:00-22:30; Sa,Su 10:00-22:30"
+35.13172	136.86918	藤一番			restaurant							noodle	"Mo-Su 00:00-04:00,11:00-24:00"
+35.13471	136.86802	ヨシヅヤ				supermarket							Mo-Su 10:00-20:00
+35.13714	136.86931	八幡社			place_of_worship
+35.13167	136.86869	街かど屋			fast_food								24/7
+35.13313	136.86946	びっくりドンキー			restaurant							burger
+35.13461	136.86883	木曽路			restaurant							japanese
+35.13075	136.87179	神明社			place_of_worship
+35.13602	136.86789	かさぎ薬局			pharmacy
+35.13164	136.86581	コメダ珈琲店			cafe							coffee_shop
+35.13118	136.86556	ローソン				convenience
+35.13576	136.86890	紫苑			cafe							coffee_shop
+35.13413	136.86933	中華料理 四川			restaurant							oriental;regional;ramen;asian;local	"Tu-Su 11:00-13:45, 17:00-21:15"
+35.13486	136.86883	スギ薬局			pharmacy
+35.13165	136.86837	伝蔵			pub
+35.13522	136.87777	スギ薬局				chemist
+35.13170	136.87429	支留比亜			cafe
+35.13625	136.87215	安養寺			place_of_worship
+35.13176	136.87751	ローソン				convenience
+35.13469	136.87509	ファミリーマート				convenience
+35.13113	136.87480	スギドラッグ				chemist
+35.13988	136.86556	ファミリーマート				convenience							24/7
+35.13903	136.87070	ファミリーマート				convenience							24/7
+35.13830	136.86985	モスバーガー			fast_food							burger	Mo-Su 09:00-01:00
+35.13925	136.87007	井筒屋			restaurant
+35.13799	136.87028	カスタム			bar
+35.13876	136.87779	サンドラッグ				chemist
+35.13876	136.87729	マックスバリュ				supermarket
+35.13952	136.87732	しまむら				clothes
+35.13834	136.87846	清水屋				clothes
+35.13790	136.87773	百々			fast_food
+35.13575	136.88187	ビクトリア			cafe
+35.13453	136.88177	ファミリーマート				convenience
+35.13585	136.88031	神明社			place_of_worship
+35.13616	136.88047	長円寺			place_of_worship
+35.13159	136.88219	シャトレーゼ				confectionery							Mo-Su 09:00-21:00
+35.13177	136.88086	Thai kitchen Chaba			restaurant							thai	"Mo-Su 11:30-14:00, 17:00-23:00"
+35.13306	136.89054	サンパティークヒビノ				supermarket							Mo-Sa 10:00-20:00; Su 10:00-19:00
+35.13572	136.88841	ファミリーマート				convenience
+35.13248	136.88991	スギ薬局				chemist							Mo-Su 10:00-22:00
+35.13280	136.88845	リバプール				bakery							Tu-Sa 07:00-19:00
+35.13266	136.88604	ファミリーマート				convenience
+35.13097	136.88785	セブン-イレブン				convenience							24/7
+35.13642	136.88668	斎宮社			place_of_worship
+35.13631	136.88920	歓喜寺			place_of_worship
+35.13286	136.88903	讃岐製麺			fast_food							fish;japanese;regional;noodles	Mo-Su 11:00-23:00
+35.13297	136.89047	中華一番			restaurant							noodle;ramen	"Tu-Su 11:00-14:00, 17:00-22:00"
+35.13283	136.88817	バンノデンキ				electronics
+35.13226	136.88585	笑家 日比野店			pub							japanese	Mo-Su 17:00-03:00
+35.13929	136.88350	四門寺			place_of_worship
+35.13825	136.88252	願興寺			place_of_worship
+35.13945	136.88391	八幡社			place_of_worship
+35.13825	136.87942	キャンドゥ				variety_store
+35.13996	136.88908	やぐま			cafe
+35.13937	136.88824	幡野神社			place_of_worship
+35.13922	136.88793	願入寺			place_of_worship
+35.13996	136.89005	月笑寺			place_of_worship
+35.11094	136.89293	ファミリーマート				convenience							24/7
+35.11260	136.89773	EQVO!				supermarket
+35.11252	136.89434	KATO			cafe
+35.11225	136.89199	慈雲院			place_of_worship
+35.11256	136.89190	西光寺			place_of_worship
+35.11245	136.89385	光賢寺			place_of_worship
+35.11668	136.89783	光燿寺			place_of_worship
+35.11687	136.89764	祐誓寺			place_of_worship
+35.11714	136.89498	スギ薬局				chemist							Mo-Su 09:30-22:00
+35.11615	136.90435	バロー				supermarket
+35.11298	136.89819	千年八幡神社			place_of_worship
+35.11676	136.90132	八幡神社			place_of_worship
+35.11538	136.90909	豊田本町神社			place_of_worship
+35.11658	136.90719	スギ薬局				chemist							Mo-Su 09:00-22:00
+35.11525	136.90558	亜熱帯			cafe
+35.11251	136.90794	ガスト			restaurant							western;japanese
+35.11554	136.90635	シンプル			cafe
+35.11203	136.90814	微笑			restaurant							noodle
+35.11373	136.90984	トスカ				mall
+35.11324	136.90848	ラーメン福			restaurant							noodle;ramen
+35.11328	136.91068	豊田本町							station
+35.11694	136.90630	Cj cafe			cafe							coffee_shop;モーニング;ランチ;pasta;sandwich
+35.11470	136.90745	ローソン				convenience
+35.11167	136.91349	ファミリーマート				convenience
+35.11636	136.91438	浮島神社			place_of_worship
+35.11494	136.91514	FamilyMart				convenience
+35.11169	136.91538	7-Eleven				convenience
+35.11151	136.92119	ファミリーマート				convenience
+35.11687	136.92197	ファミリーマート				convenience							24/7
+35.11727	136.92130	鉄板焼居酒屋 悠			pub							japanese
+35.11722	136.92131	スパイスカレーハウス			restaurant							curry
+35.11260	136.92201	じゃんじゃん亭			restaurant							barbecue
+35.11290	136.92184	松のや			fast_food							豚カツ;カレーライス		名古屋市		明前町	11	6
+35.11678	136.92071	ダイソー				variety_store
+35.11212	136.92282	木曽路			restaurant							japanese
+35.11746	136.92199	いち屋			pub
+35.11210	136.91962	Lawson				convenience
+35.11649	136.92148	堀田							station
+35.12277	136.89184	神明社			place_of_worship
+35.12251	136.89631	八剱社			place_of_worship
+35.12050	136.89740	波限神社			place_of_worship
+35.12043	136.89633	フェルナ　一番町店				supermarket							Mo-Su 09:00-21:00
+35.11787	136.89260	SEIYU				supermarket
+35.12377	136.89596	街かど屋			fast_food
+35.12353	136.89563	ローソン				convenience
+35.12132	136.90355	秋葉神社			place_of_worship
+35.12017	136.90383	軻具突智社			place_of_worship
+35.12230	136.90201	熱田空襲の記憶								memorial
+35.12375	136.90112	第二次世界大戦非戦闘員横死者慰霊地蔵								memorial
+35.12043	136.89884	ファミリーマート				convenience							24/7
+35.11902	136.89971	マックスバリュ				supermarket
+35.11860	136.89948	セリア				variety_store
+35.12451	136.89801	ガスト			restaurant							western;japanese
+35.12542	136.89677	セブン-イレブン				convenience
+35.13033	136.89448	コメダ珈琲店			cafe							coffee_shop
+35.12900	136.89586	ウエルシア				chemist
+35.12609	136.89659	AOKI				clothes
+35.12445	136.89414	熱田社			place_of_worship
+35.12814	136.89638	コジマ電気 ビックカメラ				electronics
+35.12910	136.89497	ファミリーマート				convenience
+35.13051	136.89872	創造の塔　水								monument
+35.13024	136.90438	セブン-イレブン				convenience
+35.12632	136.90127	汐入亭			cafe
+35.12517	136.90428	本遠寺			place_of_worship
+35.12462	136.90450	日行寺			place_of_worship
+35.12776	136.90350	法持寺			place_of_worship
+35.12517	136.90340	甲羅			restaurant
+35.12711	136.90270	kichika			cafe
+35.13057	136.90434	豊盛			restaurant							chinese
+35.12636	136.90290	若山牧水歌碑								memorial
+35.11875	136.90520	常夜灯跡								memorial
+35.12350	136.90957	南新宮社			place_of_worship
+35.12314	136.90797	上知我麻神社			place_of_worship
+35.12381	136.90823	別宮 八剣宮			place_of_worship
+35.11871	136.90515	七里の渡し								ruins
+35.12182	136.90673	円福寺			place_of_worship
+35.12119	136.91044	吉野家			fast_food							beef_bowl
+35.12153	136.91117	天下一品			restaurant							ramen
+35.11989	136.90999	ファミリーマート				convenience
+35.11982	136.90992	山海関			restaurant							chinese
+35.12133	136.90980	天龍			restaurant							chinese
+35.12114	136.91017	宮本むなし			restaurant
+35.12354	136.90510	藤江寺			place_of_worship
+35.12389	136.90583	清雲寺			place_of_worship
+35.11959	136.90635	内田町神社			place_of_worship
+35.11998	136.90669	宝勝院			place_of_worship
+35.12281	136.91043	円通寺			place_of_worship
+35.12330	136.90985	新宮坂神社			place_of_worship
+35.12315	136.91078	栄立寺			place_of_worship
+35.12331	136.90682	ファミリーマート				convenience
+35.11878	136.90700	あおば薬局			pharmacy
+35.12104	136.90513	聖徳寺			place_of_worship
+35.12174	136.90997	海国寺			place_of_worship
+35.12242	136.90801	蔵福寺			place_of_worship
+35.12226	136.90974	喜見寺			place_of_worship
+35.12211	136.90874	松姤社			place_of_worship
+35.11934	136.91101	鈴之御前神社			place_of_worship
+35.11756	136.91090	熱田社			place_of_worship
+35.12079	136.91043	熱田神宮伝馬町							station
+35.11853	136.90608	伊勢湾台風浸水位標識								memorial
+35.12318	136.90511	名古屋道道標								memorial
+35.12363	136.90699	笠亭仙果出生地								memorial
+35.12059	136.91174	ファミリーマート				convenience
+35.12019	136.91292	BOOK-OFF				books
+35.11967	136.91168	魚忠			fast_food							sushi
+35.11912	136.91151	姥堂			place_of_worship
+35.12067	136.91154	コメダ珈琲店			cafe							coffee_shop
+35.12333	136.91517	アオキスーパー				supermarket
+35.12814	136.90612	ミニストップ				convenience
+35.12491	136.90945	熱田神宮宝物館					museum
+35.12983	136.90904	泰文堂				books
+35.12731	136.90632	金刀比羅神社			place_of_worship
+35.12965	136.90600	想念寺			place_of_worship
+35.12648	136.91112	きよめ餅				confectionery
+35.12703	136.90969	清水社			place_of_worship
+35.12651	136.90975	龍神社			place_of_worship
+35.12794	136.90832	一之御前神社			place_of_worship
+35.12690	136.90980	御田神社			place_of_worship
+35.12455	136.90866	宮きしめん 熱田神宮店			fast_food									名古屋
+35.12703	136.90589	福重寺			place_of_worship
+35.12444	136.90891	佐久間灯籠								monument
+35.12443	136.90870	佐久間灯籠								monument
+35.12898	136.90901	橘			restaurant							sushi		愛知県名古屋市熱田区森後町				11-7
+35.12667	136.90658	源頼朝出生地								memorial
+35.12788	136.90583	全隆寺			place_of_worship
+35.12825	136.90603	菊			restaurant
+35.12983	136.90574	めん串			pub
+35.12989	136.91046	熱田							station
+35.12925	136.90893	サニー			cafe							coffee_shop
+35.12934	136.90608	天山			restaurant
+35.13036	136.90527	神宮bar			pub
+35.12927	136.90898	旬美亭			restaurant							chinese
+35.12909	136.90645	ふじ笑			pub
+35.12888	136.90930	空感			cafe							coffee_shop
+35.12571	136.90510	広心院			place_of_worship
+35.12486	136.90539	成福寺			place_of_worship
+35.12450	136.90592	青衾神社			place_of_worship
+35.12478	136.90584	滝之寺			place_of_worship
+35.12437	136.90659	松屋院			place_of_worship
+35.12680	136.90628	妙光山 誓願寺			place_of_worship
+35.12430	136.90848	名古屋甚句								memorial
+35.12415	136.90846	眼鏡之碑								memorial
+35.12409	136.90847	棒の手発祥地								memorial
+35.12475	136.90833	清め茶屋								memorial
+35.12898	136.90660	玉泉院			place_of_worship
+35.13021	136.90561	大和田			restaurant
+35.12790	136.90673	熱田神宮西							station
+35.12897	136.90556	JBC Cafe			cafe
+35.12609	136.91296	スターバックス			cafe							coffee_shop	"Mo-Sa 07:00-21:30; Su,PH 07:00-21:00"
+35.12661	136.91493	セブン-イレブン				convenience
+35.12542	136.91776	スギ薬局				chemist							10:00-22:00
+35.12646	136.91153	ロアール			cafe
+35.12646	136.91143	ほんじん			restaurant							noodle
+35.12651	136.91140	夕月			pub
+35.12530	136.91155	セブン-イレブン				convenience
+35.12521	136.91158	クレープマニア			cafe
+35.12514	136.91161	とりとり亭			pub
+35.12536	136.91157	魚民			pub
+35.12526	136.91163	弁天			restaurant
+35.12558	136.91248	神宮前							station
+35.12587	136.91302	パレマルシェ				supermarket
+35.12619	136.91447	神宮パン				bakery
+35.12591	136.91153	CROCE & Co.			cafe
+35.12596	136.91151	ココトモファーム			cafe
+35.12601	136.91150	あずき茶屋			cafe
+35.12606	136.91148	妙香園			cafe
+35.12610	136.91148	さく蛸			fast_food
+35.12615	136.91145	あつた　おりんぴ庵			cafe
+35.12621	136.91143	和 ～NAGOMI～			cafe
+35.12603	136.91168	名鉄商店ATSUTA				gift
+35.12611	136.91166	牛たん定食　めぐろ			restaurant
+35.12621	136.91161	大久手山本屋　神宮前店			restaurant
+35.12621	136.91167	熱田ひもの食堂			restaurant
+35.12621	136.91174	鯱ひげカフェ			restaurant
+35.12609	136.91179	風来坊　神宮前店			restaurant
+35.12604	136.91181	串カツ　くった			restaurant
+35.12684	136.91261	萬珍軒総本店			restaurant							chinese
+35.13291	136.89403	ヤマナカ				supermarket							Mo-Su 09:30-22:00
+35.13280	136.89273	泰文堂				books
+35.13702	136.89292	かごや			restaurant							noodle
+35.13092	136.89332	西方寺			place_of_worship
+35.13185	136.89335	西町神社			place_of_worship
+35.13181	136.89578	八幡神社			place_of_worship
+35.13394	136.89303	長浜ラーメン 一番軒			restaurant							japanese;ramen	"Mo-Fr 11:15-15:00, 17:30-00:30; Sa-Su 11:15-15:30, 17:30-00:30"
+35.13661	136.89293	ファミリーマート				convenience
+35.13240	136.89398	鳥貴族			pub
+35.13437	136.89300	ヒロセ				sports
+35.13246	136.89289	日比野							station
+35.13337	136.89379	角			restaurant							sushi
+35.13123	136.89674	セブン-イレブン				convenience
+35.13550	136.89983	名古屋念法寺			place_of_worship
+35.13067	136.89885	創造の塔　土								monument
+35.13060	136.89876	創造の塔　金								monument
+35.13067	136.89910	創造の塔　木								monument
+35.13069	136.89898	創造の塔　火								monument
+35.13351	136.90299	ファミリーマート				convenience							24/7
+35.13209	136.90275	寿琳寺			place_of_worship
+35.13422	136.90247	コメダ珈琲店			cafe							coffee_shop
+35.13372	136.90281	あおば薬局			pharmacy
+35.13114	136.90468	ブルボン			cafe
+35.13337	136.90306	シャーロックホームズ			restaurant
+35.13541	136.90448	高座結御子神社			place_of_worship
+35.13660	136.90001	丸忠				deli
+35.13495	136.90001	雲心寺			place_of_worship
+35.13276	136.90234	青大悲寺			place_of_worship
+35.13461	136.90200	西高蔵							station
+35.13378	136.90199	ふくろう			restaurant
+35.13208	136.90405	味の栄太呂			restaurant
+35.13416	136.90442	夜寒の里碑								memorial
+35.13181	136.90234	ミニチュア 1/27スケール 断夫山古墳								memorial
+35.13880	136.89367	あさくま			restaurant							steak_house	Mo-Su 11:00-24:00
+35.13978	136.89599	スギ薬局				chemist
+35.13987	136.89347	まねき寿司			restaurant							sushi
+35.13930	136.89632	須佐之男神社			place_of_worship
+35.13974	136.89166	大乗寺			place_of_worship
+35.13721	136.89358	ローソン				convenience
+35.13779	136.90021	スシロー			fast_food							sushi	"Mo-Th 11:00-23:00; Fr 10:30-23:30; Sa,Su,PH 10:00-23:30"
+35.13931	136.90411	はぁと調剤薬局			pharmacy
+35.13992	136.90112	ほっかほか亭				deli
+35.13764	136.89911	SaPoRe				supermarket
+35.13955	136.89903	一の鳥居跡								memorial
+35.13997	136.89872	はんこ広場				stationery
+35.13232	136.90560	賀城園			restaurant							japanese
+35.13684	136.90881	マクドナルド			fast_food							burger	Mo-Su 09:00-22:00	名古屋市	六野	1	2-11
+35.13585	136.90474	高蔵貝塚・古墳群								memorial
+35.13955	136.90941	ローソン				convenience							24/7
+35.13772	136.90859	スターバックス			cafe							coffee_shop	Mo-Su 09:00-22:00
+35.13936	136.90645	セブン-イレブン				convenience
+35.13906	136.90994	沢下神社			place_of_worship
+35.13984	136.91733	シャンテ			cafe							italian
+35.13953	136.91285	洋服の青山				clothes
+35.11890	136.92087	ブラザーコミュニケーションスペース (Brother Communication Space)					museum
+35.11952	136.92085	堀田ホルモン			restaurant
+35.11964	136.92083	拉麺 登			restaurant							noodle;ramen
+35.11957	136.92084	吉野家			fast_food							beef_bowl
+35.11920	136.92097	ハナイ薬局			pharmacy
+35.11973	136.92082	ローソン				convenience
+35.11964	136.92062	まんが・ねっと ラウム			cafe
+35.11997	136.92063	TACHI-Q			pub
+35.11998	136.92056	鳥横丁			pub
+35.12028	136.92312	天理教勢明分教会			place_of_worship
+35.12138	136.92342	天理教三津名分教会			place_of_worship
+35.11903	136.91930	7-Eleven				convenience
+35.12022	136.91985	堀田							station
+35.12090	136.92450	FEEL 堀田店				supermarket
+35.12418	136.92334	ファミリーマート				convenience							24/7
+35.12838	136.91894	D-51			cafe
+35.12978	136.91920	アミカ				supermarket
+35.12554	136.92228	ローソン				convenience
+35.12548	136.91992	ローソン				convenience
+35.12773	136.91949	回転寿司丸忠			restaurant
+35.12634	136.92048	森田屋			restaurant							noodle
+35.12991	136.92460	直来社			place_of_worship
+35.13281	136.91871	ガスト			restaurant							western;japanese
+35.13464	136.91917	デイリーヤマザキ				convenience
+35.13564	136.91906	鮨京			restaurant							sushi
+35.13066	136.91897	ファミリーマート				convenience
+35.13314	136.92189	栄湯			public_bath								Fr-We 16:00-23:00
+35.13873	136.91997	たんぽぽ			cafe
+35.13891	136.92495	丸八寿司			restaurant							sushi
+35.13979	136.92486	丸八寿司			restaurant							寿司
+35.13879	136.92496	樽政			restaurant							noodle
+35.11059	136.85989	土古北公園						park
+35.11138	136.87146	土古公園						park
+35.11488	136.87093	小碓公園						park
+35.11552	136.86657	川間公園						park
+35.11056	136.88655	MEGAドン・キホーテUNY				mall
+35.11494	136.88087	東海公園						park
+35.11395	136.89139	五番町公園						park
+35.12177	136.86354	正徳公園						park
+35.12718	136.86583	北江公園						park
+35.12966	136.86161	山塩緑道						park
+35.12108	136.86620	小碓緑道						park
+35.13502	136.86357	細米公園						park
+35.13660	136.86150	荒子東公園						park
+35.13300	136.86138	山塩緑道						park
+35.14003	136.86321	小塚公園						park
+35.12268	136.87067	昭明公園						park					24/7
+35.12190	136.86886	韓丼			restaurant							korean	Mo-Su 11:00-23:00	名古屋市	小碓通	3	19
+35.11994	136.87288	ファーマライズ薬局 名古屋店			pharmacy								Mo-Fr 08:30-17:30	名古屋市	昭年町	5	2	3
+35.12365	136.87236	松年公園						park
+35.11820	136.87269	南郊緑地						park
+35.13039	136.87260	八家公園						park
+35.12489	136.87428	サイゼリヤ			restaurant							italian
+35.12289	136.87976	昭和橋公園						park
+35.11849	136.88312	南郊公園						park
+35.11837	136.89101	南郊公園						park
+35.12781	136.88428	外新町公園						park
+35.12450	136.87910	昭和橋公園						park
+35.13028	136.88425	花塚公園						park
+35.12567	136.87886	八剱公園						park
+35.12800	136.88529	熱田古新公園						park
+35.12807	136.88870	西野公園						park
+35.13545	136.88430	荒越北公園						park
+35.13619	136.88671	切戸公園						park
+35.13129	136.88651	童子公園						park
+35.13733	136.88244	牛立公園						park
+35.13317	136.88478	荒越公園						park
+35.13111	136.89138	神野公園						park
+35.13534	136.89130	千代田公園						park
+35.13985	136.88275	八幡中央公園						park
+35.13924	136.88729	幡野公園						park
+35.11381	136.89797	千年公園						park
+35.11747	136.91088	図書公園						park
+35.11492	136.91693	内浜公園						park
+35.11653	136.91430	浮島公園						park
+35.11426	136.92260	東ノ宮神社			place_of_worship
+35.11197	136.92460	浜新公園						park
+35.12199	136.89606	一番町公園						park
+35.11825	136.90022	船方公園						park
+35.13051	136.89908	白鳥公園						park
+35.12874	136.89315	西町公園						park
+35.12462	136.89415	白鳥西公園						park
+35.12594	136.90080	白鳥庭園						garden
+35.12886	136.90248	旗屋白鳥公園						park
+35.12793	136.90403	龍珠禅寺			place_of_worship
+35.12333	136.90934	孫若御子神社			place_of_worship
+35.12015	136.90690	あつた蓬莱軒本店			restaurant							japanese
+35.12255	136.90773	紙の温度				stationery							08:30-17:30
+35.12281	136.90932	日割御子神社			place_of_worship
+35.12292	136.90664	西福寺			place_of_worship
+35.12092	136.90571	須賀公園						park
+35.12323	136.90682	ファミリーマート				convenience
+35.12343	136.91695	おかげ庵			cafe
+35.12421	136.91787	新開公園						park
+35.12424	136.91725	三洋堂書店				books
+35.12086	136.91745	堀田公園						park
+35.12493	136.90948	文化殿（宝物殿）					museum
+35.12459	136.90835	休憩所			restaurant							japanese
+35.12840	136.90747	熱田街園						park
+35.12955	136.90701	森後公園						park
+35.12945	136.90624	春養寺			place_of_worship
+35.12484	136.91519	花表南公園						park
+35.12983	136.91494	あじさい公園						park
+35.13560	136.89623	名古屋市中央卸売市場			marketplace
+35.13974	136.89812	妙安寺			place_of_worship
+35.13912	136.89623	柳川公園		柳川公园				park
+35.13854	136.90288	沢上公園						park
+35.13809	136.90071	花町公園						park
+35.13571	136.90698	東高蔵公園						park
+35.13279	136.90608	横田北公園						park
+35.13151	136.90796	横田南公園						park
+35.13080	136.91508	伊太利食房 ZenZero 神宮店			restaurant							italian	11:00-23:00
+35.13156	136.91501	くちなし公園						park
+35.13646	136.90932	イオンモール熱田				mall
+35.13880	136.91133	池内南公園						park
+35.12178	136.92048	しゃぶ葉			restaurant							buffet
+35.12036	136.92548	惣作公園						park
+35.13041	136.92290	豆田公園						park
+35.12665	136.92452	田光八幡社			place_of_worship
+35.12770	136.92415	iiNE マルシェ				mall							09:00-21:00
+35.12806	136.91890	牛巻公園						park
+35.12671	136.92173	セブン-イレブン				convenience							24/7
+35.12747	136.91956	和食さと			restaurant							japanese
+35.12711	136.91941	ファミリーマート				convenience
+35.11715	136.90894	内田橋公園						park
+35.12349	136.90245	南掘川端公園						park
+35.12143	136.90323	大瀬子公園						park
+35.12213	136.90396	木之免公園						park
+35.11974	136.90388	大瀬子浜公園						park
+35.13108	136.90225	熱田神宮公園						park
+35.11840	136.90590	宮の渡し公園						park
+35.12799	136.90325	白鳥公園						park
+35.12452	136.90224	掘川端公園・清羽亭						park
+35.11953	136.90563	神戸公園						park
+35.11812	136.91020	羽城公園						park
+35.12552	136.90916	熱田神宮			place_of_worship
+35.13123	136.91358	神宮東公園						park
+35.12727	136.91602	花表公園						park
+35.12636	136.91656	花表東公園						park
+35.13535	136.90435	高蔵公園						park
+35.13075	136.91605	かしの木緑地						park
+35.13752	136.90661	大乗教 総本山			place_of_worship

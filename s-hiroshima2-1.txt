@@ -1,0 +1,202 @@
+34.36135	132.44341	セブン-イレブン				convenience							24/7
+34.36765	132.44447	東京書店				books
+34.36930	132.44292	広島芸術センター					museum
+34.36299	132.45996	コメダ珈琲宇品西店			cafe
+34.36320	132.45844	ドン・キホーテ				variety_store							Mo-Su 09:00-05:00
+34.36179	132.45513	セブン-イレブン				convenience
+34.36310	132.45955	丸亀製麺			restaurant
+34.36275	132.45832	マクドナルド			fast_food
+34.36307	132.45931	ファミリーマート				convenience
+34.36149	132.45856	ファミリーマート				convenience
+34.36177	132.45911	ローソン Ｓフタバ図書GIGA宇品店				convenience
+34.36353	132.45940	Jeans Factory				clothes							Mo-Su 10:00-21:00
+34.36734	132.45157	順正寺支坊			place_of_worship
+34.36632	132.44891	House					apartment
+34.36450	132.45811	ベイシティ宇品				department_store
+34.37452	132.44068	CoCo壱番屋			fast_food
+34.37596	132.44815	吉島稲生神社			place_of_worship
+34.37343	132.44792	ファミリーマート				convenience							24/7
+34.37279	132.44427	フレスタ				supermarket
+34.37856	132.44175	法輪寺			place_of_worship
+34.37630	132.45720	広島市健康づくりセンター健康科学館					museum
+34.37465	132.45881	妙法寺			place_of_worship
+34.37487	132.45807	知恩寺			place_of_worship
+34.37666	132.45843	一味			restaurant							chinese
+34.37696	132.45906	ケンタッキーフライドチキン			fast_food							chicken	Mo-Su 10:00-21:00
+34.37830	132.45817	CoCo壱番屋			fast_food							curry
+34.37845	132.45793	松屋			fast_food							beef_bowl
+34.37824	132.45653	進徳寺			place_of_worship
+34.37861	132.45691	千田胡子神社			place_of_worship
+34.37749	132.45554	さかい珈琲店			cafe
+34.37701	132.45944	マックスバリュ千田店				supermarket
+34.37755	132.45894	電車見望台					viewpoint
+34.37817	132.45808	鑫龍閣			restaurant							chinese
+34.37879	132.45755	いろどり			restaurant							okonomiyaki
+34.37789	132.45815	パッケージプラザ				stationery
+34.37803	132.45803	マキノ				watches
+34.37820	132.45813	カルビッシュ			restaurant							barbecue
+34.36374	132.46733	東来軒			restaurant
+34.36361	132.46451	セブン-イレブン				convenience
+34.36230	132.46769	ケンタッキーフライドチキン			fast_food							chicken	Mo-Su 10:00-22:00
+34.36069	132.46451	善徳寺			place_of_worship
+34.36228	132.46357	天理教 宇品港分教会			place_of_worship
+34.36378	132.46952	しんや食堂			restaurant							okonomiyaki
+34.36219	132.46900	スターバックス			cafe							coffee_shop	Mo-Su 09:00-22:00
+34.36894	132.46435	イオン				supermarket
+34.36817	132.46600	太閤 (Taiko)			restaurant							udon;soba
+34.36611	132.46465	デイリーヤマザキ				convenience
+34.36801	132.46562	広島風お好み焼ぱくぱく			restaurant							Okonomiyaki
+34.36591	132.46467	ダイニング輪			restaurant
+34.36786	132.46664	みどり町薬局			pharmacy
+34.36802	132.46623	ハピネス薬局			pharmacy
+34.36794	132.46570	ハート薬局 中央店			pharmacy
+34.36606	132.46537	おしゃれ雑貨ナガイ				clothes
+34.36461	132.46455	すみれ薬局			pharmacy
+34.36642	132.46560	ひとみ薬局			pharmacy
+34.36619	132.46518	ヤマキ薬局			pharmacy
+34.36423	132.46495	OSAMU YOKOCHO				supermarket
+34.36605	132.46582	かもめ薬局			pharmacy
+34.36410	132.46475	かんだ調剤薬局			pharmacy
+34.36398	132.46621	ぷちうめや			fast_food							savory_pancakes
+34.36412	132.46662	みやち			restaurant
+34.36601	132.46577	プチポプリ			cafe
+34.36606	132.46561	政ちゃん			fast_food							savory_pancakes
+34.36608	132.46712	武中薬局			pharmacy
+34.36790	132.46654	ミレイユ			cafe
+34.36976	132.46459	来頼亭 (Rairai-tei)			restaurant							chinese
+34.36970	132.46491	銀の匙 (Gin-no-saji)			cafe
+34.36965	132.46493	翠来軒 (Suiraiken)			restaurant							chinese
+34.36913	132.46504	エイコー堂薬局 (Eikodo-yakkyoku)			pharmacy
+34.36820	132.46539	福壽地蔵尊 (Fukuju-jizoson)			place_of_worship
+34.36807	132.46616	びぜんや (Bizen-ya)			fast_food							okonomi-yaki
+34.36529	132.46430	さくら (Sakura)			pub							japanese
+34.36505	132.46455	ふみちゃん (Fumichan)			fast_food							okonomiyaki
+34.36410	132.46451	天光堂 (Tenkodo)				confectionery
+34.36403	132.46452	大成軒 (Taiseiken)			restaurant
+34.36419	132.46541	お弁当とおそうざい			fast_food
+34.36649	132.46473	養老の滝 (Yoronotaki)			pub
+34.36648	132.46437	亀寿し			restaurant
+34.36959	132.46462	あにい			pub							yakitori
+34.36886	132.46526	鉄焼 将 (Tetsuyaki Show)			pub
+34.36398	132.46569	歓喜寺			place_of_worship
+34.37030	132.46347	千田廟社			place_of_worship
+34.36496	132.46173	Spark				supermarket
+34.36526	132.46150	マツモトキヨシ			pharmacy
+34.36783	132.47003	セブン-イレブン				convenience
+34.36604	132.47020	BOMBAY			restaurant							indian
+34.37032	132.47036	ファミリーマート				convenience
+34.36932	132.47087	デオデオ 翠町店				electronics
+34.36475	132.47013	中華園 (Chukaen)			restaurant							chinese
+34.36348	132.47986	ぐっつり庵			restaurant							seafood
+34.36185	132.48652	セブン-イレブン				convenience
+34.36081	132.48308	マツダミュージアム					museum
+34.36619	132.48053	最勝寺			place_of_worship
+34.36892	132.47671	柿光稲荷大明神			place_of_worship
+34.36747	132.47491	旧国鉄宇品線跡碑								memorial
+34.36877	132.48678	澤安不動寺			place_of_worship
+34.37269	132.46474	wants 皆実町店			pharmacy								09:00-21:00
+34.37544	132.46376	スターバックス			cafe							coffee_shop	Mo-Su 10:00-22:00
+34.37152	132.46377	光徳寺			place_of_worship
+34.37572	132.46411	マクドナルド			fast_food
+34.37412	132.46605	ファミリーマート				convenience
+34.37531	132.46381	GU				clothes							10:00-21:00	広島市	皆実町	2	8	17
+34.37660	132.46430	ユニクロ				clothes							10:00-21:00	広島市	皆実町	2	8	17
+34.37417	132.46211	きゃぷてん			bar							fish	Mo-Sa 17:30-22:30
+34.37605	132.46557	ラーメン吾郎			restaurant							ramen
+34.37429	132.46482	ごちそうむすび ふたご申			fast_food							rice_ball
+34.37445	132.46488	ホルモン焼肉ぶち			restaurant							barbecue
+34.37464	132.46499	Gold Bear				second_hand
+34.37479	132.46877	法光寺			place_of_worship
+34.37391	132.47292	出汐倉庫(広島陸軍被服支廠)					attraction
+34.37704	132.46362	モスバーガー			fast_food							burger	Mo-Su 10:00-21:30
+34.37872	132.46661	かしま			restaurant							savory_pancakes	"Su off; Mo-Sa 11:00-14:00,17:00-19:00"
+34.37872	132.46666	吉兆夢			restaurant							fried_food
+34.37871	132.46670	カラオケ＆Bar杏奈			bar
+34.37875	132.46703	北京料理 太龍			restaurant							chinese
+34.37963	132.46706	セブン-イレブン				convenience							24/7
+34.37849	132.46615	北京			restaurant
+34.37717	132.46605	寿堂				chemist
+34.37743	132.46578	フレイヴア			cafe
+34.37760	132.46576	Quatre Feuille Honten				confectionery
+34.37139	132.48022	大教寺			place_of_worship
+34.37198	132.48064	地蔵寺			place_of_worship
+34.37226	132.48053	真幡神社			place_of_worship
+34.37441	132.47749	セブン-イレブン				convenience							24/7
+34.37291	132.48715	妙光寺			place_of_worship
+34.37578	132.48377	十軒屋稲生神社			place_of_worship
+34.37608	132.48729	邇保姫神社			place_of_worship
+34.37801	132.48002	とんから亭 広島霞町店			restaurant							japanese	Mo-Su 10:00-24:00	広島市	霞町	2	5-7
+34.37792	132.47740	セブン‐イレブン 広島出汐４丁目店				convenience							24/7
+34.37752	132.47573	うまいやばいラーメンショップ八峯			restaurant							ramen
+34.37941	132.48696	セブン-イレブン				convenience							24/7
+34.37850	132.48288	セブンイレブン広島東霞町店				convenience							24/7	広島市	東霞町	2	21
+34.37828	132.48221	吉野家 2号線東雲店			fast_food							japanese	24/7	広島市	西霞町	1	29
+34.36225	132.49202	光明寺			place_of_worship
+34.36720	132.49065	黄金山									peak
+34.37031	132.49064	観音寺			place_of_worship
+34.36678	132.49037	黄金山ハウス			cafe
+34.36804	132.49722	ハワイ移民資料館 仁保島村					museum							広島市	仁保	3	17	6
+34.37188	132.49149	蕎麦茶房みん			restaurant							noodle;soba
+34.37401	132.48994	本浦説教所			place_of_worship
+34.37555	132.49087	広済寺			place_of_worship
+34.37533	132.48782	邇保姫神社 氏子会館								memorial
+34.37555	132.48758	邇保姫神社								memorial
+34.37084	132.49618	西福寺			place_of_worship
+34.37144	132.49569	竈神社			place_of_worship
+34.37428	132.49592	胡子神社			place_of_worship
+34.37912	132.49025	ケンタッキーフライドチキン			fast_food							chicken	Mo-Su 10:00-22:00
+34.37807	132.49186	丸亀製麺		丸亀製麵	fast_food							udon
+34.37869	132.49197	くら寿司			fast_food							sushi
+34.37850	132.49002	ココス			restaurant
+34.37823	132.49378	マクドナルド			fast_food							burger
+34.37902	132.49039	ほっかほっか亭			fast_food							japanese
+34.37794	132.49278	ナイスムラカミ				supermarket								広島市		仁保新町一丁目	2	1
+34.36869	132.44616	セブン-イレブン 広島光南店				convenience
+34.36685	132.44545	スパーク				supermarket
+34.36640	132.46186	宇品西公園						park
+34.37682	132.44105	舟入東公園						park
+34.37141	132.45171	吉島東公園						park
+34.37771	132.45052	吉島公園						park
+34.37596	132.45511	千田公園						park
+34.37800	132.46117	平野公園						park
+34.37907	132.45063	ステーキガスト			restaurant
+34.37990	132.44868	ファミリーマート				convenience
+34.36254	132.46318	法雲寺			place_of_worship
+34.36057	132.46341	神田神社			place_of_worship
+34.36343	132.47028	コジマ NEW宇品店				electronics
+34.36263	132.46838	イオン宇品店				supermarket
+34.36365	132.46799	宇品東第二公園 (Ujina Higashi Park No.2)						park
+34.37029	132.46360	千田廟公園						park
+34.36606	132.46185	広島市郷土資料館					museum						"Tu-Su 09:00-17:00 ""last admission 16:30""; Mo,PH off"
+34.36787	132.46719	翠町第一公園						park
+34.37003	132.46522	晴気薬局			pharmacy
+34.36829	132.46507	セブン-イレブン				convenience
+34.36732	132.46200	宇品御幸第二公園						park
+34.36420	132.46775	ローソン				convenience
+34.36681	132.47144	宇品第一公園						park
+34.36529	132.47431	宇品天然温泉;ほの湯			public_bath
+34.36568	132.47801	穴神社			place_of_worship
+34.37444	132.47191	セブンイレブン 広島皆実4丁目店				convenience
+34.37306	132.47346	鉄板小屋 shosho			restaurant							okonomiyaki;savory_pancakes
+34.37401	132.47174	お好み焼き　ひらの			restaurant							okonomiyaki	"Mo-Su 11:00-13:30,17:00-20:00"
+34.37610	132.46373	ゆめタウン				mall							09:00-22:00	広島市	皆実町	2	8	17
+34.37997	132.47348	比治山下公園						park
+34.37316	132.47594	旭町第一公園						park
+34.37368	132.47881	お好み焼 ふみちゃん			restaurant							okonomiyaki	"Tu-Su 11:00-14:30,17:30-21:30"
+34.37680	132.48469	安芸イエス之御霊教会			place_of_worship									広島市	東霞町		13	3
+34.37709	132.48103	瞑想の森						garden
+34.37967	132.47721	YHRPミュージアム					museum
+34.37979	132.47781	スターバックス			cafe							coffee_shop
+34.37828	132.48222	吉野家 2号線東雲店			fast_food								24/7	広島市	西霞町	1	29
+34.37742	132.48181	ナイスムラカミかすみ一番街店				supermarket							Mo-Su 10:00-23:00	広島市	西霞町	7	25
+34.36723	132.49063	黄金山展望台						park
+34.37551	132.48867	半べえ温泉			public_bath
+34.37536	132.49261	ファミリーマート				convenience							24/7
+34.37637	132.48887	ローソン				convenience
+34.37546	132.49885	渕崎公園						park
+34.37843	132.49292	セブン-イレブン				convenience
+34.37848	132.49051	スターバックス			cafe							coffee_shop		広島市		仁保新町一丁目	4	34
+34.37713	132.49572	すき家			fast_food
+34.13406	132.37157	広島湾	廣島灣	廣島灣							bay
+34.37783	132.47859	セブン-イレブン (Seven-Eleven)				convenience							24/7
+34.37857	132.48153	ファミリーマート				convenience							24/7
